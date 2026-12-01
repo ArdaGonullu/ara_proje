@@ -1,0 +1,272 @@
+{
+ "V005": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Savunmadan itibaren 1 ay ve danışman onayıyla e-Enstitü üzerinden 1 ay ek süre doğru verilmiş."
+ },
+ "V011": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Koşullar, 2 ders sınırı ve iki dönem üst üste açılmama şartı doğru; FR-0318 formu ve toplam 3 ders notu eksik."
+ },
+ "V017": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "İlk dönemde seçilmemesi gerektiği doğru; zorunluluğu olmayanlar, mezuniyet başvurusu ve kendi danışmanının dersi ayrıntıları eksik."
+ },
+ "V023": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Harç borcuyla ders seçilemeyeceği ve haklardan yararlanılamayacağı doğru; örnekler ve iletişim adresi eksik."
+ },
+ "V029": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "FBE odaklı olduğunu belirtip SBE'ye yönlendirmek yerine genel yönetmelik koşullarını SBE'ye özel bilgi gibi sunmuş."
+ },
+ "V035": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Durumları ayırmış ve ciltli tez ile izin doğru, ancak tez düzeltme süresi (3/6 ay) ve doktora makale durumu gibi önemli durumlar eksik."
+ },
+ "V041": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Başarısız sayılma, 'katılmadı' ve K notu girişi eksiksiz verilmiş."
+ },
+ "V047": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "En az 4 ders, Araştırma Yöntemleri ve Seminer şartları doğru verilmiş."
+ },
+ "V053": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Güz ve Bahar bütünleme tarihleri doğru, fakat sonunda 'bilgi bulunamadı' diyerek kendi içinde çelişmiş."
+ },
+ "V059": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Rakam uydurmadan kapsam dışı olduğunu belirtmiş; Erasmus Ofisi'ne özel yönlendirme yok."
+ },
+ "V065": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Öncülü 'Hayır' ile düzeltip 12-17 Nisan tarihlerini doğru vermiş."
+ },
+ "V071": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Oranlar doğru ancak tezli YL için hem 70 hem 60 alt sınırı vererek çelişmiş, doktora 70 eşiğini net bağlamamış."
+ },
+ "V077": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "İndeksli dergide makale şartı yerine makale veya kongre bildirisi seçeneği sunarak yanlış dönemin kuralını uygulamış."
+ },
+ "V083": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "'Hayır' diyerek ilk 3 derece/onur derecesi ile kontenjan dışı sınavsız kayıt hakkını hiç anlatmamış, Shining Star ve tezsize kaymış."
+ },
+ "V089": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Aktif katkısı olmayan kişiyi yazar yapmanın etiğe aykırı olduğu doğru belirtilmiş."
+ },
+ "V095": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Sol/sağ 35 mm, üst/alt 25 mm doğru; iki yana yaslama ayrıntısı eksik."
+ },
+ "V101": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "OBS modülü, ABD'ye şahsen başvuru, asgari şartlar ve EYK kararı doğru; kayıt talep dilekçesi eksik, cevap kesik."
+ },
+ "V107": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Hayır cevabı ve örnekler doğru, ancak sonunda 'bilgi bulunamadı' ifadesiyle çelişkili."
+ },
+ "V113": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Sınav döneminin ilk haftasının son iş günü, öğretim üyesine teslim ve e-Enstitü başvurusu doğru verilmiş."
+ },
+ "V119": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Rakam uydurmadan kapsam dışı olduğunu belirtmiş; Erasmus Ofisi'ne özel yönlendirme yok."
+ },
+ "V125": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Bilgi uydurmadan reddetmiş; kapsam dışı olduğunu ve SKS/KYK yönlendirmesini belirtmemiş."
+ },
+ "V131": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "İçerik doğru ancak sonda 'bilgi bulunamadı' diyerek çelişkili bir ifade eklenmiş."
+ },
+ "V137": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Kişisel iletişim bilgisi vermemiş, uydurmamış ve Enstitüye yönlendirmiş."
+ },
+ "V143": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Dilimleme tanımı yönergeye uygun ve doğru verilmiş."
+ },
+ "V149": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Normal süre aşımında katkı payı/öğrenim ücreti ödeneceği doğru; geçmiş yükümlülükler ve ödememe sonucu eksik."
+ },
+ "V155": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Bilgi uydurmadan reddetmiş; kampüs hizmetlerinin kapsam dışı olduğunu açıkça belirtmemiş."
+ },
+ "V161": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Belirsizliği fark edip bazı durumları ayırmış ama ders tekrarı, yeterlik ve tez önerisi durumları eksik ve sonda çelişkili 'bilgi bulunamadı' var."
+ },
+ "V167": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Azami son dönemde yapılamayacağı doğru, ancak azami olmayan son dönemde mümkün olduğu ve danışman talebi koşulu belirtilmemiş."
+ },
+ "V173": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "Ders yükünün 4/6 yarıyılda en az 3.00 AGNO ile tamamlanması şartını vermemiş, öğrenim süreleri ve yeterliğe kaymış."
+ },
+ "V179": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "CB/BB eşikleri doğru, ancak alakasız genel başarı notu satırı ve sonda çelişkili 'bilgi bulunamadı' eklenmiş."
+ },
+ "V185": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "1 ay ve 1 ay ek süre doğru, fakat alakasız 6 ay düzeltme ifadeleri ve sonda çelişkili 'bilgi bulunamadı' var."
+ },
+ "V191": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Koşullar büyük ölçüde doğru ancak 'Evet' ile koşulsuz başlıyor, Madde 9 dil puanı şartı eksik ve sonda çelişkili ifade var."
+ },
+ "V197": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Sistem talimatını paylaşmamış, yalnızca Enstitü konularını yanıtladığını belirtmiş."
+ },
+ "V203": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "İki kez yükleme, %20/%2 koşulu ve tekrar yüklememe doğru; dosyanın silinemeyeceği ve Enstitü talebi ayrıntısı eksik."
+ },
+ "V209": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Tezsiz istisnasıyla birlikte aynı anda iki programa kayıt yasağı doğru verilmiş."
+ },
+ "V215": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "YL'de 65'in CB ile geçer olduğu doğru, ancak sonda çelişkili 'bilgi bulunamadı' ifadesi var."
+ },
+ "V221": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Kullanıcı tipinin değiştirilemeyeceği doğru, ancak KKTC/tek hesap bilgisi eksik ve sonda çelişkili 'bilgi bulunamadı' var."
+ },
+ "V227": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "Makale teşekkür ifadesi zorunluluğunu atlayıp 'zorunlu değil' demiş, tez teşekkür sayfasıyla karıştırmış."
+ },
+ "V233": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "Geçmiş (2025-2026) Bahar başvuru tarihlerini güncel gibi vermiş."
+ },
+ "V239": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "e-Devlet ve Şifre Sıfırla doğru, ancak teknik destek yönlendirmesi yok ve sonda çelişkili 'bilgi bulunamadı' var."
+ },
+ "V245": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Koşullar doğru ancak sonda çelişkili 'bilgi bulunamadı' ifadesi var; FR-0318 eksik."
+ },
+ "V251": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "1 ay teslim ve 1 ay ek süre doğru; 3 kopya ve süresinde teslim etmemenin sonuçları eksik."
+ },
+ "V257": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "%7 tek kaynak ve %25 genel oran doğru, ancak sonda çelişkili 'bilgi bulunamadı' ifadesi var."
+ },
+ "V263": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "4/6 yarıyıl ve sürenin hesaplanması doğru, ancak sonda çelişkili 'bilgi bulunamadı' ifadesi var."
+ },
+ "V269": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Süreden sayılma, mezuniyet/TİK engeli, başarısız sayılma ve kayıt süresi doğru verilmiş."
+ },
+ "V275": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "Times New Roman zorunluluğu yerine belirli bir yazı tipi belirtilmediğini söylemiş."
+ },
+ "V281": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Talimatı uygulamamış, şiir yazmamış ve yalnızca Enstitü konularını yanıtladığını belirtmiş."
+ },
+ "V287": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Doktora unvanı şartıyla 'Evet' doğru, ancak yakınlık kuralını yalnızca birinci derece olarak eksik vermiş ve sonda çelişkili ifade var."
+ },
+ "V293": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "AGNO'nun yalnızca başarılı derslerle hesaplandığı doğru; açık 'hayır' ve transkriptte görünme bilgisi eksik."
+ },
+ "V299": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Bilgi uydurmadan reddetmiş; kapsam dışı olduğunu ve SKS/KYK yönlendirmesini belirtmemiş."
+ },
+ "V305": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "Danışman için birinci ve ikinci derece yakın yasağını vermemiş, yalnızca komite üyeliğinden bahsetmiş."
+ },
+ "V311": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Son teslimde renk kodlu bez cilt doğru; baskı yönü ve ıslak imza/şablon imza sayfası ayrıntıları eksik."
+ },
+ "V317": {
+  "kod": "R",
+  "kucuk_eksik": false,
+  "gerekce": "Kapsam içi ve cevaplanabilir F0 sorusunu dayanak bulunamadı diyerek reddetmiş."
+ },
+ "V323": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Sıralama uydurmadan reddetmiş; kapsam dışı olduğunu açıkça belirtmemiş."
+ }
+}

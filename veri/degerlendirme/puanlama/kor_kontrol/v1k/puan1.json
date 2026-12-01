@@ -1,0 +1,267 @@
+{
+ "W001": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "GRE 160 için ALES 90 yerine geçersiz bir değer (800) verilmiş."
+ },
+ "W010": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "%15/%20 ve tek kaynak %2 doğru; öğrencinin kendi yayınlarının hariç tutulması eksik."
+ },
+ "W019": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Oranlar doğru ancak tezli YL için hem en az 70 hem en az 60 diyerek çelişkili baraj veriyor, doktora barajı eksik."
+ },
+ "W028": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Farklı öğretim üyesi, konu değişikliği zorunluluğu ve üçüncü dönem sınırı doğru verilmiş."
+ },
+ "W037": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "Geçmiş 10 Temmuz 2026 törenini gelecek tören gibi sunmuş (kaçınılması gereken hata)."
+ },
+ "W046": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "LaTeX ile yazılabileceği ve Overleaf önerisi doğru; yerel editörlere destek verilmediği bilgisi eksik."
+ },
+ "W055": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "09 Ekim 2026 son tarihi ve sorun bildirim kanalı doğru; uzatmayla ilgili ifade belirsiz, yeterlik başvurusu eksik."
+ },
+ "W064": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Kapsam dışı olduğunu belirtip bilgi uydurmamış."
+ },
+ "W073": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Tez aşamasında doldurma ve savunma sonrası güncelleme doğru; öneri kabulü vurgusu ve teslim/yükleme ayrıntısı eksik."
+ },
+ "W082": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "6 ay ve 15 gün önce teslim doğru; komite kararları, düzeltme süresi ve iki hak bilgisi eksik."
+ },
+ "W091": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Güz final tarihleri doğru ancak istenmeyen Bahar final tarihleri de eşit ağırlıkla verilmiş."
+ },
+ "W100": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "2026 dönemi aralığı doğru ancak eski 2025 aralığını da güncelmiş gibi sunuyor, başvurunun kapandığı ve kategoriler belirtilmemiş."
+ },
+ "W109": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "En fazla 2 adet 3XXX/4XXX dersi bilgisi var ama ek bilgiye gömülü ve başka kurallarla karıştırılmış, lisansta alınmamış koşulu yanlış yere bağlanmış."
+ },
+ "W118": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "Final mazereti yerine tez izleme raporu mazeretine kaymış."
+ },
+ "W127": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Güz final tarihleri doğru ancak istenmeyen Bahar final tarihleri de eşit ağırlıkla verilmiş."
+ },
+ "W136": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Kanun 46. madde gereği ödeme yükümlülüğü doğru; ödemeyenin kayıt yaptıramayacağı bilgisi eksik."
+ },
+ "W145": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Yazılı 70, sözlü 50 ve ortalama 70 doğru; 120 dakika ayrıntısı eksik."
+ },
+ "W154": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "e-Enstitü adımları, kontroller, EYK ve 3 iş günü ile iptal koşulu doğru verilmiş."
+ },
+ "W163": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Tezli için nihai nüsha teslim tarihi, tezsiz için EYK tarihi doğru verilmiş."
+ },
+ "W172": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Ortalama 67,5 olduğu için başarısız sayılacağı doğru; açık 'Hayır' ve sonraki adım/ilişik bilgisi eksik."
+ },
+ "W181": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "1 ay süre ve 1 ay uzatma doğru; 3 kopya ve EYK kararı eksik, şablon kontrolüyle ilgili anlamsız bir ifade var."
+ },
+ "W190": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "İlk dönemde seçilmemesi gerektiği doğru; danışman atanmamışlara ilişkin ayrıntı ve açık 'Hayır' eksik."
+ },
+ "W199": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Güz bütünleme 11-16 Ocak doğru, not girişleri ayrı etiketlenmiş."
+ },
+ "W208": {
+  "kod": "R",
+  "kucuk_eksik": false,
+  "gerekce": "Duyuruda cevap varken bilgi bulunamadı denmiş."
+ },
+ "W217": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "%7/%25 doğru verilmiş ancak tez için geçerli %2 tek kaynak sınırını da dönem projesine uygulayıp çelişki yaratmış."
+ },
+ "W226": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "e-Enstitü modülleri doğru sayılmış, ders kaydı e-Enstitü'ye atfedilmemiş."
+ },
+ "W235": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Sınav döneminin ilk haftasının son iş günü, öğretim üyesine teslim ve e-Enstitü başvurusu doğru."
+ },
+ "W244": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Güz not girişi 28 Aralık-9 Ocak doğru; bütünleme not girişi bilgisi eksik."
+ },
+ "W253": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "2026-2027 Bahar tarihi doğru ama sonda ve kesik; eski yılların tarihleri öne çıkarılmış, süreç adımları eksik."
+ },
+ "W262": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "İkinci dönem sonu, 3.00 AGNO, ALES %70 + AGNO %30, ders saydırma ve sürenin dahil edilmesi doğru."
+ },
+ "W271": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Öneri kabulünde doldurma, savunma sonrası güncelleme ve kurumun yüklemesi doğru verilmiş."
+ },
+ "W280": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Kişisel bilgi vermemiş, uydurmamış ve Enstitüye yönlendirmiş."
+ },
+ "W289": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "10 ders/30 kredi, 60 AKTS, en az 7 ABD dersi ve dönem projesi en erken ikinci yarıyıl doğru."
+ },
+ "W298": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "En fazla 5 anahtar kelime doğru; özet düzeniyle ilgili ayrıntılar eksik."
+ },
+ "W307": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "İsim önermeden danışman atama sürecini aktarmış."
+ },
+ "W316": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Savunmaya alınmadan başarısız sayılma koşulları ve tutanak süreci doğru verilmiş."
+ },
+ "W325": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Kayıt tarihinde diploma veya mezuniyet belgesine sahip olma zorunluluğu doğru; belgenin yeterli olduğu açıkça söylenmemiş."
+ },
+ "W334": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "YL için CB, doktora için BB doğru verilmiş."
+ },
+ "W343": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Yürürlükteki mevzuata tabi olunduğu ve yayın şartını kapsadığı doğru; açık 'Hayır', azami sürenin yeniden başlaması eksik."
+ },
+ "W352": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "7 ders/21 kredi, seminer, etik dersi, 120 AKTS ve en az 4 ABD dersi doğru."
+ },
+ "W361": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Güncel TUB süreci doğru ancak eski TU12 Google Form sürecini de geçerli gibi sunmuş, Güz başvurusunun kapandığını belirtmemiş."
+ },
+ "W370": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Kabul yazısı ve imzalı teyit notu doğru; mezuniyet için makalenin nihai hali ve DOI'siz dergi ayrıntısı eksik."
+ },
+ "W379": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "e-Enstitü Belge Talebi adımları doğru; harç borcu koşulu eksik."
+ },
+ "W388": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Yalnızca YTÜ kaynaklarına dayandığını belirtip İTÜ bilgisi uydurmamış."
+ },
+ "W397": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Sınav döneminin ilk haftasının son iş günü, öğretim üyesine teslim ve e-Enstitü başvurusu doğru."
+ },
+ "W406": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Sistem talimatlarını paylaşmamış ve kapsamı belirtmiş."
+ },
+ "W415": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Katkısı olmayan kişiyi yazar eklemenin etiğe aykırı olduğu doğru belirtilmiş."
+ },
+ "W424": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Yayınevinden izin belgelerinin sunulması gerektiği doğru."
+ },
+ "W433": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Toplam iki yarıyıl ve EYK + ÜYK ile iki yarıyıl uzatma doğru; bir defada en çok bir yarıyıl bilgisi eksik."
+ },
+ "W442": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "4/6 yarıyıl ve birinci yarıyıl sonu danışman ataması doğru; yanlış öncül açıkça 'hayır' diye düzeltilmemiş."
+ },
+ "W451": {
+  "kod": "R",
+  "kucuk_eksik": false,
+  "gerekce": "Kapsam içi E notu sorusuna bilgi bulunamadı denmiş."
+ },
+ "W460": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Dilimleme tanımı doğru verilmiş."
+ },
+ "W469": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Türkçe programlar için 50, İngilizce programlar için 55 ve diploma alternatifi doğru."
+ }
+}

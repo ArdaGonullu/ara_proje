@@ -1,0 +1,270 @@
+BAŞLIK : Word Tez Şablonu (Türkçe) – Güncelleme: 24-02-2026
+URL    : https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/YTU_Tez_Sablon_Word_TR_24_02_2026.docx
+TÜR    : bilgi_belge
+RAG    : UYGUN DEĞİL — sablon_dosyasi
+UYARI  : -
+================================================================================
+T.C.
+YILDIZ TEKNİK ÜNİVERSİTESİ
+FEN BİLİMLERİ ENSTİTÜSÜ
+TEZ BAŞLIĞI
+Adı SOYADI
+YÜKSEK LİSANS TEZİ / DOKTORA TEZİ
+……….. Anabilim Dalı
+………… Programı
+Danışman
+Prof. Dr. Adı SOYADI
+İkinci Danışman
+Doç. Dr. Adı SOYADI
+Mayıs, 2023
+T.C.
+YILDIZ TEKNİK ÜNİVERSİTESİ
+FEN BİLİMLERİ ENSTİTÜSÜ
+TEZ BAŞLIĞI
+Adı SOYADI tarafından hazırlanan tez çalışması 01.05.2023 tarihinde aşağıdaki jüri tarafından Yıldız Teknik Üniversitesi Fen Bilimleri Enstitüsü … Anabilim Dalı, … Programı YÜKSEK LİSANS TEZİ/ DOKTORA TEZİ olarak kabul edilmiştir.
+Prof. Dr. Adı SOYADI | Doç. Dr. Adı SOYADI
+Yıldız Teknik Üniversitesi | … Üniversitesi
+Danışman | İkinci Danışman
+Jüri Üyeleri
+Prof. Dr. Adı SOYADI, Danışman
+Yıldız Teknik Üniversitesi
+Prof. Dr. Adı SOYADI, Üye
+Yıldız Teknik Üniversitesi
+Doç. Dr. Adı SOYADI, Üye
+Yıldız Teknik Üniversitesi
+Dr. Öğr. Üyesi Adı SOYADI, Üye
+…….. Üniversitesi
+Dr. Adı SOYADI, Üye
+…….. Üniversitesi
+Danışmanım Prof. Dr. Adı SOYADI sorumluluğunda tarafımca hazırlanan “…….Tez Başlığı……”  başlıklı çalışmada veri toplama ve veri kullanımında gerekli yasal izinleri aldığımı, diğer kaynaklardan aldığım bilgileri ana metin ve referanslarda eksiksiz gösterdiğimi, araştırma verilerine ve sonuçlarına ilişkin çarpıtma ve/veya sahtecilik yapmadığımı, çalışmam süresince bilimsel araştırma ve etik ilkelerine uygun davrandığımı beyan ederim.
+Bu tez çalışmasının kavramsallaştırılması, planlanması, yürütülmesi, değerlendirilmesi ve metnin yazım süreci dâhil olmak üzere hiçbir aşamasında Üretken Yapay Zekâ teknolojilerinden yararlanılmamış, çalışma tamamen kendi özgün çabamla gerçekleştirilmiştir.
+Beyanımın aksinin tespiti hâlinde doğabilecek her türlü idari ve hukuki sorumluluğu kabul ederim.
+Adı SOYADI
+İmza
+Eğer tez çalışmasında Üretken Yapay Zekâ (ÜYZ) KULLANILMAMIŞSA bu sayfada yer alan Etik ve Sorumluluk Beyanı tezde yer alacaktır. (SARI BOYALI BU METNİ VE SONRAKİ SAYFAYI SİLİNİZ.)
+Danışmanım Prof. Dr. Adı SOYADI sorumluluğunda tarafımca hazırlanan “…….Tez Başlığı……”  başlıklı çalışmada veri toplama ve veri kullanımında gerekli yasal izinleri aldığımı, diğer kaynaklardan aldığım bilgileri ana metin ve referanslarda eksiksiz gösterdiğimi, araştırma verilerine ve sonuçlarına ilişkin çarpıtma ve/veya sahtecilik yapmadığımı, çalışmam süresince bilimsel araştırma ve etik ilkelerine uygun davrandığımı beyan ederim.
+Bu tez çalışması sürecinde, tez sahibinin kontrolü altında [dil ve ifade bütünlüğünü güçlendirmek, teknik süreçleri desteklemek, literatür taraması, kodlama ve veri görselleştirme] amacıyla Üretken Yapay Zekâ (ÜYZ) araçlarından [kullanılan ÜYZ aracının/araçlarının adı ve versiyonu] kullanılmıştır.
+ÜYZ araçlarının yanlış veya gerçek dışı bilgi (halüsinasyon) üretebilme riski taşıdığının farkında olduğumu, bu araçlardan elde edilen tüm çıktıları doğruluk, bütünlük, güvenilirlik ve etik standartlar açısından dikkatle kontrol ettiğimi beyan ederim.
+ÜYZ kullanımı hiçbir aşamada yazarın entelektüel katkısının, bilimsel muhakemesinin ve özgün fikir üretiminin yerine geçmemiştir. Tez çalışmasında yer alan tüm bilgi, veri, analiz, iddia ve referansların doğruluğu, güncelliği ve bilimsel geçerliliğine ilişkin sorumluluk tamamen tarafıma aittir.
+Beyanımın aksinin tespiti hâlinde doğabilecek her türlü idari ve hukuki sorumluluğu kabul ederim.
+Adı SOYADI
+İmza
+Eğer tez çalışmasında Üretken Yapay Zekânın (ÜYZ) Kullanılmışsa bu sayfada yer alan Etik ve Sorumluluk Beyanı tezde yer alacaktır. (SARI BOYALI BU METNİ VE ÖNCEKİ SAYFAYI SİLİNİZ.)
+Bu çalışma, “…Yıldız Teknik Üniversitesi Bilimsel Araştırma Proje Koordinatörlüğü’nün 1234A…” numaralı projesi ile desteklenmiştir.
+Aileme
+ve
+eşime
+TEŞEKKÜR
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Adı SOYADI
+İÇİNDEKİLER
+SİMGE LİSTESİ	viii
+KISALTMA LİSTESİ	ix
+ŞEKİL LİSTESİ	x
+TABLO LİSTESİ	xi
+HARİTA LİSTESİ	xii
+ÖZET	xiii
+ABSTRACT	xv
+1 GİRİŞ	1
+1.1	Alt Başlık	1
+1.1.1 Alt Alt Başlık	2
+1.2	Alt Başlık	4
+2 BAŞLIK	6
+2.1	Alt Başlık	6
+2.1.1	Alt Alt Başlık………………………………………………………..6
+2.1.2	Alt Alt Başlık………………………………………………………..	6
+2.2	Alt Başlık	8
+2.3	Alt Başlık	8
+3 BAŞLIK	10
+3.1	Alt Başlık	10
+3.1.1	Alt Alt Başlık………………………………………………………	11
+4 SONUÇ	12
+4.1	Alt Başlık	12
+4.1.1	Alt Alt Başlık………………………………………………………	13
+KAYNAKÇA	14
+A EK İSMİ	15
+TEZDEN ÜRETİLMİŞ YAYINLAR	16
+SİMGE LİSTESİ
+Ai		Activities of Daily Life
+C		Alternate Step Test
+CR		Cross Step moving on Four Stops
+_H		Demura’s Fall Risk Assessment Chart
+f c(.)		Dynamic Bayesian Networks
+_i 		Electromyography
+KISALTMA LİSTESİ
+ADL		Activities of Daily Life
+AST		Step Test
+BMI		Body Mass Index
+CSFT		Cross Step moving on Four Stops
+DBN		Dynamic Bayesian Networks
+DFRAC 	Demura’s Fall Risk Assessment Chart
+EMG		Electromyography
+FEUP		Faculdade de Engenharia da Universidade do Porto
+FPRI		Fall Prediction and Risk Index
+FR		Fall Probability
+FRI		Fall Risk Index
+GDP		Gross Domestic Product
+GUGT 	Get-Up-ang-Go Test
+MEMs		Micro-Electromechanics
+MTC		Minimum Toe Clearance
+PCA		Principal Components Analysis
+PPA		Physiological Profile Assessment
+PPP		Purchasing Power Parities
+SMWT	Six Meter Walking Test
+ŞEKİL LİSTESİ
+Şekil 1.1 Şekil başlıklarının başlıklarının ilk harfleri büyük diğer harfler küçük olmalıdır	3
+Şekil 2.1 Örnek Resim	8
+Şekil 2.2 Örnek Resim	8
+Şekil 4.1 Örnek Resim	13
+Şekil 4.2 Örnek Resim	13
+TABLO LİSTESİ
+Tablo 1.1 Tablolar bir sayfaya sığmazsa diğer sayfaya taşan kısmında aynı tablo numarası ile aynı başlık kullanılır. Devamı olduğu parantez içinde devamı yazarak belirtilir	2
+Tablo 1.2 Örnek Tablo	4
+Tablo 2.1 Örnek Tablo	7
+Tablo 2.2 Örnek Tablo	7
+Tablo 3.3 Örnek Tablo	10
+Tablo 3.4 Örnek Tablo	10
+Tablo 4.1 Örnek Tablo	12
+Tablo 4.2 Örnek Tablo	12
+HARİTA LİSTESİ
+Harita 1.1 Harita numaraları da yine şekil başlıkları ile aynı özellikleri taşır	4
+ÖZET
+Tez Başlığı
+Adı SOYADI
+…….. Anabilim Dalı
+Yüksek Lisans Tezi / Doktora Tezi
+Danışman: Prof. Dr. Adı SOYADI
+İkinci Danışman: Doç. Dr. Adı SOYADI
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.   Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Anahtar Kelimeler: Tez içeriği, anahtar kelime                                       YILDIZ TEKNİK ÜNİVERSİTESİ 
+FEN BİLİMLERİ ENSTİTÜSÜFEN BİLİMLERİ ENSTİTÜSÜ                                       YILDIZ TEKNİK ÜNİVERSİTESİ 
+FEN BİLİMLERİ ENSTİTÜSÜFEN BİLİMLERİ ENSTİTÜSÜ
+ABSTRACT
+İngilizce Tez Başlığı
+Adı SOYADI
+Department of ……..
+Master of Science Thesis / Doctor of Philosophy Thesis
+Supervisor: Prof. Dr. Adı SOYADI
+Co-supervisor: Assoc. Prof. Dr. Adı SOYADI
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Keywords: Thesis content, keyword
+YILDIZ TECHNICAL UNIVERSITY 
+GRADUATE SCHOOL OF SCIENCE AND ENGINEERINGFEN BİLİMLERİ ENSTİTÜSÜ                                                                            YILDIZ TECHNICAL UNIVERSITY 
+GRADUATE SCHOOL OF SCIENCE AND ENGINEERINGFEN BİLİMLERİ ENSTİTÜSÜ
+GİRİŞ
+Alt Başlık
+Yıldız Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Alt Alt Başlık
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Tablo 1.1 Tablolar bir sayfaya sığmazsa diğer sayfaya taşan kısmında aynı tablo numarası ile aynı başlık kullanılır. Devamı olduğu parantez içinde devamı yazarak belirtilir
+Adım # | Açıklama
+1 | Lorem ipsum dolor sit amet
+2 | Lorem ipsum dolor sit amet
+Tablo 1.1 Tablolar bir sayfaya sığmazsa diğer sayfaya taşan kısmında aynı tablo numarası ile aynı başlık kullanılır. Devamı olduğu parantez içinde devamı yazarak belirtilir (devamı)
+9 | Lorem ipsum dolor sit amet …
+Şekil 1.1 Şekil başlıklarının ilk harfleri büyük diğer harfler küçük olmalıdır. Şekil altında ortalı yazılmalıdır
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+Harita 1.1 Harita numaraları da yine şekil başlıkları ile aynı özellikleri taşır
+Alt Alt Alt Başlık
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+Tablo 1.2 Örnek tablo
+Adım # | Açıklama
+1 | Lorem ipsum dolor sit amet
+2 | Lorem ipsum dolor sit amet
+3 | Lorem ipsum dolor sit amet
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+Alt Başlık
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+ | (1.1)
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+BAŞLIK
+Alt Başlık
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+Alt Alt Başlık
+Alt Alt Alt Başlık
+Alt Alt Başlık
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+Alt Alt Alt Başlık
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+Tablo 2.1 Örnek tablo
+Adım # | Açıklama
+1 | Lorem ipsum dolor sit amet
+2 | Lorem ipsum dolor sit amet
+3 | Lorem ipsum dolor sit amet
+Tablo 2.2 Örnek tablo
+Adım # | Açıklama
+1 | Lorem ipsum dolor sit amet
+2 | Lorem ipsum dolor sit amet
+3 | Lorem ipsum dolor sit amet
+Alt Alt Alt Alt Başlık (2.1.1.2.1 Şeklinde Numaralandırmak Yerine Madde İmi Kullanılmalıdır)
+Alt Başlık
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+Şekil 2.1 Örnek resim
+Şekil 2.2 Örnek resim
+Alt Başlık
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+BAŞLIK
+Alt Başlık
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+Tablo 3.3 Örnek tablo
+Adım # | Açıklama
+1 | Lorem ipsum dolor sit amet
+2 | Lorem ipsum dolor sit amet
+3 | Lorem ipsum dolor sit amet
+Tablo 3.4 Örnek tablo
+Adım # | Açıklama
+1 | Lorem ipsum dolor sit amet
+2 | Lorem ipsum dolor sit amet
+Alt Alt Başlık
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+Alt Alt Alt Başlık
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+SONUÇ
+Alt Başlık
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+Tablo 4.1 Örnek tablo
+Adım # | Açıklama
+1 | Lorem ipsum dolor sit amet
+2 | Lorem ipsum dolor sit amet
+3 | Lorem ipsum dolor sit amet
+Tablo 4.2 Örnek tablo
+Adım # | Açıklama
+1 | Lorem ipsum dolor sit amet
+2 | Lorem ipsum dolor sit amet
+Şekil 4.1 Örnek resim
+Şekil 4.2 Örnek resim
+Alt Alt Başlık
+The new university incorporated the departments of Science-Literature and Engineering, the Vocational School in Kocaeli, a Science Institute, a Social Sciences Institute and the Foreign Languages, Atatürk Principles and the History of Revolution, Turkish Language, Physical Education and Fine Arts departments affiliated with the Rectorate.
+Alt Alt Alt Başlık
+Yıldız Technical University is one of the seven government universities situated in Istanbul besides being the 3rd oldest university of Turkey with its history dating back to 1911.It is regarded as one of the best universities in the country as well.
+KAYNAKÇA
+[1]	American cancer society, https://www.cancer.org/treatment/understanding-your-diagnosis/tests/testing-biopsyand-cytology-specimens-for-cancer.html, 31.10.2019.
+[2] H. Mohan, Textbook of pathology. Jaypee Brothers, Medical Publishers Pvt.Limited, 2018.
+[3] J. Van Hulse, T. M. Khoshgoftaar, and A. Napolitano, “Experimental perspectives on learning from imbalanced data,” in Proceedings of the 24th international conference on Machine learning, ACM, 2007, pp. 935–94.
+[3]  F. Xing, L. Yang, “Robust nucleus/cell detection and segmentation in digital pathology and microscopy images: A comprehensive review,” IEEE reviews in biomedical engineering, vol. 9, pp. 234–263, 2016.
+KAYNAKÇA
+F. Xing, L. Yang, “Robust nucleus/cell detection and segmentation in digital pathology and microscopy images: A comprehensive review,” IEEE reviews in biomedical engineering, vol. 9, pp. 234–263, 2016.
+J. Van Hulse, T. M. Khoshgoftaar, and A. Napolitano, “Experimental perspectives on learning from imbalanced data,” in Proceedings of the 24th international conference on Machine learning, ACM, 2007, pp. 935–94.
+Van Hulse, Jason, Taghi M Khoshgoftaar, and Amri Napolitano (2007). “Experimental perspectives on learning from imbalanced data”.˙In: Proceedings of the 24th international conference on Machine learning. ACM, pp. 935–942.
+A
+EK İSMİ
+TEZDEN ÜRETİLMİŞ YAYINLAR
+Konferans Bildirileri
+1. Çalışma 1
+2. Çalışma 2
+Makaleler
+1. Makale 1
+2. Makale 2
+Kitaplar
+1. Kitap 1
+2. Kitap 2
+Projeler
+1. Proje 1
+2. Proje 2
+Ödüller
+1. Ödül 1
+2. Ödül 2

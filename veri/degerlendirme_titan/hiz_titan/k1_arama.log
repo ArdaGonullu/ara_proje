@@ -1,0 +1,13 @@
+11:26:33 | INFO    | Kontrol: 200 soru, 0 sorun.
+11:26:33 | INFO    | Küme: kilitli | 60 soru, 180 sorgu, 8 kapsam dışı soru
+11:26:35 | INFO    | Güncellik: havuzda eski dönem olarak işaretlenen 77 parça (46 belge)
+11:27:20 | INFO    |    reranker: 50 sorgu, 500 çift, ort. 0.91 sn/sorgu
+11:28:12 | INFO    |    reranker: 100 sorgu, 1000 çift, ort. 0.97 sn/sorgu
+11:29:02 | INFO    |    reranker: 150 sorgu, 1500 çift, ort. 0.98 sn/sorgu
+11:29:40 | INFO    | [kilitli | güncellik=ceza:0.1 | arama=agirlik:0.2 | genişletme=yok | reranker=10 | yazma=yok] Hit@1 54% | Hit@3 79% | Hit@5 85% | Hit@10 90% | Hit@20 90% | Kısmi@5 92% | MRR 0.68 — önerilen eşik: 0.6. Rapor: veri/degerlendirme/retrieval_raporu_kilitli_genisletme-yok.md
+11:29:53 | INFO    |    reranker: 200 sorgu, 2000 çift, ort. 0.99 sn/sorgu
+11:30:41 | INFO    | [kilitli | güncellik=ceza:0.1 | arama=agirlik:0.2 | genişletme=rr | reranker=10 | yazma=yok] Hit@1 54% | Hit@3 83% | Hit@5 86% | Hit@10 91% | Hit@20 91% | Kısmi@5 93% | MRR 0.69 — önerilen eşik: 0.6. Rapor: veri/degerlendirme/retrieval_raporu_kilitli_genisletme-rr.md
+11:30:41 | INFO    | ======================================================================
+11:30:41 | INFO    | BİTTİ — 2 ayar ölçüldü. En iyi Hit@5: 86% (MRR 0.69) → genişletme rr
+11:30:41 | INFO    | Rapor: veri/degerlendirme/retrieval_karsilastirma_kilitli.md
+11:30:41 | INFO    | ======================================================================

@@ -1,0 +1,294 @@
+# =====================================================================
+# config.yaml — Crawler ayarları
+# Proje: Kuruma Özel Mevzuata Dayalı Hibrit (RAG + İnce Ayar) Türkçe Soru-Cevap Sistemi
+#
+# Kapsamı genişletmek/daraltmak için KODU değil, bu dosyayı değiştiriyoruz.
+# Örn. hoca "2020'den itibaren duyuruları da alalım" derse sadece
+# duyurular -> yillar listesini güncellemek yeterli.
+# =====================================================================
+
+site:
+  taban_url: "https://fbe.yildiz.edu.tr"
+  # Sadece bu alan adındaki sayfalar taranır (kapsam: enstitü sitesi)
+  izinli_alan_adlari: ["fbe.yildiz.edu.tr", "www.fbe.yildiz.edu.tr"]
+
+kibar_tarama:
+  # Kim olduğumuzu siteye bildiren kimlik. İletişim adresi koymak iyi bir pratiktir.
+  user_agent: "YTU-BLM3010-MevzuatQA-Crawler/0.1 (ogrenci projesi; arda.gonullu@std.yildiz.edu.tr)"
+  istekler_arasi_bekleme_sn: 1.5   # robots.txt daha uzun bir süre isterse o kullanılır
+  zaman_asimi_sn: 30
+  en_fazla_deneme: 3
+
+# ---------------------------------------------------------------------
+# KEŞİF ADIMI (01_kesif.py): ham HTML'ini inceleyeceğimiz örnek sayfalar
+# ---------------------------------------------------------------------
+kesif:
+  ornek_sayfalar:
+    anasayfa: "/"
+    mevzuat_liste: "/mevzuat"
+    mevzuat_detay: "/mevzuat/ytu-lisansustu-egitim-ve-ogretim-yonetmeligi-uygulama-usul-ve-esaslari-2026"
+    mevzuat_arsiv: "/mevzuat/arsiv"
+    duyuru_liste: "/duyurular"
+    duyuru_liste_sayfa2: "/duyurular?page=1"
+    duyuru_detay: "/node/27669"
+    bilgi_lisansustu_ogrenci: "/lisansustu-ogrenci"
+    bilgi_mezuniyet_basvurusu: "/mezuniyet/mezuniyet-basvurusu"
+    bilgi_formlar: "/lisansustu-ogrenci/formlar"
+    bilgi_akademik_takvim: "/iletisim/hizli-erisim/akademik-takvim"
+    bilgi_surec_kilavuzlari: "/iletisim/hizli-erisim/lisansustu-surec-kilavuzlari"
+
+# ---------------------------------------------------------------------
+# PİLOT KAPSAM (02_tarama.py) — keşif sonuçlarına göre kesinleşti (31.10.2026)
+# ---------------------------------------------------------------------
+kapsam:
+  mevzuat:
+    aktif: true
+    liste_sayfasi: "/mevzuat"
+    dosyalari_indir: true            # güncel mevzuat PDF'leri indirilir
+    arsiv_sayfasi: "/mevzuat/arsiv"
+    arsiv_dosyalarini_indir: false   # arşiv: şimdilik sadece liste (başlık, URL)
+  bilgi_sayfalari:
+    aktif: true
+    # Kaynak 1: ana menü (nav.ymh__nav) içindeki site içi bağlantılar
+    # Kaynak 2: site haritasında bu öneklerle başlayan sayfalar
+    yol_onekleri:
+      - "/lisansustu-ogrenci"
+      - "/aday-ogrenci"
+      - "/lisansustu-programlar"
+      - "/mezuniyet"
+      - "/tezli-yuksek-lisans"
+      - "/tezsiz-yuksek-lisans"
+      - "/doktora"
+      - "/lisansustu-surec-videolari"
+      - "/iletisim"
+      - "/enstitu"
+    dosyalari_indir: true            # bu sayfalara bağlı PDF/DOCX'ler (kılavuzlar vb.)
+  duyurular:
+    aktif: true
+    liste_sayfasi: "/duyurular"
+    yillar: [2025, 2026]
+    # Keşifte bulunan filtre parametreleri (duyuru listesi formu)
+    yil_parametresi: "announcement_date"
+    kategori_parametresi: "announcement_category"
+    kategori: "All"                  # All = tümü (6: Enstitü Duyuruları, 9: Önemli Tarihler)
+    ekleri_indir: false              # ekler: şimdilik sadece liste (duyuru_ekleri.csv)
+    # Duyuru eklerinden elle seçilip indirilecekler (14.11.2026, veri artırma).
+    # Seçim ölçütü: güncel (2026) veya hâlâ geçerli kılavuz; kişisel veri içermiyor;
+    # boş form/şablon değil. Kişisel veri filtresi ve Excel/CSV yasağı bunlara da uygulanır.
+    # Ekler indirilirken bilgi_belge olarak kaydedilir; kaynak sayfası duyurunun kendisidir.
+    secili_ekler:
+      # 2026-2027 Güz Yarıyılı Kapanan Dersler (duyuru 24.09.2026)
+      - "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/2026-2027-guz-yariyili-kapanan-dersler.pdf"
+      # 08.10.2026 tarihli 2026/09-03 sayılı Senato kararı: öğrenci affıyla dönenlerin ders intibakı
+      - "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/2026_09-03-senato.pdf"
+      # OBS Lisansüstü Ders Kayıt Kılavuzu (2026-2027 Güz ders kayıtları duyurusu, 11.09.2026)
+      - "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/OBS%20Lisansustu%20Ders%20Kayit%20Kilavuzu(2)(2).pdf"
+      # 2026-2027 Güz dönemi ders kayıtlarında dikkat edilecek konular (11.09.2026)
+      - "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/2026-2027-guz-donemi-ders-kayitlarinda-dikkat-edilecek-konular_2.pdf"
+      # 7592 sayılı Kanun / 2547 sayılı Kanun Madde 85 (öğrenci affı) usul ve esasları (10.08.2026)
+      - "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/17866061441.7592-sayili_kanun-2547-sayili-kanunun-madde-85-usul-ve-esaslari_0.pdf"
+      # Lisansüstü Başvuru Kılavuzu (2026-2027 Güz ek başvuru duyurusu, 10.08.2026)
+      - "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/lisansustu-basvuru-kilavuzu__1.pdf"
+      # Mezuniyet Başvuru Kılavuzu ve Mezuniyet Akış Şeması (2024-2025 Bahar duyurusu; güncelliği kontrol edilecek)
+      - "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Mezuniyet%20Ba%C5%9Fvuru%20K%C4%B1lavuzu(1).pdf"
+      - "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Mezuniyet%20Ak%C4%B1%C5%9F%20%C5%9Eemas%C4%B1(8).pdf"
+
+  site_haritasi: "/sitemap.xml"
+  # Site haritasındaki adresler yanlış alan adıyla yazılmış (egf.yildiz.edu.tr);
+  # tarama sırasında bu alan adına çevrilir.
+  site_haritasi_dogru_alan_adi: "fbe.yildiz.edu.tr"
+
+  indirilecek_dosya_uzantilari: [".pdf", ".doc", ".docx"]
+  # Hiçbir koşulda indirilmeyecek uzantılar (kişisel veri riski: öğrenci listeleri)
+  asla_indirme_uzantilari: [".xlsx", ".xls", ".csv"]
+  # Dosya adı veya bağlantı metni bunlardan birini içeren belgeler de indirilmez
+  # (öğrenci adı/numarası içerebilecek listeler ve kararlar). Bunlar
+  # atlanan_kisisel_veri_riskli.csv dosyasına yazılır; elle gözden geçirilmeli.
+  # Türkçe karakterler ve büyük/küçük harf karşılaştırmada önemsizdir.
+  kisisel_veri_anahtar_kelimeleri:
+    - "ogrenci listesi"
+    - "ogrenci-listesi"
+    - "ogrenci listeleri"
+    - "ogrenci-listeleri"
+    - "kayit acma"
+    - "kayit-acma"
+    - "asil"
+    - "yedek"
+    - "kazanan"
+    - "eyk karar"
+    - "eyk-karar"
+    - "degerlendirme sonuc"
+    - "degerlendirme-sonuc"
+  # Anahtar kelime filtresine takılan ama elle incelenip güvenli bulunan dosyalar.
+  # (Excel/CSV yasağını AŞMAZ, sadece kelime filtresini aşar.)
+  elle_onaylanan_dosyalar:
+    # Bağlantı metni "Kayıt Hakkı Kazanan Öğrenciler..." diye başladığı için yakalanmıştı; kullanım kılavuzu.
+    - "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/%20OBS%20Lisansustu%20Kayit%20Kilavuzu(2).pdf"
+  en_buyuk_dosya_mb: 50
+  # İndirilmiş ama bilgi havuzuna (RAG) ALINMAYACAK belgeler ve nedeni (03_ayiklama.py işaretler,
+  # silmez). Ölçütler: kopya, alakasız aramalarda gürültü, hedef kullanıcıya (öğrenci) yönelik olmama.
+  rag_disi_belgeler:
+    - url: "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Mezuniyet%20Ak%C4%B1%C5%9F%20%C5%9Eemas%C4%B1(8).pdf"
+      neden: "eski bir duyurunun eki; aynı şemanın güncel sayfalardan bağlantı verilen (12) ve (16) sürümleri zaten havuzda (kopya)"
+    # Öğrenci affı (7592) genel metinleri: ön lisans/lisans/açıköğretim dahil tüm üniversiteyi kapsar
+    # (2 belge 69 parça, ana yönetmelikten fazla). 14.11.2026 ölçümünde alakasız sorularda öne çıkıp
+    # doğru maddeyi itti (ör. "başka üniversiteden yatay geçiş" 1. sıradan ilk 5'in dışına düştü).
+    # Lisansüstüne özgü af bilgisi enstitü duyurularında (node/27642, node/27669) zaten var.
+    - url: "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/2026_09-03-senato.pdf"
+      neden: "üniversite geneli af usul ve esasları; alakasız aramalarda gürültü (ayrıntı yukarıda)"
+    - url: "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/17866061441.7592-sayili_kanun-2547-sayili-kanunun-madde-85-usul-ve-esaslari_0.pdf"
+      neden: "YÖK geneli af uygulama ilkeleri; alakasız aramalarda gürültü (ayrıntı yukarıda)"
+    # Ekran görüntüsünden oluşan, OCR ile okunabilen ama öğretim üyesi/personel için yazılmış OBS kılavuzları.
+    # Hedef kullanıcı öğrenci olduğu için havuza alınmıyor (öğrenci sorularında gürültü yaratır).
+    - url: "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Not%20Giri%C5%9F%20K%C4%B1lavuzu.pdf"
+      neden: "öğretim üyesi kılavuzu (giriş sınavı not girişi)"
+    - url: "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yonetmelik/OBS%20Ders%20Acma%20ve%20Ders%20Programi%20Tanimlama%20Kilavuzu.pdf"
+      neden: "personel kılavuzu (ders açma ve ders programı tanımlama)"
+    - url: "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yonetmelik/OBS%20Tez%20ve%20Uzmanlik%20Alan%20Dersi%20Paylastirma%20Islemleri%20Kilavuzu.pdf"
+      neden: "öğretim üyesi kılavuzu (tez ve uzmanlık alan dersi paylaştırma)"
+  # Taranmayacak yollar
+  haric_yol_onekleri:
+    - "/en"          # İngilizce sayfalar
+    - "/user"
+    - "/admin"
+    - "/search"
+    - "/haberler"    # haber listesi
+    - "/personel/"   # haber detayları bu önekle yayınlanıyor (personel listesi /enstitu/personel'de, o hariç değil)
+    - "/faaliyetler"
+    - "/etkinlikler"
+    - "/e-yayinlar"
+    - "/anasayfa"
+    # Arşiv niteliğindeki sayfalar (eski takvimler vb.; "arşiv sadece liste" kuralı)
+    - "/iletisim/hizli-erisim/akademik-takvim/akademik-takvim-arsivi"
+    - "/iletisim/hizli-erisim/aydek-arsiv"
+    # İdari bilgi içermeyen sayfalar
+    - "/iletisim/hizli-erisim/rase-journal"
+
+# ---------------------------------------------------------------------
+# RAG DEMO (05_indeks.py, 06_sor.py)
+# Modellere OpenAI uyumlu API üzerinden bağlanılır. Şu an Ollama (Mac),
+# GPU sunucusunda vLLM kullanılacak: sadece api_adresi değişir.
+# ---------------------------------------------------------------------
+# Parçalama (04_parcalama.py)
+parcalama:
+  # Bu uzunluğu (kelime) aşan mevzuat maddeleri fıkra/bent sınırlarından bölünür. Uzun maddelerde (ör. Madde 18,
+  # 25, 43) birbirinden farklı konular aynı parçada kalıyordu → D22'de 400 ile 200 karşılaştırıldı.
+  mevzuat_en_fazla_kelime: 200
+
+rag:
+  api_adresi: "http://localhost:11434/v1"
+  api_anahtari: "ollama"            # Ollama anahtar kontrol etmez; vLLM'de gerekirse buraya yazılır
+  embedding_modeli: "bge-m3"
+  dil_modelleri: ["qwen3.5:9b", "gemma4:e4b"]   # ilki varsayılan
+  # Dil modeline isteğe eklenecek sunucuya özel parametreler.
+  # Ollama: düşünme (thinking) modunu kapatmak için reasoning_effort: none
+  # vLLM + Qwen'e geçince örn.: {chat_template_kwargs: {enable_thinking: false}}
+  ek_parametreler:
+    reasoning_effort: "none"
+  getirilecek_parca: 5
+  # Model sunucusunun bağlam uzunluğu (Ollama: OLLAMA_CONTEXT_LENGTH, llama.cpp: -c). Uyarı için kullanılır.
+  baglam_uzunlugu: 8192              # soru başına modele verilecek parça sayısı (top-k)
+  # Benzerlik eşiği: en iyi parçanın benzerliği bunun altındaysa soru kapsam dışı sayılır.
+  # Değerlendirme (05_indeks.py --degerlendir) kapsam içi/dışı sorulara göre bir değer önerir.
+  benzerlik_esigi: 0.50            # 31.10.2026 bge-m3 ölçümü: kapsam içi en düşük skor 0.500; 0.576 önerisi 11 kapsam içi sorguyu reddederdi
+                                   # Artık yalnızca reranker yokken (ör. Mac) kullanılır; bkz. kapsam_esigi
+  # Kapsam dışı kararı (D29, 25.11.2026): en iyi parçanın reranker puanı eşiğin altındaysa soru reddedilir.
+  # 420 kapsam içi sorguda: kosinüs<0,50 19 ret (15'inde doğru kaynak bulunmuştu) → reranker<-5,5 5 ret (0);
+  # 47 kapsam dışı sorguda 18 → 20 ret. Ölçüm: python src/08_esik.py. yontem: "reranker" | "kosinus"
+  kapsam_esigi:
+    yontem: "reranker"
+    reranker_esigi: -5.5
+  # Sistem talimatı sürümü (src/06_sor.py): v1 (Aşama A–B) | v2 (D30: denendi, v1'den iyi değil) | v1k, v1kt (D31; v1kt varsayılan)
+  talimat_surumu: "v1kt"            # D31 (26.11.2026): kör puan v1 80,4 → v1kt 81,1; katı puan 56,1 → 60,0 (p≈0,04)
+  # Cevap verilmiş bir metnin sonuna eklenmiş "bilgi bulunamadı" cümlesini sil (D30; yalnızca ret olan cevaba dokunmaz)
+  ret_kalibi_temizle: true
+  # Dinamik parça sayısı (D33): reranker puanı en iyiden 3'ten fazla geride kalan parçalar modele verilmez (en az 2).
+  # Ortalama 3,7 parça; kalite aynı (kör puan 80,7 → 79,6, anlamsız), süre 8,7 → 7,4 sn, ilk kelime 4,6 → 3,7 sn. "yok" = sabit 5
+  dinamik_k: "goreli:3"
+  # Örnekleme sıcaklığı (D33): 0 = rastgeleliği büyük ölçüde azaltır (kalite aynı). D34 düzeltmesi: TAM tekrarlanabilir
+  # DEĞİL — aynı girdide bile cevapların ~%30'u kelime düzeyinde değişebiliyor (önbellek/asistan kafası sayısal farkları)
+  sicaklik: 0.0
+  # D33'te denenip ALINMAYANLAR: tarih_notu (S104'ü düzeltmedi, etki yok), ornekli_talimat (kalite aynı, +0,7 sn)
+  tarih_notu: false
+  ornekli_talimat: false
+  # D34'te denenip ölçülebilir kazanç vermeyenler (seçenek olarak duruyor; ayrıntı deney_kaydi D34):
+  komsu_parca: false               # bölünmüş maddenin kardeş parçaları (+0,2 sn; fark gürültü düzeyinde)
+  tarih_etiketi: false             # metindeki tarihlere GEÇMİŞ/HENÜZ GELMEDİ etiketi (S104 yine yanlış)
+  cekince_esigi: null              # örn. -1: arama emin değilse "kaynaklar kısmen ilgili olabilir" uyarısı (etki yok)
+  kosullu_yeniden_yazma: null      # örn. 0: en iyi reranker puanı < 0 ise soruyu yeniden yazıp tekrar ara
+                                   #   (tetiklendiği 29 soruda +4/−1; ortalama +0,8 sn → şimdilik kapalı)
+  # Güncellik: aynı duyurunun eski dönem sürümleri (ör. "2025-2026 Bahar ... Ders Kayıtları") güncel sürümün
+  # önüne geçmesin. "yok" | "cikar" (eskileri aramaya sokma) | "ceza:0.05" (eskilerin benzerliğinden düş) |
+  # "yas:0.05" (tarihli belgelerde yaş(yıl) × değer düş). Hangi belgenin eski sayıldığı: rag_ortak.guncellik_bilgisi
+  # Karşılaştırma: python src/05_indeks.py --degerlendir --guncellik yok,cikar,ceza:0.05
+  guncellik: "ceza:0.1"              # 23.11.2026 (D18): yok %67 → ceza:0.1 %71 Hit@5; çıkarmayla aynı sonuç, kayıp sorgu yok
+  # Arama yöntemi: "yogun" (yalnızca embedding) | "bm25" (yalnızca kelime eşleşmesi) | "rrf" (ikisinin sıralama
+  # birleşimi) | "agirlik:0.3" (ağırlıklı birleşim, BM25 ağırlığı 0,3). Karşılaştırma:
+  # python src/05_indeks.py --degerlendir --arama yogun,bm25,rrf,agirlik:0.2,agirlik:0.3,agirlik:0.5
+  arama: "agirlik:0.2"               # 23.11.2026 (D20): yogun %73 → agirlik:0.2 %80 Hit@5, MRR 0,55 → 0,64
+  # Eş anlamlı genişletme (yalnızca kelime araması/BM25 için): sorguda anahtar (kelime başı) geçerse değer eklenir.
+  # Günlük öğrenci dili → mevzuattaki karşılık. Etkisi: --genisletme yok,var
+  genisletme: "rr"                   # D35 (27.11.2026): genişletilmiş sorgu hem BM25'e hem reranker'a verilir.
+                                     #   Arama Hit@5 %86 → %88 (+8/−1 sorgu); cevap: sözlüğün eşleştiği 50 soruda +9/−1 (p≈0,02),
+                                     #   kör puan tahmini 80,4 → ~83,6; kazanımların 6/9'u eski sözlük girdilerinden.
+                                     #   (D21: yalnız BM25'e uygulamak — "var" — reranker'la etkisizdi.) false | true | "rr"
+  es_anlamlilar:
+    "vize": "ara sınav yarıyıl içi değerlendirme"
+    "ara sınav": "yarıyıl içi değerlendirme"
+    "final": "yarıyıl sonu sınavı"
+    "büt": "bütünleme sınavı"
+    "harç": "katkı payı öğrenim ücreti"
+    "dondur": "izin izinli sayılma"
+    "kaydımı sil": "kayıt silme ilişik kesilmesi"
+    "atıl": "ilişiği kesilir"
+    "ortalama": "AGNO genel not ortalaması"
+    "gano": "AGNO genel not ortalaması"
+    "transkript": "not çizelgesi"
+    "tez hocası": "tez danışmanı"
+    "hoca": "öğretim üyesi"
+    "dönem": "yarıyıl"
+    "raporum": "mazeret sağlık raporu"
+    "hastalan": "mazeret hastalık"
+    "intihal": "benzerlik orijinallik raporu"
+    "makale": "yayın"
+    "savunma": "tez savunma sınavı"
+    "devamsız": "devam koşulu"
+    "ingilizce program": "yabancı dilde eğitim"
+    # D35 eklemeleri (genel öğrenci ifadeleri; geliştirme kümesinde aramanın kaçırdığı sorulardan esinlenildi —
+    # kilitli kümede ayrıca doğrulanmalı)
+    "giremedim": "mazeret sınavı katılamama"
+    "e notu": "eksik notu E"
+    "birincilik": "ilk üç derece onur derecesi"
+    "derece ile": "ilk üç derece onur derecesi"
+    "tez dil": "tez dili değişikliği"
+    "türkçe al": "ders dili öğretim dili"
+    "nasıl giderim": "ulaşım adres"
+    "nerede": "adres ulaşım"
+    "atılır": "kayıt silme ilişiği kesilir"
+  # Sohbet şablonunda "system" rolü olmayan modeller (adında bu ifade geçenler): talimat kullanıcı mesajına eklenir.
+  # Gemma 2 tabanlı YTÜ COSMOS Turkish-Gemma-9b-T1 (sunucuda "cosmos-t1" adıyla çalışır) böyle.
+  sistem_rolsuz_modeller: ["cosmos"]
+  # Düşünme modunu kapatmak için son kullanıcı mesajına eklenen ifade (sunucudaki --reasoning-budget 0'a ek güvence)
+  mesaj_sonu_ekleri:
+    "trendyol": "/no_think"
+  # Yeniden sıralama modeli (reranker): aramanın ilk 'aday_sayisi' sonucu bge-reranker-v2-m3 ile yeniden sıralanır.
+  # Titan'da llama.cpp --reranking ile port 8082'de çalışır (sunucu/llama/baslat.sh). Mac'te (Ollama) yok → kapalı.
+  # Etkisi: --reranker 0,20,30
+  # Sorguyu yeniden yazma: aramadan önce sohbet modeli soruyu mevzuat diline çevirir; arama hem orijinal hem
+  # çeviriyle yapılır. mod: "birlikte" (reranker orijinal soruyu görür) | "birlikte-rr" (reranker çeviriyi de görür).
+  # model boşsa dil_modelleri'nin ilki. Etkisi: --yeniden-yazma yok,birlikte,birlikte-rr
+  yeniden_yazma:
+    kullan: false
+    mod: "birlikte"
+    model:
+  reranker:
+    kullan: true                     # 23.11.2026 (D21): Hit@5 %80 → %86, MRR 0,64 → 0,70; sorgu başına ~2,2 sn
+                                     # Reranker sunucusu yoksa (ör. Mac/Ollama) 06_sor uyarı verip onsuz devam eder
+    model: "bge-reranker-v2-m3"
+    api_adresi: "http://127.0.0.1:8082/v1"
+    aday_sayisi: 10                  # 26.11.2026 (D32–D33): 10 aday = 20 aday (Hit@5 %86, cevap kalitesi aynı), −1,3 sn/soru
+    eski_ceza: 3                     # D34: eski dönem duyurularına reranker'dan SONRA da −3 (reranker eskiyi öne çıkarabiliyordu; S105 düzeldi, kayıp yok)
+    en_fazla_karakter: 4000
+  # Test setindeki kaynak kısaltmalarının hangi belgeye karşılık geldiği (URL'de geçen parça)
+  kaynak_kisaltmalari:
+    "UUE-2026": "2026_04-15-lisansustu-egitim-ve-ogretim-yonetmeligi-uygulama-usul-ve-esaslari"

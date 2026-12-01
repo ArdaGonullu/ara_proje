@@ -1,0 +1,20 @@
+BAŞLIK : Mezuniyet Başvurusu
+URL    : https://fbe.yildiz.edu.tr/mezuniyet/mezuniyet-basvurusu
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+01 Mezuniyet Takvimi
+
+02 Yayın Şartları
+
+## 03 Başvuru Sırasında Yüklenecek Belgeler
+
+- Sisteme Yüklenecek Belgeler Hakkında
+
+## 04 Başvuru ve Kılavuzlar
+
+- Mezuniyet Başvurusu için tıklayınız.
+- Mezuniyet Başvuru Kılavuzu için tıklayınız.
+- Mezuniyet Akış Şeması için tıklayınız.
+- Mezuniyet Süreç Tanıtım Videosu için tıklayınız.

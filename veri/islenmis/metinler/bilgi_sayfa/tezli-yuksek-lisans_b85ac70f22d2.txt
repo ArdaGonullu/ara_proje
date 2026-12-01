@@ -1,0 +1,64 @@
+BAŞLIK : Tezli Yüksek Lisans
+URL    : https://fbe.yildiz.edu.tr/tezli-yuksek-lisans
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+TEZLİ YÜKSEK LİSANS PROGRAMI
+
+## Tanım
+
+Tezli yüksek lisans programı, öğrencinin belirli bir bilim alanında uzmanlaşmasını, bilimsel araştırma yöntemlerini kullanarak bilgi üretme, değerlendirme ve yorumlama yetkinliği kazanmasını amaçlayan lisansüstü eğitim programıdır. Program, dersler, seminer çalışması ve özgün bir araştırmaya dayanan yüksek lisans tezinin hazırlanması ve başarıyla savunulmasından oluşur. Tezli yüksek lisans programını başarıyla tamamlayan öğrenciye yüksek lisans diploması verilir.
+
+## Öğrenim Süreleri
+
+Öğrenim süresi, bilimsel hazırlıkta geçen süre hariç, kaydolunan programa ilişkin derslerin verildiği dönemden başlamak üzere, her dönem için kayıt yaptırılıp yaptırılmadığına bakılmaksızın; tezli yüksek lisans programları için normal süre 4 (dört) yarıyıl olup, en fazla 6 (altı) yarıyıldır.
+
+## Ders Yükü
+
+Tezli yüksek lisans programı;
+
+- En az 21 (yirmi bir) yerel krediden oluşan 7 (yedi) ders ile seminer dersi, araştırma yöntemleri ve bilimsel etik dersi ve tez çalışmasından oluşur.
+- Bir eğitim ve öğretim dönemi 60 AKTS kredisinden az olmamak koşuluyla toplam en az 120 AKTS kredisinden oluşur.
+
+Lisansüstü eğitimin ilk 4 dönemi içerisinde alınması gereken Araştırma Yöntemleri ve Bilimsel Etik ile Seminer dersi haricindeki 7 (yedi) dersin en az 4 (dört)’ü, öğrencinin kayıtlı olduğu Anabilim/Anasanat Dalı müfredatında bulunan derslerden oluşur.
+
+Bir dersten başarılı sayılabilmek için başarı notunun; yüksek lisans programlarında en az CB (2.50), doktora programlarında ise en az BB (3.00) olması gerekir.
+
+## Uzmanlık Alan Dersi ve Tez Yükü
+
+- Uzmanlık alan dersi; yüksek lisans için 3 (üç) saat/hafta teorik olarak yapılır. Yerel kredisi 0 (sıfır) olup, AKTS değeri 20 (yirmi)’dir. Gün ve saatleri haftalık ders programında belirtilir.
+- Tez dersi 1 (bir) saat/hafta uygulama olarak yapılır. Yerel kredisi 0 (sıfır) olup, AKTS değeri 40 (kırk)’dır. Gün ve saatleri haftalık ders programında belirtilir.
+- Tez danışmanı atanan ve derslerini tamamlayan tezli yüksek lisans öğrencileri danışmanı tarafından açılan lisansüstü tez ve/veya uzmanlık alan derslerine kayıt takvimi içerisinde kayıt yaptırmak zorundadır. Bu dersler yıl boyunca ve akademik yarıyıllardan bağımsız olarak danışmanlığı devam eden öğrencinin azami öğrenim süresi boyunca devam eder.
+- Öğrenci mezun olunmak istenilen yarıyılda tez ve uzmanlık alan dersine kaydını yapmış olmalıdır.
+
+## Mezuniyet Koşulları ve Tarihi
+
+Öğrencinin tezli yüksek lisans programlarından mezun olabilmesi için;
+
+- Tezli yüksek lisans programı için tanımlı olan azami süre içinde ders, yerel kredi, AKTS koşullarını sağlaması, AGNO değerinin en az 2.50/4.00 olması ve tez savunma sınavından başarılı olması gerekir.
+- Mezun olunmak istenilen yarıyılda tez ve uzmanlık alan dersi kaydını yapmış olması gereklidir.
+- İlgili lisansüstü program için Yıldız Teknik Üniversitesi Lisansüstü Eğitim Ve Öğretim Yönetmeliği Uygulama Usul Ve Esasları Madde 41’de belirtilen yayın şartının sağlanmış olması gerekir.
+- Danışman ile jüri üyeleri tarafından imzalanmış ve ciltlenmiş tezin en az 3 (üç) kopyasını tez savunma sınavı tarihinden itibaren 1 (bir) ay içinde Enstitüye teslim etmesi ve tezin şekil yönünden uygun olması gerekir.
+
+## Kayıt Silme (Başarısız Olma)
+
+Tezli yüksek lisans programlarında öğrencilerin, program için belirlenen azami süreler içerisinde eğitimlerini başarıyla tamamlamaları gerekmektedir.
+
+- Azami süre sonunda program yükümlülüklerini yerine getiremeyen veya programı başarıyla tamamlayamayan,
+- Lisansüstü öğrenim süresince, Yıldız Teknik Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliği Uygulama Usul ve Esasları'nın ilgili hükümleri kapsamında belirlenen kredili ve kredisiz ders yükünü dört yarıyıl sonunda en az 2,50/4,00 genel ağırlıklı not ortalaması (AGNO) ile tamamlayamayan,
+- Azami süre içersinde yayın şartını sağlayamayan,
+- Tez savunma sınavına girme koşullarını yerine getiremeyen, tez savunma sınavına katılmayan veya tez çalışması jüri tarafından başarısız bulunarak reddedilen,
+- Tez savunma sınavında başarılı olmakla birlikte, belirlenen süreler içerisinde tez teslimi ve şekil uygunluğu şartlarını yerine getirmeyen,
+
+öğrencilerin Üniversite ile ilişiği kesilir.
+
+## Tezli Lisansüstü Programlarda Tez Çalışmasından Başarısız Olan Öğrencilere Tezsiz Yüksek Lisans Diploması Verilmesi
+
+Tez çalışması başarısız bulunan tezli yüksek lisans veya lisans derecesi ile doktora programına kabul edilmiş öğrencinin talep etmesi durumunda, aynı isimli tezsiz yüksek lisans programının ders kredi yükü, proje yazımı, öğrenim ücreti ve diğer gereklerini yerine getirmesi şartı ile programın tezsiz yüksek lisans diploması verilebilir.
+
+Tezsiz yüksek lisans ders kredi yükü, proje yazımı ve benzeri gereklerini yerine getirebilmesi için öğrenciye Üniversite Lisansüstü Eğitim ve Öğretim Yönetmeliği Uygulama Usul ve Esaslarının “Tezsiz Yüksek Lisans Programı” ile ilgili maddeleri uygulanır.
+
+Bu durumda yapılan başvurular Anabilim/Anasanat Dalı Kurulunun önerisi ve EYK kararı ile sonuçlandırılır.
+
+Yukarıda yer alan bilgiler "04 Mayıs 2026 tarihli Yıldız Teknik Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliği Uygulama Usul ve Esasları"na göre oluşturulmuştur. Güncel mevzuat için tıklayınız.

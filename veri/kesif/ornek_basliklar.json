@@ -1,0 +1,98 @@
+{
+  "anasayfa": {
+    "Last-Modified": null,
+    "ETag": null,
+    "Cache-Control": "must-revalidate, no-cache, private",
+    "Content-Type": "text/html; charset=UTF-8",
+    "Server": "nginx",
+    "X-Generator": "Drupal 10 (https://www.drupal.org)"
+  },
+  "mevzuat_liste": {
+    "Last-Modified": null,
+    "ETag": null,
+    "Cache-Control": "must-revalidate, no-cache, private",
+    "Content-Type": "text/html; charset=UTF-8",
+    "Server": "nginx",
+    "X-Generator": "Drupal 10 (https://www.drupal.org)"
+  },
+  "mevzuat_detay": {
+    "Last-Modified": null,
+    "ETag": null,
+    "Cache-Control": "must-revalidate, no-cache, private",
+    "Content-Type": "text/html; charset=UTF-8",
+    "Server": "nginx",
+    "X-Generator": "Drupal 10 (https://www.drupal.org)"
+  },
+  "mevzuat_arsiv": {
+    "Last-Modified": null,
+    "ETag": null,
+    "Cache-Control": "must-revalidate, no-cache, private",
+    "Content-Type": "text/html; charset=UTF-8",
+    "Server": "nginx",
+    "X-Generator": "Drupal 10 (https://www.drupal.org)"
+  },
+  "duyuru_liste": {
+    "Last-Modified": null,
+    "ETag": null,
+    "Cache-Control": "must-revalidate, no-cache, private",
+    "Content-Type": "text/html; charset=UTF-8",
+    "Server": "nginx",
+    "X-Generator": "Drupal 10 (https://www.drupal.org)"
+  },
+  "duyuru_liste_sayfa2": {
+    "Last-Modified": null,
+    "ETag": null,
+    "Cache-Control": "must-revalidate, no-cache, private",
+    "Content-Type": "text/html; charset=UTF-8",
+    "Server": "nginx",
+    "X-Generator": "Drupal 10 (https://www.drupal.org)"
+  },
+  "duyuru_detay": {
+    "Last-Modified": null,
+    "ETag": null,
+    "Cache-Control": "must-revalidate, no-cache, private",
+    "Content-Type": "text/html; charset=UTF-8",
+    "Server": "nginx",
+    "X-Generator": "Drupal 10 (https://www.drupal.org)"
+  },
+  "bilgi_lisansustu_ogrenci": {
+    "Last-Modified": null,
+    "ETag": null,
+    "Cache-Control": "must-revalidate, no-cache, private",
+    "Content-Type": "text/html; charset=UTF-8",
+    "Server": "nginx",
+    "X-Generator": "Drupal 10 (https://www.drupal.org)"
+  },
+  "bilgi_mezuniyet_basvurusu": {
+    "Last-Modified": null,
+    "ETag": null,
+    "Cache-Control": "must-revalidate, no-cache, private",
+    "Content-Type": "text/html; charset=UTF-8",
+    "Server": "nginx",
+    "X-Generator": "Drupal 10 (https://www.drupal.org)"
+  },
+  "bilgi_formlar": {
+    "Last-Modified": null,
+    "ETag": null,
+    "Cache-Control": "must-revalidate, no-cache, private",
+    "Content-Type": "text/html; charset=UTF-8",
+    "Server": "nginx",
+    "X-Generator": "Drupal 10 (https://www.drupal.org)"
+  },
+  "bilgi_akademik_takvim": {
+    "Last-Modified": null,
+    "ETag": null,
+    "Cache-Control": "must-revalidate, no-cache, private",
+    "Content-Type": "text/html; charset=UTF-8",
+    "Server": "nginx",
+    "X-Generator": "Drupal 10 (https://www.drupal.org)"
+  },
+  "bilgi_surec_kilavuzlari": {
+    "Last-Modified": null,
+    "ETag": null,
+    "Cache-Control": "must-revalidate, no-cache, private",
+    "Content-Type": "text/html; charset=UTF-8",
+    "Server": "nginx",
+    "X-Generator": "Drupal 10 (https://www.drupal.org)"
+  }
+}

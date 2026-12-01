@@ -1,0 +1,64 @@
+BAŞLIK : Tez Yazım Kuralları
+URL    : https://fbe.yildiz.edu.tr/mezuniyet/tez-yazim-kurallari
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 📘 Genel Bilgiler ▶
+
+Tezler Word şablonu veya LATEX¹ şablonu kullanılarak yazılabilir.
+
+¹LATEX; yüksek baskı kalitesinde bilimsel ve matematiksel dokümanlar hazırlamaya çok uygun olan ve akademinin sıklıkla kullandığı bir dizgi programıdır. Öğrencilerimizin tezlerini LATEX şablonunu kullanarak oluşturmasının biçimsel düzenlemelerdeki zaman kayıplarını minimuma indirgeyeceğini düşünüyor ve bu yüzden öğrencilerimizin LATEX kullanmalarını önemsiyoruz. Buna binaen; LATEX bilmeyen öğrencilerimizin de kolaylıkla şablonu kullanabilmesi için bir kılavuz hazırladık. Ayrıca şablonun içerisinde de bazı ipuçları ve yol gösterimlerine yer verdik.
+
+## 📂 Tez Yazımı ile İlgili Dokümanlar ▶
+
+- Tez Yazım Kılavuzu
+- Latex Tez Şablonu (Güncelleme: 21-05-2026)
+- Word Tez Şablonu (Türkçe) – Güncelleme: 24-02-2026
+- Word Tez Şablonu (İngilizce) – Güncelleme: 24-02-2026
+- Sıkça Yapılan Hatalar
+- Word Şablonları Güncelleme Detay Raporu (24-02-2026)
+- Lisansüstü Tezlerin Elektronik Ortamda Toplanması, Düzenlenmesi ve Erişime Açılmasına İlişkin Yönerge (31.10.2025)
+
+Not: Fen Bilimleri Enstitüsü güncel tez şablonuna Overleaf üzerinden bu linke tıklayarak çevrim içi olarak erişebilir ve doğrudan tezinizi yazmaya başlayabilirsiniz.
+
+## ✍️ Tez Başlığı Kuralları ▶
+
+- Önerilen tez başlığı 150 karakteri (boşluklar dahil) geçmeyecek şekilde kısa ve anlaşılır olmalıdır.
+- Başlıkta parantez (), alt tire _, tırnak işareti, noktalı virgül veya soru işareti gibi sembollerden kaçınılmalıdır.
+- İl, ilçe veya köy adı kullanılacaksa “… ili, … ilçesi, … köyü örneği” şeklinde yazılmalıdır.
+- Tez dili Türkçe ise İngilizce kelimelerden mümkün olduğunca kaçınılmalıdır.
+- Başlıkta çok yaygın kısaltmalar dışında kısaltma kullanılmamalıdır.
+- Tez başlığında kurum, kuruluş, firma, marka ve ürün adları reklam veya tanıtım izlenimi oluşturacak şekilde kullanılmamalıdır. Ancak bilimsel/teknik alanda yaygın, açık kaynaklı ve genel araç niteliği taşıyan adlar zorunlu hâllerde kullanılabilir. Örneğin Python gibi açık kaynaklı programlama dilleri bu kapsamda değerlendirilebilir.
+
+## ⚖️ Etik, Atıf ve Teknik Öneriler ▶
+
+Yükseköğretim Kurulu tarafından kabul edilen Yükseköğretim Kurulu Bilimsel Araştırma ve Yayın Etiği Yönergesi için buraya tıklayınız.
+
+“Yükseköğretim Kurumları Bilimsel Araştırma ve Yayın Faaliyetlerinde Üretken Yapay Zeka Kullanımına Dair Etik Rehber” için tıklayınız.
+
+Metin içerisinde atıf göstermede ve kaynaklar kısmı oluşturulurken IEEE veya APA referans sistemlerinden yalnızca biri tercih edilmeli ve tez boyunca aynı sistem kullanılmalıdır.
+
+YTÜ Fen Bilimleri Enstitüsü, Latex tez şablonunun online Tex editörü overleaf.com ile kullanılmasını önermektedir. Enstitü personeli Tex editörleri ile ilgili teknik destek sağlamamaktadır.
+
+If you prefer using Latex template with online Tex editor, overleaf.com is recommended. Our Graduate School staff does not provide technical support for local Tex editors.
+
+## 📦 Tez Teslimi ▶
+
+Tezler ilk teslimde spiralli veya karton ciltli, son teslimde ise aşağıda belirtilen renk kodlu bez ciltli olarak hazırlanmalıdır. Tez yazdırılırken içindekiler bölümüne kadar tek yönlü, içindekiler bölümü dahil diğer kısımlar çift yönlü baskı yapılmalıdır.
+
+Yükseköğretim Kurulu Başkanlığı 03.06.2020 tarih ve 36054236-806.01.03-E.32794 sayılı yazısı uyarınca tez jürisinin adı, soyadı ve imzalarının bulunduğu sayfadaki imzaların CD içerisinde yer almaması gerekmektedir.
+
+Ciltli tez tesliminde tezin fiziksel kopyasında jüri üyelerinin ıslak imzaları bulunmalıdır. İmza sayfaları tez şablonlarında yer alan format ile birebir aynı olmalıdır. Şablona uygun olmayan imza sayfaları jüri tarafından imzalansa dahi kabul edilmez ve öğrencinin ilgili sayfayı şablona uygun hale getirip tekrar imza alması gerekir.
+
+Yüksek Lisans
+
+Bez Cilt Bilgisi
+
+Marka: YILDIZ – Renk Kodu: 069 Lacivert
+
+Doktora
+
+Bez Cilt Bilgisi
+
+Marka: YILDIZ – Renk Kodu: 057 Bordo

@@ -1,0 +1,28 @@
+BAŞLIK : Tez Danışman, Konu, Dil Değişikliği Kılavuzu
+URL    : https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Tez%20Dan%C4%B1%C5%9Fman,%20Konu,%20Dil%20De%C4%9Fi%C5%9Fikli%C4%9Fi%20K%C4%B1lavuzu(1).pdf
+TÜR    : bilgi_belge
+RAG    : uygun
+UYARI  : -
+================================================================================
+TEZ DANIŞMANI/KONUSU/DİLİ DEĞİŞİKLİĞİ KILAVUZU
+Adım 1: Tez danışmanı, konusu ve dili değişikliği yapmak isteyen öğrencilerimiz “Tez Danışman Öneri” / “Başvuru” işlemi menüsü ƨklamalıdır.
+
+Adım 2: Danışman atanma işlemini lisansüstü online başvuru sistemi üzerinden yapmayan öğrenciler “Yeni Başvuru” işlem menüsünü kullanarak OBS sisteminde yer alan danışman bilgilerinin online başvuru sistemine yansımasını sağlamalıdır.
+
+Adım 3: OBS sisteminde yer alan danışman bilgilerinin online başvuru sistemine yansıması için “Kaydet ve Sonraki Adıma Geç” işlem menüsü kullanılmalıdır.
+
+Adım 4: OBS üzerinden online başvuru sistemine danışman bilgilerinin gelmesi ile “Değişiklik Talebi İşlemi İçin Tıklayınız” işlem menüsü akƟf hale gelecekƟr. Danışman atama işlemini lisansüstü sistem aracılığı ile yapmış öğrencilerde ilk adım olarak bu ekran karşılarına çıkacakƨr.
+
+Adım 5: Yapılmak istenilen değişiklik seçilmelidir.
+
+Adım 6: Seçilen işleme göre aşağıdaki bilgilerin girilmesi sağlanır ve kaydedilir.
+
+Adım 7: Danışman ÖğreƟm üyesi “Tez Danışman Öneri” / “Gelen Başvurular” işlem menüsünden ilgili öğrencinin sürecini açmak için öğrenci resminin yanında yer alan ok işareƟni ƨklar.
+
+Adım 9: Danışman öğreƟm üyesi öğrencinin girmiş olduğu bilgileri kontrol eder ve düzeltme yapmak isterse kalem imlecini ƨklayarak gerekli güncellemeyi yapabilir. “Onay durumu” onaylandı yapması durumunda yeni önerilen danışmana e posta ile bilgi gider.
+
+Adım 10: Danışman olarak önerilen öğreƟm üyesi de “Onay Durumu” onaylandı yapması durumunda danışman/konu/dil değişiklik formu elektronik kodlu olarak oluşur. Bu sebeple bu formun ayrıca ıslak imzalanmasına gerek bulunmamaktadır.
+
+Adım 11: Oluşturulan elektronik kodlu form öğrenci veya danışman olarak önerilen öğreƟm üyesi taraķndan 3 iş günü içerisinde Anabilim dalına ileƟlir. Anabilim dalı da en geç 3 iş günü içerisinde formu EnsƟtüye EBYS aracılığı ile iletmelidir.
+
+Adım 12: İlgili form Anabilim dalı aracılığı ile EBYS üzerinden EnsƟtüye ileƟlmesi durumunda ilk yapılacak EnsƟtü YöneƟm Kurulunda karara bağlanarak sürecin sonlanması sağlanır.

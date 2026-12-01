@@ -1,0 +1,4 @@
+# Yalnızca web için (motor API). Titan'da proje venv'ine kurulur:  pip install -r requirements-web.txt
+# Ortak requirements.txt'ye dokunulmaz.
+fastapi>=0.110,<1     # HTTP API ve akışlı (SSE) cevaplar
+uvicorn>=0.29         # API'yi çalıştıran sunucu

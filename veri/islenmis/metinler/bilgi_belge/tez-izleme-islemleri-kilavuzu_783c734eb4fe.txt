@@ -1,0 +1,97 @@
+BAŞLIK : Tez İzleme İşlemleri Kılavuzu
+URL    : https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Online%20Tez%20%C4%B0zleme%20%C4%B0%C5%9Flemleri%20K%C4%B1lavuzu(4).pdf
+TÜR    : bilgi_belge
+RAG    : uygun
+UYARI  : -
+================================================================================
+Sisteme giriş
+Adım 1: Öğrenci, sol menüde yer alan Tez İzleme İşlemleri sekmesinde «Ara Rapor Giriş» seçeneğine tıklar.
+Adım 2: Öğrenci başvurusunu kaydederek «Yeni Başvuru» ekranına ulaşır.
+
+Adım 3: Öğrenci «Yeni Başvuru» butonuna tıklar.
+Yeni başvuru ekranı açılır.
+
+Adım 4: Öğrenci gerekli bilgileri doldurur ve «Kaydet» butonuna tıklayarak başvurusunu tamamlar.
+«Yeni Başvuru» sekmesine tıklandıktan sonra aşağıdaki ekran açılır. Öğrenci tarafından «Tez Bilgisi», «Tez Danışmanı», «1. TİK Üyesi» ve «2. TİK Üyesi» hakkında gerekli bilgileri doldurur ve «Kaydet» butonuna tıklar.
+UYARI: GİRİLEN TÜM E-POSTA ADRESLERİNİN DOĞRULUĞUNDAN EMİN OLUNUZ.
+
+Adım 5: Tez Danışmanı TİK toplantı tarih, saat ve yapılış şekli bilgilerini girmek için yandaki kutucuktaki linke tıklar ve Toplantı Bilgilerinin girileceği ekran açılır.
+➢ Öğrenci başvurusu için gerekli bilgileri girerek süreci «Kaydet»tikten sonra Tez Danışmanına yandaki eposta sistem tarafından otomatik olarak gönderilir.
+➢ Öğrenci «Kaydet»
+butonuna tıkladıktan sonra Süreç Tez Danışmanı tarafından yürütülür.
+
+Adım 6: Tez
+Danışmanı tez ve
+komite üyelerinin
+bilgilerini kontrol
+ederek Toplantı
+Bilgileri bölümünde
+işaretlenmiş olan
+«Yeni
+Oluştur» kutucuğa
+tıklayarak toplantı
+tarih, saat vb.
+bilgilerin girişini
+
+Adım 7: Tez
+Danışmanı açılan
+«Yeni Tez İzleme Toplantı
+Bilgi Girişi» ekranında
+Toplantı Şekli, Toplantı Tarihi ve Toplantı Bilgilerini girer ve «Kaydet» butonuna tıklar.
+ Toplantı Şekli Online ya da Yüz Yüze olarak seçilir.
+ Toplantı Tarihi ve Saat Bilgileri girilir.
+ Toplantı şekline bağlı olarak Katılım Linki ya da Salon bilgileri girilir.
+
+Tez Danışmanı toplantı
+bilgilerini girerek
+«Kaydet» butonuna
+tıkladıktan sonra Tez
+İzleme Komite Üyelerine
+ve Öğrenciye sistem
+tarafından bilgilendirme
+e-postaları gönderilir.
+- Yan taraftaki e- posta Tez
+İzleme Komitesi
+üyelerine gönderilen bir
+örnektir.
+
+Adım 8: Tez Danışmanı
+toplantı yapıldıktan sonra sisteme girerek öğrencinin tez izleme raporunu değerlendirir.
+Değerlendirmesini
+onayladıktan sonra TİK
+üyelerine sistem tarafından değerlendirme yapacakları linkler gönderilir.
+- Tez İzleme ile Tez Önerisi Uyumluluğu «Uyumlu» ya da «Uyumlu Değil» şeklinde değerlendirilir.
+Tez İzleme Raporu Değerlendirilmesi ise «Başarılı» ya da «Başarısız» olarak yapılır.
+Tez İzleme Raporunun «Başarısız» olarak değerlendirilmesi durumunda açıklamagirilmesi zorunludur.
+
+Tez Danışmanı
+değerlendirmesini
+onayladıktan sonra TİK
+üyelerine sistem tarafından
+değerlendirme yapacakları
+linkler gönderilir.
+- Yan taraftaki e- posta Tez
+İzleme Komitesi üyelerine
+gönderilen örneklerdir. TİK
+üyeleri gelen linklere
+tıkladığında açılan
+değerlendirme ekranı
+sonraki slayttadır.
+
+Adım 9: Tez İzleme
+Komitesi Üyeleri
+kendilerine sistem
+tarafından otomatik
+olarak gönderilen
+epostalardaki linklere
+tıkladıklarında yan
+taraftaki ekran üzerinden
+değerlendirmelerini
+yaparlar.
+ Tez İzleme Raporu/Tez Önerisi Uyumu «Uygun» ya da «Uygun Değil» şeklinde değerlendirilir.
+ Tez İzleme Raporu Değerlendirilmesi ise «Başarılı» ya da «Başarısız» olarak yapılır.
+ Tez İzleme Raporunun «Başarısız» olarak değerlendirilmesi durumunda açıklama girilmesi zorunludur.
+
+Adım 10: Tez Danışmanı kare kodlu FR-0307 numaralı formun çıktısını alarak en geç 3 (üç) iş günü içerisinde anabilim dalına teslim etmelidir.
+TİK Üyeleri değerlendirmelerini tamamladıktan sonra sistem tarafından «Tez Danışmanına» ve «Öğrenciye» FR-0307 numaralı Kare Kodlu Tez İzleme Rapor Formu sistem tarafından otomatik oluşturularak e-posta ekinde iletilecektir.
+Oluşturulan form kare kodlu olarak oluştuğundan ayrıca imzalanmasına gerek yoktur.

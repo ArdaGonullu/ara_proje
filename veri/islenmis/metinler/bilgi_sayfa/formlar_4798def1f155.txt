@@ -1,0 +1,53 @@
+BAŞLIK : Formlar
+URL    : https://fbe.yildiz.edu.tr/lisansustu-ogrenci/formlar
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+Lisansüstü eğitim sürecine ilişkin birçok form, e-Enstitü sistemi üzerinden dijital olarak oluşturulmakta ve öğrencilerimizin erişimine sunulmaktadır. Bu nedenle, işlem yapmadan önce ilgili formun e-Enstitü sistemi üzerinden oluşturulup oluşturulmadığının kontrol edilmesi önemlidir.
+
+e-Enstitü sistemi üzerinde yer almayan ve ayrıca doldurulması gereken formlar ise aşağıdaki listede sunulmuştur. Bu formlara, Üniversitemiz Kalite Koordinatörlüğü sayfası üzerinden erişebilirsiniz.
+
+Kalite sayfası üzerinden forma ulaşmak için üst menüde yer alan Kalite Dokümanları sekmesi altında bulunan Formlar sayfasına tıklayınız. Açılan ekranda, ihtiyaç duyduğunuz formun kodunu aratarak ilgili forma erişebilirsiniz.
+
+👉 Formlara ulaşmak için: kalite.yildiz.edu.tr
+
+Not: Formların eksiksiz doldurulması, ilgili kişi ve birimlerin imzalarının tamamlanması gerekmektedir.
+
+Form Kodu | Form Adı | Ait Olduğu Süreç
+
+FR-0389 | Genel Dilekçe Formu | Genel Başvuru
+
+FR-0325 | Doktora Tez Düzeltme ve Jüri Üyelerine Ciltli Tez Teslim Tutanağı | Mezuniyet Süreci
+
+FR-0326 | Doktora Tez CD Kapağı | Mezuniyet Süreci
+
+FR-0327 | Doktora Öğrenci Bilgi Formu | Mezuniyet Süreci
+
+FR-0328 | Tez İzin Formu | Mezuniyet Süreci
+
+FR-0329 | Yüksek Lisans Tez Düzeltme ve Jüri Üyelerine Ciltli Tez Teslim Tutanağı | Mezuniyet Süreci
+
+FR-0330 | Yüksek Lisans Tez CD Kapağı | Mezuniyet Süreci
+
+FR-0331 | Yüksek Lisans Öğrenci Bilgi Formu | Mezuniyet Süreci
+
+FR-0650 | Ders Saydırma Formu | Ders Saydırma Süreci
+
+FR-1107 | Ders Saydırma Dilekçesi | Ders Saydırma Süreci
+
+FR-0318 | Yüksek Lisans / Doktora Ders Kayıt Formu (YTÜ öğrencisi olup farklı üniversiteden ders alan) | Özel Öğrencilik Başvuru İşlemleri
+
+FR-0316 | Özel Öğrenci Ders Kayıt Formu | Özel Öğrencilik Başvuru İşlemleri
+
+FR-1910 | ShiningStar Programı Kapsamında Kayıt Başvuru Formu | Shining Star Kapsamında Ders Alma Başvuru İşlemleri
+
+FR-1568 | Lisansüstü Öğrenci Soyadı Değişikliği Formu | Öğrenci Bilgileri Güncelleme
+
+FR-1984 | Doğum Nedeniyle Ek Süre Talep Formu | Ek Süre Talep İşlemleri
+
+FR-1985 | Doktora Yeterlik ve Tez Önerisi İntibak Formu | İntibak İşlemleri
+
+FR-2005 | Makale Nedeniyle İzinli Sayılma Talep Formu | İzinli Sayılma Talep İşlemleri
+
+FR-2026 | Ar-Ge Projesi Tabanlı Lisansüstü Öğrenci Kabul Başvuru Formu | Başvuru İşlemleri

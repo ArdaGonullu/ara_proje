@@ -1,0 +1,17 @@
+BAŞLIK : Enstitü Danışma Kurulu
+URL    : https://fbe.yildiz.edu.tr/enstitu/enstitu-danisma-kurulu
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+Ad Soyad | Kurum
+
+Prof. Dr. Ahmet Duran Şahin | İstanbul Teknik Üniversitesi
+
+Prof. Dr. Azize Ayol | Dokuz Eylül Üniversitesi
+
+Prof. Dr. İbrahim Beklan Küçükdemiral | Glasgow Caledonian University
+
+Doç. Dr. Ali Karaşan | Yıldız Teknik Üniversitesi
+
+Dr. Eren Taşpınar | Bileşim Finansal Teknolojiler ve Ödeme Sistemleri

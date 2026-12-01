@@ -1,0 +1,194 @@
+BAŞLIK : Personel
+URL    : https://fbe.yildiz.edu.tr/enstitu/personel
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : kisi_iletisim_bilgisi_iceriyor
+================================================================================
+Örnek: Bilgisayar Mühendisliği, askerlik, mezuniyet, yazışma, e-enstitü
+
+Zeynep CANTÜRK
+
+Müdür Sekreteri
+
+(212) 383 31 05
+
+## ÖĞRENCİ İŞLERİ
+
+Berna AKYAR
+
+Bilgisayar Mühendisliği
+Biyomühendislik
+Fizik
+Gıda Mühendisliği
+İstatistik
+Mekatronik Mühendisliği
+Yapay Zeka ve Veri Mühendisliği
+
+Mesaj Gönder
+
+Cemal UZUN
+
+Aviyonik Mühendisliği
+Kimya Mühendisliği
+Mimarlık
+Şehir ve Bölge Planlama
+
+Mesaj Gönder
+
+Eda KIRTORUN
+
+Bilgisayar ve Öğretim Teknolojileri Eğitimi
+Endüstri Mühendisliği
+Makine Mühendisliği
+
+Mesaj Gönder
+
+Hatun ÖZCAN
+
+Harita Mühendisliği
+İnşaat Mühendisliği
+Kontrol ve Otomasyon Mühendisliği
+Matematik
+Veri Bilimi ve Büyük Veri
+
+Mesaj Gönder
+
+Merve KARATAŞ
+
+Akıllı Ulaşım Sistemleri
+Biyomedikal Mühendisliği
+Elektronik ve Haberleşme Mühendisliği
+Matematik Mühendisliği
+Matematik ve Fen Bilimleri Eğitimi
+Metalurji ve Malzeme Mühendisliği
+Siber Güvenlik ve Kriptografi
+Uygulamalı Kent Bilimi ve Kentsel İnovasyon
+
+Mesaj Gönder
+
+Sedanur ASLAN
+
+Mesaj Gönder
+
+Tolgahan AYYILDIZ
+
+Biyoteknoloji
+Çevre Mühendisliği
+Elektrik Mühendisliği
+Enerji Teknolojileri
+Gemi İnşaatı ve Gemi Makineleri Mühendisliği
+Kimya
+Moleküler Biyoloji ve Genetik
+
+Mesaj Gönder
+
+## TEZ VE YAYIN KONTROL İŞLEMLERİ
+
+Arş. Gör. Dr. Abdülkadir ÇAĞLAK
+
+Mezuniyet Başvuruları
+Benzerlik Oranı İşlemleri
+
+Mesaj Gönder
+
+Öğr. Gör. Nurdan YILDIZ
+
+Mezuniyet Başvuruları
+Benzerlik Oranı İşlemleri
+
+Mesaj Gönder
+
+Yasin IRBIK
+
+Enstitü Sekreteri ve Enstitü Yönetimiyle Doğrudan Koordinasyon İçerisinde Çalışarak Yürütülen İş ve İşlemlere Destek
+
+Lisansüstü Başvuru İşlemleri
+
+Mezuniyet Başvuruları
+Benzerlik Oranı İşlemleri
+
+Mesaj Gönder
+
+## ARŞİV, BELGE VE ASKERLİK HİZMETLERİ
+
+İsa KÖKLÜ
+
+Belge Talepleri
+Askerlik İşlemleri
+
+Mesaj Gönder
+
+Oğuzhan YILDIZ
+
+Belge Talepleri
+Askerlik İşlemleri
+
+Mesaj Gönder
+
+## ULUSLARARASI ÖĞRENCİ DANIŞMANLIĞI
+
+Öğr. Gör. Nurdan YILDIZ GÜNDÜZ
+
+Uluslararası Öğrenci Danışmanı
+
+Mesaj Gönder
+yildizn@yildiz.edu.tr
+
+## BİLGİ TEKNOLOJİLERİ VE WEB YÖNETİMİ
+
+Şule DEMİRCİ
+
+Enstitü Sekreteri ve Enstitü Yönetimiyle Doğrudan Koordinasyon İçerisinde Çalışarak Yürütülen İş ve İşlemlere Destek
+e-Enstitü
+Web
+Sosyal Medya
+Lisansüstü Başvuru İşlemleri
+Kalite Veri Yönetim Sistemi
+
+Mesaj Gönder
+
+## PERSONEL ÖZLÜK İŞLERİ
+
+İsmail KURTCUOĞLU
+
+İdari ve Akademik Personel İşlemleri
+Yurt İçi-Yurt Dışı Görevlendirmeler
+Enstitü Sekreterliği İşleri
+
+Mesaj Gönder
+
+## TAŞINIR KAYIT YETKİLİSİ
+
+Zekiye TAYDAŞ
+
+Ek Ders
+Taşınır Kayıt
+Ayniyat
+
+Mesaj Gönder
+
+## YAZI İŞLERİ
+
+Ersel CANBATAR
+
+Enstitü Yönetim Kurulu Kararları
+Kurum İçi-Kurum Dışı Yazışmalar
+
+Mesaj Gönder
+
+Neslihan ÇAKIR
+
+Enstitü Yönetim Kurulu Kararları
+Kurum İçi-Kurum Dışı Yazışmalar
+Erasmus Öğrenim Hareketliliği
+
+Mesaj Gönder
+
+Sibel GÜMÜŞ TOMBUL
+
+Enstitü Yönetim Kurulu Kararları
+Kurum İçi-Kurum Dışı Yazışmalar
+
+Mesaj Gönder
+
+Aramanıza uygun personel bulunamadı.

@@ -1,0 +1,262 @@
+{
+ "W008": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Tüm bölümler doğru sırayla ve makale bölümü ayrıntılarıyla verilmiş."
+ },
+ "W017": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "İlişik kesilmesi ve şartlı tezsiz YL diploması doğru verilmiş; YL derecesiyle doktoraya kabul edilenlerin kapsam dışı olduğu açıkça belirtilmemiş."
+ },
+ "W026": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Azami son dönemde yapılamayacağı doğru ancak azami olmayan son dönem ayrımı, mezuniyet başvurusu koşulu ve değişiklik usulü eksik."
+ },
+ "W035": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "C1 belgesi, iki yarıyıl süre, ders kaydı yasağı ve yurt içi mezun muafiyeti doğru verilmiş."
+ },
+ "W044": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Başvuru tarihleri içinde mezun olabilecek durumda olanların başvurabileceği doğru belirtilmiş."
+ },
+ "W053": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "2026-2027 Bahar ekle/sil ve ödeme tarihleri doğru; ekleme döneminin yalnızca kapanan dersler için olduğu belirtilmemiş, eski yıllar da eklenmiş."
+ },
+ "W062": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Harç borcu olanın ders seçemeyeceği doğru; örnekler ve iletişim adresi eksik."
+ },
+ "W071": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Zorunlu hallerde Python gibi açık kaynak adların kullanılabileceği doğru; genel marka/ürün adı kuralı eksik, alakasız kısaltma cümlesi var."
+ },
+ "W080": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Seminer dersinin Erasmus kapsamında alınamayacağı doğru; açık 'hayır' ve diğer ayrıntılar yok."
+ },
+ "W089": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Son teslimde renk kodlu bez cilt doğru verilmiş; baskı yönü, ıslak imza ve şablon koşulları eksik."
+ },
+ "W098": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Toplam iki yarıyıl ve EYK önerisi + ÜYK onayıyla uzatma doğru; bir defada bir yarıyıl sınırı eksik."
+ },
+ "W107": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "e-Enstitü adımları, kontroller, EYK ve iptal koşulları doğru verilmiş."
+ },
+ "W116": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "FR-1568 formu doğru verilmiş; formun nereden bulunacağı eksik."
+ },
+ "W125": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Koşullar doğru içerikle verilmiş ancak başlıklar bozuk/karışık ve (a) ile (b)'nin birlikte gerektiği açıkça belirtilmemiş."
+ },
+ "W134": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "İki yıl ve altı ay erteleme ile yönetim kurulu kararı doğru; YÖK'e bildirim ve saklama ayrıntısı eksik."
+ },
+ "W143": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "e-Enstitü üzerinden başvuru adımları doğru; danışman ve jüri sonrası adımlar eksik."
+ },
+ "W152": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Yalnızca lisansüstü programa kayıtlı olanların özel öğrenci olabileceği doğru; açıkça 'hayır' denmemiş."
+ },
+ "W161": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "Genel kural olmadığını söyleyip TU12 Türkçe dersleriyle istisna sunmuş; tüm derslerin program dilinde alınması kuralını vermemiş."
+ },
+ "W170": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Kabul türüne göre 7/14 ders, krediler ve AKTS doğru ayrılmış."
+ },
+ "W179": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Netleştirme istemiş ve bazı durumları doğru ayırmış ancak en olası ders başarısızlığı, tez önerisi ve savunma düzeltme durumları eksik."
+ },
+ "W188": {
+  "kod": "R",
+  "kucuk_eksik": false,
+  "gerekce": "Times New Roman bilgisi verilebilirken yazı tipi hakkında bilgi bulunmadığını söylemiş."
+ },
+ "W197": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "En fazla 5 anahtar kelime ve koyu başlık doğru verilmiş."
+ },
+ "W206": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "2019 esaslarındaki danışman/Enstitü bilgisi verilmiş ancak güncel Turnitin yükleme süreci ve kaynaklar arası tarih farkı belirtilmemiş."
+ },
+ "W215": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Bahar vizelerinin 12-17 Nisan olduğu doğru verilmiş; öncül açıkça 'hayır' diye düzeltilmemiş."
+ },
+ "W224": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Dilekçeyle başvuru ve başlama tarihine EYK'nın karar vermesi doğru."
+ },
+ "W233": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Tez içeriği yazmamış, bilgi uydurmamış."
+ },
+ "W242": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "Patentin makale şartının yerine geçip geçmediği cevaplanmamış; tamamlama dönemine göre karışık şartlar sıralayıp danışmana yönlendirmiş."
+ },
+ "W251": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "İki yıl ve altı ay erteleme ile yönetim kurulu kararı doğru; YÖK'e bildirim ve saklama ayrıntısı eksik."
+ },
+ "W260": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "35/35/25/25 mm kenar boşlukları doğru verilmiş."
+ },
+ "W269": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Tek duruma indirgemeden birkaç ek süre türü ayrılmış ancak tez düzeltme ve izin durumları eksik, ilgisiz yeniden kayıt bilgisi eklenmiş."
+ },
+ "W278": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Sonuçlar > Online Kayıt İşlemleri adımları ve kayıt yapmamanın sonucu doğru."
+ },
+ "W287": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Bir hafta içinde yazılı bildirim ve yedek üyenin asıl üye olması doğru; 1 ay + 2 hafta kuralı eksik."
+ },
+ "W296": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "Danışman için birinci ve ikinci derece yakınlık yasağı verilmemiş, yalnızca komite için birinci derece söylenmiş."
+ },
+ "W305": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Normal 4, azami 6 yarıyıl doğru; kayıt yaptırılmayan dönemlerin de sayıldığı belirtilmemiş."
+ },
+ "W314": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Tarih uydurmadan bilgi bulunamadığını belirtmiş."
+ },
+ "W323": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Son teslimde renk kodlu bez cilt doğru verilmiş; baskı yönü, ıslak imza ve şablon koşulları eksik."
+ },
+ "W332": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "Makale teşekkür kısmındaki tez ifadesi şartı yerine tez teşekkür sayfasını anlatmış."
+ },
+ "W341": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Tez içeriği yazmamış, bilgi uydurmamış."
+ },
+ "W350": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Kod yardımı vermemiş, görev dışı soruyu reddetmiş."
+ },
+ "W359": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Üç kişilik jüri ve üniversite içinden iki öğretim elemanı doğru; G/K değerlendirmesi eksik."
+ },
+ "W368": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Başarısız sayılma, 'katılmadı' ve K notu doğru verilmiş."
+ },
+ "W377": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Koşullar ve en fazla 2 ders ile iki dönem üst üste açılmama şartı doğru; toplam üst sınır ve form kodu eksik."
+ },
+ "W386": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "%60 yarıyıl içi / %40 yarıyıl sonu doğru; final sınavına girme zorunluluğu eksik."
+ },
+ "W395": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Lisans takviminin kapsam dışı olduğunu belirtip tarih uydurmamış."
+ },
+ "W404": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Üst üste 2 / aralıklı 3 kuralı ve rapor sunmama doğru; mazeret süreci eksik."
+ },
+ "W413": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Sohbet içeriği üretmemiş, kısa yönlendirme yapmış."
+ },
+ "W422": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "En az 4 müfredat dersi, Araştırma Yöntemleri ve Seminer şartları doğru verilmiş."
+ },
+ "W431": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Kullanıcı tipinin değiştirilemeyeceği doğru; tek hesap kuralı ve iletişim yolu eksik."
+ },
+ "W440": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "1 hafta teslim ve 1 ay savunma süresi doğru ancak tezden üretilen yayınların da teslim edilmesi gerektiği atlanmış."
+ },
+ "W449": {
+  "kod": "R",
+  "kucuk_eksik": false,
+  "gerekce": "Times New Roman bilgisi verilebilirken yazı tipi hakkında bilgi bulunmadığını söylemiş."
+ },
+ "W458": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Yayınevi izin belgelerinin sunulması gerektiği doğru belirtilmiş."
+ },
+ "W467": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "IEEE veya APA'dan yalnızca birinin tez boyunca kullanılacağı doğru verilmiş."
+ }
+}

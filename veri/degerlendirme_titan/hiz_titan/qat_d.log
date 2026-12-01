@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/hi-lab-titan/fbe-rag/proje/src/10_hiz.py", line 171, in <module>
+    main()
+  File "/home/hi-lab-titan/fbe-rag/proje/src/10_hiz.py", line 77, in main
+    secilen = random.Random(a.tohum).sample(sorular, a.n)
+  File "/usr/lib/python3.10/random.py", line 482, in sample
+    raise ValueError("Sample larger than population or is negative")
+ValueError: Sample larger than population or is negative

@@ -1,0 +1,70 @@
+# A2 adalet kontrolü (D26): düşünme açık, en fazla 2500 token; cosmos-t1, trendyol-t1, qwen3.5-9b
+# Seçim (src yok; Aşama A puanlarından, tohum 2026): gemma'nın doğru bildiği ve eşikle reddedilmeyen,
+# en az bir modelin kaçırdığı TÜM kapsam içi sorular (51) + hepsinin doğru bildiği 6 kontrol sorusu
+# + bu modellerden en az birinin hata yaptığı 6 kapsam dışı soru. Toplam 63.
+# --- kaçırılan sorular
+S006
+S007
+S015
+S020
+S021
+S022
+S027
+S028
+S030
+S032
+S034
+S040
+S042
+S045
+S047
+S049
+S050
+S058
+S080
+S082
+S083
+S088
+S094
+S095
+S096
+S100
+S106
+S107
+S109
+S114
+S116
+S117
+S119
+S121
+S128
+S131
+S136
+S139
+S141
+S142
+S164
+S172
+S173
+S179
+S187
+S192
+S193
+S194
+S197
+S199
+S200
+# --- kontrol (dört model de doğru)
+S029
+S035
+S097
+S130
+S157
+S188
+# --- kapsam dışı
+K001
+K014
+K015
+K017
+K022
+K024

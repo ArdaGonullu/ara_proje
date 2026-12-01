@@ -1,0 +1,53 @@
+nohup: ignoring input
+Başlangıç 27.11 16:13 | derleyici: /home/hi-lab-titan/fbe-rag/cuda-12.2/bin/nvcc
+===== C1: test-backend-ops derle + format çekirdek hızı (16:13) =====
+HATA: test-backend-ops derlenemedi
+/home/hi-lab-titan/fbe-rag/hiz/c1_build.txt:/usr/bin/ld: ../bin/libggml-cuda.so.0.28.0: undefined reference to `cudaGetErrorString@libcudart.so.12'
+/home/hi-lab-titan/fbe-rag/hiz/c1_build.txt:/usr/bin/ld: ../bin/libggml-cuda.so.0.28.0: undefined reference to `cudaPeekAtLastError@libcudart.so.12'
+/home/hi-lab-titan/fbe-rag/hiz/c1_build.txt:/usr/bin/ld: ../bin/libggml-cuda.so.0.28.0: undefined reference to `cudaGetLastError@libcudart.so.12'
+/home/hi-lab-titan/fbe-rag/hiz/c1_build.txt:collect2: error: ld returned 1 exit status
+/home/hi-lab-titan/fbe-rag/hiz/c1_build.txt:gmake[3]: *** [tests/CMakeFiles/test-backend-ops.dir/build.make:105: bin/test-backend-ops] Error 1
+===== C2: CUDA graph yamalı derleme (16:18) =====
+graf kopyası: 6cb3e67 gemma4: graph optimizations (massive gains on pp for E2B and E4B) (#31356)
+yama satırı: 1 (1 olmalı)
+HATA: graf derlemesi başarısız
+/home/hi-lab-titan/fbe-rag/hiz/c2_build.txt:-- UI: download dist.tar.gz.sha256 from b1 failed: "HTTP response code said error"
+/home/hi-lab-titan/fbe-rag/hiz/c2_build.txt:CMake Error at /home/hi-lab-titan/fbe-rag/llama-graf/scripts/ui-assets.cmake:137 (message):
+/home/hi-lab-titan/fbe-rag/hiz/c2_build.txt:gmake[3]: *** [tools/ui/CMakeFiles/llama-ui-assets.dir/build.make:71: tools/ui/CMakeFiles/llama-ui-assets] Error 1
+/home/hi-lab-titan/fbe-rag/hiz/c2_build.txt:gmake[2]: *** [CMakeFiles/Makefile2:6124: tools/ui/CMakeFiles/llama-ui-assets.dir/all] Error 2
+/home/hi-lab-titan/fbe-rag/hiz/c2_build.txt:gmake[1]: *** [CMakeFiles/Makefile2:6375: tools/server/CMakeFiles/llama-server.dir/rule] Error 2
+===== C3: llama-bench mevcut / graf / mevcut, FA açık (16:18) =====
+atlandı: graf derlemesi yok
+===== C5: nvprof (16:18) =====
+nvprof: /home/hi-lab-titan/fbe-rag/cuda-12.2/bin/nvprof | nsys: /home/hi-lab-titan/fbe-rag/cuda-12.2/bin/nsys
+--- yazma: en çok zaman alan çekirdekler
+ GPU activities:   36.22%  853.86ms      9555  89.363us  6.1440us  133.02us  void mul_mat_vec_q<ggml_type=12, int=1, bool=0, bool=0, bool=0>(void const *, void const *, i
+                   26.23%  618.36ms     10010  61.774us  10.240us  3.6674ms  void mul_mat_vec_q<ggml_type=14, int=1, bool=0, bool=0, bool=0>(void const *, void const *, i
+                   21.78%  513.38ms      1694  303.06us     287ns  89.397ms  [CUDA memcpy HtoD]
+                    2.26%  53.371ms     22295  2.3930us  2.0150us  4.7680us  quantize_q8_1(float const *, void*, long, long, long, long, long, unsigned int, uint3)
+                    2.21%  52.002ms      2275  22.858us  15.520us  25.568us  void flash_attn_tile<int=256, int=256, int=1, int=4, bool=0>(char const *, char const *, char
+                    2.04%  48.075ms      2730  17.609us  16.960us  18.304us  void mul_mat_vec_q<ggml_type=12, int=1, bool=0, bool=1, bool=0>(void const *, void const *, i
+                    1.90%  44.734ms      8190  5.4620us  4.5120us  6.9440us  void rms_norm_f32<int=1024, int=1, bool=1, bool=1, bool=1, bool=0>(float const *, float*, int
+                    1.03%  24.261ms      5525  4.3910us  3.6480us  4.9920us  void rms_norm_f32<int=1024, int=1, bool=1, bool=1, bool=0, bool=0>(float const *, float*, int
+                    0.98%  23.114ms      3510  6.5850us  3.6800us  8.6080us  void rms_norm_mul_rope_f32<int=256, bool=0, float>(float const *, float*, int, int, int, long
+                    0.82%  19.401ms      5525  3.5110us  2.8790us  4.8960us  _Z11k_bin_bcastIXadL_ZN42_INTERNAL_1c1121f4_11_binbcast_cu_6840010b6op_mulEffEEfffJPKfEEvPKT0
+                    0.78%  18.410ms       455  40.460us  23.808us  41.088us  void flash_attn_tile<int=512, int=512, int=1, int=4, bool=0>(char const *, char const *, char
+                    0.70%  16.503ms        65  253.90us  251.97us  256.80us  void mul_mat_vec_f<__nv_bfloat16, float, int=1, int=256, bool=0, bool=0>(__nv_bfloat16 const 
+                    0.58%  13.719ms      2275  6.0300us  4.6720us  6.6240us  void flash_attn_combine_results<int=256>(float const *, float2 const *, float*, int)
+--- okuma: en çok zaman alan çekirdekler
+ GPU activities:   70.71%  3.74477s       434  8.6285ms  526.17us  22.421ms  sgemm_128x128x8_NT_vec
+                   10.69%  566.21ms       749  755.96us     288ns  89.686ms  [CUDA memcpy HtoD]
+                    6.71%  355.08ms        40  8.8770ms  8.3235ms  9.3511ms  void flash_attn_tile<int=256, int=256, int=32, int=1, bool=0>(char const *, char const *, cha
+                    4.49%  237.74ms         8  29.718ms  29.357ms  30.136ms  void flash_attn_tile<int=512, int=512, int=4, int=4, bool=0>(char const *, char const *, char
+                    2.47%  130.61ms       218  599.14us  27.167us  1.0709ms  void dequantize_block_q4_K<float>(void const *, float*)
+                    0.99%  52.249ms       252  207.34us  4.8960us  369.60us  void rms_norm_f32<int=1024, int=1, bool=1, bool=1, bool=1, bool=0>(float const *, float*, int
+                    0.94%  49.518ms        84  589.50us  3.5200us  1.0569ms  void unary_gated_op_kernel<__operator_&__(_INTERNAL_bd433694_8_unary_cu_eb6d5366::op_gelu(flo
+                    0.48%  25.620ms       108  237.22us  7.9360us  520.77us  void rms_norm_mul_rope_f32<int=256, bool=0, float>(float const *, float*, int, int, int, long
+                    0.48%  25.237ms       214  117.93us  25.152us  502.75us  void dequantize_block_q6_K<float>(void const *, float*)
+                    0.35%  18.777ms       170  110.46us  4.3520us  199.23us  void rms_norm_f32<int=1024, int=1, bool=1, bool=1, bool=0, bool=0>(float const *, float*, int
+                    0.30%  15.828ms        70  226.11us  8.0640us  401.25us  void flash_attn_combine_results<int=256>(float const *, float2 const *, float*, int)
+                    0.24%  12.685ms        94  134.95us  32.704us  3.8208ms  void mul_mat_vec_q<ggml_type=14, int=1, bool=0, bool=0, bool=0>(void const *, void const *, i
+                    0.23%  12.166ms       170  71.562us  3.0080us  220.29us  _Z11k_bin_bcastIXadL_ZN42_INTERNAL_1c1121f4_11_binbcast_cu_6840010b6op_mulEffEEfffJPKfEEvPKT0
+======================================================================
+HIZ C BİTTİ (27.11 16:18) — ayrıntı: ~/fbe-rag/hiz/ (c1_mulmat.txt, c3_bench.txt, c5_nvprof_*.txt)
+======================================================================

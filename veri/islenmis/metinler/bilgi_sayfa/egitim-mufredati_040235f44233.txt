@@ -1,0 +1,14 @@
+BAŞLIK : Eğitim Müfredatı
+URL    : https://fbe.yildiz.edu.tr/iletisim/hizli-erisim/egitim-mufredati
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## Tüm Anabilim Dalları Lisansüstü Eğitim Müfredatı
+
+Enstitümüz bünyesindeki anabilim dallarına ait güncel eğitim müfredatına aşağıdaki bağlantı üzerinden erişebilirsiniz. İlgili dosya Excel formatında sunulmuş olup programlara ilişkin müfredat ve ders planı bilgilerini içermektedir.
+
+📄 Müfredat Dosyasını Aç
+
+Güncelleme Tarihi: 29.09.2026
+Bilgilendirme: Müfredat bilgilerini incelerken en güncel sürümün kullanılmasına dikkat edilmelidir.

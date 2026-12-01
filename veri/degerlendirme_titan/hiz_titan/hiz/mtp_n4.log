@@ -1,0 +1,36 @@
+15:27:25 | INFO    | 30 soru | model gemma4:e4b | talimat v1kt | sıcaklık 0.0 | reranker aday 10 | dinamik_k goreli:3 | etiket mtp_n4
+15:27:39 | INFO    | [1/30] S047 | rr 0.96 | okuma 2.67 sn (1927 yeni tok, 722 tok/sn) | yazma 8.37 sn (379 tok, 45.3 tok/sn) | ilk kelime ~3.75 | toplam 12.13
+15:27:45 | INFO    | [2/30] S125 | rr 1.18 | okuma 3.84 sn (2512 yeni tok, 654 tok/sn) | yazma 1.22 sn (56 tok, 46.0 tok/sn) | ilk kelime ~5.05 | toplam 6.35
+15:27:49 | INFO    | [3/30] S187 | rr 0.89 | okuma 2.01 sn (1406 yeni tok, 699 tok/sn) | yazma 0.95 sn (45 tok, 47.4 tok/sn) | ilk kelime ~2.93 | toplam 3.97
+15:27:55 | INFO    | [4/30] S192 | rr 1.04 | okuma 3.88 sn (2549 yeni tok, 657 tok/sn) | yazma 1.06 sn (51 tok, 48.1 tok/sn) | ilk kelime ~4.95 | toplam 6.10
+15:28:06 | INFO    | [5/30] S042 | rr 0.98 | okuma 3.81 sn (2457 yeni tok, 644 tok/sn) | yazma 6.00 sn (272 tok, 45.3 tok/sn) | ilk kelime ~4.82 | toplam 10.94
+15:28:09 | INFO    | [6/30] S099 | rr 0.98 | okuma 1.33 sn (852 yeni tok, 640 tok/sn) | yazma 0.39 sn (25 tok, 63.7 tok/sn) | ilk kelime ~2.34 | toplam 2.82
+15:28:14 | INFO    | [7/30] S157 | rr 0.82 | okuma 1.36 sn (886 yeni tok, 652 tok/sn) | yazma 2.48 sn (121 tok, 48.7 tok/sn) | ilk kelime ~2.20 | toplam 4.76
+15:28:23 | INFO    | [8/30] S182 | rr 1.07 | okuma 3.66 sn (2373 yeni tok, 648 tok/sn) | yazma 4.05 sn (165 tok, 40.8 tok/sn) | ilk kelime ~4.76 | toplam 8.90
+15:28:34 | INFO    | [9/30] S163 | rr 1.44 | okuma 4.96 sn (3325 yeni tok, 670 tok/sn) | yazma 4.76 sn (238 tok, 50.0 tok/sn) | ilk kelime ~6.43 | toplam 11.32
+15:28:50 | INFO    | [10/30] S103 | rr 1.21 | okuma 1.96 sn (1304 yeni tok, 664 tok/sn) | yazma 12.89 sn (600 tok, 46.5 tok/sn) | ilk kelime ~3.20 | toplam 16.22
+15:28:54 | INFO    | [11/30] S001 | rr 0.84 | okuma 1.17 sn (713 yeni tok, 610 tok/sn) | yazma 1.94 sn (101 tok, 52.2 tok/sn) | ilk kelime ~2.04 | toplam 4.08
+15:29:00 | INFO    | [12/30] S034 | rr 0.81 | okuma 1.05 sn (598 yeni tok, 570 tok/sn) | yazma 3.94 sn (198 tok, 50.2 tok/sn) | ilk kelime ~1.89 | toplam 5.93
+15:29:15 | INFO    | [13/30] S045 | rr 1.13 | okuma 4.09 sn (2684 yeni tok, 655 tok/sn) | yazma 9.84 sn (427 tok, 43.4 tok/sn) | ilk kelime ~5.25 | toplam 15.19
+15:29:23 | INFO    | [14/30] S057 | rr 1.07 | okuma 1.55 sn (950 yeni tok, 613 tok/sn) | yazma 4.22 sn (176 tok, 41.7 tok/sn) | ilk kelime ~2.65 | toplam 7.01
+15:29:26 | INFO    | [15/30] S154 | rr 0.80 | okuma 1.57 sn (1003 yeni tok, 637 tok/sn) | yazma 1.33 sn (60 tok, 45.1 tok/sn) | ilk kelime ~2.41 | toplam 3.80
+15:29:34 | INFO    | [16/30] S021 | rr 0.78 | okuma 2.14 sn (1489 yeni tok, 694 tok/sn) | yazma 4.20 sn (231 tok, 54.9 tok/sn) | ilk kelime ~2.95 | toplam 7.22
+15:29:42 | INFO    | [17/30] S195 | rr 0.89 | okuma 2.91 sn (1962 yeni tok, 673 tok/sn) | yazma 4.19 sn (196 tok, 46.7 tok/sn) | ilk kelime ~3.83 | toplam 8.16
+15:29:46 | INFO    | [18/30] S002 | rr 0.85 | okuma 2.16 sn (1519 yeni tok, 703 tok/sn) | yazma 1.50 sn (69 tok, 46.0 tok/sn) | ilk kelime ~3.04 | toplam 4.59
+15:29:56 | INFO    | [19/30] S193 | rr 1.10 | okuma 3.64 sn (2337 yeni tok, 643 tok/sn) | yazma 4.53 sn (189 tok, 41.8 tok/sn) | ilk kelime ~4.77 | toplam 9.37
+15:30:00 | INFO    | [20/30] S165 | rr 0.96 | okuma 2.92 sn (1966 yeni tok, 674 tok/sn) | yazma 0.64 sn (20 tok, 31.2 tok/sn) | ilk kelime ~3.91 | toplam 4.62
+15:30:12 | INFO    | [21/30] S133 | rr 1.00 | okuma 1.15 sn (663 yeni tok, 578 tok/sn) | yazma 9.57 sn (483 tok, 50.5 tok/sn) | ilk kelime ~2.18 | toplam 11.80
+15:30:15 | INFO    | [22/30] S104 | rr 0.81 | okuma 1.04 sn (584 yeni tok, 562 tok/sn) | yazma 1.16 sn (64 tok, 55.0 tok/sn) | ilk kelime ~1.89 | toplam 3.17
+15:30:30 | INFO    | [23/30] S131 | rr 1.13 | okuma 4.20 sn (2743 yeni tok, 654 tok/sn) | yazma 9.54 sn (458 tok, 48.0 tok/sn) | ilk kelime ~5.35 | toplam 14.90
+15:30:39 | INFO    | [24/30] S080 | rr 1.05 | okuma 3.71 sn (2428 yeni tok, 655 tok/sn) | yazma 4.04 sn (159 tok, 39.4 tok/sn) | ilk kelime ~4.79 | toplam 8.88
+15:30:47 | INFO    | [25/30] S196 | rr 0.80 | okuma 2.71 sn (1814 yeni tok, 669 tok/sn) | yazma 4.67 sn (216 tok, 46.3 tok/sn) | ilk kelime ~3.54 | toplam 8.31
+15:30:56 | INFO    | [26/30] S092 | rr 1.15 | okuma 4.10 sn (2686 yeni tok, 655 tok/sn) | yazma 3.65 sn (141 tok, 38.6 tok/sn) | ilk kelime ~5.28 | toplam 8.96
+15:31:00 | INFO    | [27/30] S049 | rr 0.73 | okuma 1.57 sn (965 yeni tok, 613 tok/sn) | yazma 0.93 sn (39 tok, 42.0 tok/sn) | ilk kelime ~2.34 | toplam 3.37
+15:31:04 | INFO    | [28/30] S084 | rr 0.97 | okuma 1.32 sn (818 yeni tok, 622 tok/sn) | yazma 1.64 sn (93 tok, 56.8 tok/sn) | ilk kelime ~2.32 | toplam 3.98
+15:31:08 | INFO    | [29/30] S085 | rr 0.87 | okuma 0.70 sn (332 yeni tok, 478 tok/sn) | yazma 2.40 sn (120 tok, 50.1 tok/sn) | ilk kelime ~1.59 | toplam 3.99
+15:31:18 | INFO    | [30/30] S153 | rr 0.86 | okuma 2.13 sn (1453 yeni tok, 682 tok/sn) | yazma 7.02 sn (297 tok, 42.3 tok/sn) | ilk kelime ~3.02 | toplam 10.12
+15:31:18 | INFO    | ======================================================================
+15:31:18 | INFO    | Girdi token dökümü (ort.): talimat 679 | başlıklar 207 | parça metinleri 1426 | soru 14 | kullanıcı mesajı 1660 | parça sayısı 3.63
+15:31:18 | INFO    | HIZ ÖZETİ mtp_n4: 30 soru | reranker 0.97 sn | okuma 2.51 sn (655 tok/sn, ort. 1643 yeni tok) | yazma 4.10 sn (46.2 tok/sn, ort. 190 tok, kabul 67%) | ilk kelime ~3.52 sn | toplam 7.70 sn
+15:31:18 | INFO    | → veri/degerlendirme/hiz_mtp_n4.jsonl
+15:31:18 | INFO    | ======================================================================

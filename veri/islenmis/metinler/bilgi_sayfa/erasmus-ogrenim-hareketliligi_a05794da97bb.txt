@@ -1,0 +1,11 @@
+BAŞLIK : Erasmus Öğrenim Hareketliliği
+URL    : https://fbe.yildiz.edu.tr/lisansustu-ogrenci/erasmus-ogrenim-hareketliligi
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+Erasmus Programı kapsamında yurt dışında öğrenim görmek isteyen öğrenciler için başvuru, değerlendirme ve intibak süreçlerine ilişkin bilgiler aşağıda sunulmaktadır.
+
+Başvuru sürecine başlamadan önce ilgili kriterlerin dikkatle incelenmesi önem arz etmektedir.
+
+📄 FBE Başvuru ve İntibak Kriterlerini Görüntüle 🌐 Erasmus Programı Hakkında Detaylı Bilgiye Git

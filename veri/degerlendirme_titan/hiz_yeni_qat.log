@@ -1,0 +1,40 @@
+Başlangıç 28.11 00:57
+QAT: gemma-4-E4B_q4_0-it.gguf | yeni derleme: version: 1.1.0-dev (build 1, commit 1715275)
+===== Y1: llama-bench QAT, eski / yeni / eski / yeni (00:57) =====
+--- /home/hi-lab-titan/fbe-rag/llama.cpp/build/bin
+| gemma4 E4B Q4_0                |   4.79 GiB |     7.46 B | CUDA       |  99 |     2048 |   1 |          pp2048 |        819.28 ± 1.39 |
+| gemma4 E4B Q4_0                |   4.79 GiB |     7.46 B | CUDA       |  99 |     2048 |   1 |           tg128 |         42.34 ± 0.04 |
+| gemma4 E4B Q4_0                |   4.79 GiB |     7.46 B | CUDA       |  99 |     2048 |   1 |   tg128 @ d2700 |         40.19 ± 0.64 |
+--- /home/hi-lab-titan/fbe-rag/llama-yeni/src/build-sm52/bin
+| gemma4 E4B Q4_0                |   4.79 GiB |     7.46 B | CUDA       |  99 |     2048 |   1 |          pp2048 |        753.74 ± 5.55 |
+| gemma4 E4B Q4_0                |   4.79 GiB |     7.46 B | CUDA       |  99 |     2048 |   1 |           tg128 |         37.32 ± 0.04 |
+| gemma4 E4B Q4_0                |   4.79 GiB |     7.46 B | CUDA       |  99 |     2048 |   1 |   tg128 @ d2700 |         35.66 ± 0.58 |
+--- /home/hi-lab-titan/fbe-rag/llama.cpp/build/bin
+| gemma4 E4B Q4_0                |   4.79 GiB |     7.46 B | CUDA       |  99 |     2048 |   1 |          pp2048 |        736.63 ± 1.42 |
+| gemma4 E4B Q4_0                |   4.79 GiB |     7.46 B | CUDA       |  99 |     2048 |   1 |           tg128 |         36.57 ± 0.05 |
+| gemma4 E4B Q4_0                |   4.79 GiB |     7.46 B | CUDA       |  99 |     2048 |   1 |   tg128 @ d2700 |         35.38 ± 0.64 |
+--- /home/hi-lab-titan/fbe-rag/llama-yeni/src/build-sm52/bin
+| gemma4 E4B Q4_0                |   4.79 GiB |     7.46 B | CUDA       |  99 |     2048 |   1 |          pp2048 |        749.54 ± 1.13 |
+| gemma4 E4B Q4_0                |   4.79 GiB |     7.46 B | CUDA       |  99 |     2048 |   1 |           tg128 |         36.83 ± 0.04 |
+| gemma4 E4B Q4_0                |   4.79 GiB |     7.46 B | CUDA       |  99 |     2048 |   1 |   tg128 @ d2700 |         35.68 ± 0.58 |
+===== Y2: uçtan uca 30 soru (01:00) =====
+Sohbet sunucusu başlatıldı: gemma4:e4b-qat (port 8080, 1 yuva, draft-mtp (mtp-gemma-4-E4B-it.gguf), düşünme bütçesi 0)
+HIZ ÖZETİ qat_eski: 30 soru | reranker 0.97 sn | okuma 2.55 sn (644 tok/sn, ort. 1643 yeni tok) | yazma 3.05 sn (58.3 tok/sn, ort. 178 tok, kabul 71%) | ilk kelime ~3.55 sn | toplam 6.68 sn
+Sohbet sunucusu başlatıldı: gemma4:e4b-qat (port 8080, 1 yuva, draft-mtp (mtp-gemma-4-E4B-it.gguf), düşünme bütçesi 0) ikili: /home/hi-lab-titan/fbe-rag/llama-yeni/src/build-sm52/bin/llama-server
+HIZ ÖZETİ qat_yeni: 30 soru | reranker 0.97 sn | okuma 2.51 sn (654 tok/sn, ort. 1643 yeni tok) | yazma 3.10 sn (58.6 tok/sn, ort. 182 tok, kabul 71%) | ilk kelime ~3.52 sn | toplam 6.65 sn
+===== Y3: kalite — geliştirme kümesi tamamı, v1.1.0 + QAT (01:07) =====
+Sohbet sunucusu başlatıldı: gemma4:e4b-qat (port 8080, 1 yuva, draft-mtp (mtp-gemma-4-E4B-it.gguf), düşünme bütçesi 0) ikili: /home/hi-lab-titan/fbe-rag/llama-yeni/src/build-sm52/bin/llama-server
+01:24:44 | INFO    | ======================================================================
+01:24:44 | INFO    | BİTTİ — gemma4:e4b-qat: rag5 düzenleri cevaplandı. Dosyalar: veri/degerlendirme/cevaplar/
+01:24:44 | INFO    | ======================================================================
+sohbet durduruldu
+embedding durduruldu
+reranker durduruldu
+===== ÖZET =====
+HIZ ÖZETİ taban: 30 soru | reranker 0.97 sn | okuma 2.50 sn (656 tok/sn, ort. 1643 yeni tok) | yazma 4.13 sn (47.2 tok/sn, ort. 195 tok, kabul 73%) | ilk kelime ~3.51 sn | toplam 7.72 sn
+HIZ ÖZETİ qat: 30 soru | reranker 0.97 sn | okuma 2.55 sn (644 tok/sn, ort. 1643 yeni tok) | yazma 3.08 sn (58.7 tok/sn, ort. 181 tok, kabul 71%) | ilk kelime ~3.55 sn | toplam 6.72 sn
+HIZ ÖZETİ qat_eski: 30 soru | reranker 0.97 sn | okuma 2.55 sn (644 tok/sn, ort. 1643 yeni tok) | yazma 3.05 sn (58.3 tok/sn, ort. 178 tok, kabul 71%) | ilk kelime ~3.55 sn | toplam 6.68 sn
+HIZ ÖZETİ qat_yeni: 30 soru | reranker 0.97 sn | okuma 2.51 sn (654 tok/sn, ort. 1643 yeni tok) | yazma 3.10 sn (58.6 tok/sn, ort. 182 tok, kabul 71%) | ilk kelime ~3.52 sn | toplam 6.65 sn
+======================================================================
+HIZ YENİ-QAT BİTTİ (28.11 01:24) — cevaplar: veri/degerlendirme/cevaplar/*d39_yeniqat*.jsonl ; ayrıntı: ~/fbe-rag/hiz/
+======================================================================

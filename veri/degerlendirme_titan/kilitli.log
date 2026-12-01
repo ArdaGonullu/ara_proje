@@ -1,0 +1,21 @@
+Başlangıç 28.11 11:26
+Sohbet sunucusu başlatıldı: gemma4:e4b-qat (port 8080, 1 yuva, draft-mtp (mtp-gemma-4-E4B-it.gguf), düşünme bütçesi 0)
+Embedding sunucusu başlatıldı (port 8081)
+Reranker sunucusu başlatıldı (port 8082)
+gemma4:e4b-qat
+===== K1: kilitli küme arama başarısı (11:26) =====
+    [kilitli | güncellik=ceza:0.1 | arama=agirlik:0.2 | genişletme=yok | reranker=10 | yazma=yok] Hit@1 54% | Hit@3 79% | Hit@5 85% | Hit@10 90% | Hit@20 90% | Kısmi@5 92% | MRR 0.68 — önerilen 
+    [kilitli | güncellik=ceza:0.1 | arama=agirlik:0.2 | genişletme=rr | reranker=10 | yazma=yok] Hit@1 54% | Hit@3 83% | Hit@5 86% | Hit@10 91% | Hit@20 91% | Kısmi@5 93% | MRR 0.69 — önerilen e
+11:30:41 | INFO    | BİTTİ — 2 ayar ölçüldü. En iyi Hit@5: 86% (MRR 0.69) → genişletme rr
+===== K2: kilitli küme cevapları (11:30) =====
+11:38:22 | INFO    | BİTTİ — gemma4:e4b-qat: rag5 düzenleri cevaplandı. Dosyalar: veri/degerlendirme/cevaplar/
+11:38:22 | INFO    | ======================================================================
+===== K3: geliştirme kümesi 157 soru, okuma/yazma ayrıntısı (11:38) =====
+Girdi token dökümü (ort.): talimat 679 | başlıklar 219 | parça metinleri 1480 | soru 15 | kullanıcı mesajı 1727 | parça sayısı 3.75
+HIZ ÖZETİ son_157: 139 soru | reranker 1.02 sn | okuma 2.61 sn (648 tok/sn, ort. 1691 yeni tok) | yazma 3.31 sn (58.5 tok/sn, ort. 194 tok, kabul 72%) | ilk kelime ~3.65 sn | toplam 7.02 sn
+sohbet durduruldu
+embedding durduruldu
+reranker durduruldu
+======================================================================
+KİLİTLİ BİTTİ (28.11 11:54) — cevaplar: veri/degerlendirme/cevaplar/*d41_kilitli*.jsonl ; hiz_son_157.jsonl
+======================================================================

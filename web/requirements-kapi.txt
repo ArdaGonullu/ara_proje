@@ -1,0 +1,4 @@
+# Yalnızca KAPI için (🖥️ Mac'te geliştirme, ileride 🌐 VPS). Kurulum:  pip install -r web/requirements-kapi.txt
+fastapi>=0.110,<1     # sayfa + API
+uvicorn>=0.29         # sunucu
+httpx>=0.27           # motora akışlı (SSE) istek

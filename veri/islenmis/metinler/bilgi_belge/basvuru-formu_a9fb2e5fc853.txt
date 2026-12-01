@@ -1,0 +1,24 @@
+BAŞLIK : Başvuru Formu
+URL    : https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/FR-1910-Shiningstar%20Program%C4%B1%20Kapsam%C4%B1nda%20Kay%C4%B1t%20Ba%C5%9Fvuru%20Formu.docx
+TÜR    : bilgi_belge
+RAG    : uygun
+UYARI  : -
+================================================================================
+A. Aday Bilgileri Candidate Information | T.C. Kimlik No. TR ID No. (Y. Kimlik No. Foreigner ID No.) | 
+ | Adı ve Soyadı Full Name | 
+ | E-posta adresi E-mail address | 
+ | Cep Telefonu Mobile number | 
+ | Adres Address | 
+B. Mezuniyet Bilgileri Graduation Information | Fakülte Faculty | 
+ | Bölüm Department | 
+ | Program Program | 
+ | Mezun olduğu yarıyıl Semester of Graduation | 20…… - 20……        /        Güz Fall              Bahar Spring
+C. Shiningstar Programı Kapsamında Alınan Ders Sayısı Number of Lessons Taken Within Shiningstar Program | 
+D. Kaydolmak İstediği Program Bilgileri Information About the Program to be Registered
+Enstitü Graduate School | 
+Anabilim Dalı Department | 
+Program Program | 
+Öğretim Dili Medium of Instruction | Türkçe Turkish                        İngilizce English
+E. İmzalar Signatures
+Adı ve Soyadı Full Name | Tarih Date | İmza Signature
+EK ATT. | EK 1: T.C. Kimlik Kartı/Nüfus Cüzdanı Turkish ID Card EK 2: 1 Adet Fotoğraf One photograph EK 3: E-Devletten alınmış Mezuniyet Belgesi veya Diploma Aslı ile Fotokopisi Graduation Document downloaded from e-government system or original Diploma along with a copy of it EK 4: Lisans Transkripti veya e-Devlet elektronik olarak doğrulanabilir Transkript Undergraduate Transcript of Records or Electronic Transcript of Records downloaded from e-government system EK 5: ALES veya GRE Belgesi ALES or GRE Exam Result EK 6: Yabancı Dil Sınav Sonuç Belgesi (Öğretim dili Türkçe olan Tezli Yüksek Programları hariç) Foreign Language Exam Result (Not Applicable for MSc. Programs, where the medium of instruction is Turkish)

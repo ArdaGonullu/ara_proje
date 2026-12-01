@@ -1,0 +1,83 @@
+BAŞLIK : Enstitü Kurulu
+URL    : https://fbe.yildiz.edu.tr/enstitu/enstitu-kurulu
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+Ad Soyad | Görev/Anabilim Dalı
+
+Prof. Dr. Selçuk ÇEBİ | Enstitü Müdürü (Başkan)
+
+Doç. Dr. Hamza Osman İLHAN | Enstitü Müdür Yardımcısı
+
+Dr. Öğr. Üyesi Fatih SORGULU | Enstitü Müdür Yardımcısı
+
+Prof. Dr. Mustafa GÜRSOY | Akıllı Ulaşım Sistemleri
+
+Prof. Dr. Kadir ERKAN | Aviyonik Mühendisliği
+
+Prof. Dr. Mine Elif KARSLIGİL | Bilgisayar Mühendisliği
+
+Prof. Dr. Serhat Bahadır KERT | Bilgisayar ve Öğretim Teknolojileri Eğitimi
+
+Prof. Dr. Mihrigül EKŞİ ALTAN | Biyomedikal Mühendisliği
+
+Prof. Dr. Mehmet Burçin PİŞKİN | Biyomühendislik
+
+Prof. Dr. Dilek BALIK | Biyoteknoloji
+
+Prof. Dr. Yaşar AVŞAR | Çevre Mühendisliği
+
+Prof. Dr. Ozan ERDİNÇ | Elektrik Mühendisliği
+
+Prof. Dr. Ahmet KIZILAY | Elektronik ve Haberleşme Mühendisliği
+
+Prof. Dr. Nihan ÇETİN DEMİREL | Endüstri Mühendisliği
+
+Prof. Dr. Ozan ERDİNÇ | Enerji Teknolojileri
+
+Prof. Dr. Zeynep GÜVEN ÖZDEMİR | Fizik
+
+Prof. Dr. Muhsin AYDIN | Gemi İnşaatı ve Gemi Makinaları Mühendisliği
+
+Prof. Dr. Osman SAĞDIÇ | Gıda Mühendisliği
+
+Prof. Dr. Cüneyt AYDIN | Harita Mühendisliği
+
+Prof. Dr. Bilge DORAN | İnşaat Mühendisliği
+
+Prof. Dr. Fatma NOYAN TEKELİ | İstatistik
+
+Prof. Dr. Semih GÖRDÜK | Kimya
+
+Prof. Dr. Emek DERUN | Kimya Mühendisliği
+
+Prof. Dr. Gökhan Bora ESMER | Kontrol ve Otomasyon Mühendisliği
+
+Prof. Dr. Mustafa DÜLDÜL | Matematik
+
+Prof. Dr. Fatih TAŞÇI | Matematik Mühendisliği
+
+Prof. Dr. Mustafa Sami TOPÇU | Matematik ve Fen Bilimleri Eğitimi
+
+Prof. Dr. Derya Burcu ÖZKAN | Makine Mühendisliği
+
+Prof. Dr. Kadir ERKAN | Mekatronik Mühendisliği
+
+Prof. Dr. Cengiz KAYA | Metalurji ve Malzeme Mühendisliği
+
+Prof. Dr. Almula KÖKSAL IŞIKKAYA | Mimarlık
+
+Prof. Dr. Semiha ERİŞEN | Moleküler Biyoloji ve Genetik
+
+Prof. Dr. Mine Elif KARSLIGİL | Siber Güvenlik ve Kriptografi
+
+Prof. Dr. Senay OĞUZTİMUR | Şehir ve Bölge Planlama
+
+Prof. Dr. Senay OĞUZTİMUR | Uygulamalı Kent Bilimi ve Kentsel İnovasyon
+
+Prof. Dr. Fatma NOYAN TEKELİ | Veri Bilimi ve Büyük Veri
+
+Prof. Dr. Mehmet Fatih AMASYALI | Yapay Zeka ve Veri Mühendisliği
+
+Aramanıza uygun kayıt bulunamadı.

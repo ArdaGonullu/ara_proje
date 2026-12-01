@@ -1,0 +1,25 @@
+BAŞLIK : Tezli Yüksek Lisans Programları
+URL    : https://fbe.yildiz.edu.tr/aday-ogrenci/tezli-yuksek-lisans-programlari
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## Tezli Yüksek Lisans Programlarına Başvuru İçin Adayın Sağlayacağı Koşullar
+
+- Bir lisans diploması sahibi veya başvuru tarihlerinde lisans mezunu olabilecek durumda olmak,
+- SAYISAL puan türünde, 55 puandan az olmamak üzere başvurulan program için belirlenen ALES puanına sahip olmak veya Yükseköğretim Kurulu tarafından ALES taban puanına karşılık gösterilen SAYISAL puan türünde GRE sınav sonucunu elde etmiş olmak,
+- Türkçe öğrenim yapılan tezli yüksek lisans programlarına başvuru için aşağıda verilen yabancı dil yeterliklerinden biri sağlanmalıdır. (Bu fıkra 19.12.2024/10-06 sayılı Senato kararı ile değiştirilmiştir.)
+
+a) İngilizce veya Anabilim/Anasanat Dalı Kurulunun görüşü ve Enstitü Kurulunun kararı ile ilgili lisansüstü programı için onaylanan yabancı dillerden birinin resmi dil olduğu bir ülkede ilgili dilde eğitim yapılan bir eğitim kurumundan lise, lisans veya lisansüstü diplomalarından birisine sahip olmak,
+
+b) Yükseköğretim Kurulu ile ÖSYM tarafından kabul edilen merkezî yabancı dil sınavlarından en az 50 puan veya eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarından muadil puan almış olmak,
+
+- Öğretim dili İngilizce olan tezli yüksek lisans programlarına başvuracak adaylar için YDS'den en az 55 puan ya da ÖSYM tarafından YDS'ye eşdeğer kabul edilen diğer yabancı dil sınavlarından en az 55'e denk gelen bir puan almış olmak,
+- Genel başarı notu şu şekilde hesaplanır;
+
+Genel Başarı Notu = (0,40*Giriş Sınavı Notu) + (0,10*Lisans Ağırlıklı Not Ortalaması) + (0,50*ALES Puanı)
+
+- Genel başarı notu en az 60 olmalıdır.
+- Giriş sınavlarından (yazılı/sözlü) herhangi birine katılmayan aday başarısız sayılır ve sıralamaya alınmaz.
+
+Yukarıda tanımlanan puanlar taban puan olup başvuruda istenilen puan Yükseköğretim Kurulunun belirlediği alt sınırdan az olmamak kaydıyla anabilim dalı kurulunun görüşü, Enstitü Kurulunun kararı ve Senatonun onayı ile her program için farklı taban puan değerleri belirlenebilir. Adayların başvurularını gerçekleştirmeden önce Başvuru Sayfasında yer alan Başvuru Koşulları Tablosu 'nu incelemeleri önem arz etmektedir.

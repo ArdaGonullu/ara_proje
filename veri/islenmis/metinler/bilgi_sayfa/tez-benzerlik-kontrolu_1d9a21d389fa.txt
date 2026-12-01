@@ -1,0 +1,60 @@
+BAŞLIK : Tez Benzerlik Kontrolü
+URL    : https://fbe.yildiz.edu.tr/mezuniyet/tez-benzerlik-kontrolu
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## Tezlerin Benzerlik Kontrol İşlemi Nasıl Yapılır?
+
+Mezuniyet başvuruları e-başvuru sonrası 5 iş günü içerisinde tamamlanmaktadır. Bu işlem hem mezuniyet yayın şartlarının kontrolünü hem de benzerlik oranının kontrolünü (Jüriye Sunulan Tezinizin Benzerlik Raporu) içermektedir. Başvuru durumunuzu ve benzerlik oranınızı sistemden takip edebilirsiniz. Benzerlik oranında veya yayınlarınızda bir sorun olması durumunda sizinle e-posta yoluyla iletişime geçilecektir.
+
+Mezuniyet başvurunuz onaylanmış ve size onay maili gelmiş ise benzerlik raporunuzda bir sorun olmadığı anlamına gelmektedir.
+
+Öğrencilerimizin benzerlik konusunda yapması gereken tek şey; aşağıdaki yönergeleri uyguladıktan sonra, tezlerinin PDF halini Turnitin sistemine yüklemektir. Aşağıdaki hususlara uymayan tezlerin benzerlik kontrolü yapılamamaktadır.
+
+## Yükleme Öncesi Dikkat Edilmesi Gerekenler
+
+- Tezler PDF formatında gönderilmeli ve sistemde yer alan uygun mezuniyet dönemi ile ilgili kısma "Jüriye Sunulan Tez" ve "Savunma Sınavında Kabul Edilen Tez" olmak üzere iki durumun her biri için kesinlikle birer defa, belirtilen tarihlerde yüklenmelidir. Tezin tekrar yüklenmesini gerektirecek bir durum yoksa yeniden yükleme yapılmamalıdır. Emin olmadığınız tezi yüklemeyiniz. Yüklenen dosya silinememektedir.
+- PDF dosyasının ismi "Öğrenci Adı Soyadı - Anabilim Dalı - Tezin Durumu" şeklinde olmalıdır.
+- Türkçe tezler için Özet öncesindeki, İngilizce tezler için Abstract öncesindeki kısım; Kaynaklar; Tezden üretilmiş yayınlar bölümü çıkartılmalıdır.
+- Boyutu büyük olan tezlerde resimler (şekiller) silinmelidir. Bu husus 100 MB'dan daha büyük tezler için geçerlidir.
+- Tezin danışman ve jüri üyeleri tarafından intihal kapsamı dışında değerlendirilmesi için İntihal Tespit Programı tarafından yapılan raporlama işlemi sonrasında alınan raporda belirtilen benzerlik oranı, değerlendirme “alıntılar hariç” yapılıyorsa en fazla %15'i, “alıntılar dâhil” yapılıyorsa %20'yi geçmemelidir. Tek kaynaktan yararlanma oranı ise %2'yi geçmemelidir. Benzerlik oranında tüm sorumluluk öğrenci ve danışmanına aittir. Bu oranları sağlayamayan tezler tez savunmasına alınamaz. Benzerlik oranı hesaplanırken, öğrencinin tezi ile ilgili yapmış olduğu yayınlar kapsam dışında bırakılır.
+
+PDF isim örneği:
+
+- İlk intihal kontrolü için: "Adı Soyadı - Bilgisayar Müh. - Jüriye Sunulan Tez"
+- Son intihal kontrolü için: "Adı Soyadı - Matematik - Savunma Sınavında Kabul Edilen Tez"
+
+Turnitin kullanıcı hesabı oluşturma ve tez yükleme kılavuzu için tıklayınız.
+
+Hesap oluştururken size gerekli olacak "Sınıf Numarası" ve "Sınıf Kayıt Anahtarı"nı "YTU, Fen Bilimleri Enstitüsü Mezuniyet Başvurunuz Hk." ve "YTU, Fen Bilimleri Enstitüsü Mezuniyet Başvurunuz Danışmanınız Tarafından Onaylandı" başlıklı mail içeriklerinde bulabilirsiniz.
+
+İntihal Kontrolüyle İlgili Sıkça Sorulan Sorular ve Yaşanan Problemler
+
+## Soru: Turnitin sisteminde ilgili döneme ait ödevi görüntüleyemiyorum.
+
+Eğer Turnitin sisteminde daha önceden kaydınız varsa ve yeni açılan sınıfa ödev yüklemeniz gerekiyorsa “bir sınıfa kaydol” veya “enroll in a class” bölümünden girip ödevinizin bulunduğu sınıfı görüntüleyebilirsiniz.
+
+## Soru: İntihal işlemleri kaç kez ve ne zaman yapılmalıdır?
+
+İlk intihal işlemi ve son intihal işlemi olmak üzere 2 kez yapılır. Ne zaman yapılması gerektiğine dair bilgi için lütfen Akış Şemalarını ve Mezuniyet Takvimini inceleyiniz.
+
+## Soru: Tezimin intihal oranının uygun aralıkta olup olmadığını nasıl öğrenirim?
+
+Eğer tezinizin intihal oranı uygun aralıkta ise ayrıca bir bilgilendirme maili veya mesajı gönderilmemektedir. Benzerlik yüzdenizi ve raporunuzu hesabınız üzerinden siz de görüntüleyebilirsiniz.
+
+## Soru: Tezimi sisteme ne zaman tekrar yüklemeliyim?
+
+Eğer tezinizin toplam benzerlik oranı %20 veya tek kaynak kullanımı %2 üzerinde ise tezinizde gerekli düzeltmeleri yaparak yeniden yükleme yapınız. Enstitü tarafından tezinizde farklı değişiklikler yapılması gerektiği belirtilmişse yeniden yükleme yapınız. Aksi takdirde kesinlikle tekrar yükleme yapmayınız.
+
+## Soru: İntihal kontrolünden sonra, raporu alıp herhangi bir yere teslim etmem gerekli mi?
+
+Hayır, bu noktada öğrencilerimizin yapması gereken herhangi bir işlem yoktur. İntihal kontrolü enstitümüz tarafından yapılır ve ilgili memura rapor teslim edilir. Ancak sistem üzerinde danışmanınız tarafından tezdeki diğer kaynaklardan benzerlik oranının ilgili sınırlar içinde olduğunu kabul eden taahhüt verilmeden önce sizden oluşan intihal raporunuz istenebilir. Bu durumda Turnitin üzerinden sizin de görüntüleyebildiğiniz benzerlik raporunu danışmanınıza ibraz edebilirsiniz.
+
+## Soru: Sistemde kendi görüntülediğim raporu düzenleyebilir ya da kullanabilir miyim?
+
+Hayır, geçerli rapor Enstitü tarafından oluşturulur. Öğrencinin görüntülediği kısım yalnızca bilgilendirme amaçlıdır.
+
+## Soru: Tezim kapsamında ürettiğim yayınlar ile benzerlik olursa ne yapmalıyım?
+
+Benzerlik raporunuz kontrol edilirken tek kaynak kullanımınız %2'yi veya toplam benzerlik oranı %20'yi geçtiği tespit edilirse, bu kaynakların tezinizden üretilen bir yayın olup olmadığı Enstitü tarafından kontrol edilerek kaynaklardan çıkarma işlemi yapılmaktadır.

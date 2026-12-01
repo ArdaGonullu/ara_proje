@@ -1,0 +1,16 @@
+--- sha256-370c2879f17648d337b0ab4e208fdce348e24d1060064e93d7645daafd56d39c
+| gemma4 E4B Q4_K - Medium       |   5.10 GiB |     7.52 B | CUDA       |  99 |     2048 |   1 |          pp2048 |        820.60 ± 2.45 |
+| gemma4 E4B Q4_K - Medium       |   5.10 GiB |     7.52 B | CUDA       |  99 |     2048 |   1 |           tg128 |         33.78 ± 0.33 |
+| gemma4 E4B Q4_K - Medium       |   5.10 GiB |     7.52 B | CUDA       |  99 |     2048 |   1 |   tg128 @ d2700 |         30.59 ± 0.42 |
+--- gemma-4-E4B-it-Q4_0.gguf
+| gemma4 E4B Q4_0                |   4.26 GiB |     7.46 B | CUDA       |  99 |     2048 |   1 |          pp2048 |        742.93 ± 1.27 |
+| gemma4 E4B Q4_0                |   4.26 GiB |     7.46 B | CUDA       |  99 |     2048 |   1 |           tg128 |         36.97 ± 0.06 |
+| gemma4 E4B Q4_0                |   4.26 GiB |     7.46 B | CUDA       |  99 |     2048 |   1 |   tg128 @ d2700 |         35.73 ± 0.66 |
+--- sha256-370c2879f17648d337b0ab4e208fdce348e24d1060064e93d7645daafd56d39c
+| gemma4 E4B Q4_K - Medium       |   5.10 GiB |     7.52 B | CUDA       |  99 |     2048 |   1 |          pp2048 |        745.34 ± 0.37 |
+| gemma4 E4B Q4_K - Medium       |   5.10 GiB |     7.52 B | CUDA       |  99 |     2048 |   1 |           tg128 |         29.68 ± 0.02 |
+| gemma4 E4B Q4_K - Medium       |   5.10 GiB |     7.52 B | CUDA       |  99 |     2048 |   1 |   tg128 @ d2700 |         28.76 ± 0.43 |
+--- gemma-4-E4B-it-Q4_0.gguf
+| gemma4 E4B Q4_0                |   4.26 GiB |     7.46 B | CUDA       |  99 |     2048 |   1 |          pp2048 |        741.74 ± 0.71 |
+| gemma4 E4B Q4_0                |   4.26 GiB |     7.46 B | CUDA       |  99 |     2048 |   1 |           tg128 |         36.99 ± 0.06 |
+| gemma4 E4B Q4_0                |   4.26 GiB |     7.46 B | CUDA       |  99 |     2048 |   1 |   tg128 @ d2700 |         35.73 ± 0.66 |

@@ -1,0 +1,30 @@
+BAŞLIK : Arşiv
+URL    : https://fbe.yildiz.edu.tr/mevzuat/arsiv
+TÜR    : mevzuat_sayfa
+RAG    : UYGUN DEĞİL — arsiv_listesi
+UYARI  : -
+================================================================================
+- YTÜ Lisansüstü Eğitim Öğretim Yönetmeliği (2012)
+- YTÜ Lisansüstü Eğitim Öğretim Yönetmeliği (2014)
+- YTÜ Lisansüstü Eğitim Öğretim Yönetmeliği (2016)
+- YTÜ Lisansüstü Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik (2018)
+- YTÜ Lisansüstü Senato Esasları (Nisan 2014)
+- YTÜ Lisansüstü Senato Esasları (Aralık 2014)
+- YTÜ Lisansüstü Senato Esasları (2016)
+- 03 Kasım 2016 Tarihli YTÜ Lisansüstü Senato Esasları
+- YTÜ Lisansüstü Senato Esasları (2018)
+- YTÜ Lisansüstü Senato Esasları (2020)
+- YTÜ Lisansüstü Senato Esasları (2021) - 12.01.2021
+- YTÜ Lisansüstü Senato Esasları (2021) - 30.07.2021
+- YTÜ Lisansüstü Senato Esasları (2021) - 31.08.2021
+- YTÜ Lisansüstü Senato Esasları (2021) - 29.12.2021
+- YTÜ Lisansüstü Senato Esasları (2022) - 21.06.2022
+- YTÜ Lisansüstü Senato Esasları (2022) - 15.12.2022
+- YTÜ Lisansüstü Senato Esasları (2023) - 04.07.2023
+- YTÜ Lisansüstü Senato Esasları (2023) - 22.08.2023
+- YTÜ Lisansüstü Senato Esasları (2023) - 19.12.2023
+- Tezsiz Yüksek Lisans Dönem Projesi Esasları (2019)
+- YTÜ Lisansüstü Senato Esasları (2024) - 09.07.2024
+- YTÜ Lisansüstü Senato Esasları (2024) - 19.12.2024
+- Tezsiz Yüksek Lisans Dönem Proje Esasları (2024)
+- YTÜ Lisansüstü Senato Esasları (2025) - 11.12.2025

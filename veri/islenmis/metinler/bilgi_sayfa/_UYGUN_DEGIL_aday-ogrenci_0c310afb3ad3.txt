@@ -1,0 +1,11 @@
+BAŞLIK : Aday Öğrenci
+URL    : https://fbe.yildiz.edu.tr/aday-ogrenci
+TÜR    : bilgi_sayfa
+RAG    : UYGUN DEĞİL — bos_veya_cok_kisa
+UYARI  : -
+================================================================================
+Genel Başvuru Bilgileri
+
+Lisansüstü Başvuru
+
+Lisansüstü Programlara Yatay Geçiş

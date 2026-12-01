@@ -1,0 +1,9 @@
+requests>=2.31        # sayfa ve dosya indirme
+beautifulsoup4>=4.12  # HTML'den içerik ayıklama
+lxml>=5.0             # BeautifulSoup için hızlı HTML ayrıştırıcı
+PyYAML>=6.0           # config.yaml okuma
+PyMuPDF>=1.24         # PDF'ten metin çıkarma (ayıklama adımında)
+openpyxl>=3.1         # Excel test setini okuma
+asn1crypto>=1.5       # e-imzalı (PKCS#7/CMS zarflı) PDF'lerin içindeki asıl PDF'i çıkarmak için
+pypdf>=4.0            # yedek PDF okuyucu (PyMuPDF'in metin bulamadığı PDF'ler için)
+numpy>=1.24           # vektör indeksi ve benzerlik hesabı

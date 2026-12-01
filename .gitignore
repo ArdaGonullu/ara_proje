@@ -1,0 +1,30 @@
+# --- Python ortamı ve önbellekler (her bilgisayarda yeniden kurulur) ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# --- Mac'in gizli dosyaları ---
+.DS_Store
+
+# --- Yedekler ve geçici çıktılar ---
+yedek/
+loglar/
+ilk.txt
+
+# --- Ham indirilen belgeler (tarama betiğiyle yeniden iner; telif Enstitü'nün) ---
+veri/ham/belgeler/
+veri/ham/sayfalar/
+
+# --- Model dosyaları (çok büyük; asla repoya girmez) ---
+*.gguf
+*.safetensors
+*.bin
+*.pt
+
+# --- Yerel ayarlar ve gizli bilgiler (asla repoya girmez) ---
+config.yerel.yaml
+.env
+*.pem
+*.key

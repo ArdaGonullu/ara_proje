@@ -1,0 +1,13 @@
+BAŞLIK : Misyon ve Vizyon
+URL    : https://fbe.yildiz.edu.tr/enstitu/misyon-ve-vizyon
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## Misyon
+
+Fen ve mühendislik alanlarında uluslararası standartlarda lisansüstü eğitim vererek analitik düşünebilen, bilimsel araştırma yetkinliğine sahip, yenilikçi, etik değerlere bağlı araştırmacılar yetiştirmek ve etik ilkeler doğrultusunda yürütülen disiplin içi ve disiplinler arası çalışmalarla bilime, teknolojiye ve insanlığa katkı sağlamak.
+
+## Vizyon
+
+İnsani ve etik değerler ışığında üretilen özgün bilgiyle bilim ve teknolojinin gelişimine yön veren küresel düzeyde öncü bir enstitü olmak.

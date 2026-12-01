@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FBE Mevzuat Asistanı — Deneme sürümü</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/stil.css">
+<script src="/uygulama.js" defer></script>
+</head>
+<body>
+<a class="atla" href="#ana">İçeriğe geç</a>
+
+<header class="ust">
+  <div class="kap ust-ic">
+    <a class="marka" href="/" id="marka">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><path d="M9 12h7M9 15.5h7M9 9h3"/></svg>
+      <span><span class="marka-ad">FBE Mevzuat Asistanı</span><span class="marka-alt">YTÜ Fen Bilimleri Enstitüsü</span></span>
+    </a>
+    <span class="rozet-deneme">Deneme sürümü</span>
+    <nav class="ust-menu" aria-label="Üst menü">
+      <button type="button" class="dugme-ikon" id="yazi-boyutu" aria-label="Yazı boyutu: normal. Büyütmek için basın">A+</button>
+      <button type="button" class="dugme-ikon" id="tema" aria-label="Koyu temaya geç">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<div class="bant-uyari">
+  <p class="kap">Bu bir deneme sürümüdür ve resmi bilgi yerine geçmez. Cevaplar hatalı olabilir; önemli konularda kaynağı açıp kontrol edin.</p>
+</div>
+
+<main id="ana" tabindex="-1">
+
+  <!-- AÇILIŞ -->
+  <section id="acilis" class="gorunum kap-dar" aria-labelledby="acilis-baslik">
+    <h1 id="acilis-baslik" class="baslik-buyuk">Enstitü mevzuatı hakkında sorunuzu yazın</h1>
+    <p class="giris">Yönetmelikler, yönergeler, duyurular ve Enstitü bilgi sayfalarından kaynak göstererek cevap verir.</p>
+
+    <form id="soru-formu" class="kart soru-kutusu" novalidate>
+      <label for="soru" class="etiket-guclu">Sorunuz</label>
+      <textarea id="soru" rows="3" maxlength="500" placeholder="Örn. Tez savunma jürisi kaç kişiden oluşur?" required></textarea>
+      <div class="form-alt">
+        <span class="ipucu" id="soru-ipucu">İlk kelimeler birkaç saniyede gelir; cevap genellikle 10 saniyeden kısa sürede tamamlanır.</span>
+        <button type="submit" class="dugme-ana">Sor</button>
+      </div>
+      <p class="form-hata" id="soru-hata" role="alert" hidden></p>
+    </form>
+
+    <section class="notlar" aria-label="Kullanmadan önce">
+      <div class="not">
+        <h2>Neyi yanıtlar?</h2>
+        <p>Yalnızca Fen Bilimleri Enstitüsü mevzuatı, duyuruları ve bilgi sayfalarıyla ilgili soruları. Diğer konuları yanıtlamaz.</p>
+      </div>
+      <div class="not">
+        <h2>Yanılabilir</h2>
+        <p>Cevaplar yapay zekâ ile üretilir ve hatalı olabilir. Her cevabın altındaki kaynağı açıp kontrol edin.</p>
+      </div>
+      <div class="not">
+        <h2>Verileriniz</h2>
+        <p>Sorular ve cevaplar sistemi geliştirmek için kaydedilebilir. Kişisel bilgi (ad, öğrenci numarası) yazmayın. <span class="yer-tutucu">[Aydınlatma metni — Enstitü onayı bekleniyor]</span></p>
+      </div>
+    </section>
+
+    <section class="ornekler" aria-labelledby="ornek-baslik">
+      <h2 id="ornek-baslik" class="etiket-guclu">Örnek sorular</h2>
+      <!-- Geçici: ana sohbetten "D" almış sorularla değiştirilecek -->
+      <div class="cipler">
+        <button type="button" class="cip" data-soru="Tezli yüksek lisans programının azami süresi nedir?">Tezli yüksek lisansın azami süresi nedir?</button>
+        <button type="button" class="cip" data-soru="Tez savunma jürisi kaç kişiden oluşur?">Tez savunma jürisi kaç kişiden oluşur?</button>
+        <button type="button" class="cip" data-soru="Tezli yüksek lisansta mezuniyet için AGNO en az kaç olmalı?">Mezuniyet için AGNO en az kaç olmalı?</button>
+      </div>
+    </section>
+  </section>
+
+  <!-- CEVAP -->
+  <section id="cevap-gorunumu" class="gorunum kap-dar" hidden>
+    <div class="soru-blok">
+      <div class="etiket-kucuk">SORUNUZ</div>
+      <h1 id="soru-metni" class="soru-metni"></h1>
+    </div>
+
+    <article class="kart cevap-kart" aria-labelledby="cevap-baslik" id="cevap-kart">
+      <div class="kart-ust">
+        <h2 id="cevap-baslik" class="kart-baslik">Cevap</h2>
+        <span class="meta" id="cevap-meta"></span>
+      </div>
+      <div id="durum-alani"></div>
+      <div id="cevap-metni" class="cevap-metni"></div>
+      <div id="cevap-ek"></div>
+      <div class="kart-alt" id="cevap-alt" hidden>
+        <span class="ipucu">Cevaptaki numaralara basarak ilgili kaynağa gidebilirsiniz.</span>
+        <button type="button" class="dugme-ikinci" id="kopyala">Cevabı kopyala</button>
+      </div>
+    </article>
+
+    <section id="kaynaklar" class="kaynaklar" aria-labelledby="kaynak-baslik" hidden>
+      <h2 id="kaynak-baslik" class="kart-baslik">Kaynaklar <span class="soluk" id="kaynak-alt">· cevapta atıf yapılanlar</span></h2>
+      <div id="kaynak-listesi" class="kaynak-listesi"></div>
+      <details id="diger-kaynaklar" class="kart diger" hidden>
+        <summary><span id="diger-baslik">Ayrıca bakılan kaynaklar</span> <span class="soluk" id="diger-ek">— cevapta kullanılmadı</span></summary>
+        <div id="diger-listesi" class="kaynak-listesi"></div>
+      </details>
+    </section>
+
+    <section class="kart yeni-soru" aria-label="Yeni soru">
+      <form id="yeni-soru-formu" novalidate>
+        <label for="yeni-soru" class="etiket-guclu">Yeni soru sor</label>
+        <div class="satir">
+          <input id="yeni-soru" type="text" maxlength="500" placeholder="Örn. Doktorada ders tekrarı nasıl yapılır?" required>
+          <button type="submit" class="dugme-ana">Sor</button>
+        </div>
+        <p class="ipucu">Her soru ayrı yanıtlanır; sistem önceki cevabı hatırlamaz. Soruyu tam haliyle yazın.</p>
+      </form>
+    </section>
+  </section>
+
+  <!-- BAKIMDA -->
+  <section id="bakimda" class="gorunum kap-dar bakimda" hidden aria-labelledby="bakim-baslik">
+    <div class="bakim-ikon" aria-hidden="true">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4" width="17" height="6.5" rx="1.5"/><rect x="3.5" y="13.5" width="17" height="6.5" rx="1.5"/><path d="M7 7.25h.01M7 16.75h.01M11 7.25h6M11 16.75h6"/></svg>
+    </div>
+    <h1 id="bakim-baslik" class="baslik-buyuk">Sistem şu an bakımda</h1>
+    <p class="giris">Soru-cevap hizmeti geçici olarak kullanılamıyor. Sunucu yeniden başlatıldığında bu sayfa kendiliğinden normale döner.</p>
+    <p class="giris">Acil bir konuda doğrudan Enstitü ile iletişime geçebilirsiniz: <span class="yer-tutucu">[Enstitü telefon / e-posta]</span></p>
+    <div class="kart bakim-durum">
+      <div>
+        <div class="bakim-satir"><span class="nokta" aria-hidden="true"></span><strong>Sunucuya ulaşılamıyor</strong></div>
+        <span class="ipucu" id="bakim-zaman">Sayfa her dakika yeniden dener</span>
+      </div>
+      <button type="button" class="dugme-ana" id="yeniden-dene">Şimdi yeniden dene</button>
+    </div>
+  </section>
+
+  <div id="duyuru" class="gorunmez" aria-live="polite"></div>
+</main>
+
+<footer class="alt">
+  <div class="kap-dar alt-ic">
+    <span>YTÜ Fen Bilimleri Enstitüsü · BLM3010 projesi · Deneme sürümüdür; resmi bilgi yerine geçmez.</span>
+  </div>
+</footer>
+</body>
+</html>

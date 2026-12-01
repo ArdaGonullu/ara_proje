@@ -1,0 +1,207 @@
+{
+ "T003": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "EYK'nin karar verdiğini ve derslerin silindiğini doğru belirtiyor, kesin kural uydurmuyor."
+ },
+ "T006": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Zorunlu hâllerde açık kaynaklı genel araç adlarının kullanılabileceğini ve reklam izlenimi yasağını doğru veriyor."
+ },
+ "T009": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Tezli için imzalı nihai nüshanın teslim tarihi, tezsiz için EYK toplantı tarihi doğru verilmiş."
+ },
+ "T012": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "2025-2026 tören tarihini (10 Temmuz 2026) gelecek tören gibi 'gerçekleşecektir' diye sunuyor."
+ },
+ "T015": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "'Hayır' diye başlayıp ardından EYK önerisi ve ÜYK onayıyla iki yarıyıl uzatılabileceğini söyleyerek kendisiyle çelişiyor."
+ },
+ "T018": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "55 ALES şartı verilmiş ama tezsizde ALES aranmadığı atlanmış, giriş cümlesi bozuk ve genel başarı notu için 60/70 çelişkisi var."
+ },
+ "T021": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "Lisans derecesiyle doktora için ALES şartını 55 olarak veriyor ve tezli YL diploması şartı koyarak yanlış koşulları anlatıyor."
+ },
+ "T024": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "En az 4 ders, Araştırma Yöntemleri ve Bilimsel Etik ile Seminer şartını eksiksiz veriyor."
+ },
+ "T027": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "Makale teşekkür ifadesinin zorunlu olduğunu atlayıp tez teşekkür sayfasıyla karıştırarak 'zorunlu değil' diyor."
+ },
+ "T030": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Öncülü 'Hayır' ile düzeltip en az 60 dakika ve sunum+soru-cevap yapısını doğru veriyor."
+ },
+ "T033": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "FR-1568 formunu doğru veriyor ancak formun nereden bulunacağı belirtilmemiş, cevap kesik."
+ },
+ "T036": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Takvim sonrası dilekçeyle ekleme/silme yapılamayacağını doğru söylüyor ama dersi kapananlara tanınan ekleme istisnası atlanmış."
+ },
+ "T039": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "Final mazeretini sormuş öğrenciye tez izleme raporu mazereti anlatılarak konu kaydırılmış."
+ },
+ "T042": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "%60 yarıyıl içi, %40 final oranı ve finale girme zorunluluğu doğru verilmiş."
+ },
+ "T045": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Geçiş süresi, AGNO, ALES %70/AGNO %30 değerlendirmesi, ders saydırma ve sürenin dahil edilmesi doğru."
+ },
+ "T048": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Kabul almış makale için EYK kararıyla izinli sayılma ve belgeler doğru, ancak revizyon alanlara ilişkin seçenek atlanmış."
+ },
+ "T051": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Jüriye teslimden itibaren 1 ay ve yedek üyelerle 2 hafta doğru, ancak 1 haftalık teslim adımı ve 60 dakika bilgisi eksik."
+ },
+ "T054": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "%15/%20 ayrımı, tek kaynak %2 sınırı ve kendi yayınlarının hariç tutulması doğru."
+ },
+ "T057": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Yanlış öncülü 'Hayır' ile düzeltip 4/6 yarıyılı ve danışmanın en geç birinci yarıyıl sonunda atanacağını belirtiyor."
+ },
+ "T060": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "4 yarıyıl normal, 6 yarıyıl azami süre ve süre hesabı doğru verilmiş."
+ },
+ "T063": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Duruma göre değiştiğini belirtip bazı ek süre türlerini sıralıyor, ancak tez düzeltme, ciltli tez teslimi ve makale nedeniyle izin gibi temel durumlar eksik."
+ },
+ "T066": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Koşulların çoğu verilmiş ama koşulsuz 'Evet' ile başlıyor ve dil puanı şartı atlanmış."
+ },
+ "T069": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Haksız yazarlık tanımıyla etik ihlal olduğunu doğru belirtiyor."
+ },
+ "T072": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Jürinin belirlendiği tarihten itibaren 1 hafta içinde tutanakla teslim ve 1 ay içinde savunma doğru, yayınlar da anılmış."
+ },
+ "T075": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "En fazla 5 anahtar kelime doğru ancak kaçınılması gereken bir özet kelime sınırı (200-300) ekleniyor."
+ },
+ "T078": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Yazılı 70, sözlü 50 ve ortalama 70 şartları doğru verilmiş."
+ },
+ "T081": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Tez önerisi kabulünden sonra doldurulduğu doğru, ancak savunma sonrası güncelleme ve Enstitünün yüklemesi atlanmış."
+ },
+ "T084": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "2026-2027 Bahar ekle/sil 25-29 Ocak doğru, ancak yıl ve kapanan ders ekleme dönemi/ödeme tarihleri eksik."
+ },
+ "T087": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "6 ay, 15 gün önce teslim, e-Enstitü başvurusu ve en fazla iki kez hakkı doğru verilmiş."
+ },
+ "T090": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Yayınevinden izin belgelerinin sunulması gerektiğini doğru söylüyor."
+ },
+ "T093": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Kabul yazısı ve imzalı teyit notu doğru, ancak makalenin nihai hali ve ISSN/DOI ayrıntıları eksik."
+ },
+ "T096": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Başvuru tarihleri içinde mezun olabilecek durumda olanların başvurabileceğini doğru veriyor, ifade biraz dolaylı ve YÖK sistemi koşulu açık değil."
+ },
+ "T099": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Benzerlik çıktısı ve danışman onaylı orijinallik raporunun zorunlu olduğu doğru, ancak savunma sonrası ikinci rapor anılmamış."
+ },
+ "T102": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "09 Ekim 2026 tamamlama tarihini veriyor ancak 'Hayır, OBS çöktüğüne dair bilgi yok' diyerek duyuruyla çelişen yanıltıcı bir girişle başlıyor."
+ },
+ "T105": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "Kampüs/adres ve ulaşım bilgisi vermeyip iletişim kanallarına kayarak soruyu cevaplamıyor."
+ },
+ "T108": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Farklı öğretim üyesi, konu değişikliği zorunluluğu ve üçüncü dönem sonu sınırı doğru."
+ },
+ "T111": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Bölüm sırası ve içerikleri doğru, ancak makale bölümlerinin giriş paragrafındaki dergi bilgisi ayrıntısı eksik."
+ },
+ "T114": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Harç ödenmeden ders seçilemeyeceği ve diğer öğrencilik haklarının kaybı doğru verilmiş."
+ },
+ "T117": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Seminer, ARYÖ ve Uzmanlık Alan derslerinin Erasmus'ta alınamayacağını doğru belirtiyor."
+ },
+ "T120": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Dilimleme tanımını yönergedeki gibi doğru veriyor."
+ },
+ "T123": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "7 ders/21 kredi, seminer, ARYÖ, 120 AKTS ve 4 dersin ABD müfredatından olması doğru."
+ }
+}

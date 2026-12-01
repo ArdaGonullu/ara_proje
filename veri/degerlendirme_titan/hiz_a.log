@@ -1,0 +1,216 @@
+nohup: ignoring input
+Başlangıç 27.11 15:03
+===== A0: bilgi =====
+llama.cpp derlemesi: 6cb3e67  2026-11-03 20:30:37 +0200  gemma4: graph optimizations (massive gains on pp for E2B and E4B) (#31356)
+prune_shared (Gemma 4 prefill budaması) satır sayısı: 6   (0 = YOK)
+Üretim sunucusunda flash attention (son başlatma):
+test-backend-ops: yok
+nvprof: yok
+CMAKE_BUILD_TYPE:STRING=Release
+CMAKE_CUDA_ARCHITECTURES:UNINITIALIZED=52
+CMAKE_CUDA_COMPILER:STRING=/home/hi-lab-titan/fbe-rag/cuda-12.2/bin/nvcc
+Model dosyasındaki tensör tipleri (Q4_K_M karışımı; adet ve tip):
+        339 F32
+        191 Q6_K
+        189 Q4_K
+          1 tokenizer.ggml.unknown_token_id=3
+          1 tokenizer.ggml.token_type=[3,3,3,3,3,1,...]
+          1 tokenizer.ggml.tokens=['<pad>','<eos>','<bos>','<unk>','<mask>','[multimodal]',...]
+          1 tokenizer.ggml.scores=[-1000.0,-1000.0,-1000.0,-1000.0,-1000.0,-1000.0,...]
+          1 tokenizer.ggml.padding_token_id=0
+          1 tokenizer.ggml.model='gemma4'
+          1 tokenizer.ggml.merges=['\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n','▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁','\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t','\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n','▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁','\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t',...]
+          1 tokenizer.ggml.mask_token_id=4
+          1 tokenizer.ggml.eos_token_id=1
+          1 tokenizer.ggml.bos_token_id=2
+          1 tokenizer.ggml.add_space_prefix=False
+          1 tokenizer.ggml.add_bos_token=True
+          1 tokenizer.chat_template='{#\nTemplate:GoogleGemma4CanonicalChatTemplate\nA...'
+          1 quantize.imatrix.file='/Users/daniel/code/gemma4-publish-20260925/.cache/gemma4-...'
+          1 quantize.imatrix.entries_count=342
+          1 quantize.imatrix.dataset='/Users/daniel/code/gemma4-publish-20260925/.cache/gemma4-...'
+          1 quantize.imatrix.chunks_count=128
+          1 GGUF.version=3
+          1 GGUF.tensor_count=720
+          1 GGUF.kv_count=53
+          1 general.type='model'
+          1 general.tags=['any-to-any']
+          1 general.size_label='7.5B'
+          1 general.sampling.top_p=0.949999988079071
+          1 general.sampling.top_k=64
+          1 general.sampling.temp=1.0
+          1 general.quantization_version=2
+          1 general.name='Source'
+          1 general.license.link='https://ai.google.dev/gemma/docs/gemma_4_license'
+          1 general.license='apache-2.0'
+          1 general.file_type=15
+          1 general.base_model.count=1
+          1 general.base_model.0.repo_url='https://huggingface.co/google/gemma-4-E4B'
+          1 general.base_model.0.organization='Google'
+          1 general.base_model.0.name='Gemma4E4B'
+          1 general.architecture='gemma4'
+          1 gemma4.rope.freq_base_swa=10000.0
+          1 gemma4.rope.freq_base=1000000.0
+          1 gemma4.rope.dimension_count_swa=256
+          1 gemma4.rope.dimension_count=512
+          1 gemma4.final_logit_softcapping=30.0
+          1 gemma4.feed_forward_length=10240
+          1 gemma4.embedding_length_per_layer_input=256
+          1 gemma4.embedding_length=2560
+          1 gemma4.context_length=131072
+          1 gemma4.block_count=42
+          1 gemma4.attention.value_length_swa=256
+          1 gemma4.attention.value_length=512
+          1 gemma4.attention.sliding_window_pattern=[True,True,True,True,True,False,...]
+          1 gemma4.attention.sliding_window=512
+          1 gemma4.attention.shared_kv_layers=18
+          1 gemma4.attention.layer_norm_rms_epsilon=9.999999974752427e-07
+          1 gemma4.attention.key_length_swa=256
+          1 gemma4.attention.key_length=512
+          1 gemma4.attention.head_count_kv=2
+          1 gemma4.attention.head_count=8
+          1 BF16
+          4: 2818572288 | 10752, 262144,     1,     1 | Q6_K    | per_layer_token_embd.weight
+          6:  671088640 |  2560, 262144,     1,     1 | Q6_K    | token_embd.weight
+         10:    5242880 |  2048,  2560,     1,     1 | Q6_K    | blk.0.attn_output.weight
+         27:    5242880 |  2048,  2560,     1,     1 | Q6_K    | blk.1.attn_output.weight
+===== A0b: reranker aday sayısı 6 / 8 (puanlar önbellekten, Hit@k) (15:03) =====
+--- reranker aday 6:
+15:03:53 | INFO    | [gelistirme | güncellik=ceza:0.1 | arama=agirlik:0.2 | genişletme=rr | reranker=6 | yazma=yok] Hit@1 60% | Hit@3 78% | Hit@5 85% | Hit@10 85% | Hit@20 85% | Kısmi@5 87% | MRR 0.70 — önerilen eşik: 0.592. Rapor: veri/degerlendirme/retrieval_raporu_gelistirme.md
+15:03:53 | INFO    | BİTTİ — 1 ayar ölçüldü. En iyi Hit@5: 85% (MRR 0.70)
+--- reranker aday 8:
+15:03:58 | INFO    | [gelistirme | güncellik=ceza:0.1 | arama=agirlik:0.2 | genişletme=rr | reranker=8 | yazma=yok] Hit@1 62% | Hit@3 79% | Hit@5 87% | Hit@10 88% | Hit@20 88% | Kısmi@5 89% | MRR 0.72 — önerilen eşik: 0.592. Rapor: veri/degerlendirme/retrieval_raporu_gelistirme.md
+15:03:58 | INFO    | BİTTİ — 1 ayar ölçüldü. En iyi Hit@5: 87% (MRR 0.72)
+===== A1: llama-bench, flash attention kapalı/açık (15:03) =====
+sohbet durduruldu
+embedding durduruldu
+reranker durduruldu
+    GPU süreci: 17097, /home/hi-lab-titan/fbe-rag/llama.cpp/build/bin/llama-server, 3829 MiB
+    GPU süreci: 17099, /home/hi-lab-titan/fbe-rag/llama.cpp/build/bin/llama-server, 106 MiB
+    GPU süreci: 17098, /home/hi-lab-titan/fbe-rag/llama.cpp/build/bin/llama-server, 683 MiB
+| model                          |       size |     params | backend    | ngl | n_ubatch |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | -------: | --: | --------------: | -------------------: |
+| gemma4 E4B Q4_K - Medium       |   5.10 GiB |     7.52 B | CUDA       |  99 |     2048 |   0 |          pp2048 |       802.76 ± 10.80 |
+| gemma4 E4B Q4_K - Medium       |   5.10 GiB |     7.52 B | CUDA       |  99 |     2048 |   0 |           tg128 |         32.26 ± 0.25 |
+| gemma4 E4B Q4_K - Medium       |   5.10 GiB |     7.52 B | CUDA       |  99 |     2048 |   1 |          pp2048 |        745.77 ± 0.63 |
+| gemma4 E4B Q4_K - Medium       |   5.10 GiB |     7.52 B | CUDA       |  99 |     2048 |   1 |           tg128 |         29.56 ± 0.02 |
+build: 6cb3e67 (1)
+| model                          |       size |     params | backend    | ngl | n_ubatch |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | -------: | --: | --------------: | -------------------: |
+| gemma4 E4B Q4_K - Medium       |   5.10 GiB |     7.52 B | CUDA       |  99 |     2048 |   0 |   tg128 @ d2700 |         24.51 ± 1.69 |
+| gemma4 E4B Q4_K - Medium       |   5.10 GiB |     7.52 B | CUDA       |  99 |     2048 |   1 |   tg128 @ d2700 |         28.76 ± 0.43 |
+build: 6cb3e67 (1)
+--- GGML_CUDA_GRAPH_OPT=1
+| model                          |       size |     params | backend    | ngl | n_ubatch |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | -------: | --: | --------------: | -------------------: |
+| gemma4 E4B Q4_K - Medium       |   5.10 GiB |     7.52 B | CUDA       |  99 |     2048 |   0 |          pp2048 |        755.55 ± 0.29 |
+| gemma4 E4B Q4_K - Medium       |   5.10 GiB |     7.52 B | CUDA       |  99 |     2048 |   0 |           tg128 |         29.14 ± 0.02 |
+--- GGML_CUDA_DISABLE_FUSION=1
+| model                          |       size |     params | backend    | ngl | n_ubatch |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | -------: | --: | --------------: | -------------------: |
+| gemma4 E4B Q4_K - Medium       |   5.10 GiB |     7.52 B | CUDA       |  99 |     2048 |   0 |          pp2048 |        747.16 ± 0.60 |
+| gemma4 E4B Q4_K - Medium       |   5.10 GiB |     7.52 B | CUDA       |  99 |     2048 |   0 |           tg128 |         28.17 ± 0.02 |
+A1 sırasında GPU saati (MHz) ve sıcaklık (°C): ort. saat 1055 MHz, ort. sıcaklık 82 °C (35 örnek)
+===== A2: format çekirdek hızı (test-backend-ops) (15:06) =====
+atlandı: test-backend-ops derlenmemiş
+===== A3: uçtan uca, 30 soru (15:06) =====
+Sohbet sunucusu başlatıldı: gemma4:e4b (port 8080, 1 yuva, draft-mtp, düşünme bütçesi 0)
+Embedding sunucusu başlatıldı (port 8081)
+Reranker sunucusu başlatıldı (port 8082)
+    [taban sunucu] 22.54.130.899 I slot print_timing: id  0 | task 9715 | draft acceptance = 0.80952 (   17 accepted /    21 generated), mean len =  3.43
+    [taban sunucu] 23.06.556.207 I slot print_timing: id  0 | task 9726 | draft acceptance = 0.80952 (   17 accepted /    21 generated), mean len =  3.43
+    [taban sunucu] 0.02.478.386 I common_speculative_init_result: loading draft model '/home/hi-lab-titan/fbe-rag/ollama/modeller/blobs/sha256-05612e54110f8f68bade01dfcc546cdc6914d11dde0b650a65f263f0f87bbbd2'
+    [taban sunucu] 0.02.479.078 I common_speculative_init_result: loading draft model '/home/hi-lab-titan/fbe-rag/ollama/modeller/blobs/sha256-05612e54110f8f68bade01dfcc546cdc6914d11dde0b650a65f263f0f87bbbd2'
+Girdi token dökümü (ort.): talimat 679 | başlıklar 207 | parça metinleri 1426 | soru 14 | kullanıcı mesajı 1660 | parça sayısı 3.63
+HIZ ÖZETİ taban: 30 soru | reranker 0.97 sn | okuma 2.50 sn (656 tok/sn, ort. 1643 yeni tok) | yazma 4.13 sn (47.2 tok/sn, ort. 195 tok, kabul 73%) | ilk kelime ~3.51 sn | toplam 7.72 sn
+Sohbet sunucusu başlatıldı: gemma4:e4b (port 8080, 1 yuva, draft-mtp, düşünme bütçesi 0) ek: -fa off
+Embedding sunucusu zaten çalışıyor
+Reranker sunucusu başlatıldı (port 8082) ek: -np 16 -c 32768 -b 4096 -ub 4096
+    [faoff_rrtoplu sunucu] 3.44.745.148 I slot print_timing: id  0 | task 1703 | draft acceptance = 0.85597 (  208 accepted /   243 generated), mean len =  3.57
+    [faoff_rrtoplu sunucu] 3.48.817.043 I slot print_timing: id  0 | task 1787 | draft acceptance = 0.72973 (   81 accepted /   111 generated), mean len =  3.19
+    [faoff_rrtoplu sunucu] 3.58.656.666 I slot print_timing: id  0 | task 1827 | draft acceptance = 0.70707 (  210 accepted /   297 generated), mean len =  3.12
+    [faoff_rrtoplu sunucu] 0.02.540.437 I common_speculative_init_result: loading draft model '/home/hi-lab-titan/fbe-rag/ollama/modeller/blobs/sha256-05612e54110f8f68bade01dfcc546cdc6914d11dde0b650a65f263f0f87bbbd2'
+Girdi token dökümü (ort.): talimat 679 | başlıklar 207 | parça metinleri 1426 | soru 14 | kullanıcı mesajı 1660 | parça sayısı 3.63
+HIZ ÖZETİ faoff_rrtoplu: 30 soru | reranker 1.09 sn | okuma 2.40 sn (686 tok/sn, ort. 1643 yeni tok) | yazma 5.22 sn (35.9 tok/sn, ort. 188 tok, kabul 73%) | ilk kelime ~3.51 sn | toplam 8.82 sn
+Sohbet sunucusu başlatıldı: gemma4:e4b (port 8080, 1 yuva, draft-mtp, düşünme bütçesi 0) ek: -bs
+Embedding sunucusu zaten çalışıyor
+Reranker sunucusu başlatıldı (port 8082)
+    [bs sunucu] 4.15.252.209 I slot print_timing: id  0 | task 1688 | draft acceptance = 0.80247 (   65 accepted /    81 generated), mean len =  3.41
+    [bs sunucu] 4.19.928.209 I slot print_timing: id  0 | task 1718 | draft acceptance = 0.72973 (   81 accepted /   111 generated), mean len =  3.19
+    [bs sunucu] 4.31.738.158 I slot print_timing: id  0 | task 1758 | draft acceptance = 0.71769 (  211 accepted /   294 generated), mean len =  3.15
+    [bs sunucu] 0.02.547.244 I common_speculative_init_result: loading draft model '/home/hi-lab-titan/fbe-rag/ollama/modeller/blobs/sha256-05612e54110f8f68bade01dfcc546cdc6914d11dde0b650a65f263f0f87bbbd2'
+Girdi token dökümü (ort.): talimat 679 | başlıklar 207 | parça metinleri 1426 | soru 14 | kullanıcı mesajı 1660 | parça sayısı 3.63
+HIZ ÖZETİ bs: 30 soru | reranker 0.97 sn | okuma 2.51 sn (654 tok/sn, ort. 1643 yeni tok) | yazma 4.15 sn (47.0 tok/sn, ort. 195 tok, kabul 73%) | ilk kelime ~3.51 sn | toplam 7.74 sn
+===== A4: asistan kafası taraması (15:19) =====
+Sohbet sunucusu başlatıldı: gemma4:e4b (port 8080, 1 yuva, draft-mtp, düşünme bütçesi 0) ek: --spec-draft-n-max 1
+Embedding sunucusu zaten çalışıyor
+Reranker sunucusu başlatıldı (port 8082)
+    [mtp_n1 sunucu] 3.45.432.192 I slot print_timing: id  0 | task 1703 | draft acceptance = 0.85597 (  208 accepted /   243 generated), mean len =  3.57
+    [mtp_n1 sunucu] 3.49.499.441 I slot print_timing: id  0 | task 1787 | draft acceptance = 0.72973 (   81 accepted /   111 generated), mean len =  3.19
+    [mtp_n1 sunucu] 3.59.343.474 I slot print_timing: id  0 | task 1827 | draft acceptance = 0.70707 (  210 accepted /   297 generated), mean len =  3.12
+    [mtp_n1 sunucu] 0.02.490.662 I common_speculative_init_result: loading draft model '/home/hi-lab-titan/fbe-rag/ollama/modeller/blobs/sha256-05612e54110f8f68bade01dfcc546cdc6914d11dde0b650a65f263f0f87bbbd2'
+Girdi token dökümü (ort.): talimat 679 | başlıklar 207 | parça metinleri 1426 | soru 14 | kullanıcı mesajı 1660 | parça sayısı 3.63
+HIZ ÖZETİ mtp_n1: 30 soru | reranker 0.97 sn | okuma 2.51 sn (654 tok/sn, ort. 1643 yeni tok) | yazma 4.16 sn (45.9 tok/sn, ort. 191 tok, kabul 86%) | ilk kelime ~3.52 sn | toplam 7.75 sn
+Sohbet sunucusu başlatıldı: gemma4:e4b (port 8080, 1 yuva, draft-mtp, düşünme bütçesi 0) ek: --spec-draft-n-max 2
+Embedding sunucusu zaten çalışıyor
+Reranker sunucusu başlatıldı (port 8082)
+    [mtp_n2 sunucu] 3.45.570.944 I slot print_timing: id  0 | task 2881 | draft acceptance = 0.91667 (   44 accepted /    48 generated), mean len =  1.92
+    [mtp_n2 sunucu] 3.49.666.849 I slot print_timing: id  0 | task 2932 | draft acceptance = 0.87302 (   55 accepted /    63 generated), mean len =  1.87
+    [mtp_n2 sunucu] 3.59.661.396 I slot print_timing: id  0 | task 2998 | draft acceptance = 0.83529 (  142 accepted /   170 generated), mean len =  1.84
+    [mtp_n2 sunucu] 0.02.499.479 I common_speculative_init_result: loading draft model '/home/hi-lab-titan/fbe-rag/ollama/modeller/blobs/sha256-05612e54110f8f68bade01dfcc546cdc6914d11dde0b650a65f263f0f87bbbd2'
+Girdi token dökümü (ort.): talimat 679 | başlıklar 207 | parça metinleri 1426 | soru 14 | kullanıcı mesajı 1660 | parça sayısı 3.63
+HIZ ÖZETİ mtp_n2: 30 soru | reranker 0.97 sn | okuma 2.51 sn (654 tok/sn, ort. 1643 yeni tok) | yazma 4.10 sn (47.6 tok/sn, ort. 195 tok, kabul 79%) | ilk kelime ~3.52 sn | toplam 7.69 sn
+Sohbet sunucusu başlatıldı: gemma4:e4b (port 8080, 1 yuva, draft-mtp, düşünme bütçesi 0) ek: --spec-draft-n-max 4
+Embedding sunucusu zaten çalışıyor
+Reranker sunucusu başlatıldı (port 8082)
+    [mtp_n4 sunucu] 3.44.192.938 I slot print_timing: id  0 | task 2090 | draft acceptance = 0.90291 (  186 accepted /   206 generated), mean len =  2.81
+    [mtp_n4 sunucu] 3.48.070.048 I slot print_timing: id  0 | task 2196 | draft acceptance = 0.87209 (   75 accepted /    86 generated), mean len =  2.74
+    [mtp_n4 sunucu] 3.57.936.223 I slot print_timing: id  0 | task 2242 | draft acceptance = 0.73600 (  184 accepted /   250 generated), mean len =  2.47
+    [mtp_n4 sunucu] 0.02.485.887 I common_speculative_init_result: loading draft model '/home/hi-lab-titan/fbe-rag/ollama/modeller/blobs/sha256-05612e54110f8f68bade01dfcc546cdc6914d11dde0b650a65f263f0f87bbbd2'
+Girdi token dökümü (ort.): talimat 679 | başlıklar 207 | parça metinleri 1426 | soru 14 | kullanıcı mesajı 1660 | parça sayısı 3.63
+HIZ ÖZETİ mtp_n4: 30 soru | reranker 0.97 sn | okuma 2.51 sn (655 tok/sn, ort. 1643 yeni tok) | yazma 4.10 sn (46.2 tok/sn, ort. 190 tok, kabul 67%) | ilk kelime ~3.52 sn | toplam 7.70 sn
+Sohbet sunucusu başlatıldı: gemma4:e4b (port 8080, 1 yuva, draft-mtp, düşünme bütçesi 0) ek: --spec-draft-p-min 0.5
+Embedding sunucusu zaten çalışıyor
+Reranker sunucusu başlatıldı (port 8082)
+    [mtp_n3p5 sunucu] 3.43.952.486 I slot print_timing: id  0 | task 1504 | draft acceptance = 0.84524 (   71 accepted /    84 generated), mean len =  4.38
+    [mtp_n3p5 sunucu] 3.47.951.726 I slot print_timing: id  0 | task 1528 | draft acceptance = 0.70968 (   88 accepted /   124 generated), mean len =  3.84
+    [mtp_n3p5 sunucu] 3.58.084.572 I slot print_timing: id  0 | task 1562 | draft acceptance = 0.58146 (  207 accepted /   356 generated), mean len =  3.33
+    [mtp_n3p5 sunucu] 0.02.484.669 I common_speculative_init_result: loading draft model '/home/hi-lab-titan/fbe-rag/ollama/modeller/blobs/sha256-05612e54110f8f68bade01dfcc546cdc6914d11dde0b650a65f263f0f87bbbd2'
+Girdi token dökümü (ort.): talimat 679 | başlıklar 207 | parça metinleri 1426 | soru 14 | kullanıcı mesajı 1660 | parça sayısı 3.63
+HIZ ÖZETİ mtp_n3p5: 30 soru | reranker 0.97 sn | okuma 2.51 sn (654 tok/sn, ort. 1643 yeni tok) | yazma 4.03 sn (48.3 tok/sn, ort. 195 tok, kabul 79%) | ilk kelime ~3.51 sn | toplam 7.62 sn
+Sohbet sunucusu başlatıldı: gemma4:e4b (port 8080, 1 yuva, draft-mtp, düşünme bütçesi 0) ek: --spec-draft-p-min 0.75
+Embedding sunucusu zaten çalışıyor
+Reranker sunucusu başlatıldı (port 8082)
+    [mtp_n3p75 sunucu] 3.42.197.707 I slot print_timing: id  0 | task 1722 | draft acceptance = 0.89270 (  208 accepted /   233 generated), mean len =  3.63
+    [mtp_n3p75 sunucu] 3.46.247.906 I slot print_timing: id  0 | task 1806 | draft acceptance = 0.76190 (   80 accepted /   105 generated), mean len =  3.22
+    [mtp_n3p75 sunucu] 3.55.809.747 I slot print_timing: id  0 | task 1847 | draft acceptance = 0.78868 (  209 accepted /   265 generated), mean len =  3.27
+    [mtp_n3p75 sunucu] 0.02.489.938 I common_speculative_init_result: loading draft model '/home/hi-lab-titan/fbe-rag/ollama/modeller/blobs/sha256-05612e54110f8f68bade01dfcc546cdc6914d11dde0b650a65f263f0f87bbbd2'
+Girdi token dökümü (ort.): talimat 679 | başlıklar 207 | parça metinleri 1426 | soru 14 | kullanıcı mesajı 1660 | parça sayısı 3.63
+HIZ ÖZETİ mtp_n3p75: 30 soru | reranker 0.97 sn | okuma 2.51 sn (654 tok/sn, ort. 1643 yeni tok) | yazma 4.00 sn (48.6 tok/sn, ort. 195 tok, kabul 84%) | ilk kelime ~3.51 sn | toplam 7.60 sn
+Sohbet sunucusu başlatıldı: gemma4:e4b (port 8080, 1 yuva, draft-mtp, düşünme bütçesi 0) ek: --spec-draft-n-max 4 --spec-draft-p-min 0.5
+Embedding sunucusu zaten çalışıyor
+Reranker sunucusu başlatıldı (port 8082)
+    [mtp_n4p5 sunucu] 3.41.473.151 I slot print_timing: id  0 | task 1837 | draft acceptance = 0.92727 (  204 accepted /   220 generated), mean len =  3.62
+    [mtp_n4p5 sunucu] 3.45.498.699 I slot print_timing: id  0 | task 1925 | draft acceptance = 0.82979 (   78 accepted /    94 generated), mean len =  3.17
+    [mtp_n4p5 sunucu] 3.55.032.949 I slot print_timing: id  0 | task 1969 | draft acceptance = 0.85106 (  200 accepted /   235 generated), mean len =  3.17
+    [mtp_n4p5 sunucu] 0.02.486.539 I common_speculative_init_result: loading draft model '/home/hi-lab-titan/fbe-rag/ollama/modeller/blobs/sha256-05612e54110f8f68bade01dfcc546cdc6914d11dde0b650a65f263f0f87bbbd2'
+Girdi token dökümü (ort.): talimat 679 | başlıklar 207 | parça metinleri 1426 | soru 14 | kullanıcı mesajı 1660 | parça sayısı 3.63
+HIZ ÖZETİ mtp_n4p5: 30 soru | reranker 0.97 sn | okuma 2.51 sn (655 tok/sn, ort. 1643 yeni tok) | yazma 3.85 sn (48.0 tok/sn, ort. 185 tok, kabul 73%) | ilk kelime ~3.51 sn | toplam 7.45 sn
+===== A5: nvprof (15:43) =====
+sohbet durduruldu
+embedding durduruldu
+reranker durduruldu
+atlandı: nvprof yok
+===== ÖZET =====
+HIZ ÖZETİ taban: 30 soru | reranker 0.97 sn | okuma 2.50 sn (656 tok/sn, ort. 1643 yeni tok) | yazma 4.13 sn (47.2 tok/sn, ort. 195 tok, kabul 73%) | ilk kelime ~3.51 sn | toplam 7.72 sn
+HIZ ÖZETİ faoff_rrtoplu: 30 soru | reranker 1.09 sn | okuma 2.40 sn (686 tok/sn, ort. 1643 yeni tok) | yazma 5.22 sn (35.9 tok/sn, ort. 188 tok, kabul 73%) | ilk kelime ~3.51 sn | toplam 8.82 sn
+HIZ ÖZETİ bs: 30 soru | reranker 0.97 sn | okuma 2.51 sn (654 tok/sn, ort. 1643 yeni tok) | yazma 4.15 sn (47.0 tok/sn, ort. 195 tok, kabul 73%) | ilk kelime ~3.51 sn | toplam 7.74 sn
+HIZ ÖZETİ mtp_n1: 30 soru | reranker 0.97 sn | okuma 2.51 sn (654 tok/sn, ort. 1643 yeni tok) | yazma 4.16 sn (45.9 tok/sn, ort. 191 tok, kabul 86%) | ilk kelime ~3.52 sn | toplam 7.75 sn
+HIZ ÖZETİ mtp_n2: 30 soru | reranker 0.97 sn | okuma 2.51 sn (654 tok/sn, ort. 1643 yeni tok) | yazma 4.10 sn (47.6 tok/sn, ort. 195 tok, kabul 79%) | ilk kelime ~3.52 sn | toplam 7.69 sn
+HIZ ÖZETİ mtp_n4: 30 soru | reranker 0.97 sn | okuma 2.51 sn (655 tok/sn, ort. 1643 yeni tok) | yazma 4.10 sn (46.2 tok/sn, ort. 190 tok, kabul 67%) | ilk kelime ~3.52 sn | toplam 7.70 sn
+HIZ ÖZETİ mtp_n3p5: 30 soru | reranker 0.97 sn | okuma 2.51 sn (654 tok/sn, ort. 1643 yeni tok) | yazma 4.03 sn (48.3 tok/sn, ort. 195 tok, kabul 79%) | ilk kelime ~3.51 sn | toplam 7.62 sn
+HIZ ÖZETİ mtp_n3p75: 30 soru | reranker 0.97 sn | okuma 2.51 sn (654 tok/sn, ort. 1643 yeni tok) | yazma 4.00 sn (48.6 tok/sn, ort. 195 tok, kabul 84%) | ilk kelime ~3.51 sn | toplam 7.60 sn
+HIZ ÖZETİ mtp_n4p5: 30 soru | reranker 0.97 sn | okuma 2.51 sn (655 tok/sn, ort. 1643 yeni tok) | yazma 3.85 sn (48.0 tok/sn, ort. 185 tok, kabul 73%) | ilk kelime ~3.51 sn | toplam 7.45 sn
+======================================================================
+HIZ A BİTTİ (27.11 15:43) — ayrıntı: ~/fbe-rag/hiz/ ve veri/degerlendirme/hiz_*.jsonl
+======================================================================

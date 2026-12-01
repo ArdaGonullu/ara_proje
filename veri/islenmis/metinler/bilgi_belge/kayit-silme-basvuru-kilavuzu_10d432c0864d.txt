@@ -1,0 +1,85 @@
+BAŞLIK : Kayıt Silme Başvuru Kılavuzu
+URL    : https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/FBE_kayit_silme_kilavuzu(1).pdf
+TÜR    : bilgi_belge
+RAG    : uygun
+UYARI  : -
+================================================================================
+KAYIT SİLME
+KILAVUZU
+
+Adım 1: Öğrenci, sol
+menüde yer alan Kayıt
+Silme İşlemleri
+sekmesindeki «Başvuru»
+seçeneğine tıklar.
+Adım 1→
+
+Adım 2: Öğrenci «Yeni Başvuru» butonuna tıklar.
+↑
+Adım 2
+
+Adım 3: Öğrenci,
+e-Devlet
+Adım 3→üzerinden aldığı
+Nüfus Kayıt
+Örneğini yükler.
+
+Adım 5: Öğrenci,
+taahhüdü onaylar ve
+«Kaydet» butonuna
+tıklar.
+
+Kayıt Silme Talebinden Vazgeçme
+Adım 6: Öğrenci, Kayıt
+Silme talebinden
+vazgeçmek istemesi SİL→
+durumunda, harç birimi
+onayı henüz
+gerçekleşmediyse, «SİL»
+butonuna tıklayarak
+başvurusunu iptal
+edebilir.
+Uyarı!: Başvurunuz harç birimi tarafından onaylandı ise kayıt silme talebinizi sistem üzerinden iptal edemezsiniz.
+
+Adım 7: Harç Birimi
+tarafından öğrencinin
+katkı payı/harç borcu
+kontrol edilir ve borcu
+bulunmuyor ise onay
+gerçekleştirilir.
+
+Adım 8: Kütüphane
+Birimi tarafından
+öğrencinin borcu
+kontrol edilir ve borcu
+bulunmuyor ise onay
+gerçekleştirilir.
+
+Adım 9: İlgili Enstitü
+Yetkilisi, öğrencinin
+dosyasını ve
+başvurusunu kontrol
+eder. Enstitü Yönetim
+Kuruluna (EYK)
+gönderimini onaylar.
+
+Adım 10: İlgili
+Enstitü Yetkilisi,
+gerekli kontrolleri
+yapar ve Kayıt
+Silme talebinin,
+EYK gündemine
+alınmasını sağlar.
+
+Adım 11: Kayıt
+Silme talebi
+EYK’da görüşülür.
+Silinmenin
+onaylanması
+yönünde karar
+çıkması halinde,
+EYK tarihi
+itibariyle 3 iş
+günü içerisinde
+öğrencinin kaydı
+OBS’den silinir.

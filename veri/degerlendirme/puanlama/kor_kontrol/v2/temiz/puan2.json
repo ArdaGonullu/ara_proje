@@ -1,0 +1,207 @@
+{
+ "T002": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Belirsizliği fark edip birkaç durumu ayırmış ancak ders başarısızlığı, yeterlik, tez önerisi ve savunma ret/düzeltme gibi önemli durumları atlamış."
+ },
+ "T005": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Güz final not giriş tarihleri (28 Aralık–9 Ocak) doğru; bütünleme not girişleri eksik ve geçmiş zaman kipi kullanılmış."
+ },
+ "T008": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Üç makale seçeneği ve Q2 ortak yazar şartı doğru; DOI/indeks şartı belirtilmemiş."
+ },
+ "T011": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Toplantı tarihi, saati ve Zoom/YouTube bilgisi doğru; konular ve kanal adresi eksik."
+ },
+ "T014": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "Ders yükünün 4/6 yarıyılda 3.00 AGNO ile tamamlanması kuralı verilmemiş, öğrenim süresi ve yeterlik konusuna kaymış."
+ },
+ "T017": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "FBE odaklı olduğunu belirtmeden ve SBE'ye yönlendirmeden genel yönetmelik kurallarını SBE'ye özel bilgi gibi sunmuş."
+ },
+ "T020": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "2019 esaslarındaki danışman/Enstitü kuralını öne çıkarmış, güncel süreçteki öğrencinin Turnitin'e yüklemesi ve 5 iş günü kontrolünü vermemiş."
+ },
+ "T023": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Kayıtsız dönemin süreden sayılması ve sonuçları ile ikinci hafta kuralı doğru verilmiş."
+ },
+ "T026": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Normal süreyi aşanların katkı payı/öğrenim ücreti ödemesi ve ödemeyenin kayıt yaptıramaması doğru."
+ },
+ "T029": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Kullanıcı tipinin değiştirilemeyeceği doğru; tek hesap kuralı ve KKTC notu eksik."
+ },
+ "T032": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Önce tezsiz diploma hakkı doğmaz deyip sonra tezsiz diploma verilebileceğini söyleyerek kendi içinde çelişmiş."
+ },
+ "T035": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Özel öğrenci koşulları, 3 ders sınırı ve ücret doğru; FR-0316 formu eksik."
+ },
+ "T038": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "YÖK diploma denklik belgesi gerektiği doğru verilmiş."
+ },
+ "T041": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Kesin kayıtta diploma veya mezuniyet belgesine sahip olma zorunluluğu doğru; mezuniyet belgesinin yeterli olduğu açıkça söylenmemiş."
+ },
+ "T044": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Sayfa no görünmemesi ve büyük harf kuralları doğru; eş danışman alanının silinmesi eksik."
+ },
+ "T047": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Azami son dönem kuralını vermiş ama soruya düz 'Hayır' deyip azami olmayan son dönemde atamanın mümkün olduğunu ayırmamış."
+ },
+ "T050": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Ders saati başına ücret ödeneceği ve 3 yarıyıl kuralı doğru."
+ },
+ "T053": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "C1 belgesi, kurum şartı ve muafiyet doğru; 2 yıllık geçerlilik eksik."
+ },
+ "T056": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Güz final tarihleri doğru ancak Bahar tarihleri de verilmiş ve gelecek sınavlar 'sona ermiştir' diye yanıltıcı sunulmuş."
+ },
+ "T059": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "İki yıl/altı ay erteleme gerekçeleri ve yönetim kurulu kararı doğru; YÖK'e bildirim ve gizlilik ayrıntısı eksik."
+ },
+ "T062": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Üç kişilik jüri ve üniversite içinden iki üye doğru; G/K olarak girilmesi eksik."
+ },
+ "T065": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Başarısız derslerin AGNO'ya katılmadığı doğru; transkriptte görünmeye devam ettikleri eksik."
+ },
+ "T068": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Yürürlükteki mevzuata ve yayın şartlarına tabi olunduğu doğru; azami sürenin yeniden başlaması eksik."
+ },
+ "T071": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Dosya adı biçimi ve çıkarılacak kısımlar doğru; 100 MB üstü resim silme kuralı eksik."
+ },
+ "T074": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "YL için en fazla iki, doktora için bir program doğru."
+ },
+ "T077": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Beş asıl üye, dış üye ve iki yedek üye doğru; TİK üyelerinin sayısı (3) belirtilmemiş."
+ },
+ "T080": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Güncel TUB sistemi adımları doğru ama eski TU12 Google Form sürecini dönem alternatifi gibi sunmuş, Güz başvurusunun kapandığını belirtmemiş."
+ },
+ "T083": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "Tez dili değişikliği sürecini değil İngilizce tez şablonunu anlatarak soruyu cevaplamamış."
+ },
+ "T086": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "%70 devam zorunluluğu doğru; F0 notu eksik."
+ },
+ "T089": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "e-Enstitü kayıt silme adımları, EYK süreci ve iptal koşulu doğru."
+ },
+ "T092": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Bahar başvuru tarihleri ve belgeler doğru; ABD onayı ve şahsen teslim adımı eksik."
+ },
+ "T095": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "10 ders, 30 kredi, 60 AKTS, 7 ders kuralı ve dönem projesi zamanı doğru."
+ },
+ "T098": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Son teslimde renk kodlu bez cilt doğru; baskı yönü ve ıslak imza/imza sayfası kuralları eksik."
+ },
+ "T101": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "C1 şartı ve muafiyet doğru ancak belgesi olmayanın kaydedilip iki yarıyıl süre verilmesi istisnası eksik."
+ },
+ "T104": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "e-Enstitü Belge Talebi adımları doğru; harç borcu notu eksik."
+ },
+ "T107": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Ekleme haftasında silme yapılamayacağı doğru; ilgili tarihler eksik."
+ },
+ "T110": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "İki yarıyıl doğru ama ÜYK onayıyla iki yarıyıl uzatma imkânını atlayarak kaçınılması gereken hatayı yapmış."
+ },
+ "T113": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "İki kez yükleme ve yeniden yükleme koşulları doğru verilmiş."
+ },
+ "T116": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Ara rapor verilemeyeceği ve başarısız sayılacağı doğru; telafi edilemeyeceği belirtilmemiş."
+ },
+ "T119": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Koşullar ve 2 ders sınırı doğru; FR-0318 formu ve toplam 3 ders notu eksik."
+ },
+ "T122": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Sınav döneminin ilk haftasının son iş günü ve öğretim üyesine teslim doğru."
+ }
+}

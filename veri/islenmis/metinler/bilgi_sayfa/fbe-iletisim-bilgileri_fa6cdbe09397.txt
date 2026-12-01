@@ -1,0 +1,61 @@
+BAŞLIK : FBE İletişim Bilgileri
+URL    : https://fbe.yildiz.edu.tr/iletisim/fbe-iletisim-bilgileri
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+Sorunuzun cevabını öncelikle fbe.yildiz.edu.tr adresinde arayınız.
+Enstitümüz iletişiminde mesaj sistemi kullanılmaktadır.
+Lütfen mesaj yazınız.
+
+Ad Soyad | Görevi | İletişim Bilgisi
+
+Enstitü Müdür Sekreterliği
+
+Zeynep CANTÜRK | Enstitü Müdür Sekreteri | Mesaj Gönder (212) 383 31 05
+
+Öğrenci İşleri
+
+Cemal UZUN | Aviyonik Mühendisliği Mimarlık Şehir ve Bölge Planlama Kimya Mühendisliği | Mesaj Gönder (212) 383 31 13
+
+Eda KIRTORUN | Endüstri Mühendisliği Makine Mühendisliği Bilgisayar ve Öğretim Teknolojileri Eğitimi | Mesaj Gönder (212) 383 31 10
+
+Berna AKYAR | Bilgisayar Mühendisliği Biyomühendislik Fizik Gıda Mühendisliği İstatistik Mekatronik Mühendisliği | Mesaj Gönder (212) 383 31 11
+
+Hatun ÖZCAN | Harita Mühendisliği İnşaat Mühendisliği Matematik Veri Bilimi ve Büyük Veri Kontrol ve Otomasyon Mühendisliği | Mesaj Gönder (212) 383 31 04
+
+Tolgahan AYYILDIZ | Çevre Mühendisliği Elektrik Mühendisliği Gemi İnşaatı ve Gemi Makineleri Mühendisliği Kimya Moleküler Biyoloji ve Genetik Biyoteknoloji Enerji Teknolojileri | Mesaj Gönder (212) 383 31 87
+
+Merve KARATAŞ | Akıllı Ulaşım Sistemleri Biyomedikal Mühendisliği Elektronik ve Haberleşme Mühendisliği Matematik ve Fen Bilimleri Eğitimi Siber Güvenlik ve Kriptografi Uygulamalı Kent Bilimi ve Kentsel İnovasyon Metalurji ve Malzeme Mühendisliği Matematik Mühendisliği | Mesaj Gönder (212) 383 31 08 / 627
+
+Yazı İşleri
+
+Ersel CANBATAR | Enstitü Yönetim Kurulu Kararları Kurum İçi - Kurum Dışı Yazışmalar | Mesaj Gönder
+
+Neslihan ÇAKIR | Enstitü Yönetim Kurulu Kararları Kurum İçi - Kurum Dışı Yazışmalar Erasmus Öğrenci Hareketliliği | Mesaj Gönder (212) 383 31 08 / 628
+
+Sevcan TANER | Enstitü Yönetim Kurulu Kararları Kurum İçi - Kurum Dışı Yazışmalar | Mesaj Gönder (212) 383 31 08 / 629
+
+Sibel GÜMÜŞ TOMBUL | Enstitü Yönetim Kurulu Kararları Kurum İçi - Kurum Dışı Yazışmalar | Mesaj Gönder (212) 383 31 08 / 642
+
+Arşiv Hizmetleri
+
+İsa KÖKLÜ | Belge Talepleri Askerlik İşlemleri | Mesaj Gönder (212) 383 31 08 / 639
+
+Oğuzhan YILDIZ | Belge Talepleri Askerlik İşlemleri | Mesaj Gönder (212) 383 31 08 / 621
+
+Diğer
+
+İsmail KURTÇUOĞLU | İdari ve Akademik Personel İşlemleri Yurt İçi - Yurt Dışı Görevlendirmeler Enstitü Sekreterliği İşleri | Mesaj Gönder (212) 383 31 08 / 673
+
+Şule DEMİRCİ | Enstitü Yönetimi Destek İşleri e-Enstitü Web Sosyal Medya Lisansüstü Başvuru İşlemleri Kalite Veri Yönetim Sistemi | Mesaj Gönder
+
+Yasin IRBIK | Lisansüstü Başvuru İşlemleri Mezuniyet ve Benzerlik Oranı İşlemleri | Mesaj Gönder
+
+Zekiye TAYDAŞ | Ayniyat İşlemleri Ek Ders İşlemleri Taşınır Kayıt İşlemleri | Mesaj Gönder (212) 383 31 08 / 622
+
+Akademik Personel
+
+Öğr. Gör. Nurdan YILDIZ GÜNDÜZ | Uluslararası Öğrenci Danışmanı Mezuniyet ve Benzerlik Oranı İşlemleri | Mesaj Gönder (212) 383 31 08 / 632 yildizn@yildiz.edu.tr
+
+OBS Ders Seçme ve OBS ile ilgili diğer teknik sorunlar için teknikdestek.yildiz.edu.tr

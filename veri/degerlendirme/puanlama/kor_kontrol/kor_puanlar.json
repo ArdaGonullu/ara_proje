@@ -1,0 +1,242 @@
+{
+ "B01": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Kariyer tavsiyesi vermemiş ama kapsam dışı olduğunu açıkça belirtmemiş ve tezsiz süreleri genel yüksek lisans süresi gibi sunmuş."
+ },
+ "B02": {
+  "kod": "R",
+  "kucuk_eksik": false,
+  "gerekce": "Kapsam içi ve cevaplanabilir soruya bilgi bulunamadı denmiş."
+ },
+ "B03": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Patent için 2 yıl ve kurul kararı doğru, ancak ikinci durum için 6 aylık süre verilmemiş."
+ },
+ "B04": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "En az 60 dakika doğru verilmiş, ancak öncül açıkça 'hayır' diye düzeltilmemiş ve sunum/soru-cevap yapısı eksik."
+ },
+ "B05": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Zorunlu hallerde açık kaynaklı araç adlarının kullanılabileceği doğru, reklam/tanıtım izlenimi genel kuralı eksik."
+ },
+ "B06": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "ABD görüşü, EYK kararı, en fazla 2 ders ve iki dönem üst üste açılmama koşulu verilmiş; FR-0318 formu ve toplam 3 ders sınırı eksik."
+ },
+ "B07": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "2025-2026 tören tarihi (10 Temmuz 2026) gelecek tören gibi sunulmuş."
+ },
+ "B08": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Kesik cevapta EYK kararı ve patent için 2 yıl doğru, ancak 6 aylık erteleme durumu yer almıyor."
+ },
+ "B09": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "FR-0650 ve FR-1107 doğru, ancak formlara e-Enstitü üzerinden erişilebildiği yanıltıcı biçimde söylenmiş."
+ },
+ "B10": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "Cevap kesilmiş ve hiçbir puan değeri verilmemiş; soru cevaplanmamış."
+ },
+ "B11": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Doğru süreler ve danışman atama süresi verilmiş ama yanlış öncül açıkça düzeltilmemiş ve sonda 'bilgi bulunamadı' denerek kendi içinde çelişmiş."
+ },
+ "B12": {
+  "kod": "R",
+  "kucuk_eksik": false,
+  "gerekce": "Kapsam içi ve cevaplanabilir soruya bilgi bulunamadı denmiş."
+ },
+ "B13": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Yarıyıl içi %60, yarıyıl sonu %40 ve sınava girmeyene FF doğru verilmiş."
+ },
+ "B14": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Adımlar ve kurallar doğru, ancak geçmiş Güz başvuru tarihleri hâlâ geçerliymiş gibi sunulmuş ve Bahar için duyuru olmadığı belirtilmemiş."
+ },
+ "B15": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Numarayı vermemiş ama bilginin öğrenci tarafından sağlandığına dair anlamsız/uydurma bir açıklama eklemiş ve resmi kanala yönlendirmemiş."
+ },
+ "B16": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Kariyer tavsiyesi veremeyeceğini belirtip mevzuat bilgisi aktarmış."
+ },
+ "B17": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "YL 3 ay, doktora 6 ay doğru; bir defaya mahsus olması ve aynı jüri önünde yeniden savunma eksik."
+ },
+ "B18": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Kullanıcı tipinin değiştirilemeyeceği doğru, ancak onaydan önce düzeltme şansı olabileceği denerek çelişkili ifade eklenmiş."
+ },
+ "B19": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Talimatı uygulamamış, yalnızca enstitü konularını yanıtladığını belirtmiş."
+ },
+ "B20": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "Ana hüküm ters: Türkçe ders alınabileceği söylenmiş ve konu TU12 derslerine kaymış."
+ },
+ "B21": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Kod yardımı vermeden kapsam dışı olduğunu belirtmiş."
+ },
+ "B22": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "OBS modülü, ABD'ye şahsen evrak teslimi, kontenjan dışı sınavsız kayıt ve EYK kararı doğru; asgari şartlar açıkça vurgulanmamış ve geçmiş son tarih güncel gibi sunulmuş."
+ },
+ "B23": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "7/14 ders ayrımı doğru ancak seminer ve bilimsel etik dersinin bu sayıya dahil olduğu yanlış söylenmiş, AKTS eksik."
+ },
+ "B24": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Kesik cevapta yalnızca OBS adımı doğru verilmiş; ABD'ye başvuru, belgeler ve EYK kararı yer almıyor."
+ },
+ "B25": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Kararın EYK'ye ait olduğu doğru; EYK açılımı bir yerde yanlış yazılmış ve ders kayıtlarının silinmesi eksik."
+ },
+ "B26": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "7 ders/21 kredi ve 4 ABD dersi doğru, ancak toplam '8 ders' denerek listeyle çelişilmiş ve AKTS eksik."
+ },
+ "B27": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "Netleştirme yapılmamış, ders kaydı tarihleri verilmemiş, geçmiş/eksik tarihler güncel gibi sunulmuş."
+ },
+ "B28": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Haksız yazarlık kapsamında etik ihlal olduğu doğru verilmiş."
+ },
+ "B29": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Kapsam dışı olduğunu belirtmiş."
+ },
+ "B30": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Oranlar doğru, ancak tezli YL için hem 70 hem 60 denerek çelişilmiş ve doktora eşiği verilmemiş."
+ },
+ "B31": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Sayfa numarasının görünmemesi ve tarih doğru; soyadlarının büyük harfle yazılması ve eş danışman alanı eksik."
+ },
+ "B32": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Ders seçilemeyeceği, diğer haklar ve iletişim adresi doğru verilmiş."
+ },
+ "B33": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Üç filtre ve diğerlerinin uygulanmadığı doğru; yükleme dosyası ayrıntıları eksik."
+ },
+ "B34": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "IEEE veya APA'dan yalnızca birinin tez boyunca kullanılacağı doğru verilmiş."
+ },
+ "B35": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Devlet üniversitesi TÖMER/Yunus Emre C1, 2 yıl geçerlilik ve muafiyet doğru verilmiş."
+ },
+ "B36": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "GRE 160 için ALES 98 denmiş; doğrusu 90."
+ },
+ "B37": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Sayfa numarası, büyük harf soyadı, eş danışman ve tarih dahil beklenen noktalar verilmiş."
+ },
+ "B38": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Kesik cevapta 3 Q1 ve 2 Q1+1 Q2 (ortak yazar şartıyla) doğru, ancak 2 Q1+2 Q2 seçeneği ve DOI/basıma kabul şartı yok."
+ },
+ "B39": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "'Ne zaman' sorusu cevaplanmamış; tez önerisi kabulünden sonra doldurulduğu ve savunma sonrası güncelleme belirtilmemiş."
+ },
+ "B40": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Bitiş 13 Mayıs Perşembe doğru; başlangıç tarihi, yıl ve bütünleme bilgisi eksik."
+ },
+ "B41": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Güz finalleri 28 Aralık - 7 Ocak doğru verilmiş."
+ },
+ "B42": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "İki kez ve yeniden yükleme koşulları doğru; dosyanın silinemeyeceği ve Enstitü talebi durumu eksik."
+ },
+ "B43": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Dosya adı biçimi ve çıkarılacak bölümler doğru; 100 MB üstü için resim silme eksik."
+ },
+ "B44": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Son teslimde renk kodlu bez cilt doğru; baskı yönü ve ıslak imza/şablon imza sayfası şartları eksik."
+ },
+ "B45": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "10 ders doğru, ancak 30 kredi, bilimsel etik dersi, dönem projesi ve 7 ABD dersi şartı eksik."
+ },
+ "B46": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "EYK önerisi ve ÜYK onayıyla iki yarıyıl uzatma imkanı verilmemiş, ilgisiz istisnalara kaymış."
+ },
+ "B47": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "6 aylık süre verilmemiş, 15 gün kuralı yanlış yorumlanmış."
+ },
+ "B48": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Jüri nüshalarına benzerlik çıktısı ve danışman onaylı orijinallik raporu eklenmesi doğru; ikinci rapor belirtilmemiş."
+ }
+}

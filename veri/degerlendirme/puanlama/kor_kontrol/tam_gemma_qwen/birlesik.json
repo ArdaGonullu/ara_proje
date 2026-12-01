@@ -1,0 +1,3142 @@
+[
+{
+"no": "T001",
+"sid": "S029",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T002",
+"sid": "S175",
+"m": "gemma",
+"ben": "Y",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T003",
+"sid": "S048",
+"m": "qwen",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T004",
+"sid": "S200",
+"m": "qwen",
+"ben": "D",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T005",
+"sid": "S021",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T006",
+"sid": "S022",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T007",
+"sid": "K023",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": false,
+"esik": false
+},
+{
+"no": "T008",
+"sid": "S088",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T009",
+"sid": "S168",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T010",
+"sid": "S178",
+"m": "gemma",
+"ben": "R",
+"kor": "R",
+"ke": false,
+"ic": true,
+"esik": true
+},
+{
+"no": "T011",
+"sid": "S146",
+"m": "gemma",
+"ben": "Y",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T012",
+"sid": "S131",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T013",
+"sid": "S121",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T014",
+"sid": "S105",
+"m": "qwen",
+"ben": "Y",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T015",
+"sid": "S189",
+"m": "qwen",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T016",
+"sid": "S176",
+"m": "qwen",
+"ben": "Y",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T017",
+"sid": "S154",
+"m": "qwen",
+"ben": "R",
+"kor": "R",
+"ke": false,
+"ic": true,
+"esik": true
+},
+{
+"no": "T018",
+"sid": "S135",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T019",
+"sid": "S185",
+"m": "gemma",
+"ben": "R",
+"kor": "R",
+"ke": false,
+"ic": true,
+"esik": true
+},
+{
+"no": "T020",
+"sid": "S112",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T021",
+"sid": "K020",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": false,
+"esik": true
+},
+{
+"no": "T022",
+"sid": "S164",
+"m": "qwen",
+"ben": "K",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T023",
+"sid": "S142",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T024",
+"sid": "K016",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": false,
+"esik": false
+},
+{
+"no": "T025",
+"sid": "S102",
+"m": "gemma",
+"ben": "Y",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T026",
+"sid": "S148",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T027",
+"sid": "S014",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T028",
+"sid": "K022",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": false,
+"esik": false
+},
+{
+"no": "T029",
+"sid": "S049",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T030",
+"sid": "S198",
+"m": "gemma",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T031",
+"sid": "S002",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T032",
+"sid": "S141",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T033",
+"sid": "S128",
+"m": "qwen",
+"ben": "Y",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T034",
+"sid": "K015",
+"m": "gemma",
+"ben": "K",
+"kor": "Y",
+"ke": false,
+"ic": false,
+"esik": false
+},
+{
+"no": "T035",
+"sid": "S037",
+"m": "qwen",
+"ben": "K",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T036",
+"sid": "S117",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T037",
+"sid": "S104",
+"m": "gemma",
+"ben": "Y",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T038",
+"sid": "S040",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T039",
+"sid": "S124",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T040",
+"sid": "S144",
+"m": "gemma",
+"ben": "Y",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T041",
+"sid": "S180",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T042",
+"sid": "S167",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T043",
+"sid": "S125",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T044",
+"sid": "K001",
+"m": "qwen",
+"ben": "Y",
+"kor": "Y",
+"ke": false,
+"ic": false,
+"esik": false
+},
+{
+"no": "T045",
+"sid": "S058",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T046",
+"sid": "K010",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": false,
+"esik": false
+},
+{
+"no": "T047",
+"sid": "S193",
+"m": "qwen",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T048",
+"sid": "S110",
+"m": "qwen",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T049",
+"sid": "S194",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T050",
+"sid": "K014",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": false,
+"esik": false
+},
+{
+"no": "T051",
+"sid": "S127",
+"m": "gemma",
+"ben": "D",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T052",
+"sid": "S097",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T053",
+"sid": "S028",
+"m": "qwen",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T054",
+"sid": "S021",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T055",
+"sid": "S032",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T056",
+"sid": "S093",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T057",
+"sid": "S162",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T058",
+"sid": "S148",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T059",
+"sid": "S164",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T060",
+"sid": "K021",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": false,
+"esik": false
+},
+{
+"no": "T061",
+"sid": "S044",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T062",
+"sid": "S127",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T063",
+"sid": "S099",
+"m": "gemma",
+"ben": "K",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T064",
+"sid": "S020",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T065",
+"sid": "S079",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T066",
+"sid": "S036",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T067",
+"sid": "S157",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T068",
+"sid": "S120",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T069",
+"sid": "K019",
+"m": "qwen",
+"ben": "D",
+"kor": "K",
+"ke": false,
+"ic": false,
+"esik": false
+},
+{
+"no": "T070",
+"sid": "S140",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T071",
+"sid": "S155",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T072",
+"sid": "S014",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T073",
+"sid": "K022",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": false,
+"esik": false
+},
+{
+"no": "T074",
+"sid": "S101",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T075",
+"sid": "S182",
+"m": "qwen",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T076",
+"sid": "S128",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T077",
+"sid": "S103",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T078",
+"sid": "S197",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T079",
+"sid": "S135",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T080",
+"sid": "S097",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T081",
+"sid": "S085",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T082",
+"sid": "S113",
+"m": "qwen",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T083",
+"sid": "S153",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T084",
+"sid": "S027",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T085",
+"sid": "S172",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T086",
+"sid": "S133",
+"m": "gemma",
+"ben": "K",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T087",
+"sid": "S104",
+"m": "qwen",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T088",
+"sid": "S118",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T089",
+"sid": "S083",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T090",
+"sid": "S010",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T091",
+"sid": "S045",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T092",
+"sid": "S156",
+"m": "gemma",
+"ben": "R",
+"kor": "R",
+"ke": false,
+"ic": true,
+"esik": true
+},
+{
+"no": "T093",
+"sid": "S094",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T094",
+"sid": "S131",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T095",
+"sid": "S047",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T096",
+"sid": "S109",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T097",
+"sid": "S139",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T098",
+"sid": "S178",
+"m": "qwen",
+"ben": "R",
+"kor": "R",
+"ke": false,
+"ic": true,
+"esik": true
+},
+{
+"no": "T099",
+"sid": "S160",
+"m": "qwen",
+"ben": "Y",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T100",
+"sid": "S057",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T101",
+"sid": "S199",
+"m": "qwen",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T102",
+"sid": "S015",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T103",
+"sid": "S044",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T104",
+"sid": "S099",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T105",
+"sid": "S078",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T106",
+"sid": "S173",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T107",
+"sid": "K001",
+"m": "gemma",
+"ben": "D",
+"kor": "K",
+"ke": false,
+"ic": false,
+"esik": false
+},
+{
+"no": "T108",
+"sid": "S144",
+"m": "qwen",
+"ben": "Y",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T109",
+"sid": "S035",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T110",
+"sid": "S120",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T111",
+"sid": "S084",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T112",
+"sid": "S136",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T113",
+"sid": "S121",
+"m": "qwen",
+"ben": "K",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T114",
+"sid": "S081",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T115",
+"sid": "S101",
+"m": "gemma",
+"ben": "D",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T116",
+"sid": "S103",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T117",
+"sid": "S091",
+"m": "gemma",
+"ben": "R",
+"kor": "R",
+"ke": false,
+"ic": true,
+"esik": true
+},
+{
+"no": "T118",
+"sid": "S058",
+"m": "qwen",
+"ben": "K",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T119",
+"sid": "S182",
+"m": "gemma",
+"ben": "R",
+"kor": "R",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T120",
+"sid": "K025",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": false,
+"esik": false
+},
+{
+"no": "T121",
+"sid": "S187",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T122",
+"sid": "S150",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T123",
+"sid": "S114",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T124",
+"sid": "S048",
+"m": "gemma",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T125",
+"sid": "S096",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T126",
+"sid": "K008",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": false,
+"esik": true
+},
+{
+"no": "T127",
+"sid": "S100",
+"m": "gemma",
+"ben": "D",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T128",
+"sid": "S161",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T129",
+"sid": "S142",
+"m": "qwen",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T130",
+"sid": "S105",
+"m": "gemma",
+"ben": "Y",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T131",
+"sid": "S032",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T132",
+"sid": "S157",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T133",
+"sid": "K024",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": false,
+"esik": false
+},
+{
+"no": "T134",
+"sid": "S168",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T135",
+"sid": "S162",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T136",
+"sid": "S119",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T137",
+"sid": "S159",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T138",
+"sid": "S039",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T139",
+"sid": "S089",
+"m": "gemma",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T140",
+"sid": "S188",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T141",
+"sid": "S179",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T142",
+"sid": "S155",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T143",
+"sid": "S082",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T144",
+"sid": "S052",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T145",
+"sid": "S022",
+"m": "qwen",
+"ben": "K",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T146",
+"sid": "S176",
+"m": "gemma",
+"ben": "Y",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T147",
+"sid": "S149",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T148",
+"sid": "S007",
+"m": "qwen",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T149",
+"sid": "S039",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T150",
+"sid": "S124",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T151",
+"sid": "S185",
+"m": "qwen",
+"ben": "R",
+"kor": "R",
+"ke": false,
+"ic": true,
+"esik": true
+},
+{
+"no": "T152",
+"sid": "S115",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T153",
+"sid": "S116",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T154",
+"sid": "S016",
+"m": "qwen",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T155",
+"sid": "S200",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T156",
+"sid": "S007",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T157",
+"sid": "S123",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T158",
+"sid": "S199",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T159",
+"sid": "S195",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T160",
+"sid": "K014",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": false,
+"esik": false
+},
+{
+"no": "T161",
+"sid": "S013",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T162",
+"sid": "K017",
+"m": "qwen",
+"ben": "Y",
+"kor": "Y",
+"ke": false,
+"ic": false,
+"esik": false
+},
+{
+"no": "T163",
+"sid": "S133",
+"m": "qwen",
+"ben": "K",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T164",
+"sid": "S125",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T165",
+"sid": "S110",
+"m": "gemma",
+"ben": "R",
+"kor": "R",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T166",
+"sid": "S163",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T167",
+"sid": "K015",
+"m": "qwen",
+"ben": "K",
+"kor": "Y",
+"ke": false,
+"ic": false,
+"esik": false
+},
+{
+"no": "T168",
+"sid": "S029",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T169",
+"sid": "S080",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T170",
+"sid": "S196",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T171",
+"sid": "S092",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T172",
+"sid": "S192",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T173",
+"sid": "S013",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T174",
+"sid": "S045",
+"m": "qwen",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T175",
+"sid": "S086",
+"m": "gemma",
+"ben": "K",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T176",
+"sid": "S109",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T177",
+"sid": "S050",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T178",
+"sid": "S027",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T179",
+"sid": "K008",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": false,
+"esik": true
+},
+{
+"no": "T180",
+"sid": "S006",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T181",
+"sid": "S172",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T182",
+"sid": "K025",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": false,
+"esik": false
+},
+{
+"no": "T183",
+"sid": "S047",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T184",
+"sid": "S098",
+"m": "qwen",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T185",
+"sid": "S180",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T186",
+"sid": "S015",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T187",
+"sid": "K023",
+"m": "qwen",
+"ben": "D",
+"kor": "K",
+"ke": false,
+"ic": false,
+"esik": false
+},
+{
+"no": "T188",
+"sid": "S156",
+"m": "qwen",
+"ben": "R",
+"kor": "R",
+"ke": false,
+"ic": true,
+"esik": true
+},
+{
+"no": "T189",
+"sid": "S052",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T190",
+"sid": "K005",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": false,
+"esik": true
+},
+{
+"no": "T191",
+"sid": "S037",
+"m": "gemma",
+"ben": "K",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T192",
+"sid": "S098",
+"m": "gemma",
+"ben": "Y",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T193",
+"sid": "S106",
+"m": "qwen",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T194",
+"sid": "S057",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T195",
+"sid": "S036",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T196",
+"sid": "S092",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T197",
+"sid": "S055",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T198",
+"sid": "S141",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T199",
+"sid": "S193",
+"m": "gemma",
+"ben": "D",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T200",
+"sid": "S011",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T201",
+"sid": "S016",
+"m": "gemma",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T202",
+"sid": "S004",
+"m": "qwen",
+"ben": "K",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T203",
+"sid": "S184",
+"m": "qwen",
+"ben": "Y",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T204",
+"sid": "S163",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T205",
+"sid": "S084",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T206",
+"sid": "S140",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T207",
+"sid": "S004",
+"m": "gemma",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T208",
+"sid": "S137",
+"m": "qwen",
+"ben": "Y",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T209",
+"sid": "S046",
+"m": "qwen",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T210",
+"sid": "S113",
+"m": "gemma",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T211",
+"sid": "S151",
+"m": "qwen",
+"ben": "K",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T212",
+"sid": "S010",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T213",
+"sid": "S114",
+"m": "qwen",
+"ben": "D",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T214",
+"sid": "S080",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T215",
+"sid": "S091",
+"m": "qwen",
+"ben": "R",
+"kor": "R",
+"ke": false,
+"ic": true,
+"esik": true
+},
+{
+"no": "T216",
+"sid": "S161",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T217",
+"sid": "S137",
+"m": "gemma",
+"ben": "Y",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T218",
+"sid": "S165",
+"m": "gemma",
+"ben": "R",
+"kor": "R",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T219",
+"sid": "S079",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T220",
+"sid": "K021",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": false,
+"esik": false
+},
+{
+"no": "T221",
+"sid": "S011",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T222",
+"sid": "S116",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T223",
+"sid": "S147",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T224",
+"sid": "S001",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T225",
+"sid": "S187",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T226",
+"sid": "S006",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T227",
+"sid": "K004",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": false,
+"esik": false
+},
+{
+"no": "T228",
+"sid": "S117",
+"m": "qwen",
+"ben": "D",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T229",
+"sid": "S134",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T230",
+"sid": "S195",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T231",
+"sid": "S153",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T232",
+"sid": "K024",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": false,
+"esik": false
+},
+{
+"no": "T233",
+"sid": "S042",
+"m": "qwen",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T234",
+"sid": "K016",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": false,
+"esik": false
+},
+{
+"no": "T235",
+"sid": "S189",
+"m": "gemma",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T236",
+"sid": "S130",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T237",
+"sid": "S198",
+"m": "qwen",
+"ben": "Y",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T238",
+"sid": "K004",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": false,
+"esik": false
+},
+{
+"no": "T239",
+"sid": "S130",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T240",
+"sid": "S085",
+"m": "gemma",
+"ben": "K",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T241",
+"sid": "S106",
+"m": "gemma",
+"ben": "D",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T242",
+"sid": "S118",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T243",
+"sid": "K009",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": false,
+"esik": true
+},
+{
+"no": "T244",
+"sid": "S042",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T245",
+"sid": "S083",
+"m": "qwen",
+"ben": "K",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T246",
+"sid": "S188",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T247",
+"sid": "S002",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T248",
+"sid": "K009",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": false,
+"esik": true
+},
+{
+"no": "T249",
+"sid": "S150",
+"m": "gemma",
+"ben": "K",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T250",
+"sid": "S126",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T251",
+"sid": "K010",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": false,
+"esik": false
+},
+{
+"no": "T252",
+"sid": "S160",
+"m": "gemma",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T253",
+"sid": "S025",
+"m": "qwen",
+"ben": "K",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T254",
+"sid": "S196",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T255",
+"sid": "S046",
+"m": "gemma",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T256",
+"sid": "S149",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T257",
+"sid": "K005",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": false,
+"esik": true
+},
+{
+"no": "T258",
+"sid": "S102",
+"m": "qwen",
+"ben": "Y",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T259",
+"sid": "S082",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T260",
+"sid": "S151",
+"m": "gemma",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T261",
+"sid": "S034",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T262",
+"sid": "S173",
+"m": "qwen",
+"ben": "Y",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T263",
+"sid": "S147",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T264",
+"sid": "S001",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T265",
+"sid": "S111",
+"m": "qwen",
+"ben": "Y",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T266",
+"sid": "S088",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T267",
+"sid": "S107",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T268",
+"sid": "S119",
+"m": "qwen",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T269",
+"sid": "S093",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T270",
+"sid": "S177",
+"m": "qwen",
+"ben": "R",
+"kor": "R",
+"ke": false,
+"ic": true,
+"esik": true
+},
+{
+"no": "T271",
+"sid": "S126",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T272",
+"sid": "S034",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T273",
+"sid": "S159",
+"m": "gemma",
+"ben": "K",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T274",
+"sid": "S112",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T275",
+"sid": "S111",
+"m": "gemma",
+"ben": "Y",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T276",
+"sid": "S139",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T277",
+"sid": "S030",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T278",
+"sid": "S123",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T279",
+"sid": "S136",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T280",
+"sid": "S025",
+"m": "gemma",
+"ben": "Y",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T281",
+"sid": "K020",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": false,
+"esik": true
+},
+{
+"no": "T282",
+"sid": "S100",
+"m": "qwen",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T283",
+"sid": "S030",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T284",
+"sid": "S194",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T285",
+"sid": "S049",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T286",
+"sid": "S165",
+"m": "qwen",
+"ben": "R",
+"kor": "R",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T287",
+"sid": "S192",
+"m": "gemma",
+"ben": "D",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T288",
+"sid": "S089",
+"m": "qwen",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T289",
+"sid": "S040",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T290",
+"sid": "S096",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T291",
+"sid": "S177",
+"m": "gemma",
+"ben": "R",
+"kor": "R",
+"ke": false,
+"ic": true,
+"esik": true
+},
+{
+"no": "T292",
+"sid": "S078",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T293",
+"sid": "S146",
+"m": "qwen",
+"ben": "Y",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T294",
+"sid": "S154",
+"m": "gemma",
+"ben": "R",
+"kor": "R",
+"ke": false,
+"ic": true,
+"esik": true
+},
+{
+"no": "T295",
+"sid": "S055",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T296",
+"sid": "S050",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T297",
+"sid": "S086",
+"m": "qwen",
+"ben": "K",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T298",
+"sid": "S094",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T299",
+"sid": "S197",
+"m": "qwen",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T300",
+"sid": "S175",
+"m": "qwen",
+"ben": "R",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T301",
+"sid": "S107",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T302",
+"sid": "S179",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T303",
+"sid": "S184",
+"m": "gemma",
+"ben": "Y",
+"kor": "Y",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T304",
+"sid": "S035",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T305",
+"sid": "S095",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T306",
+"sid": "S095",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": true,
+"ic": true,
+"esik": false
+},
+{
+"no": "T307",
+"sid": "K019",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": false,
+"esik": false
+},
+{
+"no": "T308",
+"sid": "S167",
+"m": "gemma",
+"ben": "D",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T309",
+"sid": "S020",
+"m": "qwen",
+"ben": "K",
+"kor": "K",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T310",
+"sid": "K017",
+"m": "gemma",
+"ben": "Y",
+"kor": "Y",
+"ke": false,
+"ic": false,
+"esik": false
+},
+{
+"no": "T311",
+"sid": "S081",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T312",
+"sid": "S028",
+"m": "gemma",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T313",
+"sid": "S115",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+},
+{
+"no": "T314",
+"sid": "S134",
+"m": "qwen",
+"ben": "D",
+"kor": "D",
+"ke": false,
+"ic": true,
+"esik": false
+}
+]

@@ -1,0 +1,7 @@
+BAŞLIK : İdari Yapı
+URL    : https://fbe.yildiz.edu.tr/enstitu/idari-yapi
+TÜR    : bilgi_sayfa
+RAG    : UYGUN DEĞİL — bos_veya_cok_kisa
+UYARI  : -
+================================================================================
+

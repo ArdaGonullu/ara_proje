@@ -1,0 +1,20 @@
+BAŞLIK : Sisteme Yüklenecek Belgeler Hakkında
+URL    : https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yay%C4%B1n%20cesidine%20Gore%20Sisteme%20Yuklenmesi%20Gereken%20Belgeler%20EN%20SON(2)(3)(2).pdf
+TÜR    : bilgi_belge
+RAG    : uygun
+UYARI  : -
+================================================================================
+Mezuniyet e-Başvurusu Sırasında Sisteme Yüklenmesi Gereken Belgeler  Sistem, kayıt tarihinize göre gerekli minimum yayın yükleme ortamını otomatik olarak karşınıza getirecektir. Yayın şartınız yoksa "Yayın şartı aranmamaktadır" uyarısı alacak; yalnızca "Kaydet" ve "Gönder" diyerek başvurunuzu onaylayacaksınız.
+Yayın Çeşidine Göre Sisteme Yüklenmesi Gereken Belgeler  Ulusal/Uluslararası hakemli etkinlikler* için 1- Katılım Belgesi 2- Yüksek Lisans İçin: -Yüksek Lisans için bildirinin Etkinlik kitapçığında yayınlanması koşulu yoktur. Eğer kitapçıkta yayınlandıysa ve danışmanın ismi mevcutsa kabul edilir(Bu durumda öğrenciler kitapçığın tamamını veya bir bölümünü yüklemiş olabiliyorlar).Kitapçıkta yayınlanmadıysa danışmanla birlikte çalışmanın yapıldığına kanıt olarak danışmanın "Öğrenci çalışmayı bilgim dahilinde yapmıştır" yazarak imzalaması gerekmektedir. Danışman tarafından imzalanan yayın evrakı sisteme yüklenmelidir.
+-Doktora İçin: Etkinlik kitapçığında yayımlanmış özet VEYA tam metin bildiri Eğer sunmuş olduğunuz bildiri henüz etkinlik kitapçığı basılmadığı için yayımlanmamışsa etkinlik komitesi tarafından basılacağına dair yazı alınması gerekmektedir. Bu yazı henüz yayımlanmamış yayınınıza son sayfa olarak eklenmeli ve yayın bu şekilde sisteme yüklenmelidir. Sisteme yüklenmeden ilgili yazının üzerine "doğruluğunu teyit eder, aksi takdirde tüm haklarımdan feragat ederim" yazılıp, daha sonra danışman ve öğrenci tarafından imzalanmalı ve taratılarak sisteme (pdf olarak) yüklenmelidir.
+ Ulusal/uluslararası hakemli dergilerde yayınlanmış veya yayına kabul edilmiş makaleler için ❖ Makale yayınlanmışsa; (DOI numarası içermeli) 1- Makalenin basılan nihai hali ❖ Makale kabul edilmiş ama henüz yayınlanmamışsa;
+1- Kabul edildiğini gösteren bir yazı
+Sisteme yüklenmeden ilgili yazının üzerine "doğruluğunu teyit eder, aksi takdirde tüm haklarımdan feragat ederim" yazılıp, daha sonra danışman ve öğrenci tarafından imzalanmalı ve taratılarak sisteme (pdf olarak) yüklenmelidir.
+2- Makalenin dergi tarafından kabul edilmiş nihai hali Not: DOI numarası vermeyen Ulusal Dergiler için yayına kabul edildiğine dair bir yazı ve ISSN numarası  Başarı ile tamamlanmış bir Ulusal/Uluslararası projeler için
+
+-Projede çalıştığını gösteren belge
+veya -Projeyi finanse eden kurum tarafından başarılı olarak kabul edilmiş ara rapor gerekmektedir. Örnek rapor için tıklayınız.
+ Kabul edilmiş patent/faydalı model/endüstriyel tasarımlar için 1- Söz konusu patent/faydalı model/endüstriyel tasarıma dair belge Uyarı:
+Yukarıdaki evraklar; elektronik formatta ise elektronik hallerinin orijinalleri, eğer basılı formatta iseler orijinal belgeler taratıldıktan sonra e-başvuru sistemine yüklenmelidir.
+Ayrıca tüm yayın evraklarının fotokopileri/çıktıları “Tezin İlk Teslimi” sürecinde ilgili birime teslim edilmelidir.
+*Etkinliklerin bilimsel etkinlik olarak değerlendirilebilmesi için "Bilim Kurulu" ("Scientific Committee") bulundurması gerekmektedir.

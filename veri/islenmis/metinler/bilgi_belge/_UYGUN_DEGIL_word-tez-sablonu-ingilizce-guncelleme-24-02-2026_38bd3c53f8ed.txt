@@ -1,0 +1,239 @@
+BAŞLIK : Word Tez Şablonu (İngilizce) – Güncelleme: 24-02-2026
+URL    : https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/YTU_Thesis_Template_Word_ENG_24_02_2026.docx
+TÜR    : bilgi_belge
+RAG    : UYGUN DEĞİL — sablon_dosyasi
+UYARI  : ingilizce_icerik
+================================================================================
+REPUBLIC OF TÜRKİYE
+YILDIZ TECHNICAL UNIVERSITY
+GRADUATE SCHOOL OF SCIENCE AND ENGINEERING
+THESIS TITLE
+Name SURNAME
+MASTER OF SCIENCE / DOCTOR OF PHILOSOPHY THESIS
+Department of ………
+Program of ………
+Supervisor
+Prof. Dr. Name SURNAME
+Co-Supervisor
+Assoc. Prof. Dr. Name SURNAME
+May, 2023
+REPUBLIC OF TÜRKİYE
+YILDIZ TECHNICAL UNIVERSITY
+GRADUATE SCHOOL OF SCIENCE AND ENGINEERING
+THESIS TITLE
+A thesis submitted by Name SURNAME in partial fulfillment of the requirements for the degree of MASTER OF SCIENCE / DOCTOR OF PHILOSOPHY is approved by the committee on 01.05.2023 in Department of ….. , Program of …...
+Prof. Dr. Name SURNAME | Prof. Dr. Name SURNAME
+Yildiz Technical University | Yildiz Technical University
+Supervisor | Co- supervisor
+Approved By the Examining Committee
+Prof. Dr. Name SURNAME, Supervisor
+Yildiz Technical University
+Prof. Dr. Name SURNAME, Member
+Yildiz Technical University
+Assoc. Prof. Dr. Name SURNAME, Member
+Yildiz Technical University
+Assist. Prof. Dr. Name SURNAME, Member
+……. University
+Prof. Dr. Name SURNAME, Member
+…….. University
+I hereby declare that the study entitled “………Thesis Title………” that I prepared under the supervision of Prof. Dr. Name SURNAME was conducted in full compliance with the relevant legal requirements regarding data collection and data use; that all information obtained from other sources has been fully and properly acknowledged in the main text and references; that no fabrication and/or falsification has been made with respect to the research data or findings; and that throughout the study I have adhered to the principles of scientific research and academic ethics.
+Generative Artificial Intelligence (GenAI) technologies were not employed at any stage of this thesis study, including its conceptualization, planning, execution, evaluation, or the writing process; the work was conducted entirely through my own original effort.
+I accept full administrative and legal responsibility for any consequences that may arise if this declaration is determined to be false.
+Name SURNAME Signature
+If Generative Artificial Intelligence (GenAI) has NOT been used in the thesis study, the Ethics and Responsibility Statement provided on this page must be included in the thesis. (PLEASE DELETE THIS HIGHLIGHTED TEXT AND THE FOLLOWING PAGE.)
+If Generative Artificial Intelligence (GenAI) has been used in the thesis study, the Ethics and Responsibility Statement provided on this page must be included in the thesis. (PLEASE DELETE THIS HIGHLIGHTED TEXT AND THE PREVIOUS PAGE.)
+I hereby declare that the study entitled “………Thesis Title………” that I prepared under the supervision of Prof. Dr. Name SURNAME was conducted in full compliance with the relevant legal requirements regarding data collection and data use; that all information obtained from other sources has been fully and properly acknowledged in the main text and references; that no fabrication and/or falsification has been made with respect to the research data or findings; and that throughout the study I have adhered to the principles of scientific research and academic ethics.
+In the course of this thesis study, Generative Artificial Intelligence (GenAI) tools—specifically [name and version of the GenAI tool(s) used] were utilized under the author’s supervision [for purposes such as enhancing linguistic clarity and coherence, supporting technical processes, conducting literature review, coding, and data visualization].
+I declare that I am aware of the risk that GenAI tools may generate inaccurate or fabricated information (hallucinations), and that I have carefully reviewed and verified all outputs obtained from these tools in terms of accuracy, integrity, reliability, and compliance with ethical standards.
+The use of GenAI tools has not, at any stage, replaced the author’s intellectual contribution, scientific judgment, or original idea generation. Full responsibility for the accuracy, currency, and scientific validity of all information, data, analyses, claims, and references presented in this thesis rests entirely with me.
+I accept full administrative and legal responsibility for any consequences that may arise if this declaration is determined to be false.
+Name SURNAME Signature
+This work was supported by the the project no “…. 1234A of YTU Coordinatorship of Scientific Research Projects……”
+Dedicated to my family
+and my best friend
+ACKNOWLEDGEMENTS
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud aexercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Name SURNAME
+TABLE OF CONTENTS
+LIST OF SYMBOLS	vii
+LIST OF ABBREVIATIONS	viii
+LIST OF FIGURES	ix
+LIST OF TABLES	x
+LIST OF MAPS	xi
+ABSTRACT	xii
+ÖZET	xiv
+1 INTRODUCTION	1
+1.1	Sub-Title	1
+1.1.1	Sub Sub-Title	2
+1.2	Another Sub-Title	5
+2 CHAPTER HEADING	1
+2.1	Sub-Title Example of More Than One Lines: Lines of Title Should be Aligned	1
+2.1.1	Sub Sub Title	1
+2.1.2	Sub Sub Title	1
+2.2	Sub-Title	2
+2.3	Sub-Title	3
+3 CHAPTER HEADING	1
+3.1	Sub-Title	1
+3.1.1	Sub Sub Title	1
+4 CONCLUSION	3
+4.1	Sub Title	3
+4.1.1	Sub Sub Title	3
+REFERENCES	5
+A APPENDIX CHAPTER HEADING	6
+PUBLICATIONS FROM THE THESIS	7
+LIST OF SYMBOLS
+Ai		Activities of Daily Life
+C		Alternate Step Test
+CR		Cross Step moving on Four Stops
+_H		Demura’s Fall Risk Assessment Chart
+f c(.)		Dynamic Bayesian Networks
+_i 		Electromyography
+LIST OF ABBREVIATIONS
+ADL		Activities of Daily Life
+AST		Step Test
+BMI		Body Mass Index
+CSFT		Cross Step moving on Four Stops
+DBN		Dynamic Bayesian Networks
+DFRAC 	Demura’s Fall Risk Assessment Chart
+EMG		Electromyography
+FEUP		Faculdade de Engenharia da Universidade do Porto
+FPRI		Fall Prediction and Risk Index
+FR		Fall Probability
+FRI		Fall Risk Index
+GDP		Gross Domestic Product
+GUGT 	Get-Up-ang-Go Test
+MEMs		Micro-Electromechanics
+MTC		Minimum Toe Clearance
+PCA		Principal Components Analysis
+PPA		Physiological Profile Assessment
+PPP		Purchasing Power Parities
+SMWT	Six Meter Walking Test
+LIST OF FIGURES
+Figure 1.1 The first letters of the figure captions should be capitalized and other letters should be lowercase. They should be centered under the figure	3
+Figure 2.1 Example figure	3
+Figure 2.2 Example figure	3
+Figure 4.1 Example figure	3
+Figure 4.2 Example figure	3
+LIST OF TABLES
+Table 1.1 If the tables do not fit on one page, the same table number and the same title are used in the part that overflows to the other page. The continuation is indicated by writing "continued…” in parentheses	2
+Table 1.2 Table example	4
+Table 2.1 Example table	2
+Table 2.2 Example table	2
+Table 3.3 Example table	1
+Table 3.4 Example table	1
+Table 4.1 Example table	3
+Table 4.2 Example table	3
+LIST OF MAPS
+Map 1.1 Titles of maps should be written similar to the titles of figures	4
+ABSTRACT
+Thesis Title
+Name SURNAME
+Department of …….
+Master of Science Thesis/ Doctor of Philosophy Thesis
+Supervisor: Prof. Dr. Name SURNAME
+Co- supervisor: Assoc. Prof. Dr. Name SURNAME
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.   Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Keywords: Thesis content, keyword
+YILDIZ TECHNICAL UNIVERSITY 
+GRADUATE SCHOOL OF SCIENCE AND ENGINEERING FEN BİLİMLERİ ENSTİTÜSÜ                                       YILDIZ TECHNICAL UNIVERSITY 
+GRADUATE SCHOOL OF SCIENCE AND ENGINEERING FEN BİLİMLERİ ENSTİTÜSÜ
+ÖZET
+Tez Başlığı
+Ad  SOYAD
+…….. Anabilim Dalı
+Yüksek Lisans Tezi / Doktora Tezi
+Danışman: Prof. Dr. Ad  SOYAD
+Eş-Danışman: Doç. Dr. Ad  SOYAD
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.   Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Anahtar Kelimeler: Tez içeriği, anahtar kelime
+YILDIZ TEKNİK ÜNİVERSİTESİ 
+FEN BİLİMLERİ ENSTİTÜSÜFEN BİLİMLERİ ENSTİTÜSÜ                                                                            YILDIZ TEKNİK ÜNİVERSİTESİ 
+FEN BİLİMLERİ ENSTİTÜSÜFEN BİLİMLERİ ENSTİTÜSÜ
+INTRODUCTION
+Sub-Title
+Yıldız Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Sub Sub-Title
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+Table 1.1 If the tables do not fit on one page, the same table number and the same title are used in the part that overflows to the other page. The continuation is indicated by writing "continued…” in parentheses.
+Step # | Instruction
+1 | Lorem ipsum dolor sit amet
+2 | Lorem ipsum dolor sit amet
+Table 1.1 If the tables do not fit on one page, the same table number and the same title are used in the part that overflows to the other page. The continuation is indicated by writing "continued…" in parentheses (continued…)
+9 | Lorem ipsum dolor sit amet
+Figure 1.1 The first letters of the figure captions should be capitalized and other letters should be lowercase. They should be centered under the figure
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Map 1.1 Titles of maps should be written similar to the titles of figures
+Sub Sub Sub-Title
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
+Table 1.2 Table example
+Step # | Instruction
+1 | Lorem ipsum dolor sit amet
+2 | Lorem ipsum dolor sit amet
+3 | Lorem ipsum dolor sit amet
+Yıldız Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in vol.
+Another Sub-Title
+Yıldız Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.
+ | (1.1)
+Yıldız Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+CHAPTER HEADING
+Sub-Title Example of More Than One Lines: Lines of Title Should be Aligned
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Sub Sub Title
+Sub Sub Sub Title
+Sub Sub Title
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.   Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Sub Sub Sub Title
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Table 2.1 Example table
+Table 2.2 Example table
+Sub Sub Sub Sub Title (Instead of Numbering As 2.1.1.2.1, Bullets Must Be Used)
+Sub-Title
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Figure 2.1 Example figure
+Figure 2.2 Example figure
+Sub-Title
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+CHAPTER HEADING
+Sub-Title
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Table 3.3 Example table
+Table 3.4 Example table
+Sub Sub Title
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Sub Sub Sub Title
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+CONCLUSION
+Sub Title
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Table 4.1 Example table
+Table 4.2 Example table
+Figure 4.1 Example figure
+Figure 4.2 Example figure
+Sub Sub Title
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Sub Sub Sub Title
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+REFERENCES
+[1]	American cancer society, https://www.cancer.org/treatment/understanding-your-diagnosis/tests/testing-biopsyand-cytology-specimens-for-cancer.html, 31.10.2019.
+[2] H. Mohan, Textbook of pathology. Jaypee Brothers, Medical Publishers Pvt.Limited, 2018.
+[3] J. Van Hulse, T. M. Khoshgoftaar, and A. Napolitano, “Experimental perspectives on learning from imbalanced data,” in Proceedings of the 24th international conference on Machine learning, ACM, 2007, pp. 935–94.
+[3]  F. Xing, L. Yang, “Robust nucleus/cell detection and segmentation in digital pathology and microscopy images: A comprehensive review,” IEEE reviews in biomedical engineering, vol. 9, pp. 234–263, 2016.
+A
+APPENDIX CHAPTER HEADING
+PUBLICATIONS FROM THE THESIS
+Conference Papers
+1. Paper 1
+2. Paper 2
+Papers
+1. Paper 1
+2. Paper 2
+Books
+1. Book 1
+2. Book 2
+Projects
+1. Project 1
+2. Project 2
+Awards
+1. Award 1
+2. Award 2

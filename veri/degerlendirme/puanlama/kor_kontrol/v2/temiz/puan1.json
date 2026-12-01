@@ -1,0 +1,212 @@
+{
+ "T001": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Kabul türüne göre ders sayısı ve krediler doğru verilmiş; AKTS toplamları (240/300) belirtilmemiş."
+ },
+ "T004": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Tezin tek dilde olması doğru, ancak sorulan asıl konu olan farklı dildeki makalelerin nasıl ele alınacağı (başlık çevirisi, özet, Ekler'de tam metin) hiç anlatılmamış."
+ },
+ "T007": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "IEEE veya APA'dan yalnızca birinin tez boyunca kullanılacağı doğru verilmiş."
+ },
+ "T010": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Türkçe programlar için 50, İngilizce programlar için 55 ve diploma alternatifi doğru; programların daha yüksek taban belirleyebileceği belirtilmemiş."
+ },
+ "T013": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "YL için CB (2.50), doktora için BB (3.00) eşikleri doğru verilmiş."
+ },
+ "T016": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Başarısız olunduğu ve ortalamanın en az 70 olması gerektiği doğru; 67,5 ortalaması ve sonraki dönem/ilişik kesme sonucu açıkça belirtilmemiş."
+ },
+ "T019": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Üst üste 2 / aralıklı 3 kuralı, rapor sunmamanın başarısızlık sayılması ve 15 günlük mazeret hakkı doğru verilmiş."
+ },
+ "T022": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "LaTeX şablonunun kullanılabileceği ve Overleaf önerisi doğru; Enstitünün yerel TeX editörlerine destek vermediği belirtilmemiş."
+ },
+ "T025": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Akrabanın atanamayacağı yönü doğru, ancak danışman için geçerli birinci ve ikinci derece yasağı yerine yalnızca komiteler için birinci derece kuralı verilmiş."
+ },
+ "T028": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Güz dönemi derslerinin 26 Aralık Cumartesi bittiği doğru verilmiş."
+ },
+ "T031": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Dönem projesi için tek kaynak %7, genel %25 sınırı ve öğretim üyesinin sorumluluğu doğru verilmiş."
+ },
+ "T034": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "Times New Roman zorunluluğu yerine belirli bir yazı tipi belirtilmediği söylenmiş."
+ },
+ "T037": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Evet yönü ve 3XXX/4XXX kodlu en fazla iki ders bilgisi var, ancak bilgi başka kurumlardan ders alma bağlamına karıştırılmış ve 'lisansta alınmamış olma' koşulu bu kurala net bağlanmamış."
+ },
+ "T040": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "GRE 160'ın ALES 90'a karşılık geldiği yerine geçersiz bir değer (800) verilmiş."
+ },
+ "T043": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Üç hak öncülü düzeltilmiş; sonraki yarıyılda tekrar ve ikinci başarısızlıkta ilişik kesilmesi doğru verilmiş."
+ },
+ "T046": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "Cevap patentin makale şartının yerine geçebileceğini söyleyerek kaçınılması gereken hatayı yapmış, ardından iki koşulun da gerektiğini listeleyerek kendisiyle çelişmiş."
+ },
+ "T049": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Savunmadan itibaren 1 ay teslim süresi ve danışman onayıyla 1 ay ek süre doğru verilmiş."
+ },
+ "T052": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Doğru süreler (4/6 yarıyıl) ve danışmanın birinci yarıyıl sonuna kadar atanacağı verilmiş; öncülün yanlış olduğu ve 6. dönemde seçimin olmayacağı açıkça 'hayır' diye söylenmemiş."
+ },
+ "T055": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "İndeksli dergide en az bir makale şartı bir yerde geçiyor, ancak hangi kuralın 2015 Güz için geçerli olduğu netleştirilmemiş ve farklı dönem şartları karışık, ek bildiri koşullarıyla sunulmuş."
+ },
+ "T058": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Doktoralı sanayi çalışanının danışman önerisi, ABD görüşü ve EYK kararıyla ikinci danışman olabileceği doğru verilmiş."
+ },
+ "T061": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "İlk 3 derece/onur derecesiyle kontenjan dışı sınavsız kayıt kuralı hiç verilmemiş; cevap 'Hayır' deyip tezsiz programlar ve Shining Star gibi alakasız konulara kaymış."
+ },
+ "T064": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "e-Enstitü'deki Tez İzleme İşlemleri > Tez Öneri Savunma Giriş adımları doğru; danışmanın toplantı bilgisi girmesi ve sonraki değerlendirme adımları eksik."
+ },
+ "T067": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "II. öğretim öğrencisinin I. öğretim dersini alamayacağı ve derslerin silineceği doğru verilmiş."
+ },
+ "T070": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Ders Saydırma Formu ve dilekçe genel olarak anılmış, ancak FR-0650/FR-1107 kodları ve Kalite Koordinatörlüğü sayfası verilmemiş, ilgisiz özel öğrenci formları eklenmiş."
+ },
+ "T073": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Güz bütünlemelerinin 11-16 Ocak, Bahar bütünlemelerinin 24-28 Mayıs olduğu doğru verilmiş."
+ },
+ "T076": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "Öğrenci numarası, e-Devlet girişi ve Şifre Sıfırla seçeneği doğru; teknik sorunlar için teknikdestek.yildiz.edu.tr yönlendirmesi eksik."
+ },
+ "T079": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "Bilgi uydurmadan kaynakta bilgi olmadığını söylemiş ancak SKS/KYK gibi ilgili birime yönlendirme yapmamış."
+ },
+ "T082": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "(a) ve (b) koşullarının birlikte gerektiği ve Q1 veya SCI/SCI-E/SSCI/AHCI seçenekleri doğru; patent/şirket için danışman hariç çalışma istisnası ve kayıt dönemi esasları eksik."
+ },
+ "T085": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Sisteme girip Sonuçlar > Online Kayıt İşlemleri yoluyla kayıt yapılacağı ve kayıt yapmayanın hakkını kaybedeceği doğru verilmiş."
+ },
+ "T088": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "Belirsizlik fark edilmiş ama ders kaydı, Bahar başvurusu ve özel öğrenci tarihleri yerine öğrenci affı ve geçmiş Güz kaydı gibi ilgisiz bilgiler verilmiş."
+ },
+ "T091": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "Yalnızca bir lisansüstü programa kayıtlı olanların özel öğrenci olabileceği kuralının tersine 'Evet' denmiş."
+ },
+ "T094": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "F0'ın devamsızlık notu olduğu doğru; %70 devam şartı belirtilmemiş."
+ },
+ "T097": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Tezsiz YL'nin en az 2, en fazla 3 yarıyıl olduğu ve 3 yarıyıl sonunda ilişik kesildiği doğru verilmiş."
+ },
+ "T100": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "gerekce": "'Hayır' diye başlayıp ardından diploma veya mezuniyet belgesine sahip olmanın yeterli olduğunu söyleyerek kendi içinde çelişmiş."
+ },
+ "T103": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Bir defaya mahsus YL için 3 ay, doktora için 6 ay ve aynı jüri önünde yeniden savunma doğru verilmiş."
+ },
+ "T106": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Savunmaya alınmadan başarısız sayılma koşulları ve tutanakla Enstitüye iletilmesi doğru verilmiş."
+ },
+ "T109": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Mezuniyet döneminde tez ve uzmanlık alan dersi kaydının zorunlu olduğu doğru verilmiş."
+ },
+ "T112": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "65'in CB aralığında olduğu ve YL'de geçildiği doğru; doktorada başarısız olacağı notu eklenmemiş."
+ },
+ "T115": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "gerekce": "İlk dönemde seçilmemesi gerektiği doğru; danışmanı atanmamış öğrencilerin zorunluluğu olmadığı ve danışmanın açtığı dersten seçilmesi gibi ayrıntılar eksik."
+ },
+ "T118": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "Yarıyıl sonu sınav döneminin ilk haftasının son iş gününe kadar öğretim üyesine teslim ve e-Enstitü başvurusu doğru verilmiş."
+ },
+ "T121": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "gerekce": "En az bir yüksek lisans tezini başarıyla tamamlatmış olma şartı doğru verilmiş."
+ },
+ "T124": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "gerekce": "Yayımlanmamış takvim yerine geçmiş 2025-2026 Bahar başvuru tarihleri güncel gibi verilmiş."
+ }
+}

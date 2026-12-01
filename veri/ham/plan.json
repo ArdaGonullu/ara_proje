@@ -1,0 +1,1240 @@
+{
+  "olusturma": "2026-10-31T19:52:15",
+  "plan_istek_sayisi": 18,
+  "gorevler": [
+    {
+      "url": "https://fbe.yildiz.edu.tr/mevzuat/arsiv",
+      "tur": "mevzuat_sayfa",
+      "kaynak": "mevzuat_listesi",
+      "arsiv": true
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/mevzuat/doktora-tezinin-bilimsel-makalelerden-olusma-esaslari-2021",
+      "tur": "mevzuat_sayfa",
+      "kaynak": "mevzuat_listesi",
+      "arsiv": false
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yonetmelik/YTU%20FBE%20Doktora%20Tezlerinin%20Bilimsel%20Makalelerden%20Hazirlanmasi%20Senato%20Esaslari.pdf",
+      "tur": "mevzuat_belge",
+      "kaynak": "mevzuat_sayfasi",
+      "kaynak_sayfa": "https://fbe.yildiz.edu.tr/mevzuat/doktora-tezinin-bilimsel-makalelerden-olusma-esaslari-2021",
+      "baglanti_metni": "📄 PDF Görüntüle"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/mevzuat/fbe-lisansustu-yonetmeligi-2024",
+      "tur": "mevzuat_sayfa",
+      "kaynak": "mevzuat_listesi",
+      "arsiv": false
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/mevzuat/tez-orijinallik-raporu-intihal-esaslari-2019",
+      "tur": "mevzuat_sayfa",
+      "kaynak": "mevzuat_listesi",
+      "arsiv": false
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yonetmelik/FBE%20Orijinallik%20Raporu%20Uygulama%20Esaslari-2019.pdf",
+      "tur": "mevzuat_belge",
+      "kaynak": "mevzuat_sayfasi",
+      "kaynak_sayfa": "https://fbe.yildiz.edu.tr/mevzuat/tez-orijinallik-raporu-intihal-esaslari-2019",
+      "baglanti_metni": "tıklayınız"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yonetmelik/FBE%20Orijinallik%20Raporu%20Uygulama%20Esaslari%20EYK%20Karari-2019.pdf",
+      "tur": "mevzuat_belge",
+      "kaynak": "mevzuat_sayfasi",
+      "kaynak_sayfa": "https://fbe.yildiz.edu.tr/mevzuat/tez-orijinallik-raporu-intihal-esaslari-2019",
+      "baglanti_metni": "tıklayınız"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/mevzuat/tezlerin-elektronik-ortam-islemleri",
+      "tur": "mevzuat_sayfa",
+      "kaynak": "mevzuat_listesi",
+      "arsiv": false
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Lisansustu%20Tezlerin%20Elektronik%20Ortamda%20Toplanmasi,%20Duzenlenmesi%20ve%20Erisime%20Acilmasina%20Iliskin%20Hususlar.pdf",
+      "tur": "mevzuat_belge",
+      "kaynak": "mevzuat_sayfasi",
+      "kaynak_sayfa": "https://fbe.yildiz.edu.tr/mevzuat/tezlerin-elektronik-ortam-islemleri",
+      "baglanti_metni": "📄 PDF Görüntüle"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/mevzuat/tezsiz-yuksek-lisans-programlari-donem-projesi-esaslari-2026",
+      "tur": "mevzuat_sayfa",
+      "kaynak": "mevzuat_listesi",
+      "arsiv": false
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/fbe-tezsiz-programlari-donem-projesi-dersi-uygulama-esaslari_0.pdf",
+      "tur": "mevzuat_belge",
+      "kaynak": "mevzuat_sayfasi",
+      "kaynak_sayfa": "https://fbe.yildiz.edu.tr/mevzuat/tezsiz-yuksek-lisans-programlari-donem-projesi-esaslari-2026",
+      "baglanti_metni": "📄 PDF Görüntüle"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/mevzuat/yok-lisansustu-yonetmeligi-2016",
+      "tur": "mevzuat_sayfa",
+      "kaynak": "mevzuat_listesi",
+      "arsiv": false
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/mevzuat/ytu-lisansustu-egitim-ve-ogretim-yonetmeligi-uygulama-usul-ve-esaslari-2026",
+      "tur": "mevzuat_sayfa",
+      "kaynak": "mevzuat_listesi",
+      "arsiv": false
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/2026_04-15-lisansustu-egitim-ve-ogretim-yonetmeligi-uygulama-usul-ve-esaslari.pdf",
+      "tur": "mevzuat_belge",
+      "kaynak": "mevzuat_sayfasi",
+      "kaynak_sayfa": "https://fbe.yildiz.edu.tr/mevzuat/ytu-lisansustu-egitim-ve-ogretim-yonetmeligi-uygulama-usul-ve-esaslari-2026",
+      "baglanti_metni": "📄 Yönetmeliği Görüntüle"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/enstitu",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Enstitü"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/enstitu/misyon-ve-vizyon",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Misyon ve Vizyon"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/enstitu/enstitu-yonetimi",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Enstitü Yönetimi"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/enstitu/enstitu-kurulu",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Enstitü Kurulu"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/enstitu/enstitu-yonetim-kurulu",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Enstitü Yönetim Kurulu"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/enstitu/enstitu-danisma-kurulu",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Enstitü Danışma Kurulu"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/enstitu/personel",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Personel"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/enstitu/idari-yapi",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "İdari Yapı"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/enstitu/tarihce",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Tarihçe"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/lisansustu-programlar",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Lisansüstü Programlar"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/lisansustu-programlar/tezsiz-yuksek-lisans",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Tezsiz Yüksek Lisans"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/lisansustu-programlar/tezli-yuksek-lisans",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Tezli Yüksek Lisans"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/lisansustu-programlar/doktora",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Doktora"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/aday-ogrenci",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Aday Öğrenci"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/aday-ogrenci/genel-basvuru-bilgileri",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Genel Başvuru Bilgileri"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/iletisim/hizli-erisim/lisansustu-basvuru",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Lisansüstü Başvuru"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/aday-ogrenci/lisansustu-programlara-yatay-gecis",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Lisansüstü Yatay Geçiş"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/lisansustu-ogrenci",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Lisansüstü Öğrenci"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/iletisim/hizli-erisim/egitim-mufredati",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Eğitim Müfredatı"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/lisansustu-ogrenci/mezuniyet",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Mezuniyet"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27690",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Mezuniyet Takvimi"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27693",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Mezuniyet Yayın Şartları"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/mezuniyet/mezuniyet-basvurusu",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Mezuniyet Başvurusu"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/mezuniyet/tez-yazim-kurallari",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Tez Yazım Kuralları"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/mezuniyet/tez-benzerlik-kontrolu",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Tez Benzerlik Oranı Kontrolü"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/mezuniyet/tez-sablon-kontrolu",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Tez Şablon Kontrolü"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/tezsiz-yuksek-lisans",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Tezsiz Yüksek Lisans"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/tezli-yuksek-lisans",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Tezli Yüksek Lisans"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/lisansustu-ogrenci/belge-talebi",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Belge Talebi"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/lisansustu-ogrenci/formlar",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Lisansüstü Süreç Formları"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/lisansustu-ogrenci/erasmus-ogrenim-hareketliligi",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Erasmus Öğrenim Hareketliliği"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/iletisim",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "İletişim"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/iletisim/program-iletisim-bilgileri",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Program İletişim Bilgileri"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/iletisim/ulasim",
+      "tur": "bilgi_sayfa",
+      "kaynak": "ana_menu",
+      "menu_metni": "Ulaşım"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/enstitu/akademik-personel",
+      "tur": "bilgi_sayfa",
+      "kaynak": "site_haritasi"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/enstitu/gecmisten-gunumuze-fbe-yonetimi",
+      "tur": "bilgi_sayfa",
+      "kaynak": "site_haritasi"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/enstitu/kalite-politikamiz",
+      "tur": "bilgi_sayfa",
+      "kaynak": "site_haritasi"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/aday-ogrenci/tezli-yuksek-lisans-programlari",
+      "tur": "bilgi_sayfa",
+      "kaynak": "site_haritasi"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/aday-ogrenci/doktora-programlari",
+      "tur": "bilgi_sayfa",
+      "kaynak": "site_haritasi"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/aday-ogrenci/tezsiz-yuksek-lisans-programlari",
+      "tur": "bilgi_sayfa",
+      "kaynak": "site_haritasi"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/iletisim/hizli-erisim",
+      "tur": "bilgi_sayfa",
+      "kaynak": "site_haritasi"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/iletisim/hizli-erisim/e-enstitu",
+      "tur": "bilgi_sayfa",
+      "kaynak": "site_haritasi"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/iletisim/hizli-erisim/akademik-takvim",
+      "tur": "bilgi_sayfa",
+      "kaynak": "site_haritasi"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/iletisim/hizli-erisim/lisansustu-surec-kilavuzlari",
+      "tur": "bilgi_sayfa",
+      "kaynak": "site_haritasi"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/iletisim/hizli-erisim/shining-star",
+      "tur": "bilgi_sayfa",
+      "kaynak": "site_haritasi"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/iletisim/fbe-iletisim-bilgileri",
+      "tur": "bilgi_sayfa",
+      "kaynak": "site_haritasi"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/lisansustu-surec-videolari",
+      "tur": "bilgi_sayfa",
+      "kaynak": "site_haritasi"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/iletisim/hizli-erisim/shining-star/2025-2026-bahar-donemi-oncesinde-shining-star-programi",
+      "tur": "bilgi_sayfa",
+      "kaynak": "site_haritasi"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/iletisim/hizli-erisim/shining-star/2025-2026-bahar-donemi-ve-sonraki-donemlerde-shining-star",
+      "tur": "bilgi_sayfa",
+      "kaynak": "site_haritasi"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/doktora",
+      "tur": "bilgi_sayfa",
+      "kaynak": "site_haritasi"
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27078",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "19 Ara",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27063",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "16 Ara",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27066",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "16 Ara",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27069",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "16 Ara",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27072",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "16 Ara",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27075",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "16 Ara",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27060",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "02 Ara",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27054",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "12 Kas",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27039",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "06 Eki",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27042",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "06 Eki",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27051",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "30 Eyl",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27045",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "29 Eyl",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27048",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "29 Eyl",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27036",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "26 Eyl",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27033",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "24 Eyl",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27021",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "24 Eyl",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27030",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "23 Eyl",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27009",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "19 Eyl",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27015",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "19 Eyl",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27018",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "19 Eyl",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27027",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "19 Eyl",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27024",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "18 Eyl",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27012",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "17 Eyl",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27003",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "12 Eyl",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27000",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "08 Eyl",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26997",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "08 Eyl",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26994",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "22 Ağu",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26988",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "07 Ağu",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26985",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "06 Ağu",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26982",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "28 Tem",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26979",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "18 Tem",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26976",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "30 Haz",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26973",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "26 Haz",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26970",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "25 Haz",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26991",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "24 Haz",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26955",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "24 Haz",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26958",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "24 Haz",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26961",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "24 Haz",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26964",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "24 Haz",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26967",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "24 Haz",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26952",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "15 Haz",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26949",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "05 Haz",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26946",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "02 Haz",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26943",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "27 May",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26937",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "04 Mar",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26934",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "24 Şub",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26928",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "24 Şub",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26925",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "20 Şub",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26922",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "19 Şub",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26916",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "17 Şub",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26919",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "14 Şub",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26913",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "10 Şub",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26910",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "10 Şub",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26907",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "09 Şub",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26904",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "03 Şub",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26901",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "22 Oca",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/26898",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2025",
+      "liste_tarihi": "09 Oca",
+      "yil": 2025
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27694",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "06 Eki",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27681",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "28 Eyl",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27678",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "28 Eyl",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27672",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "26 Eyl",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27675",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "28 Eyl",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27687",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "25 Eyl",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27669",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "22 Eyl",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27666",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "16 Eyl",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27684",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "22 Eyl",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27660",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "16 Eyl",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27657",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "11 Eyl",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27648",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "11 Ağu",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27642",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "10 Ağu",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27639",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "10 Ağu",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27582",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "20 May",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27663",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "18 Eyl",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27654",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "07 Eyl",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27651",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "24 Ağu",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27633",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "29 Tem",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27630",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "27 Tem",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27627",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "23 Tem",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27624",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "21 Tem",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27612",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "14 Tem",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27606",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "25 Haz",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27600",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "05 Haz",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27597",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "05 Haz",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27603",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "03 Haz",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27576",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "20 May",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27579",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "20 May",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27588",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "20 May",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27585",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "20 May",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27081",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "31 Mar",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27123",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "03 Mar",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27126",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "02 Mar",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27117",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "24 Şub",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27120",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "24 Şub",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27114",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "23 Şub",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27111",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "20 Şub",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27102",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "20 Şub",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27099",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "18 Şub",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27105",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "13 Şub",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27096",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "13 Şub",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27093",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "09 Şub",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27108",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "09 Şub",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27087",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "27 Oca",
+      "yil": 2026
+    },
+    {
+      "url": "https://fbe.yildiz.edu.tr/node/27084",
+      "tur": "duyuru",
+      "kaynak": "duyuru_listesi_2026",
+      "liste_tarihi": "23 Oca",
+      "yil": 2026
+    }
+  ],
+  "arsiv_listesi": [
+    {
+      "baslik": "YTÜ Lisansüstü Eğitim Öğretim Yönetmeliği (2012)",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2012/11/20121113-8.htm",
+      "site_ici": false
+    },
+    {
+      "baslik": "YTÜ Lisansüstü Eğitim Öğretim Yönetmeliği (2014)",
+      "url": "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/YTU%20Lisansustu%20Egitim%20Ogretim%20Yonetmeligi%202014.pdf",
+      "site_ici": true
+    },
+    {
+      "baslik": "YTÜ Lisansüstü Eğitim Öğretim Yönetmeliği (2016)",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2016/12/20161221-4.htm",
+      "site_ici": false
+    },
+    {
+      "baslik": "YTÜ Lisansüstü Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik (2018)",
+      "url": "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/2018%20Ytu%20Lisansustu%20Egitim%20ve%20Ogretim%20Degisiklik%20Maddeleri(1).pdf",
+      "site_ici": true
+    },
+    {
+      "baslik": "YTÜ Lisansüstü Senato Esasları (Nisan 2014)",
+      "url": "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yonetmelik/Senato%20Esaslari%20Nisan%202014.pdf",
+      "site_ici": true
+    },
+    {
+      "baslik": "YTÜ Lisansüstü Senato Esasları (Aralık 2014)",
+      "url": "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Senato%20Esaslar%C4%B1-2015.pdf",
+      "site_ici": true
+    },
+    {
+      "baslik": "YTÜ Lisansüstü Senato Esasları (2016)",
+      "url": "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/YTU%20Lisansustu%20Senato%20Esaslari%20-arsiv%202016.pdf",
+      "site_ici": true
+    },
+    {
+      "baslik": "03 Kasım 2016 Tarihli YTÜ Lisansüstü Senato Esasları",
+      "url": "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/YTU%20LU%20Egitim%20Ogretim%20Yonetmeligi%20ve%20Senato%20Esaslar%C4%B1%202016.pdf",
+      "site_ici": true
+    },
+    {
+      "baslik": "YTÜ Lisansüstü Senato Esasları (2018)",
+      "url": "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/YTU%20Lisansustu%20Egitim%20ve%20Ogretim%20Yonetmeligi%20Senato%20Esaslari-28062018.pdf",
+      "site_ici": true
+    },
+    {
+      "baslik": "YTÜ Lisansüstü Senato Esasları (2020)",
+      "url": "https://www.fbe.yildiz.edu.tr/media/files/Yonetmelik/YTU%20Lisansustu%20Egitim%20ve%20Ogretim%20Yonetmeligi%20Senato%20Esaslari-23_01_2020.pdf.pdf",
+      "site_ici": true
+    },
+    {
+      "baslik": "YTÜ Lisansüstü Senato Esasları (2021) - 12.01.2021",
+      "url": "https://www.fbe.yildiz.edu.tr/media/files/Yonetmelik/YTU%20Lisansustu%20Egitim%20ve%20Ogretim%20Yonetmeligi%20Senato%20Esaslari-04_02_2021.pdf",
+      "site_ici": true
+    },
+    {
+      "baslik": "YTÜ Lisansüstü Senato Esasları (2021) - 30.07.2021",
+      "url": "https://www.fbe.yildiz.edu.tr/media/files/Yonetmelik/YTU%20Lisansustu%20Egitim%20ve%20Ogretim%20Yonetmeligi%20Senato%20Esaslari-30_07_2021.pdf",
+      "site_ici": true
+    },
+    {
+      "baslik": "YTÜ Lisansüstü Senato Esasları (2021) - 31.08.2021",
+      "url": "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yonetmelik/YTU%20Lisansustu%20Egitim%20ve%20Ogretim%20Yonetmeligi%20Senato%20Esaslari-31_08_2021-Guncelleme-21_09_2021.pdf",
+      "site_ici": true
+    },
+    {
+      "baslik": "YTÜ Lisansüstü Senato Esasları (2021) - 29.12.2021",
+      "url": "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yonetmelik/YTU%20Lisansustu%20Egitim%20ve%20Ogretim%20Yonetmeligi%20Senato%20Esaslari-29_12_2021.pdf",
+      "site_ici": true
+    },
+    {
+      "baslik": "YTÜ Lisansüstü Senato Esasları (2022) - 21.06.2022",
+      "url": "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yonetmelik/YTU%20Egitim%20ve%20Ogretim%20Yonetmeligi%20Senato%20Esaslari-21_06_2022.pdf",
+      "site_ici": true
+    },
+    {
+      "baslik": "YTÜ Lisansüstü Senato Esasları (2022) - 15.12.2022",
+      "url": "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yonetmelik/YTU%20Lisansustu%20Egitim%20ve%20Ogretim%20Yonetmeligi%20Senato%20Esaslari-15_12_2022guncel.pdf",
+      "site_ici": true
+    },
+    {
+      "baslik": "YTÜ Lisansüstü Senato Esasları (2023) - 04.07.2023",
+      "url": "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yonetmelik/YTU%20Lisansustu%20Egitim%20ve%20Ogretim%20Yonetmeligi%20Senato%20Esaslari-04_07_2023.pdf",
+      "site_ici": true
+    },
+    {
+      "baslik": "YTÜ Lisansüstü Senato Esasları (2023) - 22.08.2023",
+      "url": "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/YTU%20Lisansustu%20Egitim%20ve%20Ogretim%20Yonetmeligi%20Senato%20Esaslari-22_08_2023.pdf",
+      "site_ici": true
+    },
+    {
+      "baslik": "YTÜ Lisansüstü Senato Esasları (2023) - 19.12.2023",
+      "url": "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Senato%20Esaslar%C4%B1%202023.pdf",
+      "site_ici": true
+    },
+    {
+      "baslik": "Tezsiz Yüksek Lisans Dönem Projesi Esasları (2019)",
+      "url": "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yonetmelik/Tezsiz%20Yuksek%20Lisans%20Donem%20Projesi%20Uygulama%20Esaslari-2019.pdf",
+      "site_ici": true
+    },
+    {
+      "baslik": "YTÜ Lisansüstü Senato Esasları (2024) - 09.07.2024",
+      "url": "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Senato%20Uygulama%20Esaslar%C4%B1-09_07_2024(1).pdf",
+      "site_ici": true
+    },
+    {
+      "baslik": "YTÜ Lisansüstü Senato Esasları (2024) - 19.12.2024",
+      "url": "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/19_12_2024%20tarihli%20Uygulama%20Usul%20ve%20Esaslar%C4%B1.pdf",
+      "site_ici": true
+    },
+    {
+      "baslik": "Tezsiz Yüksek Lisans Dönem Proje Esasları (2024)",
+      "url": "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/donem-projesi-esaslari-2024.pdf",
+      "site_ici": true
+    },
+    {
+      "baslik": "YTÜ Lisansüstü Senato Esasları (2025) - 11.12.2025",
+      "url": "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/11.12.2025-lisansustu-egitim-ve-ogretim-yonetmeligi-uygulama-usul-ve-esaslari.pdf",
+      "site_ici": true
+    }
+  ],
+  "dis_baglantilar": [
+    {
+      "kaynak_sayfa": "https://fbe.yildiz.edu.tr/mevzuat/fbe-lisansustu-yonetmeligi-2024",
+      "metin": "📄 Yönetmeliği Görüntüle",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2024/09/20240902-3.htm"
+    },
+    {
+      "kaynak_sayfa": "https://fbe.yildiz.edu.tr/mevzuat/tezlerin-elektronik-ortam-islemleri",
+      "metin": "🔗 Yönergeyi Görüntüle",
+      "url": "https://tez.yok.gov.tr/UlusalTezMerkezi/tezTeslimKilavuz.jsp"
+    },
+    {
+      "kaynak_sayfa": "https://fbe.yildiz.edu.tr/mevzuat/yok-lisansustu-yonetmeligi-2016",
+      "metin": "📄 Yönetmeliği Görüntüle",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=21510&MevzuatTur=7&MevzuatTertip=5"
+    }
+  ]
+}

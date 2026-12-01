@@ -1,0 +1,11 @@
+BAŞLIK : Tezsiz Yüksek Lisans Programları
+URL    : https://fbe.yildiz.edu.tr/aday-ogrenci/tezsiz-yuksek-lisans-programlari
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## Tezsiz Yüksek Lisans Programlarına Başvuru İçin Adayın Sağlayacağı Koşullar
+
+- Bir lisans diploması sahibi olmak veya başvuru tarihlerinde lisans mezunu olabilecek durumda olmak.
+- Tezsiz yüksek lisans programlarında ALES şartı aranmaz. Başarı sıralaması lisans AGNO’suna göre yapılır.
+- Türkçe tezsiz yüksek lisans programlarına başvuracak adaylarda yabancı dil şartı aranmaz.
