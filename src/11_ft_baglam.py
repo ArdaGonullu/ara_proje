@@ -68,6 +68,8 @@ def main():
     ap.add_argument("--girdi", required=True)
     ap.add_argument("--cikti", required=True)
     ap.add_argument("--aday", type=int, default=10, help="altin_yok için kaç aday içinden süzülecek")
+    ap.add_argument("--genis", type=int, default=0, help="beklenen cevap yazımı için: dinamik kesme YOK, ilk K parça (ör. 10)")
+    ap.add_argument("--ek-yasak", default=None, help="ek sızıntı listesi (jsonl: id, soru) — ör. gerçek soru değerlendirme kümesi")
     a = ap.parse_args()
 
     ayarlar = ayarlari_yukle()
@@ -117,12 +119,15 @@ def main():
     # --- Sızıntı kontrolü: geliştirme + kilitli kümenin bütün soru ifadeleri (bge-m3)
     import numpy as np
     yasak = yasak_sorular()
+    if a.ek_yasak:
+        ek = [json.loads(s) for s in open(VERI.parent / a.ek_yasak, encoding="utf-8") if s.strip()]
+        yasak += [(str(x["id"]), str(x["soru"])) for x in ek]
     yv = np.array([x for i in range(0, len(yasak), 64)
                    for x in istemci.gom([q for _, q in yasak[i:i + 64]], r["embedding_modeli"])], dtype=np.float32)
     yv /= np.linalg.norm(yv, axis=1, keepdims=True)
     logger.info(f"Sızıntı kontrolü için {len(yasak)} yasak soru ifadesi gömüldü")
 
-    sayac = {"yazildi": 0, "esik_alti": 0, "altin_disarida": 0, "yasak_0.90+": 0}
+    sayac = {"yazildi": 0, "esik_alti": 0, "altin_disarida": 0, "yasak_0.85+": 0}
     with open(VERI.parent / a.cikti, "w", encoding="utf-8") as f:
         for no, s in enumerate(sorular, 1):
             soru = s["soru"]
@@ -131,7 +136,7 @@ def main():
             vn = np.asarray(v, dtype=np.float32); vn /= np.linalg.norm(vn)
             benz = yv @ vn; j = int(benz.argmax())
             yasak_en_yakin = {"id": yasak[j][0], "soru": yasak[j][1], "kosinus": round(float(benz[j]), 3)}
-            k = a.aday if s.get("tur") == "altin_yok" else r["getirilecek_parca"]
+            k = a.genis or (a.aday if s.get("tur") == "altin_yok" else r["getirilecek_parca"])
             sonuclar = indeks.ara(v, k, sorgu_metni=soru)
             rr = list(getattr(indeks, "son_rerank_puanlari", None) or [])
             if s.get("tur") == "altin_yok":
@@ -140,7 +145,8 @@ def main():
                 rr = [rr[i] for i in tut][:r["getirilecek_parca"]] if rr else rr
             en_iyi_rr = rr[0] if rr else None
             esik_alti = bool(esik is not None and en_iyi_rr is not None and en_iyi_rr < esik)
-            sonuclar = sor.dinamik_kes(sonuclar, rr, r.get("dinamik_k"))
+            if a.genis: sonuclar, rr = sonuclar[:a.genis], rr[:a.genis]
+            else: sonuclar = sor.dinamik_kes(sonuclar, rr, r.get("dinamik_k"))
             baglam = sor.baglam_olustur(sonuclar, bool(r.get("tarih_notu")), bool(r.get("tarih_etiketi")))
             tarih = datetime.strptime(s["tarih"], "%Y-%m-%d") if s.get("tarih") else None
             sistem = sor.sistem_talimati(surum, tarih)
@@ -157,8 +163,8 @@ def main():
             f.write(json.dumps(kayit, ensure_ascii=False) + "\n")
             sayac["yazildi"] += 1
             sayac["esik_alti"] += esik_alti
-            sayac["yasak_0.90+"] += yasak_en_yakin["kosinus"] >= 0.90
-            sayac["altin_disarida"] += (s.get("tur") not in ("altin_yok", "kapsam_disi") and altin and sira is None)
+            sayac["yasak_0.85+"] += yasak_en_yakin["kosinus"] >= 0.85
+            sayac["altin_disarida"] += bool(s.get("tur") not in ("altin_yok", "kapsam_disi") and altin and sira is None)
             if no % 25 == 0 or no == len(sorular):
                 logger.info(f"[{no}/{len(sorular)}] {sayac}")
     logger.info(f"FT BAĞLAM BİTTİ → {a.cikti} | {sayac}")

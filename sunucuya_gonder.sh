@@ -6,6 +6,6 @@
 cd "$(dirname "$0")"
 rsync -av \
   --exclude ".venv" --exclude "__pycache__" --exclude ".DS_Store" \
-  --exclude "veri/ham" --exclude "veri/indeks" --exclude "veri/degerlendirme" --exclude "veri/degerlendirme_titan" \
+  --exclude "veri/ham" --exclude "veri/indeks" --exclude "veri/degerlendirme" --exclude "veri/degerlendirme_titan" --exclude "veri/web_disa_aktarim" \
   --exclude "loglar" --exclude "config.yerel.yaml" --exclude "yedek" \
   ./ titan:~/fbe-rag/proje/

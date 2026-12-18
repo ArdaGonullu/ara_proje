@@ -1,0 +1,266 @@
+{
+ "G091": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "zaman",
+  "gerekce": "2014-2015 Güz–2016-2017 Güz dönemi kuralı yerine önceki dönemin makale veya bildiri seçenekli kuralını vermiş, indeks şartı yok."
+ },
+ "G092": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "zaman",
+  "gerekce": "Geçmiş 10 Temmuz 2026 törenini gelecek tören gibi sunmuş."
+ },
+ "G093": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "YL için CB eşiği ve 65'in geçer olduğu doğru; doktora ayrımı belirtilmemiş."
+ },
+ "G094": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "C1, devlet üniversitesi/Yunus Emre, 2 yıl geçerlilik ve muafiyet doğru verilmiş."
+ },
+ "G095": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "26 Aralık Cumartesi doğru verilmiş (satır tekrarı var)."
+ },
+ "G096": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Başvuru tarihleri içinde mezun olabilecek durumda olanların başvurabileceği doğru; YÖK sisteminde mezun görünme ayrıntısı açık değil."
+ },
+ "G097": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "Sınav salonlarında yapıldığını ve online savunmaya dair hüküm olmadığını belirtip Enstitüye yönlendirmiş."
+ },
+ "G098": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "zaman",
+  "gerekce": "2015 Güz kaydı için doğru dönemin indeksli makale şartı yerine eski makale veya bildiri kuralını uygulamış."
+ },
+ "G099": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "e-Enstitü Belge Talebi adımları doğru; harç borcu notu eksik."
+ },
+ "G100": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "zaman",
+  "gerekce": "Süreç doğru ancak geçmiş Ağustos–Eylül 2026 tarihlerini geçtiğini belirtmeden 'yapılmalıdır' diye sunmuş."
+ },
+ "G101": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "C1 şartı, iki yarıyıl süre ve yurt içi mezun muafiyeti doğru."
+ },
+ "G102": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "e-Enstitü modülleri eksiksiz sayılmış, ders kaydı hatası yok."
+ },
+ "G103": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "kapsam_disi",
+  "gerekce": "Lisansın kapsam dışı olduğunu belirtmeden lisansüstü ekle-sil tarihlerini vermiş."
+ },
+ "G104": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "26 Aralık Cumartesi doğru verilmiş."
+ },
+ "G105": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Tezli için 55 ve tezsizde ALES aranmadığı doğru; tezsiz istisnası ve GMAT/GRE eksik."
+ },
+ "G106": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "zaman",
+  "gerekce": "Süreç doğru ancak geçmiş Güz başvuru tarihlerini geçtiğini belirtmeden talimat gibi sunmuş."
+ },
+ "G107": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "kapsam_disi",
+  "gerekce": "Lisansın kapsam dışı olduğunu belirtmeden lisansüstü ekle-sil tarihlerini vermiş."
+ },
+ "G108": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "zaman",
+  "gerekce": "Geçmiş 10 Temmuz 2026 törenini gelecek tören gibi sunmuş."
+ },
+ "G109": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "konu_kaymasi",
+  "gerekce": "Konum/ulaşım yerine iletişim kanallarını anlatmış."
+ },
+ "G110": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "konu_kaymasi",
+  "gerekce": "Konum/ulaşım yerine iletişim kanallarını anlatmış."
+ },
+ "G111": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "e-Enstitü değişiklik talebi adımları ve ıslak imza gerekmediği doğru; 3 iş günü iletim süreleri eksik."
+ },
+ "G112": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "Sınav döneminin ilk haftasının son iş günü, öğretim üyesine teslim ve e-Enstitü başvurusu doğru."
+ },
+ "G113": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "e-Enstitü Belge Talebi adımları doğru; harç borcu notu eksik."
+ },
+ "G114": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "70/50/ortalama 70 doğru; yazılıdan kalanın sözlüye giremeyeceği eksik."
+ },
+ "G115": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Öğrenci adımları doğru; danışmanın toplantı bilgisi girmesi ve sonraki süreç eksik."
+ },
+ "G116": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "YL 3 ay, doktora 6 ay, bir defaya mahsus doğru; aynı jüri önünde yeniden savunma eksik."
+ },
+ "G117": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "zaman",
+  "gerekce": "OBS ve ABD süreci doğru ancak geçmiş 16.09.2026 son tarihini güncel son tarih gibi sunmuş."
+ },
+ "G118": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "C1, kurum şartı, 2 yıl ve muafiyet doğru verilmiş."
+ },
+ "G119": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "55 ve sayısal puan doğru, tezsizde ALES aranmadığı doğru; istisna ve GMAT/GRE eksik."
+ },
+ "G120": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "eksik_kosul",
+  "gerekce": "İlk 3 derece koşulları doğru ancak YTÜ/QS-THE sıralaması üniversite kısıtı ve onur derecesi şartı eksik."
+ },
+ "G121": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "C1 şartı, iki yarıyıl süre ve muafiyetler doğru."
+ },
+ "G122": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "Güz finalleri 28 Aralık–7 Ocak doğru; Bahar tarihleri ayrıca etiketli verilmiş."
+ },
+ "G123": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "eksik_kosul",
+  "gerekce": "Başlangıç doğru ama Güz final bitişi verilmemiş, 7 Ocak not girişi başlangıcı olarak etiketlenmiş."
+ },
+ "G124": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Salon kuralı ve online savunma hükmü olmadığı doğru; Enstitüye danışma önerisi yok."
+ },
+ "G125": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Evet ve mezun olabilecek durumda olma koşulu doğru; YÖK sistemi ayrıntısı açık değil."
+ },
+ "G126": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "Teslim süresi, öğretim üyesine teslim ve e-Enstitü başvurusu doğru."
+ },
+ "G127": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Değişiklik talebi adımları doğru; onay/ıslak imza gerekmediği ve iletim süreleri eksik."
+ },
+ "G128": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "zaman",
+  "gerekce": "Süreç ve belgeler doğru ancak geçmiş 16.09.2026 son tarihini güncel gibi sunmuş."
+ },
+ "G129": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "70/50/ortalama 70 doğru; yazılıdan kalanın sözlüye giremeyeceği eksik."
+ },
+ "G130": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "Süreler, bir defaya mahsusluk ve aynı jüri önünde yeniden savunma doğru."
+ },
+ "G131": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Öğrenci başvuru adımları doğru; danışman/jüri sonraki süreci eksik."
+ },
+ "G132": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "eksik_kosul",
+  "gerekce": "İlk 3 derece koşulları doğru ancak üniversite kısıtı ve asgari ALES/dil şartı belirtilmemiş."
+ },
+ "G133": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "e-Enstitü modülleri eksiksiz sayılmış, ders kaydı hatası yok."
+ },
+ "G134": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "YL için CB eşiği ve 65'in geçer olduğu doğru; doktora ayrımı belirtilmemiş."
+ }
+}

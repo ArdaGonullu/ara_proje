@@ -10,6 +10,8 @@ ve şunlar karşılaştırılır:
   • olay sırası doğru mu (kaynaklar metinden önce; kapsam dışında kaynak/metin yok)
   • ret cümlesi akışta hiç görünmüyor mu, 'bilgi_yok' / temizlik bayrakları doğru mu
   • gösterilen reranker puanı cevapla()'nın kullandığıyla aynı mı
+  • SAHNE ARKASI verisi tutarlı mı: modele giden parçalar reranker sırasının başı mı, puanlar kaynaklarla
+    ve cevapla()'nın en iyi puanıyla aynı mı, eşik / dinamik kesme kararları puanlarla uyumlu mu, süreler toplamı aşıyor mu
 
 Cevap modeli (8080) KULLANILMAZ: model yerine üç sabit senaryodan birini yazan bir "kayıt cihazı" konur
 (normal cevap / sonuna ret cümlesi eklenmiş cevap / yalnızca ret cümlesi). Böylece sonuç modelin
@@ -29,6 +31,7 @@ import json
 import random
 import sys
 import time
+from collections import Counter
 from importlib import import_module
 from pathlib import Path
 
@@ -77,6 +80,103 @@ class KayitCihazi:
 
 def deger(metin):
     return yaml.safe_load(metin)
+
+
+def sahne_kontrol(olaylar, mutfak):
+    """Sahne arkası olaylarının cevapla()'nın gerçekte yaptığıyla tutarlı olup olmadığını denetler.
+    Döndürür: hata listesi (boş = tutarlı)."""
+    h = []
+    turler = [o["tur"] for o in olaylar]
+    if turler[-1] != "bitti":
+        return h
+    b = olaylar[-1]["veri"]
+    sahneler = [o["veri"] for o in olaylar if o["tur"] == "sahne"]
+    tamam = [x for x in sahneler if x.get("asama") == "tamam"]
+    arama = [x for x in sahneler if x.get("asama") == "arama"]
+    if len(tamam) != 1 or turler[-2] != "sahne":
+        return h + ["'tamam' sahnesi tek ve bitti'den hemen önce değil"]
+    if any(x.get("hata") for x in sahneler):
+        return h + ["sahne üretilirken hata: " + "; ".join(x["hata"] for x in sahneler if x.get("hata"))]
+    t = tamam[0]
+    kd = b["kapsam_disi"]
+    if kd and arama:
+        h.append("kapsam dışında 'arama' sahnesi geldi")
+    if not kd:
+        if len(arama) != 1:
+            h.append("'arama' sahnesi yok ya da birden fazla")
+        else:
+            i = turler.index("sahne")
+            if turler[i - 1] != "kaynaklar" or ("metin" in turler and turler.index("metin") < i):
+                h.append("'arama' sahnesi kaynaklardan hemen sonra / metinden önce değil")
+    if t["esik"]["gecti"] == kd:
+        h.append("sahnedeki eşik kararı kapsam dışı kararıyla çelişiyor")
+    sec = [a for a in t["aramalar"] if a["secildi"]]
+    if t["aramalar"] and len(sec) != 1:
+        return h + ["seçili arama sayısı 1 değil"]
+    kaynak = next((o["veri"] for o in olaylar if o["tur"] == "kaynaklar"), [])
+    if sec:
+        ad = sec[0]["adaylar"]
+        ids = [x["chunk_id"] for x in ad]
+        rr_var = mutfak.indeks.reranker_aday and ad and ad[0]["rr"] is not None
+        if rr_var:
+            if [x["rr_sirasi"] for x in ad] != list(range(1, len(ad) + 1)):
+                h.append("adaylar reranker sırasına dizilmemiş")
+            if any(ad[i]["rr"] < ad[i + 1]["rr"] for i in range(len(ad) - 1)):
+                h.append("reranker puanları azalan sırada değil")
+            if b.get("en_iyi_rr") is not None and abs(ad[0]["rr"] - b["en_iyi_rr"]) > 1e-4:
+                h.append(f"sahnedeki en iyi puan {ad[0]['rr']} ≠ cevapla() {b['en_iyi_rr']}")
+        komsu_idleri = {c["chunk_id"] for c in t["komsu"]}
+        secilen_idler = [x["chunk_id"] for x in ad if x["durum"] == "modele_gitti"]
+        if not kd and secilen_idler != ids[:len(secilen_idler)]:
+            h.append("reranker sırasıyla modele gidenler sıranın başı değil")
+        if not kd and [k["chunk_id"] for k in kaynak if k["chunk_id"] not in komsu_idleri] != secilen_idler:
+            h.append("komşular çıkarılınca modele giden liste reranker seçimiyle aynı değil")
+        if not mutfak.ayarlar["rag"].get("komsu_parca") and komsu_idleri:
+            h.append("komşu parça kapalıyken sahnede komşu var")
+        for k in kaynak:
+            x = next((x for x in ad if x["chunk_id"] == k["chunk_id"]), None)
+            if k["chunk_id"] in komsu_idleri:
+                if x is not None and x["durum"] != "komsu_olarak_gitti":
+                    h.append(f"[{k['n']}] komşu ama adaylarda '{x['durum']}' görünüyor")
+                continue
+            if x is None:
+                h.append(f"[{k['n']}] ne adaylarda ne komşularda")
+                continue
+            if x["durum"] != "modele_gitti" or x.get("n") != k["n"]:
+                h.append(f"[{k['n']}] sahnede 'modele_gitti' olarak görünmüyor")
+            if rr_var and k.get("rerank_puani") is not None and abs(k["rerank_puani"] - x["rr"]) > 1e-4:
+                h.append(f"[{k['n']}] kaynak puanı {k['rerank_puani']} ≠ sahne {x['rr']}")
+        durumlar = Counter(x["durum"] for x in ad)
+        if kd and set(durumlar) - {"esik_alti"}:
+            h.append(f"kapsam dışında beklenmeyen durumlar: {dict(durumlar)}")
+        k_ = mutfak.ayarlar["rag"]["getirilecek_parca"]
+        if rr_var and not kd:
+            for x in ad:
+                disarda = x["rr_sirasi"] > k_
+                if disarda and x["durum"] not in ("ilk_k_disinda", "komsu_olarak_gitti"):
+                    h.append(f"{x['chunk_id']} ilk {k_} dışında ama durumu '{x['durum']}'")
+                if not disarda and x["durum"] == "ilk_k_disinda":
+                    h.append(f"{x['chunk_id']} ilk {k_} içinde ama 'ilk_k_disinda'")
+        d = t["dinamik"]
+        if rr_var and not kd and d.get("sinir_puan") is not None:
+            for x in ad:
+                if x["durum"] == "dinamik_kesildi" and x["rr"] >= d["sinir_puan"]:
+                    h.append(f"{x['chunk_id']} sınırın üstünde ({x['rr']} ≥ {d['sinir_puan']}) ama kesildi")
+                if x["durum"] == "modele_gitti" and x["rr_sirasi"] > d["en_az"] and x["rr"] < d["sinir_puan"]:
+                    h.append(f"{x['chunk_id']} sınırın altında ama modele gitti")
+    z = t.get("zaman") or {}
+    for a in ("embedding", "arama") + (("reranker",) if mutfak.indeks.reranker_aday else ()):
+        if a not in z:
+            h.append(f"süre yok: {a}")
+    if not kd and not ("okuma" in z and "yazma" in z):
+        h.append("okuma/yazma süresi yok")
+    if "toplam" in z:
+        parca = sum(v for a, v in z.items() if a not in ("toplam", "diger", "yazma_hizi"))
+        if parca > z["toplam"] + 0.01:
+            h.append(f"aşama süreleri toplamı ({parca:.3f}) toplamdan ({z['toplam']}) büyük")
+        if abs(z["toplam"] - b["sure"]) > 0.01:
+            h.append("sahnedeki toplam süre bitti'dekiyle aynı değil")
+    return h
 
 
 def main():
@@ -180,6 +280,7 @@ def main():
                 if a.get("en_iyi_rr") is not None and b.get("en_iyi_rr") is not None \
                         and abs(a["en_iyi_rr"] - b["en_iyi_rr"]) > 0.05:
                     bilgi_notlari.append(f"reranker puanı iki çalıştırmada {a['en_iyi_rr']:.3f} / {b['en_iyi_rr']:.3f}")
+            hatalar += [f"sahne: {x}" for x in sahne_kontrol(olaylar, mutfak)]
 
         durum = "AYNI"
         if hatalar and any(h.startswith(("modele giden", "parça listesi")) for h in hatalar):

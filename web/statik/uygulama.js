@@ -1,5 +1,6 @@
 /* FBE Mevzuat Asistanı — öğrenci arayüzü.
    Akış: POST /api/sor → SSE olayları (sira, durum, kaynaklar, metin, bitti, hata) → ekran.
+   Cevap bitince [n]'e basmak "atıf önizleme kartını" açar: parça metni, kapının işaretlediği dayanak cümlesiyle.
    Cevap metni HTML'e çevrilmeden önce her zaman kaçışlanır (escape); yalnızca **kalın**, madde listeleri
    ve [n] atıfları biçimlendirilir. Soru metni adres çubuğuna (URL) asla yazılmaz. */
 "use strict";
@@ -19,12 +20,16 @@ function atiflariBul(metin) {
   return bulunan;
 }
 
-function satirIci(kacisli, gecerliNolar) {
+/* sayac: cevaptaki atıfların görünme sırası (data-i). Kapının 'vurgular' listesi aynı sırayla gelir
+   ([1, 4] grubu iki atıf sayılır; geçersiz numara da sırayı ilerletir). */
+function satirIci(kacisli, gecerliNolar, sayac = { i: 0 }) {
   let s = kacisli.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
-  s = s.replace(ATIF_RE, (_, grup) => grup.split(/\s*,\s*/).map((n) => (
-    gecerliNolar.has(Number(n))
-      ? `<a href="#k${n}" class="atif" data-n="${n}" aria-label="Kaynak ${n}">${n}</a>`
-      : `<span class="atif">${n}</span>`)).join(""));
+  s = s.replace(ATIF_RE, (_, grup) => grup.split(/\s*,\s*/).map((n) => {
+    const i = sayac.i++;
+    return gecerliNolar.has(Number(n))
+      ? `<a href="#k${n}" class="atif" data-n="${n}" data-i="${i}" aria-controls="atif-kart" aria-label="Kaynak ${n}">${n}</a>`
+      : `<span class="atif">${n}</span>`;
+  }).join(""));
   return s;
 }
 
@@ -33,8 +38,9 @@ function mdHtml(metin, gecerliNolar, akarken) {
   let m = String(metin).replace(/\r/g, "");
   if (akarken && (m.match(/\*\*/g) || []).length % 2 === 1) m = m.replace(/\*\*(?!.*\*\*)/s, "");
   let html = "", liste = null, paragraf = [];
+  const sayac = { i: 0 };
   const paragrafBitir = () => {
-    if (paragraf.length) { html += `<p>${satirIci(kacis(paragraf.join(" ")), gecerliNolar)}</p>`; paragraf = []; }
+    if (paragraf.length) { html += `<p>${satirIci(kacis(paragraf.join(" ")), gecerliNolar, sayac)}</p>`; paragraf = []; }
   };
   const listeBitir = () => { if (liste) { html += `</${liste}>`; liste = null; } };
   for (const ham of m.split("\n")) {
@@ -44,18 +50,18 @@ function mdHtml(metin, gecerliNolar, akarken) {
     if ((x = s.match(/^[*\-•]\s+(.*)$/))) {
       paragrafBitir();
       if (liste !== "ul") { listeBitir(); html += "<ul>"; liste = "ul"; }
-      html += `<li>${satirIci(kacis(x[1]), gecerliNolar)}</li>`;
+      html += `<li>${satirIci(kacis(x[1]), gecerliNolar, sayac)}</li>`;
       continue;
     }
     if ((x = s.match(/^(\d{1,2})[.)]\s+(.*)$/))) {
       paragrafBitir();
       if (liste !== "ol") { listeBitir(); html += x[1] === "1" ? "<ol>" : `<ol start="${Number(x[1])}">`; liste = "ol"; }
-      html += `<li>${satirIci(kacis(x[2]), gecerliNolar)}</li>`;
+      html += `<li>${satirIci(kacis(x[2]), gecerliNolar, sayac)}</li>`;
       continue;
     }
     if ((x = s.match(/^#{1,6}\s+(.*)$/))) {
       paragrafBitir(); listeBitir();
-      html += `<p><strong>${satirIci(kacis(x[1]), gecerliNolar)}</strong></p>`;
+      html += `<p><strong>${satirIci(kacis(x[1]), gecerliNolar, sayac)}</strong></p>`;
       continue;
     }
     listeBitir();
@@ -108,7 +114,36 @@ if (typeof document !== "undefined") document.addEventListener("DOMContentLoaded
     diger: $("#diger-kaynaklar"), digerListesi: $("#diger-listesi"), digerBaslik: $("#diger-baslik"), digerEk: $("#diger-ek"),
     duyuru: $("#duyuru"), tema: $("#tema"), yaziBoyutu: $("#yazi-boyutu"),
     yenidenDene: $("#yeniden-dene"), bakimZaman: $("#bakim-zaman"), marka: $("#marka"),
+    gb: $("#geri-bildirim"), gbDurum: $("#gb-durum"), gbFormu: $("#gb-yorum-formu"), gbYorum: $("#gb-yorum"),
+    rozetUzman: $("#rozet-uzman"), testKarti: $("#test-karti"), testIlerleme: $("#test-ilerleme"),
+    testBasla: $("#test-basla"), soruEtiketi: $("#soru-etiketi"), uzmanMeta: $("#uzman-meta"),
+    deg: $("#deg-paneli"), degFormu: $("#deg-formu"), degKaynakGrup: $("#deg-kaynak-grup"),
+    degKaynaklar: $("#deg-kaynaklar"), dogruParcaGrup: $("#dogru-parca-grup"), degDogruParca: $("#deg-dogru-parca"),
+    kucukEksik: $("#kucuk-eksik"), dogrusu: $("#dogrusu"), dogrusuIpucu: $("#dogrusu-ipucu"), degNot: $("#deg-not"),
+    degKaydet: $("#deg-kaydet"), degSonraki: $("#deg-sonraki"), degAtla: $("#deg-atla"), degDurum: $("#deg-durum"),
+    atifKart: $("#atif-kart"), akNo: $("#atif-kart-no"), akAd: $("#atif-kart-ad"), akTur: $("#atif-kart-tur"),
+    akSatir: $("#atif-kart-satir"), akMetin: $("#atif-kart-metin"), akNot: $("#atif-kart-not"),
+    akAc: $("#atif-kart-ac"), akListede: $("#atif-kart-listede"), akKapat: $("#atif-kart-kapat"),
+    sahne: $("#sahne"), sahneSure: $("#sahne-sure"), sahneSorgu: $("#sahne-sorgu"), sahneKarar: $("#sahne-karar"),
+    sahneAdaylar: $("#sahne-adaylar"), sahneIpucu: $("#sahne-ipucu"),
   };
+  let uzman = false;
+  const atlananTestler = [];
+  fetch("/api/oturum", { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).then((d) => {
+    uzman = Boolean(d && (d.rol === "uzman" || d.rol === "yonetici"));
+    document.body.classList.toggle("uzman", uzman);
+    el.rozetUzman.hidden = !uzman;
+    el.testKarti.hidden = !uzman;
+    if (uzman) ilerlemeYukle();
+  }).catch(() => {});
+
+  const sayi = (x, h = 2) => (typeof x === "number" ? x.toFixed(h).replace(".", ",") : "—");
+  const isaretli = (x, h = 1) => (typeof x === "number" ? (x >= 0 ? "+" : "−") + Math.abs(x).toFixed(h).replace(".", ",") : "—");
+  function kisaAd(k) {
+    if (k.madde_no) return `Md. ${k.madde_no}`;
+    const t = k.bolum || k.baslik || "Belge";
+    return t.length > 38 ? t.slice(0, 36) + "…" : t;
+  }
 
   /* Tercihler: tarayıcı saklamazsa (gizli mod vb.) sessizce varsayılana döner */
   const tercih = {
@@ -193,6 +228,8 @@ if (typeof document !== "undefined") document.addEventListener("DOMContentLoaded
     el.metin.innerHTML = mdHtml(aktif.metin, aktif.nolar, akarken);
   }
 
+  const acYazisi = (b) => (b.tur === "Duyuru" ? "Duyuruyu aç" : b.tur === "Bilgi sayfası" ? "Sayfayı aç" : "Belgeyi aç");
+
   function kaynaklariCiz() {
     const k = aktif.kaynaklar;
     el.kaynaklar.hidden = k.length === 0;
@@ -203,10 +240,14 @@ if (typeof document !== "undefined") document.addEventListener("DOMContentLoaded
     const kart = (g, anaListe) => {
       const b = g.belge;
       const tur = [b.tur, b.tarih].filter(Boolean).join(" · ");
-      const acYazi = b.tur === "Duyuru" ? "Duyuruyu aç" : b.tur === "Bilgi sayfası" ? "Sayfayı aç" : "Belgeyi aç";
+      const acYazi = acYazisi(b);
       const ac = b.url ? `<a class="kaynak-ac" href="${kacis(b.url)}" target="_blank" rel="noopener noreferrer">${acYazi}${IKON.ac}<span class="gorunmez"> (yeni sekmede açılır)</span></a>` : "";
-      const satirlar = g.satirlar.map((s) =>
-        `<li id="k${s.n}"><span class="no">${s.n}</span><span>${kacis(satirEtiketi(s))}</span></li>`).join("");
+      const satirlar = g.satirlar.map((s) => {
+        if (!uzman) return `<li id="k${s.n}"><span class="no">${s.n}</span><span>${kacis(satirEtiketi(s))}</span></li>`;
+        const puan = typeof s.rerank_puani === "number" ? `${sayi(s.uygunluk)} (ham ${isaretli(s.rerank_puani)})` : (s.komsu ? "komşu parça" : "—");
+        return `<li id="k${s.n}" class="satir-uzman"><span class="no">${s.n}</span><span>${kacis(satirEtiketi(s))}${s.komsu ? ' <span class="soluk">(komşu)</span>' : ""}</span><span class="puan">${puan}</span>`
+          + `<details class="parca-ac"><summary>Parçayı gör</summary><div class="parca-baglam">${kacis(s.baglam_basligi || "")}</div><div class="parca-metin">${kacis(s.metin || "")}</div></details></li>`;
+      }).join("");
       const pdf = anaListe && b.pdf && g.satirlar.some((s) => s.madde_no)
         ? `<p class="pdf-not">PDF’de sayfa numarası yok; belgeyi açınca madde numarasıyla arayın (örn. “Madde ${kacis(g.satirlar[0].madde_no)}”).</p>` : "";
       return `<div class="kart kaynak"><div class="kaynak-ust"><div class="kaynak-ad"><div class="ad">${kacis(b.baslik || "Belge")}</div><div class="tur">${kacis(tur)}</div></div>${ac}</div><ul class="kaynak-satirlar">${satirlar}</ul>${pdf}</div>`;
@@ -222,14 +263,260 @@ if (typeof document !== "undefined") document.addEventListener("DOMContentLoaded
 
   function durumKarti(html) { el.durumAlani.innerHTML = html; }
 
+  /* ---------- Sahne arkası (uzman/yönetici): süre çubuğu, sorgu, aday tablosu ---------- */
+  const SURE_PARCALARI = [   // renk varlığı izler (sabit sıra): arama 1, reranker 2, okuma 3, yazma 4, yeniden yazma 5
+    ["arama", "Arama (embedding + kelime)", "seri-1", (z) => (z.embedding || 0) + (z.arama || 0)],
+    ["reranker", "Reranker", "seri-2", (z) => z.reranker || 0],
+    ["yeniden_yazma", "Sorguyu yeniden yazma", "seri-5", (z) => z.yeniden_yazma || 0],
+    ["okuma", "Girdiyi okuma", "seri-3", (z) => z.okuma || 0],
+    ["yazma", "Yazma", "seri-4", (z) => z.yazma || 0],
+    ["diger", "Diğer", "seri-notr", (z) => z.diger || 0],
+  ];
+  const DURUMLAR = {
+    modele_gitti: ["Modele gitti", "seri-1"], komsu_olarak_gitti: ["Komşu olarak gitti", "seri-3"],
+    dinamik_kesildi: ["Dinamik kesmeyle atıldı", "seri-2"], ilk_k_disinda: ["İlk 5'in dışında", ""],
+    esik_alti: ["Eşik altı", ""], kullanilmadi: ["Kullanılmadı", ""],
+  };
+  el.sahne.addEventListener("toggle", () => tercih.yaz("fbe_sahne_acik", el.sahne.open ? "1" : "0"));
+  function sahneCiz() {
+    const v = aktif.sahne;
+    if (!uzman || !v) return;
+    if (el.sahne.hidden) { el.sahne.open = tercih.oku("fbe_sahne_acik", "0") === "1"; el.sahne.hidden = false; }
+    // Süre
+    const z = v.zaman;
+    if (z && typeof z.toplam === "number") {
+      const parcalar = SURE_PARCALARI.map(([a, ad, renk, f]) => [a, ad, renk, f(z)]).filter((p) => p[3] >= 0.01);
+      const top = parcalar.reduce((t, p) => t + p[3], 0) || 1;
+      el.sahneSure.innerHTML = `<div class="sure-cubuk" role="img" aria-label="${kacis(parcalar.map((p) => `${p[1]} ${sayi(p[3])} sn`).join(", "))}">`
+        + parcalar.map((p) => `<span class="sure-parca ${p[2]}" data-oran="${p[3] / top}" data-ipucu="${kacis(`${p[1]}: ${sayi(p[3])} sn (%${Math.round(100 * p[3] / top)})`)}"></span>`).join("")
+        + `</div><ul class="lejant">${parcalar.map((p) => `<li><span class="kutu ${p[2]}"></span>${kacis(p[1])} <span class="deger">${sayi(p[3])} sn</span></li>`).join("")}</ul>`
+        + `<p class="sure-ozet">Toplam ${sayi(z.toplam, 1)} sn`
+        + (typeof z.yazma_hizi === "number" ? ` · yazma hızı ${sayi(z.yazma_hizi, 0)} token/sn` : "")
+        + (typeof aktif.kuyrukBekleme === "number" ? ` · bundan önce kuyrukta bekleme ${sayi(aktif.kuyrukBekleme, 1)} sn` : "") + "</p>";
+      el.sahneSure.querySelectorAll(".sure-parca").forEach((p) => { p.style.flex = `${Number(p.dataset.oran)} 0 0`; });
+    } else {
+      el.sahneSure.innerHTML = `<p class="sahne-not">Süreler cevap bitince görünür.</p>`;
+    }
+    // Sorgu
+    const g = v.genisletme || {};
+    const ek = (g.eklenen || []).map((e) => `<span class="sozluk-cip">${kacis(e.ifade)} → ${kacis(e.karsilik)}</span>`).join("");
+    const aa = v.arama_ayari || {};
+    const yontem = String(aa.yontem || "").startsWith("agirlik:") ? `hibrit arama (kelime ağırlığı ${String(aa.yontem).split(":")[1].replace(".", ",")})` : (aa.yontem || "arama");
+    const yeni = (v.aramalar || []).find((a) => a.tur === "yeniden_yazilmis");
+    el.sahneSorgu.innerHTML = (ek ? `<div class="sozluk-cipler">${ek}</div>` : `<p class="sahne-not">Sözlükte eşleşen günlük ifade yok.</p>`)
+      + (yeni ? `<p class="sahne-not">Soru mevzuat diline çevrilip yeniden arandı: “${kacis(yeni.ek_metin || "")}” — ${yeni.secildi ? "yeni arama kullanıldı" : "ilk arama daha iyiydi, o kullanıldı"}.</p>` : "")
+      + `<p class="sahne-not">${kacis(yontem)} → ilk ${aa.reranker_aday || "?"} aday reranker ile yeniden sıralandı`
+      + (aa.eski_ceza ? ` (eski dönem duyurularına −${sayi(aa.eski_ceza, 0)})` : "") + ` → ilk ${aa.getirilecek_parca || 5} içinden dinamik kesme.</p>`;
+    // Karar: adım adım
+    const e = v.esik || {}, d = v.dinamik || {};
+    const secili = (v.aramalar || []).find((a) => a.secildi) || (v.aramalar || [])[0];
+    const giden = secili ? secili.adaylar.filter((x) => x.durum === "modele_gitti").length : 0;
+    const komsu = (v.komsu || []).length;
+    const fark = typeof d.sinir_puan === "number" && typeof e.en_iyi_rr === "number" ? e.en_iyi_rr - d.sinir_puan : null;
+    const adaySayisi = secili ? secili.adaylar.length : 0;
+    const adimlar = [`<strong>Arama:</strong> ${adaySayisi} aday parça bulundu ve reranker modeli soruyla ne kadar ilgili olduklarına göre puanladı (yüksek puan = daha ilgili).`];
+    if (!e.gecti) {
+      adimlar.push(`<strong>Kapsam kontrolü:</strong> en iyi adayın puanı ${isaretli(e.en_iyi_rr, 2)}, kapsam eşiği ${isaretli(e.esik, 1)}. En iyi aday bile eşiğin altında kaldığı için soru <strong>kapsam dışı</strong> sayıldı.`);
+      adimlar.push("Model hiç çağrılmadı; kullanıcıya kapsam dışı mesajı gösterildi.");
+    } else {
+      adimlar.push(`<strong>Kapsam kontrolü:</strong> en iyi adayın puanı ${isaretli(e.en_iyi_rr, 2)}, kapsam eşiği ${isaretli(e.esik, 1)} → eşiğin üstünde, soru cevaplanabilir.`);
+      adimlar.push(`<strong>Seçim:</strong> en yüksek puanlı ${aa.getirilecek_parca || 5} aday alındı`
+        + (fark !== null ? `; bunlardan en iyiden ${sayi(fark, 0)} puandan fazla geride kalanlar atıldı (kesme sınırı ${isaretli(d.sinir_puan, 2)}, en az ${d.en_az} parça kalır).` : "."));
+      adimlar.push(`<strong>Cevap:</strong> modele ${giden} parça gitti${komsu ? ` (+${komsu} komşu parça)` : ""}; model yalnızca bunları okuyarak yazdı.`);
+    }
+    el.sahneKarar.innerHTML = adimlar.map((a) => `<li>${a}</li>`).join("");
+
+    // Puan şeridi (tek grafik) + aday listesi
+    const neden = (a, ar) => {
+      if (a.durum === "kullanilmadi") return "Bu arama kullanılmadı.";
+      if (a.durum === "esik_alti") return a.rr_sirasi === 1 ? `En iyi aday bu; puanı kapsam eşiğinin (${isaretli(e.esik, 1)}) altında → soru kapsam dışı sayıldı.` : "Soru kapsam dışı sayıldığı için kullanılmadı.";
+      if (a.durum === "komsu_olarak_gitti") return "Puanı düşüktü ama modele giden bir maddenin devamı olduğu için eklendi.";
+      if (a.durum === "ilk_k_disinda") return `Sırası ${a.rr_sirasi}; yalnızca ilk ${aa.getirilecek_parca || 5} adaya bakılır.`;
+      const geri = typeof e.en_iyi_rr === "number" && typeof a.rr === "number" ? e.en_iyi_rr - a.rr : null;
+      if (a.durum === "dinamik_kesildi") return `En iyiden ${sayi(geri, 1)} puan geride (izin verilen ${sayi(fark, 0)}) → atıldı.`;
+      if (a.rr_sirasi === 1) return "En yüksek puanlı aday.";
+      return geri !== null && fark !== null ? `En iyiden ${sayi(geri, 1)} puan geride (izin verilen ${sayi(fark, 0)}) → tutuldu.` : `İlk ${aa.getirilecek_parca || 5} içinde.`;
+    };
+    const blok = (ar) => {
+      const ad = ar.adaylar.filter((x) => typeof x.rr === "number");
+      if (!ad.length) return `<p class="sahne-not">Reranker puanı yok.</p>`;
+      const kd = !e.gecti;
+      const cizgiler = [];
+      if (typeof e.esik === "number") cizgiler.push(["esik", e.esik, `kapsam eşiği ${isaretli(e.esik, 1)}`]);
+      if (ar.secildi && !kd && typeof d.sinir_puan === "number") cizgiler.push(["sinir", d.sinir_puan, `kesme sınırı ${isaretli(d.sinir_puan, 1)}`]);
+      const degerler = [...ad.map((x) => x.rr), ...cizgiler.map((c) => c[1])];
+      let alt = Math.min(...degerler), ust = Math.max(...degerler);
+      const pay = Math.max(0.6, (ust - alt) * 0.06); alt -= pay; ust += pay;
+      const x = (p) => ((p - alt) / (ust - alt)).toFixed(4);
+      const adim = ust - alt <= 7 ? 1 : ust - alt <= 16 ? 2 : 5;
+      const isaretler = [];
+      for (let t = Math.ceil(alt / adim) * adim; t <= ust; t += adim) isaretler.push(t);
+      // Bölge: cevaplanan soruda kesme sınırının sağı ("modele gidebilir"), kapsam dışında eşiğin solu
+      const bolge = kd && typeof e.esik === "number" ? [0, x(e.esik), "eşik altı", "kirmizi"]
+        : cizgiler.find((c) => c[0] === "sinir") ? [x(d.sinir_puan), 1, "modele gidebilir", "mavi"] : null;
+      const durumlar = [...new Set(ad.map((a) => a.durum))];
+      return `<div class="serit" aria-hidden="true">`
+        + `<div class="serit-etiketler">${cizgiler.map((c) => `<span class="serit-etiket ${c[0]}" data-x="${x(c[1])}"><i></i>${kacis(c[2])}</span>`).join("")}</div>`
+        + `<div class="serit-alan">`
+        + (bolge ? `<div class="serit-bolge ${bolge[3]}" data-x0="${bolge[0]}" data-x1="${bolge[1]}"><span>${bolge[2]}</span></div>` : "")
+        + cizgiler.map((c) => `<span class="serit-cizgi ${c[0]}" data-x="${x(c[1])}"></span>`).join("")
+        + ad.map((a) => { const r = (DURUMLAR[a.durum] || ["", ""])[1]; return `<span class="serit-nokta ${r || "bos"}" data-x="${x(a.rr)}" data-ipucu="${kacis(`${a.rr_sirasi}. ${a.baslik || ""} · ${isaretli(a.rr, 2)} · ${(DURUMLAR[a.durum] || [a.durum])[0]}`)}">${a.rr_sirasi}</span>`; }).join("")
+        + `</div><div class="serit-eksen">${isaretler.map((t) => `<span data-x="${x(t)}">${isaretli(t, 0)}</span>`).join("")}</div>`
+        + `<p class="serit-aciklama">← daha az ilgili · reranker puanı · daha ilgili →</p></div>`
+        + `<ul class="lejant">${durumlar.map((s) => { const [ad_, r] = DURUMLAR[s] || [s, ""]; return `<li><span class="kutu yuvarlak ${r || "bos"}"></span>${kacis(ad_)}</li>`; }).join("")}</ul>`
+        + `<ol class="aday-liste" aria-label="Aday parçalar, reranker sırasıyla">${ar.adaylar.map((a) => {
+          const [durumAd, renk] = DURUMLAR[a.durum] || [a.durum, ""];
+          const deg = a.arama_sirasi - a.rr_sirasi;
+          const sira = `arama sırası ${a.arama_sirasi}${deg ? ` → ${a.rr_sirasi} (${deg > 0 ? "↑" : "↓"}${Math.abs(deg)})` : ""}`;
+          const eski = a.eski ? ` · eski dönem duyurusu: ham puandan ${sayi(aa.eski_ceza, 0)} düşüldü (${isaretli(a.rr_ham, 2)} → ${isaretli(a.rr, 2)})` : "";
+          return `<li class="aday"><span class="aday-no ${renk || "bos"}">${a.rr_sirasi}</span><div class="aday-govde">`
+            + `<div class="aday-ust"><span class="aday-ad">${kacis(a.baslik || "Belge")}</span><span class="aday-puan">${isaretli(a.rr, 2)}</span></div>`
+            + `<div class="aday-alt">${kacis(satirEtiketi(a))} · ${sira}${kacis(eski)}</div>`
+            + `<div class="aday-durum"><strong>${kacis(durumAd)}${a.n ? ` [${a.n}]` : ""}</strong> — ${kacis(neden(a, ar))}</div>`
+            + (a.metin ? `<details class="parca-ac"><summary>Metni gör</summary><div class="parca-metin">${kacis(a.metin)}</div></details>` : "")
+            + `</div></li>`;
+        }).join("")}</ol>`;
+    };
+    const diger = (v.aramalar || []).filter((a) => a !== secili);
+    el.sahneAdaylar.innerHTML = (secili ? blok(secili) : `<p class="sahne-not">Arama kaydı yok.</p>`)
+      + diger.map((a) => `<details class="parca-ac"><summary>${a.tur === "yeniden_yazilmis" ? "Yeniden yazılmış sorguyla yapılan arama" : "İlk arama"} (kullanılmadı)</summary>${blok(a)}</details>`).join("");
+    seritleriYerlestir();
+  }
+  /* Şerit: konumlar CSS ile değil burada verilir (CSP satır içi stile izin vermez; CSSOM'a verir).
+     Yakın puanlı noktalar üst üste binmesin diye satırlara (şeritlere) dağıtılır. */
+  function seritleriYerlestir() {
+    el.sahneAdaylar.querySelectorAll(".serit").forEach((s) => {
+      const alan = s.querySelector(".serit-alan");
+      const W = alan.clientWidth;
+      if (!W) return;
+      s.querySelectorAll("[data-x]").forEach((n) => {
+        n.style.left = `${(100 * Number(n.dataset.x)).toFixed(2)}%`;
+        n.classList.toggle("sag", Number(n.dataset.x) > 0.62);
+      });
+      // Alt satırdaki etiket (kesme sınırı), üst satırdan inen eşik çizgisini kesiyorsa diğer yöne açılır
+      const esikX = s.querySelector(".serit-cizgi.esik"), sinirE = s.querySelector(".serit-etiket.sinir");
+      if (esikX && sinirE) {
+        const ex = Number(esikX.dataset.x) * W, sx = Number(sinirE.dataset.x) * W, g = sinirE.offsetWidth;
+        const saga = !sinirE.classList.contains("sag");
+        if ((saga && ex > sx && ex < sx + g + 6) || (!saga && ex < sx && ex > sx - g - 6)) sinirE.classList.toggle("sag");
+      }
+      s.querySelectorAll(".serit-bolge").forEach((b) => {
+        const x0 = Number(b.dataset.x0), x1 = Number(b.dataset.x1);
+        b.style.left = `${(100 * x0).toFixed(2)}%`; b.style.width = `${(100 * (x1 - x0)).toFixed(2)}%`;
+      });
+      const noktalar = [...s.querySelectorAll(".serit-nokta")].sort((a, b) => Number(a.dataset.x) - Number(b.dataset.x));
+      const sonlar = [];
+      for (const n of noktalar) {
+        const px = Number(n.dataset.x) * W;
+        let serit = sonlar.findIndex((son) => px - son >= 26);
+        if (serit === -1) { serit = sonlar.length; sonlar.push(px); } else sonlar[serit] = px;
+        n.style.top = `${30 + serit * 28}px`;
+      }
+      alan.style.height = `${30 + Math.max(1, sonlar.length) * 28 + 8}px`;
+    });
+  }
+  window.addEventListener("resize", () => { if (aktif && aktif.sahne && !el.sahne.hidden) seritleriYerlestir(); });
+  el.sahne.addEventListener("toggle", () => { if (el.sahne.open) seritleriYerlestir(); });
+  // Basit ipucu (fareyle üzerine gelince / klavyeyle odaklanınca)
+  function ipucuGoster(hedef, x, y) {
+    el.sahneIpucu.textContent = hedef.dataset.ipucu;
+    el.sahneIpucu.hidden = false;
+    const g = el.sahneIpucu.offsetWidth;
+    el.sahneIpucu.style.left = `${Math.min(x + 12, window.scrollX + document.documentElement.clientWidth - g - 8)}px`;
+    el.sahneIpucu.style.top = `${y + 14}px`;
+  }
+  el.sahne.addEventListener("pointermove", (e) => {
+    const h = e.target.closest("[data-ipucu]");
+    if (h) ipucuGoster(h, e.pageX, e.pageY); else el.sahneIpucu.hidden = true;
+  });
+  el.sahne.addEventListener("pointerleave", () => { el.sahneIpucu.hidden = true; });
+
+  /* ---------- Atıf önizleme kartı ---------- */
+  let kartAtif = null;
+  function listedeGoster(n) {
+    const hedef = document.getElementById("k" + n);
+    if (!hedef) return;
+    const kapali = hedef.closest("details");
+    if (kapali) kapali.open = true;
+    hedef.scrollIntoView({ behavior: "smooth", block: "center" });
+    hedef.classList.add("vurgu");
+    setTimeout(() => hedef.classList.remove("vurgu"), 1800);
+  }
+  function kartKapat(odakGeri) {
+    if (el.atifKart.hidden) return;
+    el.atifKart.hidden = true;
+    if (kartAtif) { kartAtif.setAttribute("aria-expanded", "false"); if (odakGeri) kartAtif.focus(); }
+    kartAtif = null;
+  }
+  function konumla(a) {
+    const kart = el.atifKart;
+    if (window.matchMedia("(max-width: 640px)").matches) { kart.style.left = ""; kart.style.top = ""; return; }   // alttan açılan sayfa
+    const r = a.getBoundingClientRect();
+    const genislik = kart.offsetWidth, yukseklik = kart.offsetHeight;
+    const sol = Math.max(window.scrollX + 12,
+      Math.min(r.left + window.scrollX - 24, window.scrollX + document.documentElement.clientWidth - genislik - 12));
+    let ust = r.bottom + window.scrollY + 8;
+    if (r.bottom + 8 + yukseklik > window.innerHeight && r.top - 8 - yukseklik > 0) ust = r.top + window.scrollY - 8 - yukseklik;
+    kart.style.left = `${Math.round(sol)}px`;
+    kart.style.top = `${Math.round(ust)}px`;
+  }
+  function kartAc(a) {
+    const n = Number(a.dataset.n), v = aktif.vurgular[Number(a.dataset.i)];
+    const k = aktif.kaynaklar.find((x) => x.n === n);
+    if (!k || typeof k.metin !== "string" || !k.metin) return false;
+    if (kartAtif === a && !el.atifKart.hidden) { kartKapat(true); return true; }
+    kartKapat(false);
+    el.akNo.textContent = String(n);
+    el.akAd.textContent = k.baslik || "Belge";
+    el.akTur.textContent = [k.tur, k.tarih].filter(Boolean).join(" · ");
+    el.akSatir.textContent = satirEtiketi(k);
+    // Parça metni: yalnızca metin düğümleri ve <mark> (HTML olarak yorumlanmaz)
+    const metin = k.metin, araliklar = v && v.n === n && v.guclu ? v.araliklar : [];
+    el.akMetin.textContent = "";
+    let onceki = 0, ilk = null;
+    for (const [bas, son] of araliklar) {
+      if (bas < onceki || son > metin.length) continue;
+      el.akMetin.append(document.createTextNode(metin.slice(onceki, bas)));
+      const m = document.createElement("mark");
+      m.textContent = metin.slice(bas, son);
+      el.akMetin.append(m);
+      ilk = ilk || m;
+      onceki = son;
+    }
+    el.akMetin.append(document.createTextNode(metin.slice(onceki)));
+    const notlar = [ilk ? "İşaretli kısım, cevaptaki cümleye en çok benzeyen yerdir."
+                        : "Bu cümlenin kaynakta birebir karşılığı işaretlenemedi; parçanın tamamını okuyun."];
+    if (k.pdf && k.madde_no) notlar.push(`PDF’de sayfa numarası yok; belgeyi açınca “Madde ${k.madde_no}” diye arayın.`);
+    if (uzman && v) notlar.push(`(Eşleşme puanı ${sayi(v.skor)})`);
+    el.akNot.textContent = notlar.join(" ");
+    if (k.url) {
+      el.akAc.href = k.url;
+      el.akAc.innerHTML = `${kacis(acYazisi(k))}${IKON.ac}<span class="gorunmez"> (yeni sekmede açılır)</span>`;
+      el.akAc.hidden = false;
+    } else el.akAc.hidden = true;
+    el.atifKart.dataset.n = String(n);
+    el.atifKart.hidden = false;
+    konumla(a);
+    el.akMetin.scrollTop = ilk ? Math.max(0, ilk.offsetTop - 16) : 0;
+    a.setAttribute("aria-expanded", "true");
+    kartAtif = a;
+    el.atifKart.focus({ preventScroll: true });
+    return true;
+  }
+
   function sifirla(soru) {
     if (aktif && aktif.ctrl) aktif.ctrl.abort();
+    kartKapat(false);
+    el.sahne.hidden = true;
     aktif = { ctrl: new AbortController(), soru, metin: "", kaynaklar: [], nolar: new Set(), atiflar: new Set(), bitti: false };
     el.soruMetni.textContent = soru;
     el.meta.textContent = "";
     el.metin.innerHTML = ""; el.metin.className = "cevap-metni";
     el.ek.innerHTML = ""; el.alt.hidden = true;
     el.kaynaklar.hidden = true; el.diger.open = false;
+    el.gb.hidden = true; el.gbDurum.textContent = ""; el.gbFormu.hidden = true; el.gbYorum.value = "";
+    el.uzmanMeta.hidden = true; el.uzmanMeta.innerHTML = ""; el.deg.hidden = true;
+    for (const b of el.gb.querySelectorAll("[data-puan]")) b.setAttribute("aria-pressed", "false");
     el.cevap.setAttribute("aria-busy", "true");
   }
 
@@ -247,6 +534,7 @@ if (typeof document !== "undefined") document.addEventListener("DOMContentLoaded
       yogun: ["Şu an çok yoğun", "Çok sayıda soru bekliyor. Birkaç dakika sonra tekrar deneyin."],
       bakimda: ["Sistem şu an bakımda", "Soru-cevap sunucusuna ulaşılamıyor."],
       gecersiz_soru: ["Soru geçersiz", "Soru 3 ile 500 karakter arasında olmalı."],
+      sinir: ["Çok sık soru soruldu", "Lütfen biraz bekleyip tekrar deneyin."],
       ic_hata: ["Beklenmeyen bir hata oluştu", "Sorunuz işlenirken bir hata oluştu."],
     };
     const [baslik, aciklama] = metinler[tur] || metinler.ic_hata;
@@ -260,6 +548,8 @@ if (typeof document !== "undefined") document.addEventListener("DOMContentLoaded
 
   function bittiIsle(v) {
     aktif.bitti = true;
+    aktif.kayitId = v.kayit_id || null;
+    el.gb.hidden = !aktif.kayitId;
     const sure = typeof v.sure === "number" ? `${Math.round(v.sure)} sn` : "";
     if (v.kapsam_disi) {
       el.kaynaklar.hidden = true;
@@ -270,7 +560,7 @@ if (typeof document !== "undefined") document.addEventListener("DOMContentLoaded
           <button type="button" class="cip" data-soru="Tez savunma jürisi kaç kişiden oluşur?">Tez savunma jürisi</button>
           <button type="button" class="cip" data-soru="Tezli yüksek lisans programının azami süresi nedir?">Öğrenim süreleri</button>
         </div>`);
-      bitir(); duyur("Bu soru sistemin kapsamı dışında."); return;
+      bitir(); uzmanBolumu(v); duyur("Bu soru sistemin kapsamı dışında."); return;
     }
     if (v.bilgi_yok) {
       el.metin.innerHTML = "";
@@ -280,12 +570,13 @@ if (typeof document !== "undefined") document.addEventListener("DOMContentLoaded
         <p class="sabit-metin">${kacis(v.cevap)}</p>
         <p class="durum-metin ust-bosluk">Soruyu farklı sözcüklerle yeniden sormayı deneyebilirsiniz.</p>`);
       el.meta.textContent = sure;
-      bitir(); duyur("Kaynaklarda bilgi bulunamadı."); return;
+      bitir(); uzmanBolumu(v); duyur("Kaynaklarda bilgi bulunamadı."); return;
     }
     let metin = String(v.cevap || "");
     if (v.kisaltildi) metin = sonTamCumle(metin);
     aktif.metin = metin;
     aktif.atiflar = new Set((v.atiflar || []).filter((n) => aktif.nolar.has(n)));
+    aktif.vurgular = Array.isArray(v.vurgular) ? v.vurgular : null;
     el.durumAlani.innerHTML = "";
     metniCiz(false);
     kaynaklariCiz();
@@ -295,8 +586,114 @@ if (typeof document !== "undefined") document.addEventListener("DOMContentLoaded
     const belgeSayisi = new Set(aktif.kaynaklar.filter((k) => aktif.atiflar.has(k.n)).map((k) => k.doc_id || k.url)).size;
     el.meta.textContent = [belgeSayisi ? `${belgeSayisi} belgeden derlendi` : "", sure].filter(Boolean).join(" · ");
     el.alt.hidden = false;
-    bitir(); duyur("Cevap hazır.");
+    bitir(); uzmanBolumu(v); duyur("Cevap hazır.");
   }
+
+  /* ---------- Uzman (memur) modu ---------- */
+  function uzmanBolumu(v) {
+    if (!uzman || v.model === undefined) return;
+    const parca = aktif.kaynaklar.length;
+    const satirlar = [
+      ["Model", v.model || "—"], ["Süre", `${sayi(v.sure, 1)} sn`],
+      ["Kuyrukta bekleme", typeof v.kuyruk_bekleme === "number" ? `${sayi(v.kuyruk_bekleme, 1)} sn` : "—"],
+      ["İlk kelime", typeof v.ilk_metin === "number" ? `${sayi(v.ilk_metin, 1)} sn` : "—"], ["Parça", String(parca)],
+      ["En iyi uygunluk", typeof v.en_iyi_rr === "number" ? `${sayi(v.en_iyi_uygunluk)} (ham ${isaretli(v.en_iyi_rr)} · eşik ${isaretli(v.esik)})` : "—"],
+      ["Eşik reddi", v.kapsam_disi ? "evet" : "hayır"], ["Bitiş", v.kisaltildi ? "kısaltıldı (600 token)" : "tamam"],
+    ];
+    el.uzmanMeta.innerHTML = satirlar.map(([a, b]) => `<div><dt>${kacis(a)}</dt><dd>${kacis(b)}</dd></div>`).join("");
+    el.uzmanMeta.hidden = false;
+    aktif.kuyrukBekleme = v.kuyruk_bekleme;
+    if (aktif.sahne) sahneCiz();
+    if (aktif.kayitId) degPaneliHazirla();
+  }
+
+  function degPaneliHazirla() {
+    el.degFormu.reset();
+    el.kucukEksik.disabled = true;
+    el.dogruParcaGrup.hidden = true; el.dogrusuIpucu.hidden = true;
+    el.degKaydet.disabled = true; el.degKaydet.textContent = "Kaydet";
+    el.degDurum.textContent = ""; el.degDurum.classList.remove("basarili");
+    el.degSonraki.hidden = true; el.degAtla.hidden = !aktif.test;
+    const k = aktif.kaynaklar;
+    el.degKaynakGrup.hidden = k.length === 0;
+    el.degKaynaklar.innerHTML = k.map((x) => `<div class="deg-kaynak"><span class="ad">${x.n} · ${kacis(kisaAd(x))}</span>
+      <span class="segment" role="radiogroup" aria-label="Kaynak ${x.n} doğru mu">
+        <label><input type="radio" name="kd_${x.n}" value="evet">Evet</label>
+        <label><input type="radio" name="kd_${x.n}" value="hayir">Hayır</label>
+        <label><input type="radio" name="kd_${x.n}" value="emin_degil">Emin değil</label></span></div>`).join("");
+    el.degDogruParca.innerHTML = k.map((x) => `<label class="onay"><input type="radio" name="dogru_parca" value="${x.n}"> ${x.n} · ${kacis(kisaAd(x))}</label>`).join("");
+    el.deg.hidden = false;
+  }
+
+  el.degFormu.addEventListener("change", () => {
+    const kod = (el.degFormu.querySelector('input[name="kod"]:checked') || {}).value;
+    el.kucukEksik.disabled = kod !== "D";
+    if (kod !== "D") el.kucukEksik.checked = false;
+    el.dogruParcaGrup.hidden = !(kod && kod !== "D" && aktif && aktif.kaynaklar.length);
+    el.dogrusuIpucu.hidden = !kod || kod === "D";
+    el.degKaydet.disabled = !kod;
+  });
+
+  el.degFormu.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (!aktif || !aktif.kayitId) return;
+    const f = el.degFormu;
+    const kod = (f.querySelector('input[name="kod"]:checked') || {}).value;
+    if (!kod) return;
+    const kaynakDogru = {};
+    for (const x of aktif.kaynaklar) {
+      const sec = f.querySelector(`input[name="kd_${x.n}"]:checked`);
+      if (sec) kaynakDogru[x.n] = sec.value;
+    }
+    const dp = f.querySelector('input[name="dogru_parca"]:checked');
+    el.degKaydet.disabled = true;
+    try {
+      const r = await fetch("/api/degerlendirme", { method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ soru_id: aktif.kayitId, kod, kucuk_eksik: el.kucukEksik.checked, kaynak_dogru: kaynakDogru,
+          dogru_parca: el.dogruParcaGrup.hidden || !dp ? null : dp.value, dogrusu: el.dogrusu.value, notlar: el.degNot.value }) });
+      const d = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(d.hata || "Kaydedilemedi.");
+      el.degDurum.textContent = `Kaydedildi. Bu kodla toplam ${d.degerlendirme} değerlendirme.`;
+      el.degDurum.classList.add("basarili");
+      el.degKaydet.textContent = "Güncelle";
+      if (aktif.test) { el.degSonraki.hidden = false; el.degAtla.hidden = true; el.degSonraki.focus(); }
+      ilerlemeYukle();
+    } catch (err) {
+      el.degDurum.textContent = err.message || "Kaydedilemedi; tekrar deneyin.";
+      el.degDurum.classList.remove("basarili");
+    }
+    el.degKaydet.disabled = false;
+  });
+
+  async function ilerlemeYukle() {
+    try {
+      const r = await fetch("/api/ilerleme", { cache: "no-store" });
+      if (!r.ok) return;
+      const d = await r.json();
+      el.testIlerleme.textContent = d.test_toplam
+        ? `Değerlendirdiğiniz test sorusu: ${d.test_yapilan} / ${d.test_toplam} · Toplam değerlendirmeniz: ${d.degerlendirme}`
+        : "Test soruları henüz yüklenmedi.";
+    } catch { /* yok say */ }
+  }
+
+  async function testSiradaki() {
+    let d;
+    try {
+      const r = await fetch("/api/test_sorusu?atla=" + encodeURIComponent(atlananTestler.join(",")), { cache: "no-store" });
+      d = await r.json();
+    } catch { d = { durum: "hata" }; }
+    if (d.durum === "var") {
+      sor(d.soru, { test: { id: d.test_id, sira: d.test_yapilan + 1, toplam: d.test_toplam, tur: d.tur } });
+      return;
+    }
+    const mesaj = d.durum === "bitti" ? "Tüm test soruları değerlendirildi. Teşekkürler!"
+      : d.durum === "liste_yok" ? "Test soruları henüz yüklenmedi." : "Test sorusu alınamadı; tekrar deneyin.";
+    if (!el.cevap.hidden && !el.deg.hidden) { el.degDurum.textContent = mesaj; el.degSonraki.hidden = true; }
+    else { el.testIlerleme.textContent = mesaj; }
+  }
+  el.testBasla.addEventListener("click", testSiradaki);
+  el.degSonraki.addEventListener("click", testSiradaki);
+  el.degAtla.addEventListener("click", () => { if (aktif && aktif.test) atlananTestler.push(aktif.test.id); testSiradaki(); });
 
   function olayIsle(tur, v) {
     if (tur === "sira") { siraGoster(v.onunde, v.tahmini_sn); return; }
@@ -317,14 +714,19 @@ if (typeof document !== "undefined") document.addEventListener("DOMContentLoaded
       metniCiz(true);
       return;
     }
+    if (tur === "sahne") { if (uzman && v && !v.hata) { aktif.sahne = v; sahneCiz(); } return; }
     if (tur === "bitti") { bittiIsle(v); return; }
     if (tur === "hata") { hataGoster(v && v.tur); }
   }
 
-  async function sor(soruHam) {
+  async function sor(soruHam, secenek = {}) {
     const soru = soruHam.replace(/\s+/g, " ").trim();
     if (soru.length < 3) return false;
     sifirla(soru);
+    aktif.test = secenek.test || null;
+    el.soruEtiketi.textContent = aktif.test
+      ? `TEST SORUSU · ${aktif.test.id} · ${aktif.test.sira}/${aktif.test.toplam}${aktif.test.tur === "kapsam_disi" ? " · kapsam dışı" : ""}`
+      : "SORUNUZ";
     goster("cevap");
     window.scrollTo({ top: 0 });
     ilerleme([["simdi", "Sorunuz gönderiliyor…"]]);
@@ -333,12 +735,13 @@ if (typeof document !== "undefined") document.addEventListener("DOMContentLoaded
     try {
       yanit = await fetch("/api/sor", {
         method: "POST", headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ soru }), signal: benim.ctrl.signal,
+        body: JSON.stringify(aktif.test ? { soru, test_id: aktif.test.id } : { soru }), signal: benim.ctrl.signal,
       });
     } catch (e) {
       if (benim === aktif && !benim.ctrl.signal.aborted) hataGoster("baglanti");
       return true;
     }
+    if (yanit.status === 401) { window.location.replace("/giris"); return true; }
     if (!yanit.ok || !yanit.body) { if (benim === aktif) hataGoster("baglanti"); return true; }
     const okuyucu = yanit.body.getReader();
     const coz = new TextDecoder();
@@ -390,6 +793,7 @@ if (typeof document !== "undefined") document.addEventListener("DOMContentLoaded
     if (aktif && aktif.ctrl) aktif.ctrl.abort();
     aktif = null;
     goster("acilis");
+    if (uzman) ilerlemeYukle();
     el.soru.focus();
   });
   el.kopyala.addEventListener("click", async () => {
@@ -402,6 +806,35 @@ if (typeof document !== "undefined") document.addEventListener("DOMContentLoaded
     setTimeout(() => { el.kopyala.textContent = "Cevabı kopyala"; }, 2000);
   });
 
+  /* Geri bildirim (👍/👎); uzman ve yönetici kodlarında isteğe bağlı kısa not */
+  async function geriBildirimGonder(puan, yorum) {
+    if (!aktif || !aktif.kayitId) return false;
+    try {
+      const r = await fetch("/api/geri_bildirim", { method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ soru_id: aktif.kayitId, puan, yorum: yorum || undefined }) });
+      return r.ok ? await r.json() : false;
+    } catch { return false; }
+  }
+  el.gb.addEventListener("click", async (e) => {
+    const b = e.target.closest("[data-puan]");
+    if (!b) return;
+    const puan = Number(b.dataset.puan);
+    for (const x of el.gb.querySelectorAll("[data-puan]")) x.setAttribute("aria-pressed", String(x === b));
+    aktif.puan = puan;
+    const d = await geriBildirimGonder(puan);
+    el.gbDurum.textContent = d ? "Teşekkürler, kaydedildi." : "Gönderilemedi; tekrar deneyin.";
+    el.gbFormu.hidden = !(d && d.yorum_kaydedilir);
+    if (!el.gbFormu.hidden && puan === -1) el.gbYorum.focus();
+  });
+  el.gbFormu.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const yorum = el.gbYorum.value.trim();
+    if (!yorum || !aktif || !aktif.puan) return;
+    const d = await geriBildirimGonder(aktif.puan, yorum);
+    el.gbDurum.textContent = d ? "Notunuz kaydedildi." : "Not gönderilemedi.";
+    if (d) { el.gbFormu.hidden = true; }
+  });
+
   /* Tıklamalar: örnek sorular, öneri çipleri, atıflar, yeniden dene */
   document.addEventListener("click", (e) => {
     const cip = e.target.closest("[data-soru]");
@@ -411,15 +844,16 @@ if (typeof document !== "undefined") document.addEventListener("DOMContentLoaded
     const atif = e.target.closest("a.atif");
     if (atif) {
       e.preventDefault();
-      const hedef = document.getElementById("k" + atif.dataset.n);
-      if (!hedef) return;
-      const kapali = hedef.closest("details");
-      if (kapali) kapali.open = true;
-      hedef.scrollIntoView({ behavior: "smooth", block: "center" });
-      hedef.classList.add("vurgu");
-      setTimeout(() => hedef.classList.remove("vurgu"), 1800);
+      if (aktif && aktif.bitti && aktif.vurgular && kartAc(atif)) return;   // cevap bitince: önizleme kartı
+      listedeGoster(atif.dataset.n);                                          // akış sürerken: listeye git
+      return;
     }
+    if (!el.atifKart.hidden && !e.target.closest("#atif-kart")) kartKapat(false);
   });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !el.atifKart.hidden) kartKapat(true); });
+  window.addEventListener("resize", () => { if (!el.atifKart.hidden && kartAtif) konumla(kartAtif); });
+  el.akKapat.addEventListener("click", () => kartKapat(true));
+  el.akListede.addEventListener("click", () => { const n = el.atifKart.dataset.n; kartKapat(false); listedeGoster(n); });
 
   /* Açılış: sistem hazır mı? */
   saglikKontrol().then((hazir) => { if (!hazir) bakimaGec(); });

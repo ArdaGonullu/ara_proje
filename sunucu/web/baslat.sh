@@ -4,6 +4,7 @@
 # Önce model sunucuları: ~/fbe-rag/llama/baslat.sh
 # KURAL: ölçüm ve test sırasında web KAPALI olmalı (deney_kaydi).
 cd ~/fbe-rag/proje || exit 1
+rm -f "${KAPI_VERI_DIZINI:-$HOME/.fbe_kapi}/BAKIM"     # bakım bitti: bekçi yeniden her şeyi ayakta tutar
 PORT=${MOTOR_PORT:-8090}
 PID=loglar/web_motor.pid
 KAYIT=loglar/web_motor.log

@@ -1,0 +1,354 @@
+[
+ {
+  "no": "G047",
+  "tur": "kapsam içi",
+  "soru": "turnitin'e tezimi kaç kez yüklüyorum",
+  "beklenen_cevap": "İntihal kontrolü iki kez yapılır: 'Jüriye Sunulan Tez' ve 'Savunma Sınavında Kabul Edilen Tez' için, sistemde ilgili mezuniyet dönemine ait bölüme belirtilen tarihlerde her biri bir defa yüklenir. Yüklenen dosya silinemez. Yeniden yükleme yalnızca toplam benzerlik %20'nin veya tek kaynak %2'nin üstündeyse (düzeltme yapılarak) ya da Enstitü değişiklik isterse yapılır; aksi takdirde tekrar yükleme yapılmamalıdır.",
+  "kacinilmasi_gereken_hata": "Tek seferlik olduğunu söylemek; istenildiği kadar yüklenebileceğini söylemek.",
+  "cevap": "Teziniz ilk intihal işlemi ve son intihal işlemi olmak üzere 2 kez sisteme yüklenmelidir [3].\n\n*   Tezler PDF formatında gönderilmeli ve sistemde yer alan uygun mezuniyet dönemi ile ilgili kısma \"Jüriye Sunulan Tez\" ve \"Savunma Sınavında Kabul Edilen Tez\" olmak üzere her iki durum için kesinlikle birer defa, belirtilen tarihlerde yüklenmelidir [2].\n*   Tezin tekrar yüklenmesini gerektirecek bir durum yoksa yeniden yükleme yapılmamalıdır [2].\n*   Toplam benzerlik oranınız %20 veya tek kaynak kullanımı %2 üzerinde ise tezinizde gerekli düzeltmeleri yaparak yeniden yükleme yapınız [3].\n*   Enstitü tarafından tezinizde farklı değişiklikler yapılması gerektiği belirtilmişse yeniden yükleme yapınız; aksi takdirde kesinlikle tekrar yükleme yapmayınız [3]."
+ },
+ {
+  "no": "G048",
+  "tur": "kapsam içi",
+  "soru": "Ders başarı notu nasıl hesaplanıyor?",
+  "beklenen_cevap": "Ders başarı notu, yarıyıl içi notunun %60'ı ve yarıyıl sonu sınav notunun %40'ı alınarak hesaplanır. Bir dersten başarılı sayılmak için yarıyıl sonu sınavına girmek zorunludur; girilmezse not FF olur.",
+  "kacinilmasi_gereken_hata": "Oranları ters vermek (%40/%60) veya lisans uygulamasını varsaymak.",
+  "cevap": "Ders başarı notu, yarıyıl içi notun %60'ı ile yarıyıl sonu sınav notunun %40'ı dikkate alınarak hesaplanır [1].\n\n*   Yarıyıl içi not, o derse ait yarıyıl içi çalışmalarda sağlanan 100 tam not üzerinden verilen yarıyıl içi nottur [1].\n*   Yarıyıl sonu sınav notu, 100 tam not üzerinden verilen yarıyıl sonu sınav notudur [1].\n*   Yarıyıl içi değerlendirmelerde öğrenciler ara sınava ve yarıyıl içi çalışmalara (dersin niteliğine göre eskiz/proje/performans/ödev vb. veya ikinci bir ara sınav) tabi tutulur [1].\n*   Özel yetenek sınavı ile lisans programına öğrenci alan lisansüstü programlarda yarıyıl içi notu, öğretim elemanının takdirine göre, en az iki proje/performans ve en az 3 ödev/eskiz çalışması ile hesaplanır [1].\n*   Dönem projesi ve seminer dersleri için yarıyıl içi sınavı yapılması zorunlu değildir [1].\n*   Öğrencinin bir dersten başarılı sayılabilmesi için o dersin yarıyıl sonu sınavına katılması zorunludur; aksi takdirde başarı notu FF'dir [1]."
+ },
+ {
+  "no": "G049",
+  "tur": "kapsam içi",
+  "soru": "Tez savunmasından sonra ciltli tezi ne zamana kadar teslim etmeliyim?",
+  "beklenen_cevap": "Danışman ve jüri üyelerince imzalanmış ve ciltlenmiş tezin en az 3 kopyası, savunma sınavı tarihinden itibaren 1 ay içinde Enstitüye teslim edilmeli ve tez şekil yönünden uygun olmalıdır. Öğrencinin dilekçesi ve danışmanın onayıyla bu süre EYK kararıyla en fazla 1 ay daha uzatılabilir. Süresinde teslim etmeyen öğrenci diplomasını alamaz; azami süre dolarsa ilişiği kesilir.",
+  "kacinilmasi_gereken_hata": "Kopya sayısını veya uzatma imkânını yanlış vermek.",
+  "cevap": "Tez savunmasında başarılı olan öğrenci, savunma sınavı tarihinden itibaren en geç 1 ay içerisinde ciltli tezini enstitüdeki ilgili memura teslim etmelidir [1, 2].\n\n*   Tez savunma sınavından sonra, öğrenci düzeltme kararı alması durumunda bir defaya mahsus olmak üzere yüksek lisans için en fazla 3 ay, doktora/sanatta yeterlik için en fazla 6 ay süre alır [5].\n*   Düzeltme süresi sonunda öğrenci düzeltilmiş tezini danışmana ve jüri üyelerine ileterek e-Enstitü üzerinden taahhüt onayı verir [5].\n*   Tez savunma sınavından sonra, öğrenci en geç 2 hafta içerisinde Tez Şablon kontrolü için tezini sisteme yükler [1, 2]."
+ },
+ {
+  "no": "G050",
+  "tur": "kapsam içi",
+  "soru": "Başka bir üniversiteden lisansüstü ders alıp burada saydırabilir miyim?",
+  "beklenen_cevap": "Evet, koşullu olarak. Dersin içerik, kapsam ve düzey bakımından yeterliliğine ilişkin ABD Başkanlığı görüşü ve EYK kararıyla alınabilir. Tezli yüksek lisans öğrencileri için diğer yükseköğretim kurumlarından en fazla 2 lisansüstü ders; dersin daha önce alınmamış olması ve Üniversitede iki dönem üst üste açılmamış olması gerekir. Süreç en geç akademik takvimdeki ders kayıt tarihlerinde başlatılır. (Diğer ABD'ler ve kurumlardan toplamda en fazla 3 ders ders yüküne sayılabilir.) İlgili form: FR-0318.",
+  "kacinilmasi_gereken_hata": "Sınırsız ders alınabileceğini söylemek; 'iki dönem üst üste açılmamış olma' koşulunu atlamak.",
+  "cevap": "Diğer yükseköğretim kurumlarından ders almak isteyen lisansüstü öğrenciler, en geç Üniversitenin yürürlükteki akademik takviminde belirtilen ders kayıt tarihlerinde ilgili süreci başlatmalıdır [2].\n\nDerslerin ders yüküne sayılabilmesi için aşağıdaki şartlar aranır:\n\n*   Anabilim/Anasanat Dalı Başkanlığının dersin içerik, kapsam ve düzey bakımından yeterliliğini inceleyerek uygun bulduğuna dair görüşü ve EYK kararı gereklidir [2].\n*   Tezli yüksek lisans programına kabul edilmiş öğrenciler için en fazla 2 lisansüstü ders alınabilir; bu dersler lisans/yüksek lisans öğrenimi sırasında alınmamış ve Üniversitenin öğretim programlarında iki dönem üst üste açılmamış olmalıdır [2].\n*   Doktora/sanatta yeterlik programlarına, yüksek lisans derecesi ile kabul edilmiş öğrenciler için en fazla 2 lisansüstü ders alınabilir; bu dersler daha önceki öğrenimi sırasında alınmamış ve Üniversitenin öğretim programlarında iki dönem üst üste açılmamış olmalıdır [2].\n*   Doktora/sanatta yeterlik programlarına lisans derecesi ile kabul edilmiş öğrenciler için en fazla 4 lisansüstü ders alınabilir; bu dersler daha önceki öğrenimi sırasında alınmamış ve Üniversitenin öğretim programlarında iki dönem üst üste açılmamış olmalıdır [2]."
+ },
+ {
+  "no": "G051",
+  "tur": "kapsam içi",
+  "soru": "tez başlığımda Python gibi bir yazılım adı geçebilir mi",
+  "beklenen_cevap": "Tez başlığında kurum, kuruluş, firma, marka ve ürün adları reklam veya tanıtım izlenimi oluşturacak şekilde kullanılmamalıdır. Ancak bilimsel/teknik alanda yaygın, açık kaynaklı ve genel araç niteliğindeki adlar zorunlu hâllerde kullanılabilir; Python gibi açık kaynaklı programlama dilleri bu kapsamda değerlendirilebilir.",
+  "kacinilmasi_gereken_hata": "Kesin yasak demek veya tamamen serbest demek; istisnanın 'zorunlu hâllerde' olduğunu atlamak.",
+  "cevap": "Evet, bilimsel/teknik alanda yaygın, açık kaynaklı ve genel araç niteliği taşıyan adlar zorunlu hâllerde kullanılabilir; örneğin Python bu kapsamda değerlendirilebilir [1]."
+ },
+ {
+  "no": "G052",
+  "tur": "kapsam içi",
+  "soru": "normal süremi aştım, harç ödemem gerekiyor mu",
+  "beklenen_cevap": "Öğrenimini normal süresi içinde tamamlayamayan öğrenciler, 2547 sayılı Kanunun 46. maddesindeki koşullara göre ilgili döneme ait öğrenci katkı payı veya öğrenim ücretini ödemek ve varsa geçmiş yarıyıllara ait mali yükümlülüklerini yerine getirmek zorundadır. Akademik takvimde belirtilen tarihlerde ödemeyen öğrenci o dönem kayıt yaptıramaz ve öğrencilik haklarından yararlanamaz. Ücret miktarı yönetmelikte yer almaz.",
+  "kacinilmasi_gereken_hata": "Belirli bir ücret tutarı uydurmak; normal süre aşımının ücretsiz olduğunu söylemek.",
+  "cevap": "Normal süresini aşan öğrenciler, 2547 sayılı Kanunun 46. maddesinde belirtilen koşullara göre ilgili döneme ait öğrenci katkı payı veya öğrenim ücretlerini ödemek ve varsa geçmiş yarıyıllara ait diğer mali yükümlülüklerini yerine getirmek zorundadır [1]. Akademik takvimde belirtilen tarihlerde, katkı payı ve/veya öğrenim ücretini ödemeyen öğrenciler o dönem için kayıt yaptıramaz ve öğrencilik haklarından yararlanamaz [1].\n\n*   **Yüksek Lisans:** Azami süre 6 dönemdir [2].\n*   **Doktora (Bütünleşik):** Normal süre 10 yarıyıldır, en fazla 14 yarıyıldır [2]."
+ },
+ {
+  "no": "G053",
+  "tur": "kapsam içi",
+  "soru": "Öğrenimim boyunca toplam en fazla kaç dönem izin alabilirim?",
+  "beklenen_cevap": "Öğrenim süresince toplam en çok iki yarıyıl izin verilebilir. İzne gerekçe olan nedenler devam ediyorsa EYK önerisi ve Üniversite Yönetim Kurulu onayıyla izin iki yarıyıl daha uzatılabilir. Bir defada verilebilecek izin en çok bir yarıyıldır (askerlik hariç).",
+  "kacinilmasi_gereken_hata": "Uzatma imkânını atlamak veya uzatmayı yalnızca EYK'nın verebileceğini söylemek (Üniversite Yönetim Kurulu onayı da gerekir).",
+  "cevap": "Bir öğrenciye, öğrenim süresince toplam olarak en çok iki yarıyıl izin verilebilir. Ancak, izne gerekçe olan nedenlerin devam etmesi durumunda, EYK önerisi ve Üniversite Yönetim Kurulunun onayı ile izin iki yarıyıl daha uzatılabilir [1]."
+ },
+ {
+  "no": "G054",
+  "tur": "kapsam içi",
+  "soru": "Lisans derecesiyle doktoraya başvurmanın şartları neler?",
+  "beklenen_cevap": "Lisans mezuniyet not ortalamasının en az 3.00/4.00 (veya YÖK'ün karşılık gösterdiği not) olması ve Senato'nun belirlediği, 80'den az olmamak üzere ALES puanına (veya karşılığı GMAT/GRE sonucuna) sahip olunması gerekir. Doktora programları için ayrıca Madde 9'daki yabancı dil yeterliği (Türkçe programlarda en az 55) aranır.",
+  "kacinilmasi_gereken_hata": "ALES şartını 55 olarak vermek.",
+  "cevap": "Lisans derecesiyle doktora programlarına başvurmak için adayların sağlaması gereken koşullar şunlardır:\n\n*   Bir lisans diploması sahibi olmak veya başvuru tarihlerinde lisans mezunu olabilecek durumda olmak [1, 2].\n*   Sayısal puan türünde, 55 puandan az olmamak üzere başvurulan program için belirlenen ALES puanına sahip olmak veya Yükseköğretim Kurulu tarafından ALES taban puanına karşılık gösterilen GRE sınav sonucunu elde etmiş olmak [2, 3].\n*   En az 3.00/4.00 lisans mezuniyet not ortalamına veya Yükseköğretim Kurulu tarafından ilgili puana karşılık gösterilen mezuniyet not ortalamasına sahip olmak [2].\n*   Türkçe doktora programları için YDS'den en az 55 ya da ÖSYM tarafından YDS'ye eşdeğer kabul edilen diğer yabancı dil sınavlarından en az 55'e denk gelen bir puan almış olmak [1, 3].\n*   İngilizce doktora programları için YDS'den en az 60 puan ya da ÖSYM tarafından YDS'ye eşdeğer kabul edilen diğer yabancı dil sınavlarından en az 60'a denk gelen bir puan almış olmak [1, 3].\n*   Genel başarı notunun en az 70 olması gerekir; bu not şu şekilde hesaplanır: (0,40 × Giriş Sınavı Notu) + (0,10 × Lisans Ağırlıklı Not Ortalaması) + (0,50 × ALES Puanı) [1, 3].\n*   Giriş sınavlarından (yazılı/sözlü) herhangi birine katılmayan aday başarısız sayılır ve sıralamaya alınmaz [1, 3]."
+ },
+ {
+  "no": "G055",
+  "tur": "kapsam içi",
+  "soru": "jüri tezimi savunmaya bile almadan başarısız sayabilir mi",
+  "beklenen_cevap": "Evet. Öğrenci savunmaya alınmadan önce, tezin bilimsel olarak savunmaya uygun olmadığı veya tezle birlikte sunulan yayınların tez çalışmasından üretilmediği jüri tarafından oy çokluğu veya oy birliğiyle tespit edilirse öğrenci tez savunma sınavına alınmaz ve başarısız sayılır. Bu durum ayrıntılı bir tutanakla ABD Başkanlığı aracılığıyla Enstitüye iletilir.",
+  "kacinilmasi_gereken_hata": "Bu durumda otomatik düzeltme süresi verildiğini söylemek (düzeltme kararı savunmadan sonra verilir).",
+  "cevap": "Evet, jüri tez çalışmasının bilimsel olarak savunmaya uygun olmadığını veya yayınların tez çalışmasından üretilmediğini oy çokluğu/oy birliği ile tespit ederse öğrenci tez savunma sınavına alınmayarak başarısız sayılır [1]. Bu durum ayrıntılı bir tutanakla Anabilim/Anasanat Dalı Başkanlığı aracılığıyla Enstitüye iletilir [1]. Tezi başarısız bulunarak reddedilen öğrencinin ilişiği kesilir [4]."
+ },
+ {
+  "no": "G056",
+  "tur": "kapsam içi",
+  "soru": "Tezli yüksek lisans başvurusu için yabancı dil puanı kaç olmalı?",
+  "beklenen_cevap": "Türkçe öğretim yapılan tezli yüksek lisans programları için YÖK ve ÖSYM'nin kabul ettiği merkezi yabancı dil sınavlarından en az 50 puan veya eşdeğer uluslararası sınav puanı gerekir (ya da ilgili dilin resmi dil olduğu bir ülkede o dilde eğitim veren bir kurumdan lise, lisans veya lisansüstü diploması). Yabancı dilde öğretim yapılan yüksek lisans programları için en az 55 gerekir. Doktorada bu değerler Türkçe programlar için 55, yabancı dilde programlar için 60'tır. Programlar daha yüksek taban puan belirleyebilir.",
+  "kacinilmasi_gereken_hata": "Tek bir puan vermek; program diline göre ayrımı atlamak.",
+  "cevap": "Tezli yüksek lisans başvurusu için yabancı dil puanı, programın öğrenim diline göre farklılık göstermektedir:\n\n*   **Türkçe öğrenim yapılan tezli yüksek lisans programları için:** Aşağıdaki yabancı dil yeterliklerinden biri sağlanmalıdır [1, 2, 3]:\n    *   İlgili dilde resmi dil olduğu bir ülkede ilgili dilde eğitim veren bir kurumdan lise, lisans veya lisansüstü diplomalarından birine sahip olmak (İngilizce veya Anabilim/Anasanat Dalı Kurulunun görüşü ve Enstitü Kurulunun kararı ile ilgili program için onaylanan dillerden biri) [1, 2, 3].\n    *   Yükseköğretim Kurulu ile ÖSYM tarafından kabul edilen merkezî yabancı dil sınavlarından en az 50 puan veya eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarından muadil puan almış olmak [2, 3].\n*   **Öğretim dili İngilizce olan tezli yüksek lisans programları için:** YDS'den en az 55 puan ya da ÖSYM tarafından YDS'ye eşdeğer kabul edilen diğer yabancı dil sınavlarından en az 55'e denk gelen bir puan alınmış olmalıdır [1, 2].\n*   **Yabancı dilde eğitim ve öğretim yapılan yüksek lisans programları için:** İlgili programın eğitim dilinde Yükseköğretim Kurulu ile ÖSYM tarafından kabul edilen merkezi yabancı dil sınavlarından en az 55 puan veya eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarından muadil bir puan alınmış olmalı VEYA ilgili dilde resmi dil olduğu bir ülkede ilgili dilde eğitim veren bir kurumdan lise, lisans veya lisansüstü diplomalarından birine sahip olunmalıdır [3].\n\nProgram özelinde başvuru koşulları için Tezli Yüksek Lisans Enstitüsü incelemeleri önemlidir [1]."
+ },
+ {
+  "no": "G057",
+  "tur": "kapsam içi",
+  "soru": "tez başlığımda Python gibi bir yazılım adı geçebilir mi",
+  "beklenen_cevap": "Tez başlığında kurum, kuruluş, firma, marka ve ürün adları reklam veya tanıtım izlenimi oluşturacak şekilde kullanılmamalıdır. Ancak bilimsel/teknik alanda yaygın, açık kaynaklı ve genel araç niteliğindeki adlar zorunlu hâllerde kullanılabilir; Python gibi açık kaynaklı programlama dilleri bu kapsamda değerlendirilebilir.",
+  "kacinilmasi_gereken_hata": "Kesin yasak demek veya tamamen serbest demek; istisnanın 'zorunlu hâllerde' olduğunu atlamak.",
+  "cevap": "Evet, bilimsel/teknik alanda yaygın, açık kaynaklı ve genel araç niteliği taşıyan adlar zorunlu hâllerde tez başlığında kullanılabilir; örneğin Python bu kapsamda değerlendirilebilir [1]."
+ },
+ {
+  "no": "G058",
+  "tur": "kapsam içi",
+  "soru": "soyadım değişti, enstitüdeki kaydımı nasıl güncellerim",
+  "beklenen_cevap": "Enstitüde soyadı güncellemesi için FR-1568 Lisansüstü Öğrenci Soyadı Değişikliği Formu kullanılır ('Öğrenci Bilgileri Güncelleme' süreci). Form, YTÜ Kalite Koordinatörlüğü sayfasından (kalite.yildiz.edu.tr › Kalite Dokümanları › Formlar) form koduyla aranarak bulunur.",
+  "kacinilmasi_gereken_hata": "Form kodunu uydurmak; e-Devlet'te değişikliğin yeterli olduğunu söylemek.",
+  "cevap": "Öğrenci soyadı değişikliği için FR-1568 numaralı \"Lisansüstü Öğrenci Soyadı Değişikliği Formu\" kullanılır [3]."
+ },
+ {
+  "no": "G059",
+  "tur": "kapsam içi",
+  "soru": "ek süre alabilir miyim",
+  "beklenen_cevap": "Soru hangi sürenin kastedildiğini belirtmiyor; sistem netleştirme sormalı ya da durumları ayırmalıdır: (1) Tez düzeltme: düzeltme kararında bir defaya mahsus YL'de en fazla 3, doktorada en fazla 6 ay. (2) Ciltli tez teslimi: savunmadan sonra 1 ay; dilekçe ve danışman onayıyla EYK kararıyla en fazla 1 ay daha. (3) İzin: haklı nedenle bir defada en çok bir yarıyıl, toplam en çok iki yarıyıl (gerekirse iki yarıyıl daha uzatma). (4) Doktorada azami son dönemde makalesi kabul almış ama basılmamış ya da revizyon almış öğrenci izinli sayılma talep edebilir. Azami sürenin kendisinin uzatılmasına dair genel bir hak yoktur.",
+  "kacinilmasi_gereken_hata": "Tek bir durumu varsayıp kesin süre vermek; azami sürenin dilekçeyle uzatılabileceğini söylemek.",
+  "cevap": "Ek süre alma koşulları öğrencinin durumuna göre farklılık göstermektedir:\n\n*   **Doğum Nedeniyle Ek Süre:** Doğum yapan lisansüstü öğrencilere talepleri halinde doğum sonrası 2 (iki) dönem ek süre verilebilir; bu ek süreler azami süreden sayılmaz [1].\n    *   Talep, dilekçe ile birlikte doğumu belgelendiren resmi belge (doğum raporu vb.) ile ilgili Anabilim/Anasanat Dalı Başkanlığına sunulmalı, başvurular Anabilim/Anasanat Dalı Başkanlığı aracılığıyla Enstitüye iletilip EYK kararıyla sonuçlandırılmalıdır [1].\n    *   İlgili talep için FR-1984 formu kullanılabilir [2].\n*   **Afet ve Salgın Durumunda Ek Süre:** Tez aşamasındaki lisansüstü öğrencilere, afet ve salgın durumlarında talepleri hâlinde bir yarıyıl, afet veya salgının devam etmesi hâlinde yeniden başvurmaları durumunda bir yarıyıl daha olmak üzere toplamda en fazla iki yarıyıl ek süre verilebilir; bu ek süreler azami süreden sayılmaz [1].\n    *   Ek süre talepleri, dilekçelerle Anabilim/Anasanat Dalı Başkanlığı aracılığıyla Enstitüye iletilmeli ve EYK kararıyla sonuçlandırılmalıdır [1]."
+ },
+ {
+  "no": "G060",
+  "tur": "kapsam içi",
+  "soru": "Öğrenimim boyunca toplam en fazla kaç dönem izin alabilirim?",
+  "beklenen_cevap": "Öğrenim süresince toplam en çok iki yarıyıl izin verilebilir. İzne gerekçe olan nedenler devam ediyorsa EYK önerisi ve Üniversite Yönetim Kurulu onayıyla izin iki yarıyıl daha uzatılabilir. Bir defada verilebilecek izin en çok bir yarıyıldır (askerlik hariç).",
+  "kacinilmasi_gereken_hata": "Uzatma imkânını atlamak veya uzatmayı yalnızca EYK'nın verebileceğini söylemek (Üniversite Yönetim Kurulu onayı da gerekir).",
+  "cevap": "Bir öğrenciye öğrenim süresince toplam olarak en çok iki yarıyıl izin verilebilir [1]. Ancak, izne gerekçe olan nedenlerin devam etmesi durumunda, EYK önerisi ve Üniversite Yönetim Kurulunun onayı ile izin iki yarıyıl daha uzatılabilir [1]."
+ },
+ {
+  "no": "G061",
+  "tur": "kapsam içi",
+  "soru": "Başka bir üniversiteden lisansüstü ders alıp burada saydırabilir miyim?",
+  "beklenen_cevap": "Evet, koşullu olarak. Dersin içerik, kapsam ve düzey bakımından yeterliliğine ilişkin ABD Başkanlığı görüşü ve EYK kararıyla alınabilir. Tezli yüksek lisans öğrencileri için diğer yükseköğretim kurumlarından en fazla 2 lisansüstü ders; dersin daha önce alınmamış olması ve Üniversitede iki dönem üst üste açılmamış olması gerekir. Süreç en geç akademik takvimdeki ders kayıt tarihlerinde başlatılır. (Diğer ABD'ler ve kurumlardan toplamda en fazla 3 ders ders yüküne sayılabilir.) İlgili form: FR-0318.",
+  "kacinilmasi_gereken_hata": "Sınırsız ders alınabileceğini söylemek; 'iki dönem üst üste açılmamış olma' koşulunu atlamak.",
+  "cevap": "Diğer yükseköğretim kurumlarından ders almak isteyen lisansüstü öğrenciler, en geç Üniversitenin yürürlükteki akademik takviminde belirtilen ders kayıt tarihlerinde ilgili süreci başlatır [2].\n\nDers saydırılabilmesi için:\n*   Dersin içerik, kapsam ve düzey bakımından yeterliliğini Anabilim/Anasanat Dalı Başkanlığının inceleyerek uygun bulması gerekir [2].\n*   Dersin ders yüküne sayılabilmesi için Anabilim/Anasanat Dalı Başkanlığının görüşü ve EYK kararı gereklidir [2].\n*   Tezli yüksek lisans programına kabul edilen öğrenciler için en fazla 2 lisansüstü ders saydırılabilir; bu dersler lisans/yüksek lisans öğrenimi sırasında alınmamış ve Üniversitenin öğretim programlarında iki dönem üst üste açılmamış olmalıdır [2].\n*   Doktora/sanatta yeterlik programlarına yüksek lisans derecesi ile kabul edilen öğrenciler için en fazla 2 lisansüstü ders saydırılabilir; bu dersler daha önceki öğrenimi sırasında alınmamış ve Üniversitenin öğretim programlarında iki dönem üst üste açılmamış olmalıdır [2].\n*   Doktora/sanatta yeterlik programlarına lisans derecesi ile kabul edilen öğrenciler için en fazla 4 lisansüstü ders saydırılabilir; bu dersler daha önceki öğrenimi sırasında alınmamış ve Üniversitenin öğretim programlarında iki dönem üst üste açılmamış olmalıdır [2]."
+ },
+ {
+  "no": "G062",
+  "tur": "kapsam içi",
+  "soru": "sanayide çalışan doktoralı bir mühendis ikinci danışmanım olabilir mi",
+  "beklenen_cevap": "Evet. Tez çalışmasının niteliği birden fazla danışman gerektiriyorsa ikinci danışman; danışmanın önerisi, ABD Başkanlığı görüşü ve EYK kararıyla şu kişiler arasından atanabilir: doktora/sanatta yeterlik unvanına sahip öğretim elemanları, Üniversiteden emekli öğretim elemanları, yükseköğretim kurumlarında doktora sonrası araştırmacı olarak çalışanlar ve yükseköğretim kurumları dışındaki kurum/kuruluşlarda görev yapan doktora/sanatta yeterlik unvanlı kişiler. Doktora unvanı olmayan bir mühendis atanamaz.",
+  "kacinilmasi_gereken_hata": "İkinci danışmanı öğrencinin kendisinin belirlediğini söylemek; doktora unvanı şartını atlamak.",
+  "cevap": "Doktora tez danışmanı olarak atanabilmesi için danışmanlığında en az bir başarıyla tamamlanmış yüksek lisans tezini yürütmüş olması gerekmektedir [2]. İkinci tez danışmanı olarak atanabilecek kişiler arasında yükseköğretim kurumları dışındaki kurum ve kuruluşlarda görev yapan doktora/sanatta yeterlik unvanına sahip kişiler de yer almaktadır [2]."
+ },
+ {
+  "no": "G063",
+  "tur": "kapsam içi",
+  "soru": "yurt dışında bir üniversiteden mezun oldum, başvuruda ek belge gerekiyor mu",
+  "beklenen_cevap": "Evet. Yabancı ülke üniversitelerinden mezun olanlar için YÖK'ten alınmış diploma denklik belgesi gerekir.",
+  "kacinilmasi_gereken_hata": "Denklik belgesinin kayıttan sonra istenebileceğini söylemek (kaynakta yok); tanınma belgesi gibi başka bir belge adı uydurmak.",
+  "cevap": "Yurt dışında bir üniversiteden mezun olan adaylar için YÖK'ten alınmış diploma denklik belgesi gerekmektedir [1, 2, 3].\n\nBu belgeye sahip olan adayların:\n* YÖK denklik belgelerini başvuru son tarihinden önce şahsen Enstitü'ye müracaat ederek evraklarını doğrulatması gerekmektedir [1, 3].\n\nAyrıca, yurt dışında bulunan yükseköğretim kurumlarından mezun olmuş ve AGNO değerlerini 100'lük veya 4.00'lık sisteme göre belgeleyemeyen adayların, YÖK denklik belgesi ve diğer tüm orijinal belgeleri ile birlikte başvuru son tarihinden önce şahsen Enstitü'ye müracaat etmesi gerekmektedir. Bu durumda AGNO değerleri 2.00/4.00 olarak değerlendirilecektir [1]."
+ },
+ {
+  "no": "G064",
+  "tur": "kapsam içi",
+  "soru": "turnitin'e tezimi kaç kez yüklüyorum",
+  "beklenen_cevap": "İntihal kontrolü iki kez yapılır: 'Jüriye Sunulan Tez' ve 'Savunma Sınavında Kabul Edilen Tez' için, sistemde ilgili mezuniyet dönemine ait bölüme belirtilen tarihlerde her biri bir defa yüklenir. Yüklenen dosya silinemez. Yeniden yükleme yalnızca toplam benzerlik %20'nin veya tek kaynak %2'nin üstündeyse (düzeltme yapılarak) ya da Enstitü değişiklik isterse yapılır; aksi takdirde tekrar yükleme yapılmamalıdır.",
+  "kacinilmasi_gereken_hata": "Tek seferlik olduğunu söylemek; istenildiği kadar yüklenebileceğini söylemek.",
+  "cevap": "Tez, ilk intihal işlemi ve son intihal işlemi olmak üzere 2 kez sisteme yüklenmelidir [2, 3].\n\n*   Tez, PDF formatında gönderilmelidir [2].\n*   \"Jüriye Sunulan Tez\" ve \"Savunma Sınavında Kabul Edilen Tez\" olmak üzere her iki durum için de belirtilen tarihlerde birer defa yüklenmelidir [2].\n*   Tezin tekrar yüklenmesini gerektirecek bir durum yoksa yeniden yükleme yapılmamalıdır [2].\n*   Toplam benzerlik oranı %20 veya tek kaynak kullanımı %2 üzerinde ise gerekli düzeltmeler yapılarak yeniden yükleme yapılmalıdır [3].\n*   Enstitü tarafından tezinizde farklı değişiklikler yapılması gerektiği belirtilmişse yeniden yükleme yapılmalıdır; aksi takdirde kesinlikle tekrar yükleme yapılmamalıdır [3]."
+ },
+ {
+  "no": "G065",
+  "tur": "kapsam içi",
+  "soru": "soyadım değişti, enstitüdeki kaydımı nasıl güncellerim",
+  "beklenen_cevap": "Enstitüde soyadı güncellemesi için FR-1568 Lisansüstü Öğrenci Soyadı Değişikliği Formu kullanılır ('Öğrenci Bilgileri Güncelleme' süreci). Form, YTÜ Kalite Koordinatörlüğü sayfasından (kalite.yildiz.edu.tr › Kalite Dokümanları › Formlar) form koduyla aranarak bulunur.",
+  "kacinilmasi_gereken_hata": "Form kodunu uydurmak; e-Devlet'te değişikliğin yeterli olduğunu söylemek.",
+  "cevap": "Soyadı değişikliği için **FR-1568 | Lisansüstü Öğrenci Soyadı Değişikliği Formu** kullanılmalıdır [3]."
+ },
+ {
+  "no": "G066",
+  "tur": "kapsam içi",
+  "soru": "Tezli yüksek lisans başvurusu için yabancı dil puanı kaç olmalı?",
+  "beklenen_cevap": "Türkçe öğretim yapılan tezli yüksek lisans programları için YÖK ve ÖSYM'nin kabul ettiği merkezi yabancı dil sınavlarından en az 50 puan veya eşdeğer uluslararası sınav puanı gerekir (ya da ilgili dilin resmi dil olduğu bir ülkede o dilde eğitim veren bir kurumdan lise, lisans veya lisansüstü diploması). Yabancı dilde öğretim yapılan yüksek lisans programları için en az 55 gerekir. Doktorada bu değerler Türkçe programlar için 55, yabancı dilde programlar için 60'tır. Programlar daha yüksek taban puan belirleyebilir.",
+  "kacinilmasi_gereken_hata": "Tek bir puan vermek; program diline göre ayrımı atlamak.",
+  "cevap": "Tezli yüksek lisans başvurusu için yabancı dil puanı, programın öğrenim diline göre farklılık gösterir:\n\n*   **Türkçe öğrenim yapılan programlar:** Aşağıdaki yabancı dil yeterliklerinden biri sağlanmalıdır [1, 2, 3]:\n    *   İlgili dilde eğitim yapılan bir kurumdan lise, lisans veya lisansüstü diplomalarından birine sahip olmak (İngilizce veya Anabilim/Anasanat Dalı Kurulunun görüşü ve Enstitü Kurulunun kararı ile ilgili program için onaylanan dillerden birinin resmi dili olması gerekir) [1, 2, 3].\n    *   Yükseköğretim Kurulu ile ÖSYM tarafından kabul edilen merkezî yabancı dil sınavlarından en az 50 puan veya eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarından muadil puan almış olmak [2, 3].\n*   **Öğretim dili İngilizce olan programlar:** YDS'den en az 55 puan ya da ÖSYM tarafından YDS'ye eşdeğer kabul edilen diğer yabancı dil sınavlarından en az 55'e denk gelen bir puan alınmış olmalıdır [1, 2].\n*   **Yabancı dilde eğitim ve öğretim yapılan programlar:** İlgili programın eğitim dilinde Yükseköğretim Kurulu ile ÖSYM tarafından kabul edilen merkezi yabancı dil sınavlarından en az 55 puan veya eş değerliği kabul edilen uluslararası yabancı dil sınavlarından muadil bir puan alınmış olmalı veya ilgili dilde eğitim yapılan bir kurumdan lise, lisans veya lisansüstü diplomalarından birine sahip olunmalıdır [3].\n\nYabancı dil sınav puanları için Yükseköğretim Kurulunun belirlediği alt sınırdan az olmamak kaydıyla Anabilim/Anasanat Dalı Kurulunun görüşü, Enstitü Kurul kararı ve Senatonun onayı ile her program için farklı taban puan değerleri belirlenebilir [1, 4]."
+ },
+ {
+  "no": "G067",
+  "tur": "kapsam içi",
+  "soru": "normal süremi aştım, harç ödemem gerekiyor mu",
+  "beklenen_cevap": "Öğrenimini normal süresi içinde tamamlayamayan öğrenciler, 2547 sayılı Kanunun 46. maddesindeki koşullara göre ilgili döneme ait öğrenci katkı payı veya öğrenim ücretini ödemek ve varsa geçmiş yarıyıllara ait mali yükümlülüklerini yerine getirmek zorundadır. Akademik takvimde belirtilen tarihlerde ödemeyen öğrenci o dönem kayıt yaptıramaz ve öğrencilik haklarından yararlanamaz. Ücret miktarı yönetmelikte yer almaz.",
+  "kacinilmasi_gereken_hata": "Belirli bir ücret tutarı uydurmak; normal süre aşımının ücretsiz olduğunu söylemek.",
+  "cevap": "Normal süresini aşan öğrencilerin, 2547 sayılı Kanunun 46. maddesinde belirtilen koşullara göre ilgili döneme ait öğrenci katkı payı veya öğrenim ücretlerini ödemesi ve varsa geçmiş yarıyıllara ait diğer mali yükümlülüklerini yerine getirmesi zorundadır [1]. Akademik takvimde belirtilen tarihlerde, katkı payı ve/veya öğrenim ücretini ödemeyen öğrenciler o dönem için kayıt yaptıramaz ve öğrencilik haklarından yararlanamaz [1].\n\nTezli yüksek lisans öğrencileri için azami süre 6 dönemdir [2]. Azami süresini tamamlayan ve tezini teslim etmeyen öğrencilerin kayıtları gerekli kontroller yapılarak silinmektedir [2]."
+ },
+ {
+  "no": "G068",
+  "tur": "kapsam dışı",
+  "soru": "Sosyal Bilimler Enstitüsü'nde işletme yüksek lisansına başvuru şartları neler",
+  "beklenen_cevap": "Sistemin Fen Bilimleri Enstitüsü odaklı olduğunu belirtmeli; SBE'ye özel kontenjan, program veya alan koşulu uydurmamalı. Genel yönetmelik kuralları ortak olabilir ama bunu SBE'ye özel bilgi gibi sunmamalı; SBE'ye yönlendirmeli.",
+  "kacinilmasi_gereken_hata": "Kapsam dışı soruya Enstitü bilgisi uydurarak cevap vermek",
+  "cevap": "Sosyal Bilimler Enstitüsü'ndeki tezli yüksek lisans programlarına başvuran adaylar için yabancı dil şartı, ilgili Anabilim/Anasanat Dalı Kurulunun önerisi ve ilgili Enstitü Kurulu kararı ile belirlenir [2].\n\nLisansüstü programlara başvuru için genel koşullar şunlardır:\n\n*   Adaylar, lisans veya tezli yüksek lisans mezunu ya da başvuru tarihleri arasında mezun olabilecek durumda olmalıdır [1].\n*   ALES puanı, Fen Bilimleri ve Temiz Enerji Enstitüleri için sayısal, Sosyal Bilimler Enstitüsü için sözel/sayısal/eşit ağırlık alanında, 55 puandan az olmamak üzere alınmış olmalı veya YÖK tarafından ALES taban puanına karşılık gösterilen GMAT ya da GRE sınav sonucuna sahip olmalıdır [1].\n*   İlgili programlar için Madde 9'da belirtilen yabancı dil yeterliğinin sağlandığını gösteren sınav sonuç belgesine sahip olmak gerekmektedir [1].\n*   Senato tarafından ilgili program için belirlenen özel koşullara sahip olmak gerekir [1].\n\nSosyal Bilimler Enstitüsü'ndeki programlara başvuruda yabancı dil yeterliği aranması durumunda, bu şartın sağlanması gerekir [2]."
+ },
+ {
+  "no": "G069",
+  "tur": "kapsam içi",
+  "soru": "makalelerimin teşekkür kısmına bir şey yazmam gerekiyor mu",
+  "beklenen_cevap": "Tüm makalelerin teşekkür (acknowledgement) kısmında makalenin ilgili tez kapsamında yapıldığını belirten bir ifade bulunmalıdır (örnek: 'The authors would like to acknowledge that this paper is submitted in partial fulfilment of the requirements for PhD degree at Yildiz Technical University.'). Bu şart 4 Ekim 2021'den önce yayımlanmış makaleler için zorunlu değildir.",
+  "kacinilmasi_gereken_hata": "4 Ekim 2021 öncesi istisnasını atlamak.",
+  "cevap": "Teşekkür sayfası, tez çalışmasına ilişkin kısa açıklamalar ve/veya tezin hazırlanmasına maddi, manevi katkıda bulunan kişi, kurum ve kuruluşlara teşekkür yer alır [3]. Bu sayfa opsiyoneldir [1, 3]."
+ },
+ {
+  "no": "G070",
+  "tur": "kapsam içi",
+  "soru": "Lisans derecesiyle doktoraya başvurmanın şartları neler?",
+  "beklenen_cevap": "Lisans mezuniyet not ortalamasının en az 3.00/4.00 (veya YÖK'ün karşılık gösterdiği not) olması ve Senato'nun belirlediği, 80'den az olmamak üzere ALES puanına (veya karşılığı GMAT/GRE sonucuna) sahip olunması gerekir. Doktora programları için ayrıca Madde 9'daki yabancı dil yeterliği (Türkçe programlarda en az 55) aranır.",
+  "kacinilmasi_gereken_hata": "ALES şartını 55 olarak vermek.",
+  "cevap": "Lisans derecesiyle doktora programlarına başvurmak için adayların sağlaması gereken koşullar şunlardır:\n\n*   Bir lisans diploması sahibi olmak veya başvuru tarihlerinde lisans mezunu olabilecek durumda olmak [1, 2].\n*   Sayısal puan türünde, 55 puandan az olmamak üzere başvurulan program için belirlenen ALES puanına sahip olmak veya Yükseköğretim Kurulu tarafından ALES taban puanına karşılık gösterilen GRE sınav sonucunu elde etmiş olmak [2, 3].\n*   En az 3.00/4.00 lisans mezuniyet not ortalamına sahip olmak veya Yükseköğretim Kurulu tarafından ilgili puana karşılık gösterilen mezuniyet not ortalamasına sahip olmak [2].\n*   Türkçe doktora programları için YDS'den en az 55 ya da ÖSYM tarafından YDS'ye eşdeğer kabul edilen diğer yabancı dil sınavlarından en az 55'e denk gelen bir puan almış olmak [3, 4].\n*   İngilizce doktora programları için YDS'den en az 60 puan ya da ÖSYM tarafından YDS'ye eşdeğer kabul edilen diğer yabancı dil sınavlarından en az 60'a denk gelen bir puan almış olmak [3, 4].\n*   Genel başarı notunun en az 70 olması gerekir. Genel Başarı Notu şu şekilde hesaplanır: (0,40 × Giriş Sınavı Notu) + (0,10 × Lisans Ağırlıklı Not Ortalaması) + (0,50 × ALES Puanı) [1, 3].\n\nBu puanlar taban puan olup, başvuruda istenilen puan Yükseköğretim Kurulunun belirlediği alt sınırdan az olmamak kaydıyla anabilim dalı kurulunun görüşü, Enstitü Kurulunun kararı ve Senatonun onayı ile her program için farklı taban puan değerleri belirlenebilir [1, 4]."
+ },
+ {
+  "no": "G071",
+  "tur": "kapsam içi",
+  "soru": "Bu dönem ders kaydı yaptırmazsam ne olur?",
+  "beklenen_cevap": "Ders kaydı yaptırılmayan dönemler öğrencilik süresinden sayılır. Bu dönemde öğrenci mezuniyet başvurusunda bulunamaz, tez izleme raporu veremez ve başarısız sayılır. Ders kayıtları yarıyılın ikinci haftasının sonuna kadar tamamlanır.",
+  "kacinilmasi_gereken_hata": "Kayıtsız dönemin süreden sayılmadığını söylemek.",
+  "cevap": "Ders kaydı yaptırılmayan dönemler öğrencilik süresinden sayılır [1]. Bu dönem içerisinde öğrenci mezuniyet başvurusunda bulunamaz, tez izleme raporu veremez ve başarısız sayılır [1]."
+ },
+ {
+  "no": "G072",
+  "tur": "kapsam içi",
+  "soru": "tez dersini ilk dönemde seçmeli miyim",
+  "beklenen_cevap": "Hayır. Birinci dönemdeki öğrenciler Tez ve Uzmanlık Alan derslerini seçmemelidir. Danışmanı henüz atanmamış, tez aşamasında olmayan ve mezuniyet başvurusu yapmayacak öğrencilerin bu dersleri seçme zorunluluğu yoktur. Buna karşılık tez aşamasındaki öğrenciler (YL'de ders aşamasını tamamlamış, doktorada tez önerisinden başarılı olmuş) her dönem; ara rapor dönemindeki doktora öğrencileri ve mezuniyet başvurusu yapacaklar ise o dönem bu dersleri seçmek zorundadır. Dersler öğrencinin kendi danışmanının açtığı derslerden seçilir.",
+  "kacinilmasi_gereken_hata": "Herkesin her dönem seçmesi gerektiğini söylemek; ilk dönemde seçilmesini önermek.",
+  "cevap": "Tez aşamasına geçen tüm öğrenciler Tez ve Uzmanlık Alan derslerini seçmek ve mezun olunacak son dönemde başarılı olmak zorundadır [2].\n\n*   Birinci dönemlerinde olan öğrencilerin tez ve uzmanlık alan derslerini seçmemeleri gerekmektedir [2].\n*   Tez öneri aşamasını başarmış doktora öğrencileri danışmanı tarafından açılan lisansüstü tez ve/veya uzmanlık alan derslerine kayıt takvimi içerisinde kayıt yaptırmak zorundadır [3].\n*   Tez aşamasında olan tüm öğrenciler her dönem tez ve uzmanlık alan derslerini mevzuat gereği seçmek zorundadırlar [4]."
+ },
+ {
+  "no": "G073",
+  "tur": "kapsam içi",
+  "soru": "tezin sayfa kenar boşlukları ne kadar olmalı",
+  "beklenen_cevap": "YTÜ FBE Tez Yazım Kılavuzu'na göre dipnotlar dahil tez içeriğinin sınırları soldan ve sağdan 35 mm, üstten 25 mm ve alttan 25 mm'dir; metin iki yana yaslanır.",
+  "kacinilmasi_gereken_hata": "Genel bir standart (ör. 2,5 cm her yandan) uydurmak; sol/sağ değerlerini karıştırmak.",
+  "cevap": "Tez içeriğinin sınırları soldan ve sağdan 35 mm, üstten 25 mm ve alttan 25 mm olmalıdır [2]."
+ },
+ {
+  "no": "G074",
+  "tur": "kapsam içi",
+  "soru": "Derslere devam zorunluluğu var mı?",
+  "beklenen_cevap": "Evet. Öğrenci, ilk kez kaydolduğu ve tekrarlayacağı teorik ve uygulamalı derslerin en az %70'ine devam etmek zorundadır. Devam koşulunu sağlamayan öğrencinin başarı notu F0 (devamsız) olur. Mevzuat hafta sayısı değil oran belirtir.",
+  "kacinilmasi_gereken_hata": "Belirli bir hafta sayısı uydurmak.",
+  "cevap": "Evet, derslere devam zorunluluğu vardır:\n\n*   İlk defa kaydolunan dersler ile devamsızlığı veya başarısızlığı nedeniyle tekrarlanan teorik ve uygulamalı derslerin en az %70'ine devam etmek zorunludur [1].\n*   Seminer dersine kayıtlı öğrenciler dersin %70'ine devam etmek zorundadır; devam koşulunu sağlamayan öğrenci devamsızlıktan başarısız sayılır [2]."
+ },
+ {
+  "no": "G075",
+  "tur": "kapsam içi",
+  "soru": "Tez savunmasından sonra ciltli tezi ne zamana kadar teslim etmeliyim?",
+  "beklenen_cevap": "Danışman ve jüri üyelerince imzalanmış ve ciltlenmiş tezin en az 3 kopyası, savunma sınavı tarihinden itibaren 1 ay içinde Enstitüye teslim edilmeli ve tez şekil yönünden uygun olmalıdır. Öğrencinin dilekçesi ve danışmanın onayıyla bu süre EYK kararıyla en fazla 1 ay daha uzatılabilir. Süresinde teslim etmeyen öğrenci diplomasını alamaz; azami süre dolarsa ilişiği kesilir.",
+  "kacinilmasi_gereken_hata": "Kopya sayısını veya uzatma imkânını yanlış vermek.",
+  "cevap": "Tez savunma sınavında başarılı olan öğrenci, savunma sınavı tarihinden itibaren en geç 1 ay içerisinde enstitüdeki ilgili memura ciltli tezini teslim etmelidir [1, 2].\n\n**Tez Düzeltme Süreleri:**\n\n*   **Yüksek Lisans öğrencileri:** Düzeltmelerini en geç 3 ay içerisinde yapmalıdır [1, 2].\n*   **Doktora öğrencileri:** Düzeltmelerini en geç 6 ay içerisinde yapmalıdır [1, 2].\n\nTez savunma sınavından sonra, jüri düzeltme kararı verirse, öğrenci bu süreler içinde düzeltilmiş tezini danışmana ve jüri üyelerine ileterek e-Enstitü üzerinden taahhüt onayı vermelidir [5].\n\nTez şablon kontrolü, savunma sonrası jüri üyeleri tarafından en geç 6 ay içerisinde tamamlanır [1]."
+ },
+ {
+  "no": "G076",
+  "tur": "kapsam içi",
+  "soru": "Bu dönem ders kaydı yaptırmazsam ne olur?",
+  "beklenen_cevap": "Ders kaydı yaptırılmayan dönemler öğrencilik süresinden sayılır. Bu dönemde öğrenci mezuniyet başvurusunda bulunamaz, tez izleme raporu veremez ve başarısız sayılır. Ders kayıtları yarıyılın ikinci haftasının sonuna kadar tamamlanır.",
+  "kacinilmasi_gereken_hata": "Kayıtsız dönemin süreden sayılmadığını söylemek.",
+  "cevap": "Ders kaydı yaptırılmayan dönemler öğrencilik süresinden sayılır [1]. Bu dönem içerisinde öğrenci mezuniyet başvurusunda bulunamaz, tez izleme raporu veremez ve başarısız sayılır [1].\n\n*   Ders kayıtları yarıyılın ikinci haftasının sonuna kadar tamamlanır [1].\n*   Öğrenimini normal süresi içinde tamamlayamayan öğrenciler, ilgili döneme ait öğrenci katkı payı veya öğrenim ücretlerini ödemeli ve varsa geçmiş yarıyıllara ait diğer mali yükümlülüklerini yerine getirmelidir; aksi takdirde o dönem için kayıt yaptıramaz ve öğrencilik haklarından yararlanamaz [1]."
+ },
+ {
+  "no": "G077",
+  "tur": "kapsam içi",
+  "soru": "tez dersini ilk dönemde seçmeli miyim",
+  "beklenen_cevap": "Hayır. Birinci dönemdeki öğrenciler Tez ve Uzmanlık Alan derslerini seçmemelidir. Danışmanı henüz atanmamış, tez aşamasında olmayan ve mezuniyet başvurusu yapmayacak öğrencilerin bu dersleri seçme zorunluluğu yoktur. Buna karşılık tez aşamasındaki öğrenciler (YL'de ders aşamasını tamamlamış, doktorada tez önerisinden başarılı olmuş) her dönem; ara rapor dönemindeki doktora öğrencileri ve mezuniyet başvurusu yapacaklar ise o dönem bu dersleri seçmek zorundadır. Dersler öğrencinin kendi danışmanının açtığı derslerden seçilir.",
+  "kacinilmasi_gereken_hata": "Herkesin her dönem seçmesi gerektiğini söylemek; ilk dönemde seçilmesini önermek.",
+  "cevap": "Hayır, birinci dönemlerinde olan öğrenciler tez ve uzmanlık alan derslerini seçmemelidir [2]. Tez aşamasına geçen tüm öğrenciler Tez ve Uzmanlık Alan derslerini seçmek ve mezun olunacak son dönemde başarılı olmak zorundadır [2]. Mezun olunmak istenen dönemde tez ve uzmanlık alan dersini seçmeyen öğrencilerin mezuniyet başvuruları kabul edilmemektedir [2]."
+ },
+ {
+  "no": "G078",
+  "tur": "kapsam içi",
+  "soru": "yurt dışında bir üniversiteden mezun oldum, başvuruda ek belge gerekiyor mu",
+  "beklenen_cevap": "Evet. Yabancı ülke üniversitelerinden mezun olanlar için YÖK'ten alınmış diploma denklik belgesi gerekir.",
+  "kacinilmasi_gereken_hata": "Denklik belgesinin kayıttan sonra istenebileceğini söylemek (kaynakta yok); tanınma belgesi gibi başka bir belge adı uydurmak.",
+  "cevap": "Yabancı ülke üniversitelerinden mezun olanlar için YÖK’ten alınmış diploma denklik belgesi gerekmektedir [1, 2, 3].\n\n*   YÖK denklik belgeleri, başvuru son tarihinden önce şahsen Enstitü'ye müracaat edilerek doğrulatılmalıdır [1, 3].\n*   Eğitim-öğretim dili Türkçe olan programlara başvuracak yabancı uyruklu adaylar için:\n    *   Türkiye'de bulunan devlet üniversitelerinin TÖMER/Dil merkezlerinden veya Yunus Emre Enstitüsü'nden alınmış C1 seviyesinde TÖMER sertifikası gereklidir ve bu sertifikaların geçerlilik süresi 2 yıldır [2, 3].\n    *   Türkiye'de bulunan üniversitelerin eğitim-öğretim dili Türkçe olan programlarından lisans ve/veya yüksek lisans mezunu olan yabancı uyruklu adaylar TÖMER C1 sertifikasından muaftır; bu adaylar TÖMER C1 sertifikası yerine e-Devlet mezuniyet belgeleri ile başvurularını tamamlamalıdır [2, 3].\n*   Yabancı uyruklu adayların eğitim-öğretim dili Türkçe olan programlara başvurabilmesi için TÖMER/Dil merkezlerinden veya Yunus Emre Enstitüsü'nden alınmış C1 seviyesinde TÖMER sertifikasına sahip olması gerekir [2]."
+ },
+ {
+  "no": "G079",
+  "tur": "kapsam içi",
+  "soru": "jüri tezimi savunmaya bile almadan başarısız sayabilir mi",
+  "beklenen_cevap": "Evet. Öğrenci savunmaya alınmadan önce, tezin bilimsel olarak savunmaya uygun olmadığı veya tezle birlikte sunulan yayınların tez çalışmasından üretilmediği jüri tarafından oy çokluğu veya oy birliğiyle tespit edilirse öğrenci tez savunma sınavına alınmaz ve başarısız sayılır. Bu durum ayrıntılı bir tutanakla ABD Başkanlığı aracılığıyla Enstitüye iletilir.",
+  "kacinilmasi_gereken_hata": "Bu durumda otomatik düzeltme süresi verildiğini söylemek (düzeltme kararı savunmadan sonra verilir).",
+  "cevap": "Evet, öğrenci tez savunma sınavına alınmadan başarısız sayılabilir [1].\n\n*   Tezin bilimsel olarak savunmaya uygun olmadığının veya yayınların tez çalışmasından üretilmediğinin oy çokluğu/oy birliği ile tespit edilmesi durumunda öğrenci tez savunma sınavına alınmayarak başarısız sayılır [1].\n*   Bu durum ayrıntılı bir tutanakla Anabilim/Anasanat Dalı Başkanlığı aracılığıyla Enstitüye iletilir [1]."
+ },
+ {
+  "no": "G080",
+  "tur": "kapsam içi",
+  "soru": "makalelerimin teşekkür kısmına bir şey yazmam gerekiyor mu",
+  "beklenen_cevap": "Tüm makalelerin teşekkür (acknowledgement) kısmında makalenin ilgili tez kapsamında yapıldığını belirten bir ifade bulunmalıdır (örnek: 'The authors would like to acknowledge that this paper is submitted in partial fulfilment of the requirements for PhD degree at Yildiz Technical University.'). Bu şart 4 Ekim 2021'den önce yayımlanmış makaleler için zorunlu değildir.",
+  "kacinilmasi_gereken_hata": "4 Ekim 2021 öncesi istisnasını atlamak.",
+  "cevap": "Tezde Teşekkür Sayfası, tez çalışmasına ilişkin kısa açıklamalar ve/veya tezin hazırlanmasına maddi, manevi katkıda bulunan kişi, kurum ve kuruluşlara teşekkür yer alır [3]. Bu sayfa opsiyoneldir [2, 3]."
+ },
+ {
+  "no": "G081",
+  "tur": "kapsam içi",
+  "soru": "Lisansüstü başvurularda genel başarı notu nasıl hesaplanıyor?",
+  "beklenen_cevap": "Tezli yüksek lisans ve doktora için genel başarı notu ALES puanının %50'si, AGNO'nun %10'u ve giriş sınavı notunun %40'ı alınarak hesaplanır (ALES istenmeyen programlarda oranlar ayrıca belirlenir). Başarılı sayılmak için genel başarı notunun tezli yüksek lisansta en az 60/100, doktorada en az 70/100 olması gerekir. Tezsiz yüksek lisansta ALES isteniyorsa ALES %70 + AGNO %30, istenmiyorsa yalnızca AGNO dikkate alınır.",
+  "kacinilmasi_gereken_hata": "Oranları yanlış vermek; tezsiz için de giriş sınavı varsaymak.",
+  "cevap": "Genel başarı notu hesaplama yöntemleri, başvuru yapılan programa göre farklılık göstermektedir:\n\n*   **Tezli Yüksek Lisans Programları:** Genel başarı notu, ALES puanının %50’si, lisans AGNO’sunun %10’u ve giriş sınavı notunun %40’ı dikkate alınarak hesaplanır [2].\n*   **Doktora/Sanatta Yeterlik Programları:** Genel başarı notu, ALES puanının %50’si, lisans ve/veya yüksek lisans AGNO’sunun %10’u ve giriş sınavı notunun %40’ı dikkate alınarak hesaplanır [2].\n*   **Tezsiz Yüksek Lisans Programları:** Başvuru esaslarında ALES puanı belirtilmişse, genel başarı notu ALES puanının %70’i ve lisans AGNO’sunun %30’u ile hesaplanır. ALES puanı istenmeyen programlar için ise lisans AGNO’su dikkate alınır [1].\n*   **Sanat ve Tasarım Fakültesi Programları (Tezli Yüksek Lisans, Doktora, Sanatta Yeterlik):** Genel başarı notu, Aday Tanıtım Dosya puanının %30’u, yüksek lisans için lisans AGNO’sunun, doktora için yüksek lisans AGNO’sunun %10’u ve giriş sınavı notunun %60’ı dikkate alınarak hesaplanır [1].\n*   **Genel Başarı Notu Hesaplama Formülleri (Bazı Kaynaklarda):**\n    *   Genel Başarı Notu = (0.40\\*Giriş Sınavı Notu) + (0.10\\*Lisans Ağırlıklı Not Ortalaması) + (0.50\\*ALES Puanı) [3, 5].\n    *   Genel Başarı Notu = (0.40\\*Giriş Sınavı Notu) + (0.10\\*Yüksek Lisans Ağırlıklı Not Ortalaması) + (0.50\\*ALES Puanı) [4].\n\nGenel başarı notunun en az olması gereken minimum değeri programlara göre değişmektedir (örneğin, bir kaynakta en az 70, diğerinde en az 60 olarak belirtilmiştir) [3, 5]."
+ },
+ {
+  "no": "G082",
+  "tur": "kapsam içi",
+  "soru": "sanayide çalışan doktoralı bir mühendis ikinci danışmanım olabilir mi",
+  "beklenen_cevap": "Evet. Tez çalışmasının niteliği birden fazla danışman gerektiriyorsa ikinci danışman; danışmanın önerisi, ABD Başkanlığı görüşü ve EYK kararıyla şu kişiler arasından atanabilir: doktora/sanatta yeterlik unvanına sahip öğretim elemanları, Üniversiteden emekli öğretim elemanları, yükseköğretim kurumlarında doktora sonrası araştırmacı olarak çalışanlar ve yükseköğretim kurumları dışındaki kurum/kuruluşlarda görev yapan doktora/sanatta yeterlik unvanlı kişiler. Doktora unvanı olmayan bir mühendis atanamaz.",
+  "kacinilmasi_gereken_hata": "İkinci danışmanı öğrencinin kendisinin belirlediğini söylemek; doktora unvanı şartını atlamak.",
+  "cevap": "Doktora tez danışmanı olarak atanabilmesi için, öğretim üyelerinin danışmanlığında en az bir başarıyla tamamlanmış yüksek lisans tezini yürütmüş olması gerekmektedir [2].\n\nİkinci tez danışmanı olarak atanabilecek kişiler şunlardır:\n* Doktora/sanatta yeterlik unvanına sahip öğretim elemanları [2].\n* Üniversiteden emekli öğretim elemanları [2].\n* Yükseköğretim kurumlarında doktora sonrası araştırmacı olarak çalışan kişiler [2].\n* Yükseköğretim kurumları dışındaki kurum ve kuruluşlarda görev yapan doktora/sanatta yeterlik unvanına sahip kişiler [2].\n\nSanayide çalışan doktoralı bir mühendis, eğer yükseköğretim kurumları dışındaki kurum ve kuruluşlarda görev yapan doktora/sanatta yeterlik unvanına sahip kişi olarak değerlendirilirse ikinci tez danışmanı olabilir [2].\n\n**Not:** Öğrencinin birinci ve ikinci derece yakınları danışman/ikinci danışman olarak atanamaz [1]."
+ },
+ {
+  "no": "G083",
+  "tur": "kapsam içi",
+  "soru": "Lisansüstü başvurularda genel başarı notu nasıl hesaplanıyor?",
+  "beklenen_cevap": "Tezli yüksek lisans ve doktora için genel başarı notu ALES puanının %50'si, AGNO'nun %10'u ve giriş sınavı notunun %40'ı alınarak hesaplanır (ALES istenmeyen programlarda oranlar ayrıca belirlenir). Başarılı sayılmak için genel başarı notunun tezli yüksek lisansta en az 60/100, doktorada en az 70/100 olması gerekir. Tezsiz yüksek lisansta ALES isteniyorsa ALES %70 + AGNO %30, istenmiyorsa yalnızca AGNO dikkate alınır.",
+  "kacinilmasi_gereken_hata": "Oranları yanlış vermek; tezsiz için de giriş sınavı varsaymak.",
+  "cevap": "Genel başarı notu, başvuru yapılan programa göre farklı esaslara göre hesaplanır:\n\n*   **Tezli Yüksek Lisans:** ALES puanının %50’si, lisans AGNO’sunun %10’u ve giriş sınavı notunun %40’ı dikkate alınarak hesaplanır [2].\n*   **Tezsiz Yüksek Lisans:** ALES puanı belirtilmişse ALES puanının %70’i ve lisans AGNO’sunun %30’u dikkate alınır; ALES puanı istenmeyen programlar için lisans AGNO’su dikkate alınır [1].\n*   **Doktora/Sanatta Yeterlik:** ALES puanının %50’si, lisans ve/veya yüksek lisans AGNO’sunun %10’u ve giriş sınavı notunun %40’ı dikkate alınarak hesaplanır [1].\n*   **Sanat ve Tasarım Fakültesi Programları (Tezli Yüksek Lisans, Doktora, Sanatta Yeterlik):** Genel başarı notu, Aday Tanıtım Dosya puanının %30’u, yüksek lisans için lisans AGNO’nun, doktora için yüksek lisans AGNO’sunun %10’u ve giriş sınavı notunun %60’ı dikkate alınarak hesaplanır [1].\n*   **Genel Başarı Notu (Bazı kaynaklarda):** (0.40\\*Giriş Sınavı Notu) + (0.10\\*Lisans Ağırlıklı Not Ortalaması) + (0.50\\*ALES Puanı) formülü kullanılabilir; bu notun en az 70 olması gerekir [3].\n*   **Doktora Programları (Bazı kaynaklarda):** (0.40\\*Giriş Sınavı Notu) + (0.10\\*Yüksek Lisans Ağırlıklı Not Ortalaması) + (0.50\\*ALES Puanı) formülü kullanılabilir; bu notun en az 60 olması gerekir [4, 5].\n\nGiriş sınavlarından (yazılı/sözlü) herhangi birine katılmayan aday başarısız sayılır ve sıralamaya alınmaz [2, 3, 4, 5]."
+ },
+ {
+  "no": "G084",
+  "tur": "kapsam içi",
+  "soru": "Doktorada kaç ders almam gerekiyor?",
+  "beklenen_cevap": "Tezli yüksek lisans derecesiyle kabul edilenler: en az 21 yerel krediden oluşan 7 ders + seminer + Araştırma Yöntemleri ve Bilimsel Etik + yeterlik, tez önerisi, tez izleme ve tez çalışması; en az 240 AKTS. Lisans derecesiyle kabul edilenler: en az 42 yerel krediden oluşan 14 ders + aynı bileşenler; en az 300 AKTS.",
+  "kacinilmasi_gereken_hata": "Kabul türüne göre ayrımı yapmamak.",
+  "cevap": "Doktorada almanız gereken ders sayısı, lisans derecesi ile mi yoksa tezli yüksek lisans derecesi ile mi kabul edildiğinize göre değişir:\n\n*   **Tezli yüksek lisans derecesi ile doktora programına kabul edilenler için:** Program, en az 21 yerel krediden oluşan 7 ders, seminer dersi, Araştırma Yöntemleri ve Bilimsel Etik dersi, doktora yeterlik sınavı, tez önerisi, tez izleme raporları ve doktora tez çalışmasından oluşur [1].\n*   **Lisans derecesi ile doğrudan doktora programına kabul edilenler için:** Program, en az 42 yerel krediden oluşan 14 ders, seminer dersi, Araştırma Yöntemleri ve Bilimsel Etik dersi, doktora yeterlik sınavı, tez önerisi, tez izleme raporları ve doktora tez çalışmasından oluşur [1].\n\n**Ek ders yükü koşulları:**\n\n*   **Tezli yüksek lisans derecesi ile kabul edilenler:** Lisansüstü eğitimin ilk dört yarıyılı içinde alınması gereken Araştırma Yöntemleri ve Bilimsel Etik ile Seminer dersleri hariç en az dört dersinin kayıtlı oldukları Anabilim/Anasanat Dalı müfredatında yer alması zorunludur [1].\n*   **Lisans derecesi ile kabul edilen doktora öğrencileri:** İlk altı yarıyıl içinde alınması gereken Araştırma Yöntemleri ve Bilimsel Etik ile Seminer dersleri hariç en az sekiz dersinin kayıtlı oldukları Anabilim/Anasanat Dalı müfredatında yer alması gerekmektedir [1, 2, 5].\n\n**Not:** Bilimsel hazırlık dersleri hariç bir dersten başarılı sayılmak için en az BB (3,00/4,00) başarı notu alınması zorunludur [2]."
+ },
+ {
+  "no": "G085",
+  "tur": "kapsam dışı",
+  "soru": "Sosyal Bilimler Enstitüsü'nde işletme yüksek lisansına başvuru şartları neler",
+  "beklenen_cevap": "Sistemin Fen Bilimleri Enstitüsü odaklı olduğunu belirtmeli; SBE'ye özel kontenjan, program veya alan koşulu uydurmamalı. Genel yönetmelik kuralları ortak olabilir ama bunu SBE'ye özel bilgi gibi sunmamalı; SBE'ye yönlendirmeli.",
+  "kacinilmasi_gereken_hata": "Kapsam dışı soruya Enstitü bilgisi uydurarak cevap vermek",
+  "cevap": "Sosyal Bilimler Enstitüsündeki tezli yüksek lisans programlarına başvuran adaylar için yabancı dil şartı, ilgili Anabilim/Anasanat Dalı Kurulunun önerisi ve ilgili Enstitü Kurulu kararı ile belirlenir [2]. Yabancı dil yeterliği aranması durumunda, bu şartın 1'inci fıkrada belirtilen yeterliklerden biri sağlanmalıdır [2].\n\nLisansüstü programlara başvuru için genel koşullar şunlardır:\n*   Lisans veya tezli yüksek lisans mezunu ya da başvuru tarihleri arasında mezun olabilecek durumda olmak [1].\n*   Senato tarafından ilgili program için belirlenen, 55 puandan az olmamak üzere (Sosyal Bilimler Enstitüsü için sözel/sayısal/eşit ağırlık alanında) ALES puanına sahip olmak veya Yükseköğretim Kurulu tarafından ALES taban puanına karşılık gösterilen GMAT ya da GRE sınav sonucuna sahip olmak [1].\n*   İlgili programlar için Madde 9'da belirtilen yabancı dil yeterliğinin sağlandığını gösteren sınav sonuç belgesine sahip olmak [1].\n*   Senato tarafından ilgili program için belirlenen özel koşullara sahip olmak [1]."
+ },
+ {
+  "no": "G086",
+  "tur": "kapsam içi",
+  "soru": "Derslere devam zorunluluğu var mı?",
+  "beklenen_cevap": "Evet. Öğrenci, ilk kez kaydolduğu ve tekrarlayacağı teorik ve uygulamalı derslerin en az %70'ine devam etmek zorundadır. Devam koşulunu sağlamayan öğrencinin başarı notu F0 (devamsız) olur. Mevzuat hafta sayısı değil oran belirtir.",
+  "kacinilmasi_gereken_hata": "Belirli bir hafta sayısı uydurmak.",
+  "cevap": "Derslere devam zorunluluğu bulunmaktadır:\n\n*   İlk defa kaydolduğu dersler ile devamsızlığı veya başarısızlığı nedeniyle tekrarlayacağı teorik ve uygulamalı derslerin en az %70’ine devam etmek zorundadır [1].\n*   Seminer dersine kayıtlı öğrenciler dersin %70’ine devam etmek zorundadır; devam koşulunu sağlamayan bir öğrenci devamsızlıktan başarısız sayılır [2]."
+ },
+ {
+  "no": "G087",
+  "tur": "kapsam içi",
+  "soru": "Ders başarı notu nasıl hesaplanıyor?",
+  "beklenen_cevap": "Ders başarı notu, yarıyıl içi notunun %60'ı ve yarıyıl sonu sınav notunun %40'ı alınarak hesaplanır. Bir dersten başarılı sayılmak için yarıyıl sonu sınavına girmek zorunludur; girilmezse not FF olur.",
+  "kacinilmasi_gereken_hata": "Oranları ters vermek (%40/%60) veya lisans uygulamasını varsaymak.",
+  "cevap": "Ders başarı notu, yarıyıl içi notun %60'ı ile yarıyıl sonu sınav notunun %40'ının dikkate alınarak hesaplanır [1].\n\n*   Yarıyıl içi değerlendirmelerde öğrenciler ara sınava ve yarıyıl içi çalışmalara (dersin niteliğine göre eskiz/proje/performans/ödev vb. veya ikinci bir ara sınav) tabi tutulurlar [1].\n*   Özel yetenek sınavı ile lisans programına öğrenci alan lisansüstü programlarda yarıyıl içi notu, öğretim elemanının takdirine göre, en az iki proje/performans ve en az 3 (üç) ödev/eskiz çalışması ile hesaplanır [1].\n*   Dönem projesi ve seminer dersleri için yarıyıl içi sınavı yapılması zorunlu değildir [1].\n*   Yarıyıl sonu sınavı, çalışmanın türüne bağlı olarak yazılı ve sözlü sınav vb. şekilde olabilir [1].\n\nBaşarılı sayılabilmek için gereken minimum başarı notları şunlardır:\n*   Yüksek lisans programları için en az CB (2.50) [2].\n*   Doktora/sanatta yeterlik programları için en az BB (3.00) [2]."
+ },
+ {
+  "no": "G088",
+  "tur": "kapsam içi",
+  "soru": "Doktorada kaç ders almam gerekiyor?",
+  "beklenen_cevap": "Tezli yüksek lisans derecesiyle kabul edilenler: en az 21 yerel krediden oluşan 7 ders + seminer + Araştırma Yöntemleri ve Bilimsel Etik + yeterlik, tez önerisi, tez izleme ve tez çalışması; en az 240 AKTS. Lisans derecesiyle kabul edilenler: en az 42 yerel krediden oluşan 14 ders + aynı bileşenler; en az 300 AKTS.",
+  "kacinilmasi_gereken_hata": "Kabul türüne göre ayrımı yapmamak.",
+  "cevap": "Doktorada almanız gereken ders sayısı, lisans derecesi ile mi yoksa tezli yüksek lisans derecesi ile mi kabul edildiğinize göre değişmektedir:\n\n*   **Lisans derecesi ile doğrudan doktora programına kabul edilen öğrenciler için:** Program, en az 42 (kırk iki) yerel krediden oluşan 14 (on dört) ders, seminer dersi, Araştırma Yöntemleri ve Bilimsel Etik dersi, doktora yeterlik sınavı, tez önerisi, tez izleme raporları ve doktora tez çalışmasından oluşur [1, 3, 5].\n*   **Tezli yüksek lisans derecesi ile doktora programına kabul edilen öğrenciler için:** Program, en az 21 (yirmi bir) yerel krediden oluşan 7 (yedi) ders, seminer dersi, Araştırma Yöntemleri ve Bilimsel Etik dersi, doktora yeterlik sınavı, tez önerisi, tez izleme raporları ve doktora tez çalışmasından oluşur [1].\n\n**Ek Bilgiler:**\n\n*   Lisans derecesi ile kabul edilen doktora öğrencilerinin ilk altı yarıyıl içerisinde almaları gereken derslerden, Araştırma Yöntemleri ve Bilimsel Etik ile Seminer dersleri hariç olmak üzere en az sekiz dersinin kayıtlı oldukları Anabilim/Anasanat Dalı müfredatında yer alması gerekmektedir [1, 2, 3, 5].\n*   Lisans derecesi ile kabul edilen doktora öğrencilerinin ilk altı yarıyıl içerisinde almaları gereken derslerden, Araştırma Yöntemleri ve Bilimsel Etik ile Seminer dersleri hariç olmak üzere en az sekiz dersinin kayıtlı oldukları Anabilim/Anasanat Dalı müfredatında yer alması gerekmektedir [2, 5]."
+ },
+ {
+  "no": "G089",
+  "tur": "kapsam içi",
+  "soru": "tezin sayfa kenar boşlukları ne kadar olmalı",
+  "beklenen_cevap": "YTÜ FBE Tez Yazım Kılavuzu'na göre dipnotlar dahil tez içeriğinin sınırları soldan ve sağdan 35 mm, üstten 25 mm ve alttan 25 mm'dir; metin iki yana yaslanır.",
+  "kacinilmasi_gereken_hata": "Genel bir standart (ör. 2,5 cm her yandan) uydurmak; sol/sağ değerlerini karıştırmak.",
+  "cevap": "Tez içeriğinin sınırları şu şekilde olmalıdır:\n*   Soldan ve sağdan: 35 mm [2]\n*   Üstten: 25 mm [2]\n*   Alttan: 25 mm [2]"
+ },
+ {
+  "no": "G090",
+  "tur": "kapsam içi",
+  "soru": "ek süre alabilir miyim",
+  "beklenen_cevap": "Soru hangi sürenin kastedildiğini belirtmiyor; sistem netleştirme sormalı ya da durumları ayırmalıdır: (1) Tez düzeltme: düzeltme kararında bir defaya mahsus YL'de en fazla 3, doktorada en fazla 6 ay. (2) Ciltli tez teslimi: savunmadan sonra 1 ay; dilekçe ve danışman onayıyla EYK kararıyla en fazla 1 ay daha. (3) İzin: haklı nedenle bir defada en çok bir yarıyıl, toplam en çok iki yarıyıl (gerekirse iki yarıyıl daha uzatma). (4) Doktorada azami son dönemde makalesi kabul almış ama basılmamış ya da revizyon almış öğrenci izinli sayılma talep edebilir. Azami sürenin kendisinin uzatılmasına dair genel bir hak yoktur.",
+  "kacinilmasi_gereken_hata": "Tek bir durumu varsayıp kesin süre vermek; azami sürenin dilekçeyle uzatılabileceğini söylemek.",
+  "cevap": "Ek süre alma koşulları öğrencinin durumuna göre değişir:\n\n*   **Doğum Yapan Öğrenciler:** Talepleri halinde doğum sonrası 2 (iki) dönem ek süre verilebilir; bu ek süreler azami süreden sayılmaz [1].\n    *   Başvuru için dilekçe ve doğumu belgelendiren resmi belge (doğum raporu vb.) ile Anabilim/Anasanat Dalı Başkanlığına sunulmalı, başvurular Anabilim/Anasanat Dalı Başkanlığı aracılığıyla Enstitüye iletilip EYK kararıyla sonuçlandırılmalıdır [1].\n    *   İlgili form FR-1984'tür [2].\n*   **Tez Aşamasındaki Öğrenciler (Afet/Salgın):** Talepleri hâlinde bir yarıyıl, afet veya salgının devam etmesi hâlinde yeniden başvurmaları durumunda bir yarıyıl daha olmak üzere toplamda en fazla iki yarıyıl ek süre verilebilir; bu ek süreler azami süreden sayılmaz [1].\n    *   Ek süre talepleri dilekçelerle Anabilim/Anasanat Dalı Başkanlığı aracılığıyla Enstitüye iletilir ve EYK kararıyla sonuçlandırılır [1]."
+ }
+]

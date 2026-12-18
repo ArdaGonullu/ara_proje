@@ -1,0 +1,69 @@
+{
+ "model": "google/gemma-4-e4b-it-qat-q4_0-unquantized",
+ "r": 16,
+ "alpha": 16,
+ "lr": 0.0001,
+ "epoch": 3,
+ "egitim": 949,
+ "dogrulama": 51,
+ "sure_dk": 104.7,
+ "epoch_dogrulama_kaybi": {
+  "1": 0.5626015067100525,
+  "2": 0.4970187842845917,
+  "3": 0.5021753311157227
+ },
+ "onerilen_epoch": 2,
+ "gguf": {
+  "1": {
+   "dosya": "fbe_lora_f2_ep1_f16.gguf",
+   "MiB": 66.6,
+   "sha256": "ceb55807e3ef28491cfd5019762c84afbe9b0a0f55d9f67ef8c1966166d18d8b"
+  },
+  "2": {
+   "dosya": "fbe_lora_f2_ep2_f16.gguf",
+   "MiB": 66.6,
+   "sha256": "eb83ff66ba2352c360aa7c585c3e7b1171309b9470d8e474272615a2af5a2d59"
+  },
+  "3": {
+   "dosya": "fbe_lora_f2_ep3_f16.gguf",
+   "MiB": 66.6,
+   "sha256": "3c00f6ce0c6225694941e424b8330fa8f01896f6c8af90a0e9b1131455381c3a"
+  }
+ },
+ "ornekler": [
+  {
+   "ft_id": "F0453",
+   "durum": "tam",
+   "hedef": "Savunma sınavında başarılı olduktan sonra, danışman ve jüri üyelerince imzalanmış ciltli tezin en az 3 kopyasını savunma sınav tarihinden itibaren 1 ay içinde Enstitüye teslim etmeniz ve tezin şekil yönünden uygun olması gerekir [1].\n*   **Süre uzatma:** Dilekçe vermeniz ve danışmanın onaylaması halinde, bu süre EYK kararı ile en fazla 1 ay daha uzatılabilir [1].\n*   **Şablon kontrolü:** Savunma sınav tarihinden itibaren en geç 2 hafta içinde tezi Tez Şablon Kontrolü için sisteme yüklersiniz; kontrol görevlisi 5 iş günü içinde kontrolü sağlar ve yönlendirmelerine göre şablon düzeltmelerini yaparsınız [2].\n*   **Benzerlik raporu:** Eş zamanlı olarak tezi savunma sonrası benzerlik oranı raporu için ilgili sisteme yüklersiniz [2].\n*   **Son teslim evrakları:** 1 adet bez ciltli tez, Lisansüstü Ciltli Tez Teslim Formu (FR-1243), Mezuniyet Tez Kontrol Formu, Tez İzin Formu (FR-0328) ve Tez Düzeltme ve Jüri Üyelerine Ciltli Tez Teslim Tutanağı (FR-0329/FR-0325) [2].<turn|>",
+   "lorali": "Mezun olunmak istenen yarıyılda tez ve uzmanlık alan dersi kaydını yapmış olmanız gerekir [1].\n*   Danışman ile jüri üyeleri tarafından imzalanmış ve ciltlenmiş tezin en az 3 kopyasını tez savunma sınavı tarihinden itibaren 1 ay içinde Enstitüye teslim etmeniz ve tezin şekil yönünden uygun olması gerekir [1].\n*   Dilekçe ile başvurup danışmanın onayı halinde tez teslim süresi EYK kararı ile en fazla 1 ay daha uzatılabilir [1].\n*   Tez şablon kontrolü için savunma sınavından sonraki 2 hafta içinde danışman e-Enstitü üzerinden düzeltilmiş tezi sisteme yükler; tez şablon kontrol görevlisi 5 iş günü içinde kontrol eder [2].\n*   Tez şablon kontrolünden sonra oluşan 'Sınav Sonuç Tutanağı'nı danışman ve jüri üyeleri imzalayıp ciltler ve tezinizi Anabilim Dalı sekreterliğine iletir [2].\n*   Tez teslim taahhüdünü e-Enstitü üzerinden onaylarsınız [2].\nKaynaklarda tez tesliminden sonraki adımların ve son teslim tarihlerinin süresi yer almıyor.<turn|>",
+   "lorasiz": "**Tezli Yüksek Lisans Öğrencisi İçin:**\n\n1.  Mezuniyet için tanımlı azami süre içinde ders, yerel kredi, AKTS koşullarını sağlamalı, AGNO değerinin en az 2.50/4.00 olması ve tez savunma sınavından başarılı olmalısınız [1].\n2.  Mezun olmak istediğiniz yarıyılda tez ve uzmanlık alan dersi kaydını yapmış olmalısınız [1, 4].\n3.  Danışman ile jüri üyeleri tarafından imzalanmış ve ciltlenmiş tezin en az 3 (üç) kopyasını tez savunma sınavı tarihinden itibaren 1 (bir) ay içinde Enstitüye teslim etmeli ve tezin şekil yönünden uygun olmalıdır [1, 4].\n4.  Öğrenci dilekçe ile başvurursa ve danışmanın onayı varsa, tez teslim süresi EYK kararı ile en fazla 1 (bir) ay daha uzatılabilir [1].\n5.  Tez savunma sınavından sonra, öğrenci en geç 1 ay içerisinde enstitüdeki ilgili memura ciltli tezi teslim etmelidir [2].\n6.  Tez şablon kontrolünün ardından, danışman e-Enstitü üzerinden onay verir ve tez, Anabilim dalı sekreterliğine iletilir [2].\n\n**Tezsiz Yüksek Lisans Öğrencisi İçin:**\n\n*   Tezsiz programlarda mezuniyet için AGNO değerinin en az 2.50/4.00 olması ve dönem projesinden başarılı olması gerekir [1].\n*   "
+  },
+  {
+   "ft_id": "F0230",
+   "durum": "kismi",
+   "hedef": "Tez Yazım Kuralları'na göre tez başlığında parantez (), alt tire _, tırnak işareti, noktalı virgül veya soru işareti gibi sembollerden kaçınılmalıdır [1]. Kaynaklarda özellikle kısa çizgi (-) işaretinin İngilizce tez başlıklarında kullanılmasının sorun oluşturup oluşturmayacağına veya mezuniyet işlemlerini aksatıp aksatmayacağına ilişkin açık bir bilgi yer almıyor.<turn|>",
+   "lorali": "Tez başlığında alt tire (_) kullanılmasına ilişkin bir kural kaynaklarda yer almıyor; kaynaklarda parantez (), alt tire _, tırnak işareti, noktalı virgül veya soru işareti gibi sembollerden kaçınılması gerektiği belirtilmiştir [1].\n*   Önerilen tez başlığı 150 karakteri (boşluklar dahil) geçmeyecek şekilde kısa ve anlaşılır olmalıdır [1].\n*   Tez dili Türkçe ise İngilizce kelimelerden mümkün olduğunca kaçınılmalıdır [1].\n*   Başlıkta çok yaygın kısaltmalar dışında kısaltma kullanılmamalıdır [1].\nKaynaklarda İngilizce tez başlıkları için ayrı bir kural yer almıyor.<turn|>",
+   "lorasiz": "Tez başlığında parantez (), alt tire \\_, tırnak işareti, noktalı virgül veya soru işareti gibi sembollerden kaçınılmalıdır [1].\n\nBu konuda Enstitü kaynaklarında bilgi bulunamadı. Lütfen Enstitü ile iletişime geçin.<turn|>"
+  },
+  {
+   "ft_id": "F0575",
+   "durum": "kismi",
+   "hedef": "Seçeceğiniz yeni dersin ders yüküne sayılabilmesi için şu kurallara uymanız gerekir:\n*   Araştırma Yöntemleri ve Bilimsel Etik ile Seminer dışındaki 7 dersin en az 4'ü, ilk 4 dönem içinde kayıtlı olduğunuz anabilim dalı müfredatındaki derslerden oluşmalıdır [2].\n*   Diğer anabilim/anasanat dalında veya diğer yükseköğretim kurumlarında verilen lisansüstü derslerden en fazla 3 ders, ders yüküne sayılabilir [2].\n*   Yüksek lisans öğrencileri lisans seviyesinde ders alırsa bu 3 dersten en fazla 2'si 3XXX veya 4XXX kodlu olabilir; doktora öğrencileri lisans seviyesinden ders alamaz [2].\n*   Bu kuralları sağlamayan öğrenci ders yükünü tamamlamamış sayılır ve 4. dönemin sonunda kaydı silinir [2].\nKaynaklarda, başarısız olunan seçmeli dersin yerine başka bir seçmeli dersin alınıp alınamayacağına dair doğrudan bir hüküm yer almıyor.<turn|>",
+   "lorali": "Bu konuda Enstitü kaynaklarında bilgi bulunamadı. Lütfen Enstitü ile iletişime geçin.<turn|>",
+   "lorasiz": "Bu konuda Enstitü kaynaklarında bilgi bulunamadı. Lütfen Enstitü ile iletişime geçin.<turn|>"
+  },
+  {
+   "ft_id": "F0830",
+   "durum": "yonlendirme",
+   "hedef": "Savunma salonu rezervasyonu, öğrenci veya danışmanın e-Enstitü üzerinden savunma tarih, yer ve saatini girmesiyle yapılır ve uygun görülürse Enstitü tarafından onaylanır [4].\n*   Sınav tarihi, jürinin seçildiği EYK tarihi itibarıyla 1 ay içerisinde olacak şekilde belirlenmelidir [4].\nRezervasyonunuzun onaylanması kişisel bir inceleme gerektirdiği için Enstitü ile iletişime geçmeniz gerekir.<turn|>",
+   "lorali": "Salon rezervasyonu Enstitü tarafından yapılır; rezervasyon uygun görülürse Enstitü tarafından onaylanır [4]. Sınav tarihi, jürinin seçildiği EYK onay tarihi itibariyle 1 ay içerisinde olacak şekilde belirlenmelidir [4]. Sınav bir ay içinde yapılmazsa, Enstitü onayı ile yedek jüri üyelerinin katılımı sağlanır ve ilk 1 ayı takip eden 2 hafta içinde tez savunma sınavı yapılır [3]. Sınavın ne zaman yapılacağı danışmanın önerisi gözetilerek Enstitü Müdürlüğünce belirlenir [1]. Onayınızın durumu kişisel bir inceleme gerektirdiği için Enstitü ile iletişime geçmeniz gerekir.<turn|>",
+   "lorasiz": "Bu konuda Enstitü kaynaklarında bilgi bulunamadı. Lütfen Enstitü ile iletişime geçin.<turn|>"
+  }
+ ],
+ "surumler": {
+  "unsloth": "2026.12.8",
+  "transformers": "5.18.0",
+  "peft": "0.22.0",
+  "torch": "2.14.1+cu130"
+ }
+}

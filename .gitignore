@@ -28,3 +28,16 @@ config.yerel.yaml
 .env
 *.pem
 *.key
+
+# --- Web demo dışa aktarımları (maskelenmiş memur metinleri; asla repoya girmez) ---
+veri/web_disa_aktarim/
+
+# --- Enstitü yazışma verisi (öğrenci mesajları; repoya asla girmez) ---
+veri/gercek/
+*GelenMesajListesi*
+veri/ft/f2/*.jsonl
+
+veri/ft/f2/*.xlsx
+veri/degerlendirme/cevaplar/*g100*
+veri/degerlendirme/puanlama/kor_kontrol/g100/
+veri/degerlendirme/puanlama/kor_kontrol/final_g100/

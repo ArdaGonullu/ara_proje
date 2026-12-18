@@ -11,6 +11,12 @@ Bir sorunun olayları (sırayla):
              — arama bitti, model çağrılmak üzere (cevaptaki [n] bu listedeki n'yi gösterir).
                Kapsam dışı sorularda model çağrılmadığı için bu olay GELMEZ.
   metin      "…"                                — modelin yazdığı metin parçaları
+  sahne      {asama: "arama" | "tamam", aramalar: [{adaylar: [...]}], genisletme, esik, dinamik, zaman, ...}
+             — SAHNE ARKASI: aramanın iç adımları (sözlük genişletmesi, reranker öncesi/sonrası 10 aday ve
+               puanları, eşik ve dinamik kesme kararları, aşama süreleri). "arama" kaynaklardan hemen sonra
+               (kapsam dışında gelmez), "tamam" bitti'den hemen önce (süreler dahil, her zaman gelir).
+               Yalnızca İZLENİR: cevapla()'nın çağırdığı fonksiyonlar aynı argümanlarla çağrılır, sonuçları
+               değiştirilmeden geri verilir (eslik_testi.py bunu da doğrular).
   bitti      {cevap, kapsam_disi, bilgi_yok, kisaltildi, sure, ...}  — son, temizlenmiş hâl
   hata       {tur: "baglanti" | "ic_hata", mesaj}
 
@@ -39,7 +45,7 @@ if str(SRC) not in sys.path:
 import requests                                        # noqa: E402
 
 from ortak import ayarlari_yukle                       # noqa: E402
-from rag_ortak import BaglantiHatasi, Indeks, ModelIstemcisi, indeks_ayarla   # noqa: E402
+from rag_ortak import BaglantiHatasi, Indeks, ModelIstemcisi, indeks_ayarla, sorgu_genislet   # noqa: E402
 
 sor = import_module("06_sor")
 
@@ -75,6 +81,13 @@ class _Siparis:
         self.ilk_metin = None          # kullanıcının ilk kelimeyi gördüğü an (sn)
         self.kaynaklar = None
         self.model = None
+        self.soru = None
+        self.aramalar = []             # sahne arkası: her indeks.ara() çağrısı için bir kayıt
+        self.zaman = {}                # sahne arkası: aşama süreleri (sn)
+        self.cevap_zamani = None       # (başlangıç, ilk kelime, son) — cevap çağrısı
+
+    def zaman_ekle(self, asama, sure):
+        self.zaman[asama] = self.zaman.get(asama, 0.0) + sure
 
     def olay(self, tur, veri):
         self.kuyruk.put((tur, veri))
@@ -118,15 +131,28 @@ class _GarsonIstemci:
     def __getattr__(self, ad):                       # gom, yeniden_sirala, modeller ... aynen
         return getattr(self._gercek, ad)
 
+    def gom(self, *a, **k):                          # yalnızca süre ölçülür
+        t = time.time()
+        try:
+            return self._gercek.gom(*a, **k)
+        finally:
+            self._siparis.zaman_ekle("embedding", time.time() - t)
+
     def sohbet(self, model, mesajlar, *a, **k):
         cevap_cagrisi = any(m.get("role") == "user" and str(m.get("content", "")).startswith("KAYNAKLAR:")
                             for m in mesajlar)
+        t_bas, t_ilk = time.time(), None
         for parca in self._gercek.sohbet(model, mesajlar, *a, **k):
+            if isinstance(parca, str) and t_ilk is None:
+                t_ilk = time.time()
             if cevap_cagrisi and isinstance(parca, str):
                 self._siparis.kelime(parca)
             yield parca
         if cevap_cagrisi:
+            self._siparis.cevap_zamani = (t_bas, t_ilk, time.time())
             self._siparis.akis_bitti()
+        else:                                        # ör. koşullu sorgu yeniden yazma
+            self._siparis.zaman_ekle("yeniden_yazma", time.time() - t_bas)
 
 
 class Mutfak:
@@ -158,12 +184,45 @@ class Mutfak:
         gercek_ara = self.indeks.ara
 
         def kayitli_ara(*a, **k):
+            sip = self._aktif
+            if sip is not None:
+                sip.aramalar.append({"ek_metin": k.get("ek_metin"),
+                                     "k": a[1] if len(a) > 1 else k.get("k", 5)})
             sonuc = gercek_ara(*a, **k)
+            rr = getattr(self.indeks, "son_rerank_puanlari", None)
             if self._ara_kaydi is not None:
-                rr = getattr(self.indeks, "son_rerank_puanlari", None)
                 self._ara_kaydi.append((sonuc, list(rr) if rr else None))
+            if sip is not None:
+                sip.aramalar[-1].update(_donen=list(sonuc), _rr_son=list(rr) if rr else None)
             return sonuc
         self.indeks.ara = kayitli_ara
+
+        # Sahne arkası: reranker ÖNCESİ adaylar (_ara) ve reranker'ın ham puanları. Indeks.ara bunları
+        # self._ara(...) ve self.reranker(...) ile çağırdığı için örnek (instance) özniteliği olarak sarılır.
+        gercek__ara = self.indeks._ara
+
+        def kayitli__ara(*a, **k):
+            sip, t = self._aktif, time.time()
+            sonuc = gercek__ara(*a, **k)
+            if sip is not None and sip.aramalar:
+                sip.aramalar[-1]["_aday"] = list(sonuc)
+                sip.zaman_ekle("arama", time.time() - t)
+            return sonuc
+        self.indeks._ara = kayitli__ara
+
+        gercek_rr = self.indeks.reranker
+        if gercek_rr is not None:
+            def kayitli_rr(sorgu, belgeler):
+                sip, t = self._aktif, time.time()
+                try:
+                    puan = gercek_rr(sorgu, belgeler)
+                finally:
+                    if sip is not None:
+                        sip.zaman_ekle("reranker", time.time() - t)
+                if sip is not None and sip.aramalar:
+                    sip.aramalar[-1].update(_rr_ham=list(puan), rr_sorgusu=sorgu)
+                return puan
+            self.indeks.reranker = kayitli_rr
 
         if not getattr(sor.baglam_olustur, "_garson", False):
             gercek_baglam = sor.baglam_olustur
@@ -202,6 +261,119 @@ class Mutfak:
                 "komsu": bool(arananlar) and p.get("chunk_id") not in arananlar})
         self._aktif.kaynaklar = liste
         self._aktif.olay("kaynaklar", liste)
+        try:                                      # sahne arkası hiçbir zaman cevabı engellemesin
+            self._aktif.olay("sahne", self._sahne(self._aktif, "arama", kapsam_disi=False))
+        except Exception as e:                    # noqa: BLE001
+            self._aktif.olay("sahne", {"asama": "arama", "hata": f"{type(e).__name__}: {e}"})
+
+    # -- sahne arkası --
+    def _secilen_arama(self, aramalar):
+        """cevapla()'daki D34-F kuralı: yeniden yazılmış arama daha yüksek en iyi puan verdiyse o kullanılır."""
+        if len(aramalar) >= 2:
+            ilk, son = aramalar[0].get("_rr_son"), aramalar[-1].get("_rr_son")
+            if ilk and son and son[0] > ilk[0]:
+                return len(aramalar) - 1
+        return 0
+
+    def _sahne(self, sip, asama, kapsam_disi, sonuc=None):
+        r = self.ayarlar["rag"]
+        ind = self.indeks
+        ceza = float(getattr(ind, "rr_eski_ceza", 0) or 0)
+        eski_idler = getattr(ind, "_eski_idler", set())
+        gonderilen = {k["chunk_id"]: k["n"] for k in (sip.kaynaklar or [])}
+        secilen = self._secilen_arama(sip.aramalar)
+        aramalar, aday_idleri = [], set()
+        for j, ar in enumerate(sip.aramalar):
+            rr_ham = ar.get("_rr_ham")
+            ham = ar.get("_aday") or []
+            adaylar = ham[:len(rr_ham)] if rr_ham is not None else ham[:ar.get("k", 5)]
+            donen = [p["chunk_id"] for _, p in ar.get("_donen") or []]
+            # Reranker sırasıyla seçilip modele gidenler: cevapla()'nın kullandığı dinamik_kes ile aynı hesap.
+            # Modele gidip burada olmayanlar komşu parça olarak eklenmiştir (komşu, aday listesinde aşağıda da olabilir).
+            secilenler = {p["chunk_id"] for _, p in
+                          sor.dinamik_kes(ar.get("_donen") or [], ar.get("_rr_son"), r.get("dinamik_k"))}
+            satirlar = []
+            for i, (benzerlik, p) in enumerate(adaylar):
+                h = rr_ham[i] if rr_ham is not None else None
+                eski = p.get("chunk_id") in eski_idler
+                son = None if h is None else (h - ceza if (ceza and eski) else h)
+                satirlar.append({
+                    "arama_sirasi": i + 1, "chunk_id": p.get("chunk_id"), "doc_id": p.get("doc_id"),
+                    "baslik": p.get("baslik"), "url": p.get("url"), "kaynak_turu": p.get("kaynak_turu"),
+                    "yayin_tarihi": p.get("yayin_tarihi"), "madde_no": p.get("madde_no"),
+                    "madde_basligi": p.get("madde_basligi"), "baglam_basligi": p.get("baglam_basligi"),
+                    "metin": p.get("metin"), "benzerlik": round(float(benzerlik), 4), "eski": eski,
+                    "rr_ham": None if h is None else round(h, 4), "rr": None if son is None else round(son, 4),
+                    "uygunluk": uygunluk(son)})
+            if rr_ham is not None:      # Indeks.ara ile aynı sıralama (eşitlikte ilk gelen önde)
+                for poz, i in enumerate(sorted(range(len(satirlar)), key=lambda i: -satirlar[i]["rr"]), 1):
+                    satirlar[i]["rr_sirasi"] = poz
+            else:
+                for x in satirlar:
+                    x["rr_sirasi"] = x["arama_sirasi"]
+            for x in satirlar:
+                cid = x["chunk_id"]
+                if j != secilen:
+                    x["durum"] = "kullanilmadi"
+                elif cid in gonderilen and cid in secilenler:
+                    x["durum"], x["n"] = "modele_gitti", gonderilen[cid]
+                elif cid in gonderilen:
+                    x["durum"], x["n"] = "komsu_olarak_gitti", gonderilen[cid]
+                elif kapsam_disi:
+                    x["durum"] = "esik_alti"
+                elif cid in donen:
+                    x["durum"] = "dinamik_kesildi"
+                else:
+                    x["durum"] = "ilk_k_disinda"
+            if j == secilen:
+                aday_idleri = {x["chunk_id"] for x in satirlar if x["durum"] == "modele_gitti"}
+            aramalar.append({"tur": "yeniden_yazilmis" if ar.get("ek_metin") else "ilk", "ek_metin": ar.get("ek_metin"),
+                             "secildi": j == secilen, "rr_sorgusu": ar.get("rr_sorgusu"),
+                             "adaylar": sorted(satirlar, key=lambda x: x["rr_sirasi"])})
+        sozluk = getattr(ind, "es_anlamlilar", None) or {}
+        gen = getattr(ind, "genisletme", False)
+        soru = sip.soru or ""
+        eklenen = [{"ifade": a, "karsilik": d} for a, d in sozluk.items()
+                   if gen and sorgu_genislet(soru, {a: d}) != soru]
+        sec = sip.aramalar[secilen] if sip.aramalar else {}
+        en_iyi = (sec.get("_rr_son") or [None])[0]
+        dk = r.get("dinamik_k")
+        dinamik = {"ayar": dk}
+        if dk and dk != "yok" and en_iyi is not None and not kapsam_disi:
+            _, *d = str(dk).split(":")
+            fark = float(d[0]) if d else 3.0
+            dinamik.update(sinir_puan=round(en_iyi - fark, 4), en_az=int(d[1]) if len(d) > 1 else 2)
+        ke = r.get("kapsam_esigi") or {}
+        sahne = {
+            "asama": asama, "sorgu": soru,
+            "genisletme": {"acik": gen, "eklenen": eklenen,
+                           "bm25_sorgusu": sorgu_genislet(soru, sozluk) if gen else soru},
+            "arama_ayari": {"yontem": getattr(ind, "arama", None), "guncellik": getattr(ind, "guncellik", None),
+                            "reranker_aday": getattr(ind, "reranker_aday", 0), "eski_ceza": ceza,
+                            "getirilecek_parca": r.get("getirilecek_parca")},
+            "aramalar": aramalar,
+            "komsu": [{"n": k["n"], "chunk_id": k["chunk_id"], "baslik": k.get("baslik")}
+                      for k in (sip.kaynaklar or []) if k["chunk_id"] not in aday_idleri],
+            "esik": {"yontem": ke.get("yontem"), "esik": self.esik, "en_iyi_rr": None if en_iyi is None else round(en_iyi, 4),
+                     "gecti": not kapsam_disi},
+            "dinamik": dinamik,
+        }
+        if asama == "tamam":
+            z = {a: round(b, 3) for a, b in sip.zaman.items()}
+            if sip.cevap_zamani:
+                t_bas, t_ilk, t_son = sip.cevap_zamani
+                if t_ilk is not None:
+                    z["okuma"] = round(t_ilk - t_bas, 3)            # girdiyi okuma (prefill) + ilk kelime
+                    z["yazma"] = round(t_son - t_ilk, 3)
+            toplam = (sonuc or {}).get("sure")
+            if toplam is not None:
+                z["toplam"] = round(toplam, 3)
+                z["diger"] = round(max(0.0, toplam - sum(v for a, v in z.items() if a != "toplam")), 3)
+            cikti = ((sonuc or {}).get("kullanim") or {}).get("completion_tokens")
+            if cikti and z.get("yazma"):
+                z["yazma_hizi"] = round(cikti / z["yazma"], 1)     # token/sn
+            sahne["zaman"] = z
+        return sahne
 
     # -- dışarıya açılan kısım --
     def sohbet_modeli(self):
@@ -253,6 +425,7 @@ class Mutfak:
         Tüketici yarıda bıraksa bile cevap arka planda tamamlanır ve kilit bırakılır."""
         kuyruk = queue.Queue()
         sip = _Siparis(kuyruk)
+        sip.soru = soru
 
         def is_():
             with self._kilit:
@@ -264,7 +437,12 @@ class Mutfak:
                     sip.model = self.sohbet_modeli()
                     sonuc = sor.cevapla(soru, _GarsonIstemci(self.istemci, sip), self.indeks, self.ayarlar,
                                         sip.model, yazdir=False)
-                    sip.olay("bitti", self._ozet(sonuc, sip))
+                    ozet = self._ozet(sonuc, sip)
+                    try:                                  # sahne arkası hiçbir zaman cevabı engellemesin
+                        sip.olay("sahne", self._sahne(sip, "tamam", bool(sonuc.get("kapsam_disi")), sonuc))
+                    except Exception as e:                # noqa: BLE001
+                        sip.olay("sahne", {"asama": "tamam", "hata": f"{type(e).__name__}: {e}"})
+                    sip.olay("bitti", ozet)
                 except BaglantiHatasi as e:
                     sip.olay("hata", {"tur": "baglanti", "mesaj": str(e)})
                 except Exception as e:                    # noqa: BLE001
@@ -315,6 +493,26 @@ class Mutfak:
         }
 
 
+def sahne_yazdir(v):
+    g = v["genisletme"]
+    print("\n\n[sahne arkası]")
+    if g["eklenen"]:
+        print("  sözlük: " + "; ".join(f"{e['ifade']} → {e['karsilik']}" for e in g["eklenen"]))
+    for ar in v["aramalar"]:
+        print(f"  arama ({ar['tur']}{', KULLANILDI' if ar['secildi'] else ''}) — reranker sırası / arama sırası:")
+        for x in ar["adaylar"]:
+            rr = "—" if x["rr"] is None else f"{x['rr']:+.2f}" + (f" (ham {x['rr_ham']:+.2f}, eski)" if x["eski"] else "")
+            n = f"[{x['n']}]" if x.get("n") else "   "
+            print(f"   {x['rr_sirasi']:>2} ← {x['arama_sirasi']:>2}  {n} {rr:>8}  {x['durum']:<16} "
+                  f"{(x.get('baslik') or '')[:50]}{' · Madde ' + str(x['madde_no']) if x.get('madde_no') else ''}")
+    if v.get("komsu"):
+        print("  komşu olarak eklenen: " + ", ".join(f"[{k['n']}] {k['chunk_id']}" for k in v["komsu"]))
+    e, d = v["esik"], v["dinamik"]
+    print(f"  eşik {e['esik']} · en iyi {e['en_iyi_rr']} · {'geçti' if e['gecti'] else 'EŞİK ALTI (kapsam dışı)'}"
+          + (f" · dinamik kesme sınırı {d['sinir_puan']} (en az {d['en_az']})" if d.get("sinir_puan") is not None else ""))
+    print("  süre: " + " · ".join(f"{a} {b}" for a, b in v.get("zaman", {}).items()))
+
+
 def main():
     if len(sys.argv) < 2:
         print('Kullanım: python src/web/garson.py "soru"')
@@ -334,6 +532,11 @@ def main():
                 rr = "—" if k["rerank_puani"] is None else f"{k['rerank_puani']:+.2f} → {k['uygunluk']:.2f}"
                 print(f"  [{k['n']}] {sor.kaynak_etiketi(k)}  (reranker {rr}{', komşu' if k['komsu'] else ''})")
             print("[metin] ", end="")
+        elif tur == "sahne":
+            if veri.get("hata"):
+                print(f"\n[sahne {veri['asama']}] HATA: {veri['hata']}")
+            elif veri["asama"] == "tamam":
+                sahne_yazdir(veri)
         elif tur == "bitti":
             ozet = {a: b for a, b in veri.items() if a not in ("cevap", "ham_cevap")}
             print(f"\n\n[bitti] {json.dumps(ozet, ensure_ascii=False)}")

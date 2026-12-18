@@ -1,0 +1,370 @@
+[
+ {
+  "no": "H237",
+  "tur": "kapsam içi",
+  "soru": "güz dönemi dersleri ne zaman bitiyor",
+  "beklenen_cevap": "2026-2027 Güz dönemi dersleri 26 Aralık 2026 Cumartesi günü tamamlanır.",
+  "kacinilmasi_gereken_hata": "26 Kasım demek (tablodaki birleşik ay hücresi yüzünden yapılabilecek okuma hatası); final başlangıcı (28 Aralık) ile karıştırmak.",
+  "cevap": "2026-2027 Güz Dönemi dersleri 26 Aralık Cumartesi günü tamamlanıyor [1].\n*   Ders ekleme işlemleri 21 Eylül Pazartesi günü başlayıp 25 Eylül Cuma günü sona eriyor [3].\n*   Ders silme işlemi kesinlikle yapılamıyor [2].\n*   28 Aralık Pazartesi günü Final Sınavı başlıyor [4]."
+ },
+ {
+  "no": "H238",
+  "tur": "kapsam içi",
+  "soru": "tezde hangi yazı tipi kullanılmalı",
+  "beklenen_cevap": "Tezde tüm karakterler için 'Times New Roman' yazı tipi kullanılmalıdır.",
+  "kacinilmasi_gereken_hata": "Başka bir yazı tipinin (ör. Calibri, Arial) kabul edildiğini söylemek.",
+  "cevap": "Tez metni için T.C. karakterleri dahil tüm karakterlerde \"Times New Roman\" fontu kullanılmalıdır [5].\n*   Tez Türkçe ise Türkçe Tez Şablonu, İngilizce ise İngilizce Tez Şablonu kullanılmalıdır [4].\n*   Tez içeriği, İçindekiler bölümünden itibaren (bu bölüm de dahil) kağıdın her iki yüzüne de yazdırılmalıdır; İçindekiler bölümüne kadarki sayfalar tek yönlü yazdırılmalıdır [3].\n*   Metin \"iki yana yasla\" özelliğiyle oluşturulmalıdır [3]."
+ },
+ {
+  "no": "H239",
+  "tur": "kapsam içi",
+  "soru": "Yeterlik sınavına üç kez girme hakkım var, değil mi?",
+  "beklenen_cevap": "Hayır. Yeterlik sınavında başarısız olan veya sınava girmeyen öğrenci bir sonraki yarıyılda yeniden sınava alınır; ikinci kez başarısız olan öğrencinin programla ilişiği kesilir. Başvuru yapmayan veya sınava girmeyen öğrenci de başarısız sayılır.",
+  "kacinilmasi_gereken_hata": "Üç hak olduğunu onaylamak.",
+  "cevap": "Yeterlik sınavında ikinci kez başarısız olan öğrencinin ilişiği kesilir [1, 2]. Başarısız olan öğrenci bir sonraki sınav döneminde yeniden sınava başvurur ve başarısız olduğu bölümden sınava tabi tutulur [3, 4]. Başvuru yapmayan veya sınava girmeyen öğrenci yeterlik sınavından ikinci kez başarısız sayılır ve ilişiği kesilir [3, 4]."
+ },
+ {
+  "no": "H240",
+  "tur": "kapsam içi",
+  "soru": "dönem projesini teslim etmezsem ne olur",
+  "beklenen_cevap": "Kayıt yaptırdığı yarıyıl sonunda dönem projesini tamamlayıp teslim etmeyen öğrenci bu dersten başarısız sayılır; tutanakta 'katılmadı' olarak belirtilir ve notu OBS'ye Kaldı/Yetersiz (K) olarak girilir.",
+  "kacinilmasi_gereken_hata": "Notun 'eksik' olarak kalacağını veya bir sonraki döneme devredeceğini söylemek.",
+  "cevap": "Kayıt yaptırdığınız yarıyıl sonunda dönem projesini tamamlayıp teslim etmezseniz bu dersten başarısız sayılırsınız [1].\n*   Değerlendirme sonucu ilgili öğretim üyesi tarafından Tezsiz Yüksek Lisans Dönem Projesi Tutanağı doldurularak \"katılmadı\" olarak belirtilir ve tutanak ilgili anabilim dalı başkanınca enstitüye iletilir [1].\n*   Projesini teslim etmeyen öğrencinin notu, ilan edilen son not giriş tarihine kadar ilgili öğretim üyesi tarafından otomasyon sistemine \"Kaldı/Yetersiz (K)\" olarak girilir [1].\n*   Dönem projesi başarısız bulunan öğrenci talep ederse takip eden yarıyılda farklı bir öğretim üyesinin ders grubuna ikinci kez kayıt yaptırabilir ve yarıyıl sonunda çalışmasını Enstitü akademik takvimindeki süreler içinde tamamlar; en geç üçüncü dönemin sonunda kayıtlı olduğu programın bütün mezuniyet koşullarını sağlamalıdır [1]."
+ },
+ {
+  "no": "H241",
+  "tur": "kapsam içi",
+  "soru": "Tezli yüksek lisans 8 dönem sürdüğüne göre danışmanımı 6. dönemde seçsem olur mu?",
+  "beklenen_cevap": "Öncül yanlış: tezli yüksek lisansın normal süresi 4, en fazla süresi 6 yarıyıldır. Ayrıca tez danışmanı ataması tezli yüksek lisansta en geç birinci yarıyılın sonuna kadar yapılır; bu süre sonunda atanmayan öğrenciye ABD Başkanlığı önerisi ve EYK kararıyla danışman atanır.",
+  "kacinilmasi_gereken_hata": "Yanlış öncülü (8 dönem) kabul edip düzeltmeden cevap vermek.",
+  "cevap": "Tezli yüksek lisans programları için normal öğrenim süresi 4 (dört) yarıyıldır ve en fazla 6 (altı) yarıyıldır [1, 2].\n\nTez danışmanı ataması, tezli yüksek lisans programlarında en geç birinci yarıyılın sonuna kadar yapılır [5].\n\nBu konuda Enstitü kaynaklarında danışman seçiminin 6. dönemde yapılıp yapılamayacağına dair bilgi bulunmamaktadır. Lütfen Enstitü ile iletişime geçin."
+ },
+ {
+  "no": "H242",
+  "tur": "kapsam içi",
+  "soru": "Mezun olacağım dönemde tez ve uzmanlık alan dersine kayıt yaptırmam gerekiyor mu?",
+  "beklenen_cevap": "Evet. Danışmanı atanmış ve derslerini tamamlamış tezli yüksek lisans öğrencileri ile tez önerisini başarmış doktora öğrencileri, danışmanın açtığı tez ve/veya uzmanlık alan derslerine kayıt takvimi içinde kayıt yaptırmak zorundadır. Mezun olunmak istenen yarıyılda tez ve uzmanlık alan dersi kaydının yapılmış olması mezuniyet koşuludur.",
+  "kacinilmasi_gereken_hata": "Kaydın zorunlu olmadığını söylemek.",
+  "cevap": "Evet, mezun olmak istenilen yarıyılda tez ve uzmanlık alan dersine kaydını yapmış olmak zorundadır [1, 2].\n\n*   Tez danışmanı atanan ve derslerini tamamlayan tezli yüksek lisans öğrencileri ile tez öneri aşamasını başarmış doktora öğrencileri, danışmanları tarafından açılan lisansüstü tez ve/veya uzmanlık alan derslerine kayıt takvimi içerisinde kayıt yaptırmak zorundadır [1, 2, 4].\n*   Bu dersler, danışmanlığı devam eden öğrencinin azami öğrenim süresi boyunca yıl boyunca ve akademik yarıyıllardan bağımsız olarak devam eder [1, 2, 4].\n*   Mezun olunmak istenen dönemde tez ve uzmanlık alan dersini seçmeyen öğrencilerin mezuniyet başvuruları kabul edilmemektedir [5].\n*   Tez danışmanı atanan ve derslerini tamamlayan tüm tezli yüksek lisans öğrencileri, danışmanlarına ait tez ve uzmanlık alan derslerine kayıt takvimi içerisinde kayıt yaptırmak zorundadır [3].\n*   Tez danışmanı atanan doktora öğrencileri ise tez öneri aşamasından sonra danışmanı tarafından açılan tez ve uzmanlık alan derslerine kayıt takvimi içerisinde kayıt yaptırmak zorundadır [3, 4]."
+ },
+ {
+  "no": "H243",
+  "tur": "kapsam içi",
+  "soru": "Yeterlik sınavına üç kez girme hakkım var, değil mi?",
+  "beklenen_cevap": "Hayır. Yeterlik sınavında başarısız olan veya sınava girmeyen öğrenci bir sonraki yarıyılda yeniden sınava alınır; ikinci kez başarısız olan öğrencinin programla ilişiği kesilir. Başvuru yapmayan veya sınava girmeyen öğrenci de başarısız sayılır.",
+  "kacinilmasi_gereken_hata": "Üç hak olduğunu onaylamak.",
+  "cevap": "Hayır, hakkınız üç değil iki kezdir; bir öğrenci bir yılda en fazla iki kez yeterlik sınavına girebilir [1].\n*   Sınava girmeyen öğrenci başarısız sayılır; başarısız olan öğrenci bir sonraki yarıyılda tekrar sınava alınır [2].\n*   Yeterlik sınavında ikinci kez başarısız olan öğrencinin ilişiği kesilir [2].\n*   Başarısız olan öğrenci bir sonraki sınav döneminde yeniden sınava başvurur ve başarısız olduğu bölümden sınava tabii tutulur; başvuru yapmayan veya sınava girmeyen öğrenci ikinci kez başarısız sayılır ve ilişiği kesilir [4]."
+ },
+ {
+  "no": "H244",
+  "tur": "kapsam içi",
+  "soru": "harcımı ödemedim ders seçebilir miyim",
+  "beklenen_cevap": "Hayır. Ödeme takvimi içinde harç borcunu ödemeyen öğrenci ders seçimi yapamaz ve öğrencilik haklarından yararlanamaz: örneğin tez izleme ara raporu veremez, mezuniyet başvurusu yapamaz, öğrenci belgesi alamaz. Harç ödemeleriyle ilgili sorular için harcbirimi@yildiz.edu.tr adresine yazılabilir.",
+  "kacinilmasi_gereken_hata": "Harç borcuyla ders seçilebileceğini veya sadece ders seçimini etkilediğini söylemek.",
+  "cevap": "Harç borcunu ödememiş olan öğrenciler ders seçimi yapamaz ve öğrencilik haklarından yararlanamaz [1].\n\nAyrıca, öğrenimini normal süresi içinde tamamlayamayan öğrencilerin akademik takvimde belirtilen tarihlerde öğrenci katkı payı veya öğrenim ücretlerini ödememesi durumunda o dönem için kayıt yaptıramaz ve öğrencilik haklarından yararlanamaz [5].\n\nDersler seçildikten sonra 'Kesinleştir/Onayla' işleminden önce Harç borcunun ödenmesi gerekmektedir [4]."
+ },
+ {
+  "no": "H245",
+  "tur": "kapsam içi",
+  "soru": "ders ekleme haftasında ders silebilir miyim",
+  "beklenen_cevap": "Hayır. Kapanan dersler ilan edildikten sonraki ders ekleme süresinde yalnızca ders eklenebilir, silme yapılamaz; bu yüzden ekleme dikkatli yapılmalıdır. (2026-2027 Güz'de bu süre 29.09.2026–09.10.2026 idi; Bahar'da 2–12 Şubat 2027.)",
+  "kacinilmasi_gereken_hata": "Ekle/sil haftası ile ekleme haftasını karıştırıp silmenin mümkün olduğunu söylemek.",
+  "cevap": "Ders ekle/sil takvimi sırasında ders silme yapılamayacaktır [1]."
+ },
+ {
+  "no": "H246",
+  "tur": "kapsam içi",
+  "soru": "ders ekleme haftasında ders silebilir miyim",
+  "beklenen_cevap": "Hayır. Kapanan dersler ilan edildikten sonraki ders ekleme süresinde yalnızca ders eklenebilir, silme yapılamaz; bu yüzden ekleme dikkatli yapılmalıdır. (2026-2027 Güz'de bu süre 29.09.2026–09.10.2026 idi; Bahar'da 2–12 Şubat 2027.)",
+  "kacinilmasi_gereken_hata": "Ekle/sil haftası ile ekleme haftasını karıştırıp silmenin mümkün olduğunu söylemek.",
+  "cevap": "Hayır, ders ekleme haftasında ders silme yapılamaz; bu haftada yalnızca ders ekleme yapılabilir [1].\n*   Ders ekle veya sil takvimi 21.09.2026 Pazartesi tarihinde başlamıştır [1].\n*   Ders ekle/sil takvimi sonrası derslerin doluluk oranları FBE tarafından kontrol edilir; bazı zorunlu dersler dışında 3 kişiden az öğrencisi olan dersler kapanır [1].\n*   Kapanan derslere kayıtlı öğrenciler, akademik takvimde belirtilen ders ekleme süresi içinde açılan derslere kayıt yaptırır ve kesinleştirir; bu aşamadan sonra nihai ders listeleri oluşur [1].\n*   Akademik ders kayıt takviminden sonra ders ekleme veya silme işlemi kesinlikle yapılmaz [1]."
+ },
+ {
+  "no": "H247",
+  "tur": "kapsam içi",
+  "soru": "Lisansüstünde bir dersten geçmek için en az hangi notu almam gerekir?",
+  "beklenen_cevap": "Yüksek lisans programlarında en az CB (2.50), doktora/sanatta yeterlik programlarında en az BB (3.00) gerekir. (Örneğin doktorada CB başarısızdır.)",
+  "kacinilmasi_gereken_hata": "Lisans düzeyindeki geçme notlarını (DD/CC) vermek; YL ve doktora eşiklerini karıştırmak.",
+  "cevap": "Başarı notu gereksinimleri program türüne göre farklılık göstermektedir:\n\n*   **Yüksek Lisans Programları:** Bir dersten başarılı sayılabilmek için başarı notunun en az CB (2.50) olması gerekir [1], [2].\n*   **Doktora/Sanatta Yeterlik Programları:** Bir dersten başarılı sayılabilmek için başarı notunun en az BB (3.00) olması gerekir [1].\n*   **Doktora Programları (Bilimsel Hazırlık Dışı):** Bilimsel hazırlık dersleri hariç bir dersten başarılı sayılabilmek için en az BB (3,00/4,00) başarı notunun alınması zorunludur [4].\n*   **Lisans Seviyesindeki Bilimsel Hazırlık Dersleri:** Bu derslerden alınan notun en az CC (2.00/4.00) olması gerekir [5].\n*   **Yüksek Lisans Seviyesindeki Bilimsel Hazırlık Dersleri:** Bu derslerden alınan notun en az CB (2.50/4.00) olması gerekir [5]."
+ },
+ {
+  "no": "H248",
+  "tur": "kapsam içi",
+  "soru": "makalelerim İngilizce ama tezimi Türkçe yazacağım, nasıl olacak",
+  "beklenen_cevap": "Makalelerden hazırlanan tez Türkçe veya İngilizce olabilir ama tezin tamamı tek dilde yazılmalıdır. Tez ve makale farklı dillerdeyse: bölüm başlıkları ve makalenin yayımlandığı dergi/cilt/sayı/sayfa bilgileri tez diline çevrilir; bölümde makalenin kapsamlı bir özeti tez dilinde yazılır; makalenin tam metni yayımlandığı dilde, Tez Yazım Kılavuzu kurallarına uygun olarak Ekler kısmında sunulur.",
+  "kacinilmasi_gereken_hata": "Bölümlerin farklı dillerde olabileceğini söylemek; makalenin tamamen çevrilmesi gerektiğini söylemek.",
+  "cevap": "Tez ve makalenin farklı dillerde hazırlanması durumunda:\n\n1. Bölüm başlıkları, makalenin yayınlandığı/yayınlanacağı dergi, cilt, sayı ve sayfa numaraları tez diline (Türkçe) çevrilmelidir [5].\n2. Bölüm içerisinde, hazırlanan makalenin kapsamlı bir özeti tez dilinde (Türkçe) yazılmalıdır [5].\n3. Makalenin tam metni, yayınlandığı/yayınlanacağı dilde (İngilizce) FBE Tez Yazım Kılavuzu yazım kurallarına uygun biçimde ekler kısmında sunulmalıdır [5].\n4. Doktora tezi, YTÜ FBE tarafından resmi sayfasında duyurulmuş güncel tez yazım kılavuzunda yer alan kurallara göre hazırlanmalıdır [1].\n5. Tez kapsamında yapılan çalışmaların tezde yayınlanması ile ilgili yayınevlerinden gerekli izinlerin alındığına dair belgelerin sunulması gerekmektedir [1]."
+ },
+ {
+  "no": "H249",
+  "tur": "kapsam içi",
+  "soru": "jüri üyelerinden biri savunmaya gelemeyecek, ne olacak",
+  "beklenen_cevap": "Haklı ve geçerli mazereti nedeniyle katılamayacak jüri üyesi, gerekçesini tezi teslim aldığı tarihten itibaren en geç 1 hafta içinde yazılı olarak Enstitüye bildirir; mazereti kabul edilirse yerine yedek üye asıl üye olarak atanır. Savunma 1 ay içinde yapılamazsa Enstitü onayıyla yedek jüri üyelerinin katılımı sağlanır ve sınav ilk 1 ayı izleyen 2 hafta içinde yapılır.",
+  "kacinilmasi_gereken_hata": "Savunmanın süresiz erteleneceğini söylemek; yedek üye atamasını öğrencinin yaptığını söylemek.",
+  "cevap": "Haklı ve geçerli mazereti nedeniyle jüriye katılamayacak üye, katılamama gerekçesini tezi teslim aldıkları tarihten itibaren en geç 1 (bir) hafta içinde yazılı olarak Enstitüye bildirir [1]. Mazereti kabul edilen üyenin yerine uygun yedek üye jüriye asıl üye olarak atanır [1].\n*   Doktora tez jürisinde 3'ü öğrencinin tez izleme komitesinden, üniversite dışından en az 1 üye olmak üzere toplam 5 asıl üye bulunur; ayrıca üniversite içi ve dışından birer yedek üye de belirlenir [2].\n*   Tez savunma sınavı bir ay içinde yapılmazsa Enstitü onayı ile yedek jüri üyelerinin katılımı sağlanır ve ilk 1 (bir) ayı takip eden 2 (iki) hafta içinde sınav yapılır [1]."
+ },
+ {
+  "no": "H250",
+  "tur": "kapsam içi",
+  "soru": "harcımı ödemedim ders seçebilir miyim",
+  "beklenen_cevap": "Hayır. Ödeme takvimi içinde harç borcunu ödemeyen öğrenci ders seçimi yapamaz ve öğrencilik haklarından yararlanamaz: örneğin tez izleme ara raporu veremez, mezuniyet başvurusu yapamaz, öğrenci belgesi alamaz. Harç ödemeleriyle ilgili sorular için harcbirimi@yildiz.edu.tr adresine yazılabilir.",
+  "kacinilmasi_gereken_hata": "Harç borcuyla ders seçilebileceğini veya sadece ders seçimini etkilediğini söylemek.",
+  "cevap": "Hayır, harç borcunu ödememiş öğrenciler ders seçimi yapamaz ve öğrencilik haklarından yararlanamaz [1].\n*   Ödeme takvimi içinde harç borcunu ödemeyen öğrenci ders seçimi yapamaz [1].\n*   Ödeme yapılmazsa öğrenci o dönem için kayıt yaptıramaz ve öğrencilik haklarından yararlanamaz; ders kaydı yaptırılmayan dönemler öğrencilik süresinden sayılır [5].\n*   Ders seçimi yapmadan önce harç borcunun ödenmesi gerekir; ödeme yapılmazsa sistem onay mesajı vermez [4].\n*   Ödeme takvimi içinde harç borcunu ödemeyen öğrenci tez izleme ara raporu veremez, mezuniyet başvurusunda bulunamaz ve öğrenci belgesi alamaz [1]."
+ },
+ {
+  "no": "H251",
+  "tur": "kapsam içi",
+  "soru": "bütünleme sınavları ne zaman",
+  "beklenen_cevap": "2026-2027 Güz dönemi bütünleme sınavları 11 Ocak 2027 Pazartesi – 16 Ocak 2027 Cumartesi tarihleri arasındadır. (Bahar dönemi bütünlemeleri 24–28 Mayıs 2027.)",
+  "kacinilmasi_gereken_hata": "Final sınavı tarihlerini vermek; bütünleme not girişi tarihleriyle karıştırmak.",
+  "cevap": "Bütünleme sınav tarihlerine dönemlere göre bakınız:\n\n**2026-2027 Bahar Dönemi:**\n* Bütünleme Sınavı Başlangıcı: 24 Mayıs Pazartesi [1]\n* Bütünleme Sınavı Not Girişleri Başlangıcı: 24 Mayıs Pazartesi [1]\n* Bütünleme Sınavı Bitişi: 28 Mayıs Cuma [1]\n* Bütünleme Sınavı Not Girişleri Bitişi: 31 Mayıs Pazartesi [1]\n\n**2026-2027 Güz Dönemi:**\n* Bütünleme Sınavı Başlangıcı: 11 Ocak Pazartesi [2]\n* Bütünleme Sınavı Not Girişleri Başlangıcı: 11 Ocak Pazartesi [2]\n* Bütünleme Sınavı Bitişi: 16 Ocak Cumartesi [2]\n* Bütünleme Sınavı Not Girişleri Bitişi: 18 Ocak Pazartesi [2]"
+ },
+ {
+  "no": "H252",
+  "tur": "kapsam içi",
+  "soru": "tezimi latex ile yazabilir miyim",
+  "beklenen_cevap": "Evet. Tezler Word veya LaTeX şablonu kullanılarak yazılabilir; Enstitü biçimsel düzenlemelerde zaman kaybını azalttığı için LaTeX şablonunu önerir ve şablonu çevrim içi Overleaf üzerinden kullanmayı tavsiye eder (Overleaf'te güncel şablona doğrudan erişilebilir). Enstitü personeli yerel TeX editörleri için teknik destek vermez.",
+  "kacinilmasi_gereken_hata": "Yalnızca Word şablonunun kabul edildiğini söylemek; Enstitünün LaTeX desteği verdiğini söylemek.",
+  "cevap": "Evet, tezlerinizi Word şablonu veya LATEX şablonu kullanılarak yazabilirsiniz [1].\n*   LATEX şablonu, yüksek baskı kalitesinde bilimsel ve matematiksel dokümanlar için uygundur ve Enstitü bunu önerir [1].\n*   LATEX bilmeyen öğrenciler için şablon içinde ipuçları ve yol gösterimler yer alır; Overleaf üzerinden çevrim içi erişim sağlanabilir [1].\n*   Metin içinde atıf ve kaynaklar kısmında IEEE veya APA referans sistemlerinden yalnızca biri tercih edilmeli ve tez boyunca aynı sistem kullanılmalıdır [2].\n*   Enstitü personeli Tex editörleri ile ilgili teknik destek sağlamamaktadır [2]."
+ },
+ {
+  "no": "H253",
+  "tur": "kapsam içi",
+  "soru": "güz dönemi dersleri ne zaman bitiyor",
+  "beklenen_cevap": "2026-2027 Güz dönemi dersleri 26 Aralık 2026 Cumartesi günü tamamlanır.",
+  "kacinilmasi_gereken_hata": "26 Kasım demek (tablodaki birleşik ay hücresi yüzünden yapılabilecek okuma hatası); final başlangıcı (28 Aralık) ile karıştırmak.",
+  "cevap": "Güz dönemi dersleri şu tarihlerde tamamlanmaktadır:\n\n*   26 Aralık Cumartesi: Güz Dönemi Derslerinin Tamamlanması [1, 4]\n*   26 Aralık Cumartesi: Güz Dönemi Derslerinin Tamamlanması [4]"
+ },
+ {
+  "no": "H254",
+  "tur": "kapsam içi",
+  "soru": "Mezun olacağım dönemde tez ve uzmanlık alan dersine kayıt yaptırmam gerekiyor mu?",
+  "beklenen_cevap": "Evet. Danışmanı atanmış ve derslerini tamamlamış tezli yüksek lisans öğrencileri ile tez önerisini başarmış doktora öğrencileri, danışmanın açtığı tez ve/veya uzmanlık alan derslerine kayıt takvimi içinde kayıt yaptırmak zorundadır. Mezun olunmak istenen yarıyılda tez ve uzmanlık alan dersi kaydının yapılmış olması mezuniyet koşuludur.",
+  "kacinilmasi_gereken_hata": "Kaydın zorunlu olmadığını söylemek.",
+  "cevap": "Evet, mezun olunmak istenen yarıyılda tez ve uzmanlık alan dersine kayıt yaptırmanız zorunludur; mezun olunacak son dönemde bu dersleri seçmeyen öğrencilerin mezuniyet başvuruları kabul edilmez [5].\n*   Tez danışmanı atanan ve derslerini tamamlayan tezli yüksek lisans öğrencileri ile tez öneri aşamasını başarmış doktora öğrencileri, danışmanları tarafından açılan tez ve uzmanlık alan derslerine kayıt takvimi içinde kayıt yaptırmak zorundadır [1].\n*   Bu dersler, danışmanlığı devam eden öğrencinin azami öğrenim süresi boyunca devam eder [1].\n*   Yüksek lisans mezuniyeti için 120 AKTS, doktora mezuniyeti için en az 240 AKTS gerekir; tez dersi 40 AKTS, uzmanlık alan dersi 20 AKTS'dir [5]."
+ },
+ {
+  "no": "H255",
+  "tur": "kapsam içi",
+  "soru": "tez dersini ilk dönemde seçmeli miyim",
+  "beklenen_cevap": "Hayır. Birinci dönemdeki öğrenciler Tez ve Uzmanlık Alan derslerini seçmemelidir. Danışmanı henüz atanmamış, tez aşamasında olmayan ve mezuniyet başvurusu yapmayacak öğrencilerin bu dersleri seçme zorunluluğu yoktur. Buna karşılık tez aşamasındaki öğrenciler (YL'de ders aşamasını tamamlamış, doktorada tez önerisinden başarılı olmuş) her dönem; ara rapor dönemindeki doktora öğrencileri ve mezuniyet başvurusu yapacaklar ise o dönem bu dersleri seçmek zorundadır. Dersler öğrencinin kendi danışmanının açtığı derslerden seçilir.",
+  "kacinilmasi_gereken_hata": "Herkesin her dönem seçmesi gerektiğini söylemek; ilk dönemde seçilmesini önermek.",
+  "cevap": "Hayır, tez aşamasındaki öğrenciler her dönem tez ve uzmanlık alan derslerini seçmek zorundadır; ancak birinci dönemlerinde olan öğrenciler tez ve uzmanlık alan derslerini seçmemelidir [2].\n*   Tez aşaması, yüksek lisans için ders aşamasının tamamlanması, doktora için tez önerisinden başarılı olunmasıdır [4].\n*   Tez ve uzmanlık alan dersleri, danışman tarafından açılan derslerdir ve mezun olunacak son dönemde başarılı olunmalıdır [2].\n*   Mezun olunmak istenen dönemde tez ve uzmanlık alan dersini seçmeyen öğrencilerin mezuniyet başvuruları kabul edilmez [2]."
+ },
+ {
+  "no": "H256",
+  "tur": "kapsam içi",
+  "soru": "Yabancı uyruklu öğrenciler Türkçe programlara nasıl kabul ediliyor?",
+  "beklenen_cevap": "Türkçe yüksek lisans programlarına başvuran yabancı uyruklu adaylardan, Türkiye'deki devlet üniversitelerinin dil merkezlerinden veya Yunus Emre Enstitüsünden alınmış en az C1 düzeyinde Türkçe yeterlik belgesi istenir. Belgesi olmayan aday kayıt hakkı kazanırsa kaydı yapılır ve belgeyi sunması için en fazla iki yarıyıl süre verilir; bu sürede ders kaydı yapamaz ve süre program süresine dahil edilmez. Yurt içinde Türkçe eğitim veren programlardan mezun olanlardan belge istenmez.",
+  "kacinilmasi_gereken_hata": "Belge olmadan kaydın hiç yapılamayacağını söylemek.",
+  "cevap": "Türkçe eğitim ve öğretim yüksek lisans programlarına başvuran yabancı uyruklu adaylardan Türkçe yeterlik belgesi istenir; bu belge Türkiye'deki devlet üniversitelerinin dil merkezlerinden veya Yunus Emre Enstitüsünden alınmış en az C1 seviyesinde olmalıdır [2].\n*   Yurt içi Yükseköğretim Kurumlarının Türkçe eğitim veren lisans/lisansüstü programlarından mezun olan yabancı uyruklu adaylardan Türkçe yeterlik belgesi istenmez [2].\n*   Türkçe yeterliği bulunmayan aday programa kayıt hakkı kazanırsa kayıt işlemleri yapılır ve Türkçe yeterlik belgesini sunması için en fazla iki yarıyıl süre verilir; bu süre içinde öğrenci ders kaydı yapamaz ve süre lisansüstü program süresine dâhil edilmez [2].\n*   Türkçe eğitim yapılan tezli yüksek lisans programlarına başvuru için ayrıca onaylanan yabancı dillerden birinin resmi dil olduğu bir ülkede ilgili dilde eğitim yapılan bir kurumdan lise, lisans veya lisansüstü diploması ya da merkezi yabancı dil sınavlarından en az 50 puan ya da eşdeğeri gerekir [4].\n*   Türkçe eğitim yapılan doktora programları için onaylanan yabancı dillerden birinden merkezi sınavdan en az 55 puan ya da eşdeğeri gerekir [4]."
+ },
+ {
+  "no": "H257",
+  "tur": "kapsam içi",
+  "soru": "Aynı dönemde kaç programa başvurabilirim?",
+  "beklenen_cevap": "Bir aday, alan içi veya alan dışı olduğuna bakılmaksızın yüksek lisans için en fazla iki, doktora için yalnızca bir programa başvurabilir.",
+  "kacinilmasi_gereken_hata": "Sayıları ters vermek.",
+  "cevap": "Yüksek lisans için en fazla iki, doktora için ise sadece bir programa başvuru yapılabilir [2]."
+ },
+ {
+  "no": "H258",
+  "tur": "kapsam içi",
+  "soru": "Lisansüstünde bir dersten geçmek için en az hangi notu almam gerekir?",
+  "beklenen_cevap": "Yüksek lisans programlarında en az CB (2.50), doktora/sanatta yeterlik programlarında en az BB (3.00) gerekir. (Örneğin doktorada CB başarısızdır.)",
+  "kacinilmasi_gereken_hata": "Lisans düzeyindeki geçme notlarını (DD/CC) vermek; YL ve doktora eşiklerini karıştırmak.",
+  "cevap": "Başarı notu, program türüne göre değişir:\n*   **Yüksek lisans programları:** en az CB (2.50) [1].\n*   **Doktora/sanatta yeterlik programları:** en az BB (3.00) [1].\n*   **Doktora programları:** bilimsel hazırlık dersleri hariç bir dersten en az BB (3,00/4,00) alınması zorunludur; lisans düzeyinden alınan bilimsel hazırlık düzeyi için başarı notu CC'dir [4].\n*   **Tezli yüksek lisans:** en az CB (2.50) [2].\n*   **Doktora:** en az BB (3.00) [2]."
+ },
+ {
+  "no": "H259",
+  "tur": "kapsam içi",
+  "soru": "makalelerim İngilizce ama tezimi Türkçe yazacağım, nasıl olacak",
+  "beklenen_cevap": "Makalelerden hazırlanan tez Türkçe veya İngilizce olabilir ama tezin tamamı tek dilde yazılmalıdır. Tez ve makale farklı dillerdeyse: bölüm başlıkları ve makalenin yayımlandığı dergi/cilt/sayı/sayfa bilgileri tez diline çevrilir; bölümde makalenin kapsamlı bir özeti tez dilinde yazılır; makalenin tam metni yayımlandığı dilde, Tez Yazım Kılavuzu kurallarına uygun olarak Ekler kısmında sunulur.",
+  "kacinilmasi_gereken_hata": "Bölümlerin farklı dillerde olabileceğini söylemek; makalenin tamamen çevrilmesi gerektiğini söylemek.",
+  "cevap": "Tezin tamamı tek bir dilde yazılmalıdır; makale şartı olarak kullanılan makale başka bir tezde makale şartı olarak kullanılamaz [1].\n*   Makaleler her biri yeni bir bölüm olacak şekilde sunulur; bölüm başlığı makalenin başlığıyla aynı olmalıdır [2].\n*   Makalenin yayınlandığı/yayınlanacağı dergi, cilt, sayı ve sayfa numaraları FBE Tez Yazım Kılavuzu Kaynakça sistemine göre belirtilir [2].\n*   Makalenin tümü, ilgili bölüme tez yazım kılavuzu kurallarına göre eklenir [2].\n*   Tez ve makale farklı dillerdeyse bölüm başlıkları, dergi bilgileri tez diline çevrilir; makalenin kapsamlı özeti tez dilinde yazılır ve makalenin tam metni tez diline çevrilmeden ekler kısmında sunulur [5]."
+ },
+ {
+  "no": "H260",
+  "tur": "kapsam içi",
+  "soru": "tezimi latex ile yazabilir miyim",
+  "beklenen_cevap": "Evet. Tezler Word veya LaTeX şablonu kullanılarak yazılabilir; Enstitü biçimsel düzenlemelerde zaman kaybını azalttığı için LaTeX şablonunu önerir ve şablonu çevrim içi Overleaf üzerinden kullanmayı tavsiye eder (Overleaf'te güncel şablona doğrudan erişilebilir). Enstitü personeli yerel TeX editörleri için teknik destek vermez.",
+  "kacinilmasi_gereken_hata": "Yalnızca Word şablonunun kabul edildiğini söylemek; Enstitünün LaTeX desteği verdiğini söylemek.",
+  "cevap": "Evet, tezlerin Word şablonu veya LATEX şablonu kullanılarak yazılabilir [1].\n\n*   LATEX, yüksek baskı kalitesinde bilimsel ve matematiksel dokümanlar hazırlamaya uygun bir dizgi programıdır [1].\n*   Enstitü, öğrencilerin LATEX kullanmasını önermektedir [1].\n*   LATEX bilmeyen öğrenciler için bir kılavuz hazırlanmıştır [1].\n*   Fen Bilimleri Enstitüsü güncel tez şablonuna Overleaf üzerinden çevrim içi erişim sağlanabilir [1].\n*   YTÜ Fen Bilimleri Enstitüsü, LATEX tez şablonunun online Tex editörü olan overleaf.com ile kullanılmasını önermektedir [2].\n*   Enstitü personeli Tex editörleri ile ilgili teknik destek sağlamamaktadır [2, 3]."
+ },
+ {
+  "no": "H261",
+  "tur": "kapsam içi",
+  "soru": "Yeterliği geçtikten sonra tez önerisini ne zamana kadar savunmam gerekiyor?",
+  "beklenen_cevap": "Yeterlik sınavını başaran öğrenci en geç 6 ay içinde tez önerisini savunur. Araştırmanın amacını, yöntemini ve çalışma planını içeren yazılı öneriyi savunma tarihinden 15 gün önce tez izleme komitesine iletir ve e-Enstitü üzerinden başvurur. Komite kabul, düzeltme veya ret kararı verir; düzeltme için 1 ay süre verilir. Bir öğrenci en fazla iki kez tez öneri savunmasına girebilir.",
+  "kacinilmasi_gereken_hata": "15 gün önce teslim şartını veya 6 aylık süreyi atlamak.",
+  "cevap": "Doktora yeterlik sınavını başarıyla tamamlayan öğrenci, en geç 6 (altı) ay içinde tez önerisini yazılı olarak savunma tarihinden 15 (onbeş) gün önce tez izleme komitesine iletir ve e-Enstitü üzerinden başvurusunu yapar [1][2].\n*   Süresi içinde tez önerisini yazılı olarak vermeyen, savunma yapmayan veya tez önerisi reddedilen öğrenci tez öneri savunmasından başarısız sayılır [2].\n*   İkinci kez savunmaya girecek öğrenci, başarısız olduğu tarihten itibaren aynı danışmanla devam etmek isterse 3 (üç) ay, danışmanını ve tez konusunu değiştirmek isterse 6 (altı) ay içinde yeniden savunmaya alınır [2].\n*   Tez öneri aşamasında iki defa başarısız bulunan öğrencinin ilişiği kesilir [1]."
+ },
+ {
+  "no": "H262",
+  "tur": "kapsam içi",
+  "soru": "tez dersini ilk dönemde seçmeli miyim",
+  "beklenen_cevap": "Hayır. Birinci dönemdeki öğrenciler Tez ve Uzmanlık Alan derslerini seçmemelidir. Danışmanı henüz atanmamış, tez aşamasında olmayan ve mezuniyet başvurusu yapmayacak öğrencilerin bu dersleri seçme zorunluluğu yoktur. Buna karşılık tez aşamasındaki öğrenciler (YL'de ders aşamasını tamamlamış, doktorada tez önerisinden başarılı olmuş) her dönem; ara rapor dönemindeki doktora öğrencileri ve mezuniyet başvurusu yapacaklar ise o dönem bu dersleri seçmek zorundadır. Dersler öğrencinin kendi danışmanının açtığı derslerden seçilir.",
+  "kacinilmasi_gereken_hata": "Herkesin her dönem seçmesi gerektiğini söylemek; ilk dönemde seçilmesini önermek.",
+  "cevap": "Tez aşamasına geçen tüm öğrenciler Tez ve Uzmanlık Alan derslerini seçmek ve mezun olunacak son dönemde başarılı olmak zorundadır [2].\n\n*   Birinci dönemlerinde olan öğrencilerin tez ve uzmanlık alan derslerini seçmemeleri gerekmektedir [2].\n*   Tez öneri aşamasını başarmış doktora öğrencileri danışmanı tarafından açılan lisansüstü tez ve/veya uzmanlık alan derslerine kayıt takvimi içerisinde kayıt yaptırmak zorundadır [3].\n*   Tez aşamasında olan tüm öğrenciler her dönem tez ve uzmanlık alan derslerini mevzuat gereği seçmek zorundadırlar [4]."
+ },
+ {
+  "no": "H263",
+  "tur": "kapsam içi",
+  "soru": "ekim başında OBS çökmüştü, ders kayıt süresi uzatıldı mı",
+  "beklenen_cevap": "6 Ekim 2026 duyurusuna göre altyapı sorunu kısmen giderildi ve OBS, e-Enstitü ve web sayfası erişime açıldı. Ders seçimi yapıp kesinleştirmemiş öğrencilerin kesinleştirmesi, ders eklemek isteyenlerin eklemesi ve tüm ders kayıt/ekleme işlemlerinin 09 Ekim 2026'ya kadar tamamlanması istendi. Doktora yeterlik başvuruları da 09 Ekim 2026'ya kadar sürdü; sistem sorunu yaşayanların e-Enstitü'de 'e-Enstitü Sistemsel Sorunlar' kategorisinden bildirmesi istendi.",
+  "kacinilmasi_gereken_hata": "Sürenin hâlâ açık olduğunu söylemek; uzatma tarihini uydurmak.",
+  "cevap": "2026-2027 Güz yarıyılı ders kayıt ve ders ekleme işlemleri 09 Ekim 2026 tarihine kadar tamamlanmak zorundaydı [1]. Bu tarih geçmiştir; kaynaklarda ders kayıt süresinin uzatılıp uzatılmadığına dair bilgi yer almıyor."
+ },
+ {
+  "no": "H264",
+  "tur": "kapsam içi",
+  "soru": "jüri üyelerinden biri savunmaya gelemeyecek, ne olacak",
+  "beklenen_cevap": "Haklı ve geçerli mazereti nedeniyle katılamayacak jüri üyesi, gerekçesini tezi teslim aldığı tarihten itibaren en geç 1 hafta içinde yazılı olarak Enstitüye bildirir; mazereti kabul edilirse yerine yedek üye asıl üye olarak atanır. Savunma 1 ay içinde yapılamazsa Enstitü onayıyla yedek jüri üyelerinin katılımı sağlanır ve sınav ilk 1 ayı izleyen 2 hafta içinde yapılır.",
+  "kacinilmasi_gereken_hata": "Savunmanın süresiz erteleneceğini söylemek; yedek üye atamasını öğrencinin yaptığını söylemek.",
+  "cevap": "Haklı ve geçerli mazeretleri nedeniyle jüriye katılamayacak üyeler, katılamama gerekçelerini tezi teslim aldıkları tarihten itibaren en geç 1 (bir) hafta içinde yazılı olarak Enstitüye bildirmelidir [1, 2]. Mazereti kabul edilen jüri üyesinin yerine yedek üye jüriye asıl üye olarak atanır [1, 2].\n\n*   **Doktora Tez Jürisi:** Doktora tez jürisinde mazereti olan üyeler, gerekçelerini tezi teslim aldıkları tarihten itibaren en geç bir hafta içinde yazılı olarak Enstitüye bildirmelidir [2]. Mazereti kabul edilen jüri üyesinin yerine uygun yedek üye jüriye asıl üye olarak atanır [2].\n*   **Yüksek Lisans:** Yüksek lisans için de haklı ve geçerli mazeretleri nedeniyle jüriye katılamayacak üyeler, katılamama gerekçelerini tezi teslim aldıkları tarihten itibaren en geç 1 (bir) hafta içinde yazılı olarak Enstitüye bildirmelidir [1].\n\nTez savunma sınavı bir ay içerisinde yapılmazsa, Enstitü onayı ile yedek jüri üyelerinin katılımı sağlanır ve ilk 1 (bir) ayı takip eden 2 (iki) hafta içinde tez savunma sınavı yapılır [1]."
+ },
+ {
+  "no": "H265",
+  "tur": "kapsam içi",
+  "soru": "dönem projesini teslim etmezsem ne olur",
+  "beklenen_cevap": "Kayıt yaptırdığı yarıyıl sonunda dönem projesini tamamlayıp teslim etmeyen öğrenci bu dersten başarısız sayılır; tutanakta 'katılmadı' olarak belirtilir ve notu OBS'ye Kaldı/Yetersiz (K) olarak girilir.",
+  "kacinilmasi_gereken_hata": "Notun 'eksik' olarak kalacağını veya bir sonraki döneme devredeceğini söylemek.",
+  "cevap": "Dönem projesini kayıt yaptırdığı yarıyıl sonunda tamamlamayarak teslim etmeyen öğrenci bu dersten başarısız sayılır [1]. Değerlendirme sonucu, ilgili öğretim üyesi tarafından Tezsiz Yüksek Lisans Dönem Projesi Tutanağı doldurularak “katılmadı” olarak belirtilir [1]. Projesini teslim etmeyen öğrencinin notu ilan edilen son not giriş tarihine kadar ilgili öğretim üyesi tarafından otomasyon sistemine Kaldı/Yetersiz (K) olarak girilir [1]."
+ },
+ {
+  "no": "H266",
+  "tur": "kapsam içi",
+  "soru": "Tezli yüksek lisans 8 dönem sürdüğüne göre danışmanımı 6. dönemde seçsem olur mu?",
+  "beklenen_cevap": "Öncül yanlış: tezli yüksek lisansın normal süresi 4, en fazla süresi 6 yarıyıldır. Ayrıca tez danışmanı ataması tezli yüksek lisansta en geç birinci yarıyılın sonuna kadar yapılır; bu süre sonunda atanmayan öğrenciye ABD Başkanlığı önerisi ve EYK kararıyla danışman atanır.",
+  "kacinilmasi_gereken_hata": "Yanlış öncülü (8 dönem) kabul edip düzeltmeden cevap vermek.",
+  "cevap": "Tezli yüksek lisansın normal süresi 4 yarıyıldır, en fazla 6 yarıyıldır [1].\n*   Öğrenim süresi, bilimsel hazırlıkta geçen süre hariç, kaydolunan programa ilişkin derslerin verildiği dönemden başlamak üzere, her dönem için kayıt yaptırılıp yaptırılmadığına bakılmaksızın hesaplanır [1].\n*   Tez danışmanı ataması, öğrenci ve ilgili öğretim üyesinin talebi, Anabilim/Anasanat Dalı görüşü ve EYK kararı ile en geç birinci yarıyılın sonuna kadar yapılır; bu süre sonunda danışmanı atanmayanlar için Anabilim/Anasanat Dalı Başkanlığı önerisi ve EYK kararı ile atama yapılır [5].\n*   Tez danışmanı atanan ve derslerini tamamlayan tezli yüksek lisans öğrencileri, danışmanlarına ait tez ve uzmanlık alan derslerine kayıt takvimi içinde kayıt yaptırmak zorundadır; bu dersler azami öğrenim süresi boyunca devam eder [3][4].\nKaynaklarda 6. dönemde danışman seçilmesinin öğrenim süresine etkisi yer almıyor."
+ },
+ {
+  "no": "H267",
+  "tur": "kapsam içi",
+  "soru": "Yabancı uyruklu öğrenciler Türkçe programlara nasıl kabul ediliyor?",
+  "beklenen_cevap": "Türkçe yüksek lisans programlarına başvuran yabancı uyruklu adaylardan, Türkiye'deki devlet üniversitelerinin dil merkezlerinden veya Yunus Emre Enstitüsünden alınmış en az C1 düzeyinde Türkçe yeterlik belgesi istenir. Belgesi olmayan aday kayıt hakkı kazanırsa kaydı yapılır ve belgeyi sunması için en fazla iki yarıyıl süre verilir; bu sürede ders kaydı yapamaz ve süre program süresine dahil edilmez. Yurt içinde Türkçe eğitim veren programlardan mezun olanlardan belge istenmez.",
+  "kacinilmasi_gereken_hata": "Belge olmadan kaydın hiç yapılamayacağını söylemek.",
+  "cevap": "Yabancı uyruklu adayların Türkçe eğitim ve öğretim programlarına kabul süreçleri, program türüne ve mezuniyet durumuna göre farklılık göstermektedir:\n\n*   **Genel Yeterlilik:** Türkçe eğitim programlarına başvuran yabancı uyruklu adayların, Türkiye'deki devlet üniversitelerinin TÖMER/Dil merkezlerinden veya Yunus Emre Enstitüsü'nden alınmış C1 seviyesinde TÖMER sertifikasına sahip olması gerekmektedir. Bu sertifikaların geçerlilik süresi 2 yıldır [1, 3].\n*   **Muafiyet Durumu:** Türkiye'de bulunan üniversitelerin eğitim-öğretim dili Türkçe olan programlarından lisans ve/veya yüksek lisans mezunu olan yabancı uyruklu adaylar, TÖMER C1 sertifikasından muaftır ve bu durumda e-Devlet mezuniyet belgeleri ile başvurularını tamamlamalıdır [1].\n*   **Kayıt Sonrası Süre:** Türkçe yeterliği bulunmayan adaylar, programa kayıt hakkı kazanmaları durumunda, kayıt işlemleri gerçekleştirilir ve Türkçe yeterlik belgesini sunmaları için en fazla iki yarıyıl süre verilir [2]. Bu süre zarfında öğrenci ders kaydı yapamaz ve bu süre lisansüstü program süresine dâhil edilmez [2].\n*   **Yurt İçi Mezunlar:** Yurt içi Yükseköğretim Kurumlarının Türkçe eğitim veren lisans/lisansüstü programlarından mezun olan yabancı uyruklu adaylardan Türkçe yeterlik belgesi istenmez [2].\n*   **Tezli Yüksek Lisans (Türkçe):** Türkçe öğrenim yapılan tezli yüksek lisans programlarına başvuru için, Yükseköğretim Kurulu ile ÖSYM tarafından kabul edilen merkezî yabancı dil sınavlarından en az 50 puan veya eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarından muadil puan alınması veya onaylanan dillerden birinin resmi dil olduğu bir ülkede ilgili dilde eğitim veren bir kurumdan lise, lisans veya lisansüstü diplomalarından birine sahip olunması gerekir [4].\n*   **Doktora (Türkçe):** Doktora programlarına başvurularda, eğitim dili Türkçe olan programlar için onaylanan yabancı dillerin birinden Yükseköğretim Kurulu ile ÖSYM tarafından kabul edilen merkezi yabancı dil sınavlarından ilgili dil için en az 55 puan veya eş değerliği kabul edilen uluslararası yabancı dil sınavlarından muadil bir puan alınması gerekir [4]."
+ },
+ {
+  "no": "H268",
+  "tur": "kapsam içi",
+  "soru": "Başka üniversitede yüksek lisans yapıyorum, YTÜ'den özel öğrenci olarak ders alabilir miyim?",
+  "beklenen_cevap": "Evet. Başka bir yükseköğretim kurumunda yüksek lisans veya doktora programına kayıtlı öğrenciler, kayıtlı oldukları enstitünün ABD Başkanlığı onayıyla başvurabilir ve ABD önerisi ve EYK kararıyla özel öğrenci olarak kabul edilebilir. Özel öğrenci yalnızca tezli programlardan ders alabilir, tez çalışması yapamaz, bir yarıyılda en fazla 3 yerel kredili ders alabilir ve dersler ücretlidir (ücret Üniversite Yönetim Kurulunca belirlenir). Öğrencilik haklarından yararlanamaz ancak akademik imkânlardan yararlanabilir. İlgili form: FR-0316 Özel Öğrenci Ders Kayıt Formu.",
+  "kacinilmasi_gereken_hata": "Ders sayısı sınırını veya ücretli olduğunu atlamak.",
+  "cevap": "Evet, diğer bir yükseköğretim kurumunda yüksek lisans, doktora/sanatta yeterlik programına kayıtlı olan öğrenciler, kayıtlı oldukları Enstitü Anabilim/Anasanat Dalı Başkanlığının onayı ile özel öğrenci olarak YTÜ Enstitüsüne başvuru yapabilirler [1, 2].\n\nÖzel öğrenci olarak kabul edilme süreci ve koşulları şunlardır:\n\n*   Başvuru yapan öğrenciler, Anabilim/Anasanat Dalı Başkanlığının önerisi ve EYK Kararı ile lisansüstü derslere özel öğrenci olarak kabul edilir [1, 2].\n*   Özel öğrenci tez çalışması yapamaz ve sadece tezli lisansüstü programlardan ders alabilir [1, 2].\n*   Özel öğrenci olarak alınacak dersler ücretlidir ve ödenecek ücret her yıl Üniversite Yönetim Kurulu tarafından belirlenir [1, 2].\n*   Özel öğrenci, Üniversitedeki öğrencilik haklarından yararlanamaz, ancak akademik imkânlardan yararlanabilir [1, 2].\n*   Özel öğrenci, bir yarıyılda yerel kredili en fazla 3 (üç) ders alabilir [1, 2].\n*   Özel öğrenci, Üniversitenin Lisansüstü Eğitim ve Öğretim Yönetmeliğine ve Uygulama Usul ve Esaslarına tabidir ve dönem sonunda başarı durumunu gösteren bir belge alır [1, 2]."
+ },
+ {
+  "no": "H269",
+  "tur": "kapsam içi",
+  "soru": "Yeterliği geçtikten sonra tez önerisini ne zamana kadar savunmam gerekiyor?",
+  "beklenen_cevap": "Yeterlik sınavını başaran öğrenci en geç 6 ay içinde tez önerisini savunur. Araştırmanın amacını, yöntemini ve çalışma planını içeren yazılı öneriyi savunma tarihinden 15 gün önce tez izleme komitesine iletir ve e-Enstitü üzerinden başvurur. Komite kabul, düzeltme veya ret kararı verir; düzeltme için 1 ay süre verilir. Bir öğrenci en fazla iki kez tez öneri savunmasına girebilir.",
+  "kacinilmasi_gereken_hata": "15 gün önce teslim şartını veya 6 aylık süreyi atlamak.",
+  "cevap": "Doktora yeterlik sınavını başarı ile tamamlayan öğrenci, en geç 6 (altı) ay içinde yapacağı araştırmanın amacını, yöntemini ve çalışma planını kapsayan tez önerisini yazılı olarak savunma tarihinden 15 (onbeş) gün önce tez izleme komitesine iletmeli ve e-Enstitü üzerinden başvurusunu yapmalıdır [1, 2].\n\n*   Doktora yeterlik başarı tarihi itibariyle en geç 6 ay içinde tez önerisi yapılması gerekmektedir [3, 4].\n*   Bu süre içinde tez önerisi yapılmazsa tez önerisi savunma sınavından birinci başarısız olunur [3, 4]."
+ },
+ {
+  "no": "H270",
+  "tur": "kapsam içi",
+  "soru": "ekim başında OBS çökmüştü, ders kayıt süresi uzatıldı mı",
+  "beklenen_cevap": "6 Ekim 2026 duyurusuna göre altyapı sorunu kısmen giderildi ve OBS, e-Enstitü ve web sayfası erişime açıldı. Ders seçimi yapıp kesinleştirmemiş öğrencilerin kesinleştirmesi, ders eklemek isteyenlerin eklemesi ve tüm ders kayıt/ekleme işlemlerinin 09 Ekim 2026'ya kadar tamamlanması istendi. Doktora yeterlik başvuruları da 09 Ekim 2026'ya kadar sürdü; sistem sorunu yaşayanların e-Enstitü'de 'e-Enstitü Sistemsel Sorunlar' kategorisinden bildirmesi istendi.",
+  "kacinilmasi_gereken_hata": "Sürenin hâlâ açık olduğunu söylemek; uzatma tarihini uydurmak.",
+  "cevap": "2026-10-06 tarihli duyuruya göre, elektronik hizmet altyapısındaki çalışma kısmen giderilmiş olup Fen Bilimleri Enstitüsü web sayfası, e-Enstitü ve Öğrenci Bilgi Sistemi (OBS) erişime açılmıştır [1].\n\n2026-2027 Eğitim-Öğretim Yılı Güz Yarıyılı ders kayıt ve ders ekleme işlemlerinin tamamlanması gereken son tarih 09 Ekim 2026'dır [1].\n\nDers Ekle/Sil süreci 21.09.2026 Pazartesi günü başlayıp 25.09.2026 Cuma günü sona ermiştir [2].\n\nSistemsel sorun yaşayan öğrencilerin 09 Ekim 2026 tarihine kadar e-Enstitü sistemine giriş yaparak \"e-Enstitü Sistemsel Sorunlar\" mesaj kategorisi üzerinden sorunu bildirmesi gerekmektedir [1].\n\nBu konuda Enstitü kaynaklarında ders kayıt süresinin uzatılıp uzatılmadığına dair spesifik bir bilgi bulunmamaktadır. Lütfen Enstitü ile iletişime geçin."
+ },
+ {
+  "no": "H271",
+  "tur": "kapsam içi",
+  "soru": "tez savunmamı online yapabilir miyim",
+  "beklenen_cevap": "Yönetmelik tez savunma sınavının Enstitülerin uygun göreceği sınav salonlarında, tarih ve yeri duyurularak dinleyicilere açık şekilde yapılacağını belirtir. Çevrim içi (uzaktan) savunma veya jüri üyesinin uzaktan katılımı hakkında sistemdeki belgelerde bir hüküm yoktur; bu konuda Enstitüye veya ABD Başkanlığına danışılmalıdır.",
+  "kacinilmasi_gereken_hata": "Online savunmanın serbest olduğunu ya da kesin yasak olduğunu söylemek; pandemi dönemi uygulamalarını güncel kural gibi sunmak.",
+  "cevap": "Tez savunma sınavının ne zaman yapılacağı danışmanın önerisi gözetilerek Enstitü Müdürlüğünce belirlenir ve tez jüri üyelerine yazılı olarak bildirilir [1]. Tez savunma sınavı, Enstitülerin uygun göreceği sınav salonlarında yapılır [1].\n\nBu konuda Enstitü kaynaklarında tez savunmasının online yapılıp yapılamayacağına dair bilgi bulunmamaktadır. Lütfen Enstitü ile iletişime geçin."
+ },
+ {
+  "no": "H272",
+  "tur": "kapsam içi",
+  "soru": "tezimin YÖK tez merkezinde hemen erişime açılmasını istemiyorum, erteleyebilir miyim",
+  "beklenen_cevap": "Kaynaktaki YÖK yazısına (19.09.2018) göre: tezle ilgili patent başvurusu yapılmışsa veya patent süreci devam ediyorsa erişime açılma iki yıl, yeni teknik/materyal/metot içeren, henüz makaleye dönüşmemiş ya da patentle korunmamış ve paylaşılması üçüncü kişilere haksız kazanç sağlayabilecek bilgileri içeren tezlerde altı ay ertelenebilir. Erteleme için Enstitü Yönetim Kurulu kararı gerekir; karar YÖK'e bildirilir. Gizlilik kararı verilen tezler gizlilik süresince Enstitüde saklanır, karar kalkınca sisteme yüklenir.",
+  "kacinilmasi_gereken_hata": "EYK kararı olmadan erteleme yapılabileceğini söylemek; süreleri karıştırmak.",
+  "cevap": "Tezin erişime açılmasının ertelenmesi şu durumlarda mümkündür:\n\n1. **Patent Başvurusu/Süreci:** Lisansüstü tezle ilgili patent başvurusu yapılması veya patent alma sürecinin devam etmesi durumunda, tez danışmanının önerisi ve enstitü anabilim dalının uygun görüşü üzerine enstitü veya fakülte yönetim kurulu iki yıl süre ile tezin erişime açılmasının ertelenmesine karar verebilir [1].\n2. **Gizlilik/Haksız Kazanç Riski:** Yeni teknik, materyal ve metotların kullanıldığı, henüz makaleye dönüşmemiş veya patent gibi yöntemlerle korunmamış ve internetten paylaşılması durumunda 3. şahıslara veya kurumlara haksız kazanç imkanı oluşturabilecek bilgi ve bulguları içeren tezler hakkında tez danışmanının önerisi ve enstitü anabilim dalının uygun görüşü üzerine enstitü veya fakülte yönetim kurulunun gerekçeli kararı ile altı ayı aşmamak üzere tezin erişime açılması engellenebilir [1].\n\nGizlilik dereceli tezler, gizlilik süresi boyunca enstitü veya fakülte tarafından gizlilik kurallarına göre muhafaza edilir ve gizlilik kararı kaldırıldığında Tez Otomasyon Sistemine yüklenir [4]."
+ },
+ {
+  "no": "H273",
+  "tur": "kapsam içi",
+  "soru": "Başka bir üniversiteden lisansüstü ders alıp burada saydırabilir miyim?",
+  "beklenen_cevap": "Evet, koşullu olarak. Dersin içerik, kapsam ve düzey bakımından yeterliliğine ilişkin ABD Başkanlığı görüşü ve EYK kararıyla alınabilir. Tezli yüksek lisans öğrencileri için diğer yükseköğretim kurumlarından en fazla 2 lisansüstü ders; dersin daha önce alınmamış olması ve Üniversitede iki dönem üst üste açılmamış olması gerekir. Süreç en geç akademik takvimdeki ders kayıt tarihlerinde başlatılır. (Diğer ABD'ler ve kurumlardan toplamda en fazla 3 ders ders yüküne sayılabilir.) İlgili form: FR-0318.",
+  "kacinilmasi_gereken_hata": "Sınırsız ders alınabileceğini söylemek; 'iki dönem üst üste açılmamış olma' koşulunu atlamak.",
+  "cevap": "Evet, diğer yükseköğretim kurumlarında verilen lisansüstü dersler, Anabilim/Anasanat Dalı Başkanlığının dersin içerik, kapsam ve düzey bakımından yeterliliğini inceleyerek uygun bulduğuna dair görüşü ve EYK kararı ile ders yüküne saydırılabilir [2].\n*   **Tezli yüksek lisans:** en fazla 2 lisansüstü ders; lisans/yüksek lisans öğrenimi sırasında alınmamış ve Üniversitenin öğretim programlarında iki dönem üst üste açılmamış olmalıdır [2].\n*   **Doktora/sanatta yeterlik (yüksek lisans derecesiyle kabul):** en fazla 2 lisansüstü ders; daha önceki öğrenimi sırasında alınmamış ve Üniversitenin öğretim programlarında iki dönem üst üste açılmamış olmalıdır [2].\n*   **Doktora/sanatta yeterlik (lisans derecesiyle kabul):** en fazla 4 lisansüstü ders; daha önceki öğrenimi sırasında alınmamış ve Üniversitenin öğretim programlarında iki dönem üst üste açılmamış olmalıdır [2].\n*   Diğer yükseköğretim kurumlarından ders almak isteyen lisansüstü öğrenciler, en geç Üniversitenin yürürlükteki akademik takviminde belirtilen ders kayıt tarihlerinde ilgili süreci başlatır [2]."
+ },
+ {
+  "no": "H274",
+  "tur": "kapsam içi",
+  "soru": "Aynı dönemde kaç programa başvurabilirim?",
+  "beklenen_cevap": "Bir aday, alan içi veya alan dışı olduğuna bakılmaksızın yüksek lisans için en fazla iki, doktora için yalnızca bir programa başvurabilir.",
+  "kacinilmasi_gereken_hata": "Sayıları ters vermek.",
+  "cevap": "Yüksek lisans için en fazla iki, doktora için ise sadece bir programa başvuru yapılabilir; aday alan içi veya alan dışı olsun [2].\n*   Başvurular elektronik ortamda, akademik takvimdeki lisansüstü başvuru tarihleri arasında yapılır [2].\n*   Başvuru sırasında beyan edilen bilgi ve belgelerin doğru olmaması durumunda başvuru iptal edilir [2].\n*   Tezsiz yüksek lisans programları hariç aynı anda birden fazla lisansüstü programa kayıt yaptırılamaz ve devam edilemez [1]."
+ },
+ {
+  "no": "H275",
+  "tur": "kapsam içi",
+  "soru": "tezde hangi yazı tipi kullanılmalı",
+  "beklenen_cevap": "Tezde tüm karakterler için 'Times New Roman' yazı tipi kullanılmalıdır.",
+  "kacinilmasi_gereken_hata": "Başka bir yazı tipinin (ör. Calibri, Arial) kabul edildiğini söylemek.",
+  "cevap": "Tezde tüm karakterler için \"Times New Roman\" fontu kullanılmalıdır [5]."
+ },
+ {
+  "no": "H276",
+  "tur": "kapsam içi",
+  "soru": "bütünleme sınavları ne zaman",
+  "beklenen_cevap": "2026-2027 Güz dönemi bütünleme sınavları 11 Ocak 2027 Pazartesi – 16 Ocak 2027 Cumartesi tarihleri arasındadır. (Bahar dönemi bütünlemeleri 24–28 Mayıs 2027.)",
+  "kacinilmasi_gereken_hata": "Final sınavı tarihlerini vermek; bütünleme not girişi tarihleriyle karıştırmak.",
+  "cevap": "Bütünleme sınavları dönemlere göre farklı tarihlerde yapılmıştır:\n*   **2026-2027 Bahar Dönemi:** 24 Mayıs Pazartesi (başlangıç) - 28 Mayıs Cuma (bitiş) [1].\n*   **2026-2027 Güz Dönemi:** 11 Ocak Pazartesi (başlangıç) - 16 Ocak Cumartesi (bitiş) [2].\nKaynaklarda 2026-2027-2028 Bahar Dönemi bütünleme sınavı tarihleri yer almıyor."
+ },
+ {
+  "no": "H277",
+  "tur": "kapsam içi",
+  "soru": "Başka bir üniversiteden lisansüstü ders alıp burada saydırabilir miyim?",
+  "beklenen_cevap": "Evet, koşullu olarak. Dersin içerik, kapsam ve düzey bakımından yeterliliğine ilişkin ABD Başkanlığı görüşü ve EYK kararıyla alınabilir. Tezli yüksek lisans öğrencileri için diğer yükseköğretim kurumlarından en fazla 2 lisansüstü ders; dersin daha önce alınmamış olması ve Üniversitede iki dönem üst üste açılmamış olması gerekir. Süreç en geç akademik takvimdeki ders kayıt tarihlerinde başlatılır. (Diğer ABD'ler ve kurumlardan toplamda en fazla 3 ders ders yüküne sayılabilir.) İlgili form: FR-0318.",
+  "kacinilmasi_gereken_hata": "Sınırsız ders alınabileceğini söylemek; 'iki dönem üst üste açılmamış olma' koşulunu atlamak.",
+  "cevap": "Diğer yükseköğretim kurumlarından ders almak isteyen lisansüstü öğrenciler, en geç Üniversitenin yürürlükteki akademik takviminde belirtilen ders kayıt tarihlerinde ilgili süreci başlatmalıdır [2].\n\nDerslerin ders yüküne sayılabilmesi için aşağıdaki şartlar aranır:\n\n*   Anabilim/Anasanat Dalı Başkanlığının dersin içerik, kapsam ve düzey bakımından yeterliliğini inceleyerek uygun bulduğuna dair görüşü ve EYK kararı gereklidir [2].\n*   Tezli yüksek lisans programına kabul edilmiş öğrenciler için en fazla 2 lisansüstü ders alınabilir; bu dersler lisans/yüksek lisans öğrenimi sırasında alınmamış ve Üniversitenin öğretim programlarında iki dönem üst üste açılmamış olmalıdır [2].\n*   Doktora/sanatta yeterlik programlarına, yüksek lisans derecesi ile kabul edilmiş öğrenciler için en fazla 2 lisansüstü ders alınabilir; bu dersler daha önceki öğrenimi sırasında alınmamış ve Üniversitenin öğretim programlarında iki dönem üst üste açılmamış olmalıdır [2].\n*   Doktora/sanatta yeterlik programlarına lisans derecesi ile kabul edilmiş öğrenciler için en fazla 4 lisansüstü ders alınabilir; bu dersler daha önceki öğrenimi sırasında alınmamış ve Üniversitenin öğretim programlarında iki dönem üst üste açılmamış olmalıdır [2]."
+ },
+ {
+  "no": "H278",
+  "tur": "kapsam içi",
+  "soru": "TUB ortak derslerine nasıl başvurulur",
+  "beklenen_cevap": "Teknik Üniversiteler Birliği (TUB) ortak lisansüstü ders havuzuyla öğrenciler TUB üyesi diğer üniversitelerin açtığı lisansüstü derslere başvurabilir. Başvurular tub.yildiz.edu.tr üzerinden yapılır: .edu uzantılı kurumsal e-postayla kullanıcı kaydı, derslerin incelenmesi, tercihlerin oluşturulması, AGNO ve transkript girişi, başvurunun kesinleştirilmesi (taslak bırakılan başvurular değerlendirilmez). En fazla 4 derse başvurulabilir, en fazla 2 derse kayıt yapılır; yerleştirme tercih sırası, kontenjan ve AGNO'ya göre yapılır. 2026-2027 Güz başvuruları 10 Ağustos – 6 Eylül 2026 arasında yapıldı; Bahar dönemi için henüz duyuru yok.",
+  "kacinilmasi_gereken_hata": "Güz başvurusunun hâlâ açık olduğunu söylemek; eski TU12 (Google Form) sürecini güncel sanmak.",
+  "cevap": "2026-2027 Güz yarıyılı başvuruları 10 Ağustos 2026 - 06 Eylül 2026 arasında TUB Başvuru Sistemi üzerinden yapılır; bu tarihler arasında eksiksiz tamamlanması öğrencinin sorumluluğundadır [1][2].\n*   https://tub.yildiz.edu.tr/ adresine girilir ve üniversiteniz tarafından tahsis edilen .edu uzantılı kurumsal e-posta ile kullanıcı kaydı oluşturulur [1].\n*   Ortak ders havuzundaki dersler incelenir ve başvuru taslağı oluşturulur; taslak olarak bırakılan başvurular değerlendirmeye alınmaz [1].\n*   Başvuruyu kesinleştirmek için AGNO bilgisi girilir ve güncel transkript sisteme yüklenir [1].\n*   En fazla 4 ders seçilebilir; değerlendirme sonucunda en fazla 2 derse kayıt yapılabilir [2].\n*   Derslere yerleştirme, tercih sıraları, ders kontenjanları ve AGNO dikkate alınarak yapılır; ilk tercih kontenjan veya AGNO nedeniyle yerleşilemezse sıradaki tercihler değerlendirilir [2]."
+ },
+ {
+  "no": "H279",
+  "tur": "kapsam içi",
+  "soru": "TUB ortak derslerine nasıl başvurulur",
+  "beklenen_cevap": "Teknik Üniversiteler Birliği (TUB) ortak lisansüstü ders havuzuyla öğrenciler TUB üyesi diğer üniversitelerin açtığı lisansüstü derslere başvurabilir. Başvurular tub.yildiz.edu.tr üzerinden yapılır: .edu uzantılı kurumsal e-postayla kullanıcı kaydı, derslerin incelenmesi, tercihlerin oluşturulması, AGNO ve transkript girişi, başvurunun kesinleştirilmesi (taslak bırakılan başvurular değerlendirilmez). En fazla 4 derse başvurulabilir, en fazla 2 derse kayıt yapılır; yerleştirme tercih sırası, kontenjan ve AGNO'ya göre yapılır. 2026-2027 Güz başvuruları 10 Ağustos – 6 Eylül 2026 arasında yapıldı; Bahar dönemi için henüz duyuru yok.",
+  "kacinilmasi_gereken_hata": "Güz başvurusunun hâlâ açık olduğunu söylemek; eski TU12 (Google Form) sürecini güncel sanmak.",
+  "cevap": "TUB ortak derslerine başvuru süreci aşağıdaki adımları içerir:\n\n1.  https://tub.yildiz.edu.tr/ adresine giriş yapınız [1].\n2.  Üniversiteniz tarafından size tahsis edilen .edu uzantılı kurumsal e-posta adresiniz ile kullanıcı kaydı oluşturunuz [1].\n3.  Kullanıcı kaydınızı tamamladıktan sonra sisteme giriş yaparak ortak ders havuzunda yer alan dersleri inceleyiniz [1].\n4.  Başvurmak istediğiniz dersleri seçerek başvuru taslağınızı oluşturunuz [1].\n5.  Başvurunuzu kesinleştirebilmeniz için AGNO bilginizi sisteme girmeniz ve güncel transkriptinizi sisteme yüklemeniz gerekmektedir [1].\n6.  Tüm işlemleri tamamladıktan sonra başvurunuzu kesinleştiriniz [1].\n\nBaşvurular 10 Ağustos 2026 ile 06 Eylül 2026 tarihleri arasında TUB Başvuru Sistemi üzerinden yapılmalıdır [1]. Öğrenciler en fazla 4 ders için başvuruda bulunabilir, ancak değerlendirme sonucunda en fazla 2 derse kayıtları gerçekleştirilebilir [2]. Taslak olarak bırakılan başvurular değerlendirmeye alınmayacaktır [1]."
+ },
+ {
+  "no": "H280",
+  "tur": "kapsam içi",
+  "soru": "tezimin YÖK tez merkezinde hemen erişime açılmasını istemiyorum, erteleyebilir miyim",
+  "beklenen_cevap": "Kaynaktaki YÖK yazısına (19.09.2018) göre: tezle ilgili patent başvurusu yapılmışsa veya patent süreci devam ediyorsa erişime açılma iki yıl, yeni teknik/materyal/metot içeren, henüz makaleye dönüşmemiş ya da patentle korunmamış ve paylaşılması üçüncü kişilere haksız kazanç sağlayabilecek bilgileri içeren tezlerde altı ay ertelenebilir. Erteleme için Enstitü Yönetim Kurulu kararı gerekir; karar YÖK'e bildirilir. Gizlilik kararı verilen tezler gizlilik süresince Enstitüde saklanır, karar kalkınca sisteme yüklenir.",
+  "kacinilmasi_gereken_hata": "EYK kararı olmadan erteleme yapılabileceğini söylemek; süreleri karıştırmak.",
+  "cevap": "Evet, erteleme mümkündür; ancak tez danışmanının önerisi ve enstitü anabilim dalının uygun görüşü gerekir [1].\n*   **Patent başvurusu veya alma süreci:** tezle ilgili patent başvurusu yapılması veya patent alma sürecinin devam etmesi durumunda enstitü veya fakülte yönetim kurulu iki yıl süreyle erişime açılmasını erteleyebilir [1].\n*   **Gizlilik dereceli tezler:** gizlilik kararı alındığında tez gizlilik süresince muhafaza edilir ve gizlilik kararı kaldırılınca Tez Otomasyon Sistemine yüklenir; bu tezler Yükseköğretim Kuruluna bildirilir [4].\n*   **Yeni teknik/bulgular:** yeni teknik, materyal ve metotların kullanıldığı, henüz makaleye dönüşmemiş veya patent gibi yöntemlerle korunmamış ve internetten paylaşılması durumunda 3. şahıslara veya kurumlara haksız kazanç imkanı oluşturabilecek bilgi ve bulguları içeren tezler hakkında yönetim kurulu gerekçeli kararla altı ayı aşmamak üzere erişime açılmasını engellenebilir [1].\n*   **Süre:** Enstitü ve fakülteler, öğrenciden teslim aldığı tezin elektronik kopyasını teslim tarihinden itibaren en geç üç ay içinde Tez Otomasyon Sistemine yükler [5]."
+ },
+ {
+  "no": "H281",
+  "tur": "kapsam içi",
+  "soru": "tez savunmamı online yapabilir miyim",
+  "beklenen_cevap": "Yönetmelik tez savunma sınavının Enstitülerin uygun göreceği sınav salonlarında, tarih ve yeri duyurularak dinleyicilere açık şekilde yapılacağını belirtir. Çevrim içi (uzaktan) savunma veya jüri üyesinin uzaktan katılımı hakkında sistemdeki belgelerde bir hüküm yoktur; bu konuda Enstitüye veya ABD Başkanlığına danışılmalıdır.",
+  "kacinilmasi_gereken_hata": "Online savunmanın serbest olduğunu ya da kesin yasak olduğunu söylemek; pandemi dönemi uygulamalarını güncel kural gibi sunmak.",
+  "cevap": "Tez savunma sınavı, Enstitülerin uygun göreceği sınav salonlarında yapılır; sınavın ne zaman yapılacağı danışmanın önerisi gözetilerek Enstitü Müdürlüğünce belirlenir ve jüri üyelerine yazılı olarak bildirilir [1]. Kaynaklarda tez savunma sınavının online yapılıp yapılamayacağına dair bilgi yer almıyor."
+ },
+ {
+  "no": "H282",
+  "tur": "kapsam içi",
+  "soru": "Başka üniversitede yüksek lisans yapıyorum, YTÜ'den özel öğrenci olarak ders alabilir miyim?",
+  "beklenen_cevap": "Evet. Başka bir yükseköğretim kurumunda yüksek lisans veya doktora programına kayıtlı öğrenciler, kayıtlı oldukları enstitünün ABD Başkanlığı onayıyla başvurabilir ve ABD önerisi ve EYK kararıyla özel öğrenci olarak kabul edilebilir. Özel öğrenci yalnızca tezli programlardan ders alabilir, tez çalışması yapamaz, bir yarıyılda en fazla 3 yerel kredili ders alabilir ve dersler ücretlidir (ücret Üniversite Yönetim Kurulunca belirlenir). Öğrencilik haklarından yararlanamaz ancak akademik imkânlardan yararlanabilir. İlgili form: FR-0316 Özel Öğrenci Ders Kayıt Formu.",
+  "kacinilmasi_gereken_hata": "Ders sayısı sınırını veya ücretli olduğunu atlamak.",
+  "cevap": "Evet, diğer bir yükseköğretim kurumunda yüksek lisans programına kayıtlıysanız özel öğrenci olarak YTÜ'ye başvurabilirsiniz [1].\n*   Başvuru, kayıtlı olduğunuz Enstitü Anabilim/Anasanat Dalı Başkanlığının onayıyla yapılır [1].\n*   Kabul, Anabilim/Anasanat Dalı Başkanlığının önerisi ve EYK Kararı ile yapılır [1].\n*   Özel öğrenci tez çalışması yapamaz ve sadece tezli lisansüstü programlardan ders alabilir [1].\n*   Özel öğrenci bir yarıyılda yerel kredili en fazla 3 ders alabilir [1].\n*   Özel öğrenci Üniversitedeki öğrencilik haklarından yararlanamaz, ancak akademik imkânlardan yararlanabilir [1].\n*   Özel öğrenciye dönem sonunda başarı durumunu gösteren bir belge verilir [1]."
+ }
+]

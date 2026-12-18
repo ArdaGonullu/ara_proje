@@ -8,7 +8,8 @@ motor her şeyi tam verir (parça metinleri, ham reranker puanları, token sayı
 Uç noktalar
   GET  /api/saglik   -> {"hazir", "sunucular", "model", "talimat_surumu", "ayar_parmak_izi", "kuyruk"}
   POST /api/sor      gövde: {"soru": "..."}  ->  text/event-stream
-       olaylar: sira → durum → kaynaklar → metin … → bitti   (ya da hata)
+       olaylar: sira → durum → kaynaklar → sahne(arama) → metin … → sahne(tamam) → bitti   (ya da hata)
+                (sahne = sahne arkası; ayrıntı garson.py başında)
          sira      {"onunde": 2, "tahmini_sn": 16}   — sıra gelene kadar saniyede bir
          durum     "araniyor"
          kaynaklar [...]  (kapsam dışı sorularda gelmez)

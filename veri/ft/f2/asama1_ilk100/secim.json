@@ -1,0 +1,702 @@
+{
+ "F0729": {
+  "parti": "P01",
+  "ftur": "kisisel",
+  "en_iyi_rr": -2.302,
+  "konu": "transkript talebi",
+  "kosinus": 0.753
+ },
+ "F0191": {
+  "parti": "P01",
+  "ftur": "genel",
+  "en_iyi_rr": 3.127,
+  "konu": "TİK zorunluluğu",
+  "kosinus": 0.721
+ },
+ "F0581": {
+  "parti": "P01",
+  "ftur": "sistem",
+  "en_iyi_rr": -3.821,
+  "konu": "AVESİS girişi",
+  "kosinus": 0.717
+ },
+ "F0463": {
+  "parti": "P01",
+  "ftur": "genel",
+  "en_iyi_rr": 3.708,
+  "konu": "savunma sonucu onayı",
+  "kosinus": 0.686
+ },
+ "F0592": {
+  "parti": "P01",
+  "ftur": "genel",
+  "en_iyi_rr": 2.345,
+  "konu": "üstten alınan ders silme",
+  "kosinus": 0.725
+ },
+ "F0653": {
+  "parti": "P01",
+  "ftur": "genel",
+  "en_iyi_rr": 7.491,
+  "konu": "izinli sayılma",
+  "kosinus": 0.763
+ },
+ "F0294": {
+  "parti": "P01",
+  "ftur": "genel",
+  "en_iyi_rr": -1.298,
+  "konu": "fazla ders silme",
+  "kosinus": 0.696
+ },
+ "F0462": {
+  "parti": "P01",
+  "ftur": "sistem",
+  "en_iyi_rr": 1.82,
+  "konu": "online kayıt",
+  "kosinus": 0.722
+ },
+ "F0791": {
+  "parti": "P01",
+  "ftur": "genel",
+  "en_iyi_rr": 3.559,
+  "konu": "jüri imzası",
+  "kosinus": 0.74
+ },
+ "F0084": {
+  "parti": "P01",
+  "ftur": "genel",
+  "en_iyi_rr": 3.738,
+  "konu": "intihal raporu",
+  "kosinus": 0.721
+ },
+ "F0537": {
+  "parti": "P01",
+  "ftur": "kisisel",
+  "en_iyi_rr": 2.069,
+  "konu": "af kaydı",
+  "kosinus": 0.707
+ },
+ "F0341": {
+  "parti": "P01",
+  "ftur": "genel",
+  "en_iyi_rr": 2.1,
+  "konu": "mezuniyet ve ders kaydı",
+  "kosinus": 0.759
+ },
+ "F0443": {
+  "parti": "P01",
+  "ftur": "kapsam_disi",
+  "en_iyi_rr": -5.4,
+  "konu": "doğrulama kodu numara değişikliği",
+  "kosinus": 0.649
+ },
+ "F0713": {
+  "parti": "P01",
+  "ftur": "genel",
+  "en_iyi_rr": 1.054,
+  "konu": "Shining Star programı",
+  "kosinus": 0.696
+ },
+ "F0923": {
+  "parti": "P01",
+  "ftur": "genel",
+  "en_iyi_rr": 1.906,
+  "konu": "dereceyle sınavsız başvuru",
+  "kosinus": 0.731
+ },
+ "F0757": {
+  "parti": "P01",
+  "ftur": "genel",
+  "en_iyi_rr": 0.623,
+  "konu": "yedek listesi",
+  "kosinus": 0.702
+ },
+ "F0198": {
+  "parti": "P01",
+  "ftur": "genel",
+  "en_iyi_rr": 0.679,
+  "konu": "ders silme",
+  "kosinus": 0.686
+ },
+ "F0799": {
+  "parti": "P01",
+  "ftur": "genel",
+  "en_iyi_rr": 1.953,
+  "konu": "mezuniyet AKTS şartı",
+  "kosinus": 0.647
+ },
+ "F0043": {
+  "parti": "P01",
+  "ftur": "genel",
+  "en_iyi_rr": 6.224,
+  "konu": "YDS eşdeğer sınavlar",
+  "kosinus": 0.687
+ },
+ "F0734": {
+  "parti": "P01",
+  "ftur": "genel",
+  "en_iyi_rr": 2.812,
+  "konu": "danışman değişikliği",
+  "kosinus": 0.75
+ },
+ "F0772": {
+  "parti": "P02",
+  "ftur": "genel",
+  "en_iyi_rr": 0.949,
+  "konu": "mezuniyet başvurusu",
+  "kosinus": 0.757
+ },
+ "F0762": {
+  "parti": "P02",
+  "ftur": "kapsam_disi",
+  "en_iyi_rr": 1.022,
+  "konu": "ders kontenjanı",
+  "kosinus": 0.67
+ },
+ "F0743": {
+  "parti": "P02",
+  "ftur": "genel",
+  "en_iyi_rr": 1.969,
+  "konu": "uzmanlık alan dersi kaydı",
+  "kosinus": 0.73
+ },
+ "F0211": {
+  "parti": "P02",
+  "ftur": "genel",
+  "en_iyi_rr": 6.608,
+  "konu": "af tez danışmanı",
+  "kosinus": 0.76
+ },
+ "F0475": {
+  "parti": "P02",
+  "ftur": "kisisel",
+  "en_iyi_rr": 1.151,
+  "konu": "yeniden kayıt AGNO",
+  "kosinus": 0.698
+ },
+ "F0079": {
+  "parti": "P02",
+  "ftur": "genel",
+  "en_iyi_rr": 2.493,
+  "konu": "yeterlik jüri ataması",
+  "kosinus": 0.719
+ },
+ "F0458": {
+  "parti": "P02",
+  "ftur": "genel",
+  "en_iyi_rr": -0.641,
+  "konu": "öğrenci affı",
+  "kosinus": 0.688
+ },
+ "F0098": {
+  "parti": "P02",
+  "ftur": "genel",
+  "en_iyi_rr": 1.28,
+  "konu": "tez yazım şablonu",
+  "kosinus": 0.634
+ },
+ "F0793": {
+  "parti": "P02",
+  "ftur": "genel",
+  "en_iyi_rr": -4.5,
+  "konu": "kayıt dondurma",
+  "kosinus": 0.782
+ },
+ "F0710": {
+  "parti": "P02",
+  "ftur": "genel",
+  "en_iyi_rr": 2.466,
+  "konu": "tez dersi kaydı",
+  "kosinus": 0.72
+ },
+ "F0236": {
+  "parti": "P02",
+  "ftur": "genel",
+  "en_iyi_rr": 3.698,
+  "konu": "danışman ataması",
+  "kosinus": 0.772
+ },
+ "F0827": {
+  "parti": "P02",
+  "ftur": "genel",
+  "en_iyi_rr": 3.501,
+  "konu": "mezuniyet ders kaydı",
+  "kosinus": 0.741
+ },
+ "F0390": {
+  "parti": "P02",
+  "ftur": "genel",
+  "en_iyi_rr": 4.227,
+  "konu": "öğrenci affı başvurusu",
+  "kosinus": 0.716
+ },
+ "F0111": {
+  "parti": "P02",
+  "ftur": "genel",
+  "en_iyi_rr": 0.796,
+  "konu": "yüksek lisans başvuru şartları",
+  "kosinus": 0.632
+ },
+ "F0200": {
+  "parti": "P02",
+  "ftur": "genel",
+  "en_iyi_rr": 3.632,
+  "konu": "şablon kontrolü son tarih",
+  "kosinus": 0.759
+ },
+ "F0127": {
+  "parti": "P02",
+  "ftur": "genel",
+  "en_iyi_rr": 0.403,
+  "konu": "giriş sınavı süreci",
+  "kosinus": 0.626
+ },
+ "F0393": {
+  "parti": "P02",
+  "ftur": "genel",
+  "en_iyi_rr": -2.29,
+  "konu": "MEB araştırma izni",
+  "kosinus": 0.726
+ },
+ "F0630": {
+  "parti": "P02",
+  "ftur": "kisisel",
+  "en_iyi_rr": 0.093,
+  "konu": "kayıt silinmesi TİK",
+  "kosinus": 0.724
+ },
+ "F0828": {
+  "parti": "P02",
+  "ftur": "sistem",
+  "en_iyi_rr": 0.884,
+  "konu": "başvuru YDS puanı",
+  "kosinus": 0.668
+ },
+ "F0122": {
+  "parti": "P02",
+  "ftur": "genel",
+  "en_iyi_rr": 3.863,
+  "konu": "tez izleme raporu",
+  "kosinus": 0.748
+ },
+ "F0979": {
+  "parti": "P03",
+  "ftur": "genel",
+  "en_iyi_rr": -0.021,
+  "konu": "sağlık raporu",
+  "kosinus": 0.728
+ },
+ "F0708": {
+  "parti": "P03",
+  "ftur": "genel",
+  "en_iyi_rr": 2.023,
+  "konu": "başvuru e-posta adresi",
+  "kosinus": 0.669
+ },
+ "F0072": {
+  "parti": "P03",
+  "ftur": "genel",
+  "en_iyi_rr": 0.152,
+  "konu": "harç ödemesi",
+  "kosinus": 0.725
+ },
+ "F0970": {
+  "parti": "P03",
+  "ftur": "genel",
+  "en_iyi_rr": 0.088,
+  "konu": "harç ödemesi",
+  "kosinus": 0.765
+ },
+ "F0517": {
+  "parti": "P03",
+  "ftur": "genel",
+  "en_iyi_rr": 0.92,
+  "konu": "ders saydırma başvurusu",
+  "kosinus": 0.661
+ },
+ "F0857": {
+  "parti": "P03",
+  "ftur": "genel",
+  "en_iyi_rr": 2.39,
+  "konu": "af yayın şartı",
+  "kosinus": 0.74
+ },
+ "F0366": {
+  "parti": "P03",
+  "ftur": "sistem",
+  "en_iyi_rr": 0.197,
+  "konu": "hesap türü değişikliği",
+  "kosinus": 0.643
+ },
+ "F0284": {
+  "parti": "P03",
+  "ftur": "kapsam_disi",
+  "en_iyi_rr": 1.405,
+  "konu": "transkript talebi",
+  "kosinus": 0.696
+ },
+ "F0761": {
+  "parti": "P03",
+  "ftur": "genel",
+  "en_iyi_rr": 0.483,
+  "konu": "mezuniyet koşulları",
+  "kosinus": 0.719
+ },
+ "F0567": {
+  "parti": "P03",
+  "ftur": "genel",
+  "en_iyi_rr": -1.139,
+  "konu": "doktora mülakat sınavı",
+  "kosinus": 0.639
+ },
+ "F0900": {
+  "parti": "P03",
+  "ftur": "kisisel",
+  "en_iyi_rr": 2.267,
+  "konu": "ders kontenjanı",
+  "kosinus": 0.666
+ },
+ "F0162": {
+  "parti": "P03",
+  "ftur": "genel",
+  "en_iyi_rr": -0.037,
+  "konu": "ders programı başlangıç",
+  "kosinus": 0.657
+ },
+ "F0345": {
+  "parti": "P03",
+  "ftur": "genel",
+  "en_iyi_rr": 1.752,
+  "konu": "kayıt silme",
+  "kosinus": 0.681
+ },
+ "F0692": {
+  "parti": "P03",
+  "ftur": "genel",
+  "en_iyi_rr": -2.771,
+  "konu": "tezsiz İ.Ö program bilgileri",
+  "kosinus": 0.634
+ },
+ "F0998": {
+  "parti": "P03",
+  "ftur": "kisisel",
+  "en_iyi_rr": 0.488,
+  "konu": "mezuniyet başvuru süreci",
+  "kosinus": 0.745
+ },
+ "F0010": {
+  "parti": "P03",
+  "ftur": "kisisel",
+  "en_iyi_rr": 2.568,
+  "konu": "başka programdan kayıt silme",
+  "kosinus": 0.705
+ },
+ "F0430": {
+  "parti": "P03",
+  "ftur": "kisisel",
+  "en_iyi_rr": 1.282,
+  "konu": "soyadı değişikliği",
+  "kosinus": 0.677
+ },
+ "F0638": {
+  "parti": "P03",
+  "ftur": "genel",
+  "en_iyi_rr": 1.219,
+  "konu": "harç",
+  "kosinus": 0.779
+ },
+ "F0707": {
+  "parti": "P03",
+  "ftur": "genel",
+  "en_iyi_rr": -0.225,
+  "konu": "tezsiz YL başvuru süreci",
+  "kosinus": 0.686
+ },
+ "F0346": {
+  "parti": "P03",
+  "ftur": "genel",
+  "en_iyi_rr": 0.211,
+  "konu": "farklı enstitüden ders",
+  "kosinus": 0.667
+ },
+ "F0355": {
+  "parti": "P04",
+  "ftur": "kapsam_disi",
+  "en_iyi_rr": -1.082,
+  "konu": "lisans ortalaması",
+  "kosinus": 0.69
+ },
+ "F0335": {
+  "parti": "P04",
+  "ftur": "genel",
+  "en_iyi_rr": -0.863,
+  "konu": "başka enstitüden ders",
+  "kosinus": 0.637
+ },
+ "F0066": {
+  "parti": "P04",
+  "ftur": "genel",
+  "en_iyi_rr": 3.518,
+  "konu": "tez ilk teslim",
+  "kosinus": 0.68
+ },
+ "F0034": {
+  "parti": "P04",
+  "ftur": "genel",
+  "en_iyi_rr": 2.382,
+  "konu": "mezuniyet başvuru dönemi",
+  "kosinus": 0.686
+ },
+ "F0656": {
+  "parti": "P04",
+  "ftur": "genel",
+  "en_iyi_rr": 1.532,
+  "konu": "sınav itirazı",
+  "kosinus": 0.636
+ },
+ "F0714": {
+  "parti": "P04",
+  "ftur": "kisisel",
+  "en_iyi_rr": 0.168,
+  "konu": "mezuniyet başvuru süreci",
+  "kosinus": 0.692
+ },
+ "F0600": {
+  "parti": "P04",
+  "ftur": "sistem",
+  "en_iyi_rr": 0.311,
+  "konu": "tez öneri başvuru hatası",
+  "kosinus": 0.649
+ },
+ "F0927": {
+  "parti": "P04",
+  "ftur": "genel",
+  "en_iyi_rr": 0.22,
+  "konu": "bilimsel hazırlık",
+  "kosinus": 0.689
+ },
+ "F0353": {
+  "parti": "P04",
+  "ftur": "genel",
+  "en_iyi_rr": 1.657,
+  "konu": "mezuniyet başvurusu yayın şartı",
+  "kosinus": 0.735
+ },
+ "F0114": {
+  "parti": "P04",
+  "ftur": "genel",
+  "en_iyi_rr": 5.434,
+  "konu": "ders saydırma",
+  "kosinus": 0.747
+ },
+ "F0027": {
+  "parti": "P04",
+  "ftur": "genel",
+  "en_iyi_rr": 1.642,
+  "konu": "yayın şartı indeks",
+  "kosinus": 0.659
+ },
+ "F0246": {
+  "parti": "P04",
+  "ftur": "genel",
+  "en_iyi_rr": 0.667,
+  "konu": "danışman OBS tanımlama",
+  "kosinus": 0.781
+ },
+ "F0866": {
+  "parti": "P04",
+  "ftur": "genel",
+  "en_iyi_rr": 2.132,
+  "konu": "tezsizden tezliye geçiş",
+  "kosinus": 0.746
+ },
+ "F0806": {
+  "parti": "P04",
+  "ftur": "genel",
+  "en_iyi_rr": 0.74,
+  "konu": "kayıt silme",
+  "kosinus": 0.709
+ },
+ "F0782": {
+  "parti": "P04",
+  "ftur": "genel",
+  "en_iyi_rr": 3.719,
+  "konu": "mezuniyet belgeleri teslimi",
+  "kosinus": 0.666
+ },
+ "F0898": {
+  "parti": "P04",
+  "ftur": "kisisel",
+  "en_iyi_rr": -0.792,
+  "konu": "savunma tarihi erteleme",
+  "kosinus": 0.631
+ },
+ "F0597": {
+  "parti": "P04",
+  "ftur": "genel",
+  "en_iyi_rr": 2.684,
+  "konu": "azami süre ders saydırma",
+  "kosinus": 0.77
+ },
+ "F0297": {
+  "parti": "P04",
+  "ftur": "kisisel",
+  "en_iyi_rr": 0.169,
+  "konu": "kayıt ve harç",
+  "kosinus": 0.719
+ },
+ "F0672": {
+  "parti": "P04",
+  "ftur": "genel",
+  "en_iyi_rr": -2.172,
+  "konu": "giriş sınavı sonucu",
+  "kosinus": 0.736
+ },
+ "F0118": {
+  "parti": "P04",
+  "ftur": "kisisel",
+  "en_iyi_rr": 0.671,
+  "konu": "mezuniyet belgesi",
+  "kosinus": 0.728
+ },
+ "F0783": {
+  "parti": "P05",
+  "ftur": "genel",
+  "en_iyi_rr": 0.572,
+  "konu": "tez önerisi süresi",
+  "kosinus": 0.697
+ },
+ "F0336": {
+  "parti": "P05",
+  "ftur": "genel",
+  "en_iyi_rr": 1.969,
+  "konu": "başvuru süresi",
+  "kosinus": 0.687
+ },
+ "F0705": {
+  "parti": "P05",
+  "ftur": "genel",
+  "en_iyi_rr": 1.035,
+  "konu": "ders yükü ve süre",
+  "kosinus": 0.762
+ },
+ "F0955": {
+  "parti": "P05",
+  "ftur": "genel",
+  "en_iyi_rr": 3.683,
+  "konu": "tez düzeltme süreci",
+  "kosinus": 0.728
+ },
+ "F0373": {
+  "parti": "P05",
+  "ftur": "kisisel",
+  "en_iyi_rr": 2.155,
+  "konu": "TÖMER belgesi",
+  "kosinus": 0.7
+ },
+ "F0856": {
+  "parti": "P05",
+  "ftur": "genel",
+  "en_iyi_rr": 2.71,
+  "konu": "ders seçimi AKTS",
+  "kosinus": 0.712
+ },
+ "F0994": {
+  "parti": "P05",
+  "ftur": "genel",
+  "en_iyi_rr": 3.451,
+  "konu": "yabancı dil belgesi",
+  "kosinus": 0.746
+ },
+ "F0252": {
+  "parti": "P05",
+  "ftur": "genel",
+  "en_iyi_rr": 0.421,
+  "konu": "mezuniyet başvurusu güncelleme",
+  "kosinus": 0.696
+ },
+ "F0897": {
+  "parti": "P05",
+  "ftur": "genel",
+  "en_iyi_rr": 2.524,
+  "konu": "tez savunma jürisi",
+  "kosinus": 0.735
+ },
+ "F0275": {
+  "parti": "P05",
+  "ftur": "genel",
+  "en_iyi_rr": 0.418,
+  "konu": "giriş sınavı",
+  "kosinus": 0.636
+ },
+ "F0216": {
+  "parti": "P05",
+  "ftur": "genel",
+  "en_iyi_rr": 6.319,
+  "konu": "program açılışı ve dil şartı",
+  "kosinus": 0.699
+ },
+ "F0431": {
+  "parti": "P05",
+  "ftur": "genel",
+  "en_iyi_rr": 0.424,
+  "konu": "etik dersi",
+  "kosinus": 0.676
+ },
+ "F0382": {
+  "parti": "P05",
+  "ftur": "genel",
+  "en_iyi_rr": 0.859,
+  "konu": "online kayıt",
+  "kosinus": 0.703
+ },
+ "F0633": {
+  "parti": "P05",
+  "ftur": "genel",
+  "en_iyi_rr": 2.981,
+  "konu": "danışman değişikliği ve tez dersi",
+  "kosinus": 0.693
+ },
+ "F0725": {
+  "parti": "P05",
+  "ftur": "genel",
+  "en_iyi_rr": 1.259,
+  "konu": "af ders seçimi",
+  "kosinus": 0.717
+ },
+ "F0036": {
+  "parti": "P05",
+  "ftur": "genel",
+  "en_iyi_rr": 3.048,
+  "konu": "intihal raporu",
+  "kosinus": 0.698
+ },
+ "F0685": {
+  "parti": "P05",
+  "ftur": "sistem",
+  "en_iyi_rr": 1.331,
+  "konu": "yanlışlıkla ders kesinleştirme",
+  "kosinus": 0.69
+ },
+ "F0055": {
+  "parti": "P05",
+  "ftur": "genel",
+  "en_iyi_rr": 1.821,
+  "konu": "yabancı dil şartı",
+  "kosinus": 0.728
+ },
+ "F0837": {
+  "parti": "P05",
+  "ftur": "kisisel",
+  "en_iyi_rr": 0.41,
+  "konu": "tez başlığı değişimi",
+  "kosinus": 0.723
+ },
+ "F0106": {
+  "parti": "P05",
+  "ftur": "sistem",
+  "en_iyi_rr": 0.463,
+  "konu": "mezuniyet başvuru uyarısı",
+  "kosinus": 0.657
+ }
+}

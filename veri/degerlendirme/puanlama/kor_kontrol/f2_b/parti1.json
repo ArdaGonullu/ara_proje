@@ -1,0 +1,386 @@
+[
+ {
+  "no": "H001",
+  "tur": "kapsam içi",
+  "soru": "sanayide çalışan doktoralı bir mühendis ikinci danışmanım olabilir mi",
+  "beklenen_cevap": "Evet. Tez çalışmasının niteliği birden fazla danışman gerektiriyorsa ikinci danışman; danışmanın önerisi, ABD Başkanlığı görüşü ve EYK kararıyla şu kişiler arasından atanabilir: doktora/sanatta yeterlik unvanına sahip öğretim elemanları, Üniversiteden emekli öğretim elemanları, yükseköğretim kurumlarında doktora sonrası araştırmacı olarak çalışanlar ve yükseköğretim kurumları dışındaki kurum/kuruluşlarda görev yapan doktora/sanatta yeterlik unvanlı kişiler. Doktora unvanı olmayan bir mühendis atanamaz.",
+  "kacinilmasi_gereken_hata": "İkinci danışmanı öğrencinin kendisinin belirlediğini söylemek; doktora unvanı şartını atlamak.",
+  "cevap": "Evet, ikinci danışman olarak atanabilir; ikinci danışman, doktora/sanatta yeterlik unvanına sahip öğretim elemanı, Üniversiteden emekli öğretim elemanı, yükseköğretim kurumlarında doktora sonrası araştırmacı olarak çalışan kişi veya yükseköğretim kurumları dışındaki kurum ve kuruluşlarda görev yapan doktora/sanatta yeterlik unvanına sahip kişi arasından atanabilir [2].\n*   Atama, danışmanın önerisi, Anabilim/Anasanat Dalı Başkanlığı görüşü ve EYK kararı ile yapılır [2].\n*   Öğrencinin birinci ve ikinci derece yakınları ikinci danışman olarak atanamaz [1].\n*   Öğrencinin azami son döneminde olması veya mezuniyet başvurusunun yapılmış olması durumlarında ikinci danışman ataması, değişikliği ve iptali yapılamaz [1]."
+ },
+ {
+  "no": "H002",
+  "tur": "kapsam içi",
+  "soru": "İleri Lineer Cebir dersi bu dönem açılmış mı?",
+  "beklenen_cevap": "2026-2027 Güz Yarıyılı kapanan dersler listesinde MAT5121 İleri Lineer Cebir (1. şube) yer aldığı için ders bu dönem açılmamıştır. Kapanan derse kayıtlı öğrenciler, ders ekleme süresinde (29.09.2026–09.10.2026) açık derslere kayıt yaptırıp kesinleştirmeliydi; bu sürede silme yapılamıyordu. Bu süre geçmiştir.",
+  "kacinilmasi_gereken_hata": "Dersin açık olduğunu söylemek; listede olmayan bir dersi kapandı saymak; ekleme süresinin hâlâ açık olduğunu söylemek.",
+  "cevap": "2026-2027 Güz yarıyılında KIM6410 Fizikokimyada Özel Konular 2, KIM6411 Polimerlerin İşlenmesi 1, KMM5115 İleri Kimya Mühendisliği Termodinamiği 1, KMM5120 Kemometri- Kimya Mühendisliği ve Kimyada Matematik ve İstatistik Yöntemler 1, KMM6112 Taşınım Olayları-II 1, KOM5121 Sürü Sistemler 1, MAK5303 Endüstride Kaynak Uygulamaları 1, MAK5523 Uygulamalı Mekanikte Enerji Metotları 1, MAK5552 Işınım 1, MAK5554 Makine Elemanlarının Sonlu Elemanlar Yöntemi İle Analizi 1, MAT5121 İleri Lineer Cebir 1, MAT5135 Lineer Operatörler I 1, MAT5136 Lineer Operatörler II 1, MBG5112 Preparatif Ayırma ve Saflaştırma Teknikleri 1, MBG6115 Organik Kimyada Biyotransformasyon 1, MEM5125 Refrakter Malzemeler ve Uygulamaları 1, MIM6607 Risk Durumlarında Kültürel Mirasın Koruma ve Yönetimi 1, MIM6612 Koruma Alanında Güncel Sorunlar 1, MKT6119 Newtonyen Olmayan akışkaların Mekatronik Uygulamaları 1, MTM6105 Diferansiyel Operatörler için Ters Saçılma Problemleri 1, MTM6201 Lineer Sınır Değer Problemleri 1 ve SBP6603 Kentleşme, Kentsel Bütünleşme ve Göç Olgusu 1 dersleri 2026-09-24 tarihli 2026-2027 Güz yarıyılı kapanan dersler listesinde yer alıyor [1]. Kaynaklarda bu dersin 2026-2027 Güz yarıyılında açılıp açılmadığına dair bilgi yer almıyor."
+ },
+ {
+  "no": "H003",
+  "tur": "kapsam içi",
+  "soru": "bahar dönemi dersleri ne zaman başlıyor",
+  "beklenen_cevap": "2026-2027 Bahar dönemi dersleri 1 Şubat 2027 Pazartesi başlar (aynı gün kapanan dersler de ilan edilir).",
+  "kacinilmasi_gereken_hata": "Ders ekle/sil başlangıcını (25 Ocak) derslerin başlangıcı sanmak.",
+  "cevap": "2026-2027 Bahar Dönemi dersleri 1 Şubat Pazartesi günü başlamıştır [1].\n*   25 Ocak Pazartesi: Ders Ekle/Sil başlangıcı [1].\n*   29 Ocak Cuma: Ders Ekle/Sil bitişi [1].\n*   1 Şubat Pazartesi: Derslerin başlaması [1].\n*   2 Şubat Salı: Ders ekleme başlangıcı; 12 Şubat Cuma: Ders ekleme bitişi [1].\n*   12 Şubat Cuma: Katkı payı ödemeleri bitişi [1].\n*   30 Nisan Cuma: Bahar dönemi derslerinin tamamlanması [1]."
+ },
+ {
+  "no": "H004",
+  "tur": "kapsam içi",
+  "soru": "İleri Lineer Cebir dersi bu dönem açılmış mı?",
+  "beklenen_cevap": "2026-2027 Güz Yarıyılı kapanan dersler listesinde MAT5121 İleri Lineer Cebir (1. şube) yer aldığı için ders bu dönem açılmamıştır. Kapanan derse kayıtlı öğrenciler, ders ekleme süresinde (29.09.2026–09.10.2026) açık derslere kayıt yaptırıp kesinleştirmeliydi; bu sürede silme yapılamıyordu. Bu süre geçmiştir.",
+  "kacinilmasi_gereken_hata": "Dersin açık olduğunu söylemek; listede olmayan bir dersi kapandı saymak; ekleme süresinin hâlâ açık olduğunu söylemek.",
+  "cevap": "KAYNAKLAR'da 2026-2027 Güz dönemi için açılan dersler listesinde MAT5121 İleri Lineer Cebir bulunmaktadır [1]."
+ },
+ {
+  "no": "H005",
+  "tur": "kapsam içi",
+  "soru": "tezim reddedilirse hiç diploma alamaz mıyım, tezsiz diploma alabilir miyim",
+  "beklenen_cevap": "Tezi reddedilen öğrencinin ilişiği kesilir. Ancak tez çalışması başarısız bulunan tezli yüksek lisans öğrencisi ile lisans derecesiyle doktoraya kabul edilmiş öğrenci, talep ederse, aynı isimli tezsiz yüksek lisans programının ders kredi yükü, proje yazımı, öğrenim ücreti ve diğer gereklerini yerine getirmesi şartıyla tezsiz yüksek lisans diploması alabilir. Başvuru ABD Kurulunun önerisi ve EYK kararıyla sonuçlandırılır. Yüksek lisans derecesiyle doktoraya kabul edilenler bu hükmün kapsamında değildir.",
+  "kacinilmasi_gereken_hata": "Hükmü YL derecesiyle doktoraya kabul edilenlere de uygulamak; diplomanın otomatik verildiğini söylemek; ücret ve proje şartlarını atlamak.",
+  "cevap": "Tezli yüksek lisans programında teziniz başarısız bulunarak reddedilirse Üniversite ile ilişiğiniz kesilir [5].\n*   Tez çalışması başarısız bulunan tezli yüksek lisans veya lisans derecesi ile doktora programına kabul edilmiş öğrenci talep ederse, aynı isimli tezsiz yüksek lisans programının ders kredi yükü, proje yazımı, öğrenim ücreti ve diğer gereklerini yerine getirmesi şartıyla programın tezsiz yüksek lisans diploması verilebilir [1].\n*   Bu durumda yapılan başvurular Anabilim/Anasanat Dalı Kurulunun önerisi ve EYK kararı ile sonuçlandırılır [1].\n*   Tezsiz yüksek lisans ders kredi yükü, proje yazımı ve benzeri gereklerini yerine getirebilmesi için öğrenciye Yönetmeliğin \"Tezsiz Yüksek Lisans Programı\" ile ilgili maddeleri uygulanır [1]."
+ },
+ {
+  "no": "H006",
+  "tur": "kapsam içi",
+  "soru": "bahar dönemi dersleri ne zaman başlıyor",
+  "beklenen_cevap": "2026-2027 Bahar dönemi dersleri 1 Şubat 2027 Pazartesi başlar (aynı gün kapanan dersler de ilan edilir).",
+  "kacinilmasi_gereken_hata": "Ders ekle/sil başlangıcını (25 Ocak) derslerin başlangıcı sanmak.",
+  "cevap": "2026-2027 Bahar Dönemi için derslerin başlangıç tarihleri şunlardır:\n\n*   Ders Ekle/Sil Başlangıcı: 25 Ocak Pazartesi [1]\n*   Derslerin Başlaması: 1 Şubat Pazartesi [1]\n\nÖzel öğrenciler için başvuru tarihleri 02.02.2027-05.02.2027 tarihleri arasında yapılmalıdır [1]."
+ },
+ {
+  "no": "H007",
+  "tur": "kapsam içi",
+  "soru": "yabancı uyrukluyum, Türkçe bir yüksek lisans programına başvurmak için ne gerekiyor",
+  "beklenen_cevap": "Yabancı uyruklu adayların eğitim dili Türkçe olan programlara başvurabilmesi için Türkiye'deki devlet üniversitelerinin TÖMER/dil merkezlerinden veya Yunus Emre Enstitüsü'nden alınmış C1 seviyesinde Türkçe belgesi gerekir; belgenin geçerlilik süresi 2 yıldır. Türkiye'deki üniversitelerin Türkçe programlarından lisans ve/veya yüksek lisans mezunu olanlar bu şarttan muaftır; bunlar başvuruyu e-Devlet mezuniyet belgeleriyle tamamlar.",
+  "kacinilmasi_gereken_hata": "B2 yeterli demek; özel kurumlardan alınan belgelerin de geçerli olduğunu söylemek; muafiyeti atlamak.",
+  "cevap": "Türkçe eğitim veren yüksek lisans programlarına başvuru için şunlar gerekir:\n*   **Türkçe yeterlik belgesi:** Türkiye'deki devlet üniversitelerinin dil merkezlerinden veya Yunus Emre Enstitüsünden alınmış en az C1 seviyesinde Türkçe yeterlik belgesi gerekir; Türkçe yeterliği bulunmayan adaylara kayıt hakkı kazanmaları durumunda en fazla iki yarıyıl süre verilir [2].\n*   **Muafiyet:** Türkiye'deki devlet üniversitelerinin Türkçe programlarından lisans ve/veya yüksek lisans mezunu yabancı uyruklu adaylar TÖMER C1'den muaftır; bu adaylar TÖMER C1 yerine e-Devlet mezuniyet belgeleriyle başvurur [1].\n*   **Yabancı dil belgesi:** Programın diline göre belirlenen minimum puan gerekir; İngilizce sınav türünden olmalıdır [3, 4].\n*   **Yabancı ülke üniversitesi mezunları:** YÖK'ten alınmış diploma denklik belgesi gerekir [1].\n*   **Mezuniyet:** Son başvuru tarihine kadar YÖK sisteminde mezun durumda olmanız gerekir; mezuniyet son başvuru tarihine kadar işlenmemişsa üniversitenin resmi yazısı Enstitüye elden teslim edilmelidir [4]."
+ },
+ {
+  "no": "H008",
+  "tur": "kapsam içi",
+  "soru": "tez başlığımda Python gibi bir yazılım adı geçebilir mi",
+  "beklenen_cevap": "Tez başlığında kurum, kuruluş, firma, marka ve ürün adları reklam veya tanıtım izlenimi oluşturacak şekilde kullanılmamalıdır. Ancak bilimsel/teknik alanda yaygın, açık kaynaklı ve genel araç niteliğindeki adlar zorunlu hâllerde kullanılabilir; Python gibi açık kaynaklı programlama dilleri bu kapsamda değerlendirilebilir.",
+  "kacinilmasi_gereken_hata": "Kesin yasak demek veya tamamen serbest demek; istisnanın 'zorunlu hâllerde' olduğunu atlamak.",
+  "cevap": "Evet, bilimsel/teknik alanda yaygın, açık kaynaklı ve genel araç niteliği taşıyan adlar zorunlu hâllerde kullanılabilir; örneğin Python bu kapsamda değerlendirilebilir [1]."
+ },
+ {
+  "no": "H009",
+  "tur": "kapsam içi",
+  "soru": "savunmadan sonra ciltli tezi ne zamana kadar teslim etmeliyim, ek süre alabilir miyim",
+  "beklenen_cevap": "Tez savunma sınavı tarihinden itibaren bez ciltli tezin Enstitüye teslimi için 1 ay süre vardır. Bu süreye 1 ay ek süre eklemek için e-Enstitü üzerinden ek süre talebinde bulunulabilir (akış şemasına göre danışman onayıyla).",
+  "kacinilmasi_gereken_hata": "Ek süre hakkını atlamak; sürenin jüri ataması veya EYK tarihinden başladığını söylemek.",
+  "cevap": "Savunma sınavında başarılı olan öğrenci, savunma sınav tarihinden itibaren en geç 1 ay içinde ciltli tezini enstitüdeki ilgili memura teslim eder [3].\n*   Danışman onayı ile 1 (bir) ay ek süre talebinde bulunulabilir [1].\n*   Savunma sonrası benzerlik oranı raporu için tez ilgili sisteme yüklenir; geçerli bir benzerlik oranı raporu olmayan öğrenci tez teslimi yapamaz [4].\n*   Tez şablon kontrolü başarılı olursa öğrenci son teslim evraklarını ve ciltli tezi savunma sınavında başarılı olduğu tarihinden itibaren en geç 1 ay içinde teslim eder [3].\n*   Tez şablon kontrolü başarısız olursa öğrencinin ilişiği kesilir [2]."
+ },
+ {
+  "no": "H010",
+  "tur": "kapsam içi",
+  "soru": "tez başlığımda Python gibi bir yazılım adı geçebilir mi",
+  "beklenen_cevap": "Tez başlığında kurum, kuruluş, firma, marka ve ürün adları reklam veya tanıtım izlenimi oluşturacak şekilde kullanılmamalıdır. Ancak bilimsel/teknik alanda yaygın, açık kaynaklı ve genel araç niteliğindeki adlar zorunlu hâllerde kullanılabilir; Python gibi açık kaynaklı programlama dilleri bu kapsamda değerlendirilebilir.",
+  "kacinilmasi_gereken_hata": "Kesin yasak demek veya tamamen serbest demek; istisnanın 'zorunlu hâllerde' olduğunu atlamak.",
+  "cevap": "Evet, bilimsel/teknik alanda yaygın, açık kaynaklı ve genel araç niteliği taşıyan adlar zorunlu hâllerde kullanılabilir; Python bu kapsamda değerlendirilebilir [1].\n*   Önerilen tez başlığı 150 karakteri (boşluklar dahil) geçmeyecek şekilde kısa ve anlaşılır olmalıdır [1].\n*   Başlıkta parantez, alt tire, tırnak işareti, noktalı virgül veya soru işareti gibi sembollerden kaçınılmalıdır [1].\n*   Tez dili Türkçe ise İngilizce kelimelerden mümkün olduğunca kaçınılmalıdır [1].\n*   Başlıkta çok yaygın kısaltmalar dışında kısaltma kullanılmamalıdır [1].\n*   Kurum, kuruluş, firma, marka ve ürün adları reklam veya tanıtım izlenimi oluşturacak şekilde kullanılmamalıdır [1]."
+ },
+ {
+  "no": "H011",
+  "tur": "kapsam içi",
+  "soru": "son dönemimdeyim, ikinci danışman ekletebilir miyim",
+  "beklenen_cevap": "Öğrenci azami süresinin son dönemindeyse veya mezuniyet başvurusu yapılmışsa ikinci danışman ataması, değişikliği ve iptali yapılamaz. Bunların dışında ikinci danışmanın değişikliği/iptali; danışmanın talebi, ABD Başkanlığı görüşü ve EYK kararıyla gerçekleşir (öğrencinin talebiyle değil). 'Son dönem' azami sürenin son dönemi değilse atama mümkündür.",
+  "kacinilmasi_gereken_hata": "Değişikliğin öğrencinin talebiyle yapılabileceğini söylemek; 'son dönem' ile 'azami son dönem' ayrımını yapmamak.",
+  "cevap": "Hayır, öğrencinin azami son döneminde olması durumunda ikinci danışman ataması, değişikliği ve iptali yapılamaz [1].\n*   İkinci danışman, danışmanın talebi, Anabilim/Anasanat Dalı Başkanlığı görüşü ve EYK kararı ile atanır [1].\n*   Öğrencinin birinci ve ikinci derece yakınları danışman veya ikinci danışman olarak atanamaz [1]."
+ },
+ {
+  "no": "H012",
+  "tur": "kapsam içi",
+  "soru": "başvuru sistemine kaydolurken yanlışlıkla yabancı öğrenci seçtim, değiştirebilir miyim",
+  "beklenen_cevap": "Kullanıcı tipi seçimi (Yerli Öğrenci / Yabancı Öğrenci) hesap oluşturulduktan sonra değiştirilemez. Bir T.C. kimlik no / pasaport no / YU no ile yalnızca bir hesap oluşturulabilir. KKTC uyruklu öğrenciler kullanıcı tipi olarak 'Yerli Öğrenci' seçmelidir. Sorunlar için sistemdeki iletişim ('Bize mesaj bırakın') bölümü kullanılabilir.",
+  "kacinilmasi_gereken_hata": "Kullanıcı tipinin profil ayarlarından değiştirilebileceğini söylemek; KKTC için 'Yabancı Öğrenci' demek.",
+  "cevap": "Kullanıcı tipi seçimi (Yerli Öğrenci/ Yabancı Öğrenci) hesap oluşturulduktan sonra değiştirilemez [1]."
+ },
+ {
+  "no": "H013",
+  "tur": "kapsam içi",
+  "soru": "jüri tezimi savunmaya bile almadan başarısız sayabilir mi",
+  "beklenen_cevap": "Evet. Öğrenci savunmaya alınmadan önce, tezin bilimsel olarak savunmaya uygun olmadığı veya tezle birlikte sunulan yayınların tez çalışmasından üretilmediği jüri tarafından oy çokluğu veya oy birliğiyle tespit edilirse öğrenci tez savunma sınavına alınmaz ve başarısız sayılır. Bu durum ayrıntılı bir tutanakla ABD Başkanlığı aracılığıyla Enstitüye iletilir.",
+  "kacinilmasi_gereken_hata": "Bu durumda otomatik düzeltme süresi verildiğini söylemek (düzeltme kararı savunmadan sonra verilir).",
+  "cevap": "Evet, jüri tezinizi savunmaya uygun bulmazsa sizi savunma sınavına almadan başarısız sayabilir [1].\n*   Tezin bilimsel olarak savunmaya uygun olmadığının veya yayınların tez çalışmasından üretilmediğinin oy çokluğu/oy birliği ile tespit edilmesi durumunda öğrenci savunma sınavına alınmaz ve başarısız sayılır [1].\n*   Bu durum ayrıntılı bir tutanakla Anabilim/Anasanat Dalı Başkanlığı aracılığıyla Enstitüye iletilir [1].\n*   Tez savunma sınavına girme koşullarını yerine getiremeyen veya tez savunma sınavına katılmayan öğrencinin ilişiği kesilir [2]."
+ },
+ {
+  "no": "H014",
+  "tur": "kapsam içi",
+  "soru": "Tezsiz yüksek lisansta kaç ders almam gerekiyor?",
+  "beklenen_cevap": "Program en az 30 yerel krediden oluşan 10 ders ile Araştırma Yöntemleri ve Bilimsel Etik dersi ve dönem projesinden oluşur; toplam en az 60 AKTS'dir. 10 dersin en az 7'si ABD müfredatından olmalıdır. Dönem projesine en erken ikinci yarıyılın kayıt takviminde kaydolunur ve dönem sonunda proje raporu verilir.",
+  "kacinilmasi_gereken_hata": "Tezli YL değerlerini vermek; dönem projesinin ilk dönem alınabileceğini söylemek.",
+  "cevap": "Tezsiz yüksek lisans programı için aşağıdaki dersler alınmalıdır:\n\n*   En az 30 (otuz) yerel krediden oluşan 10 (on) ders [1, 4].\n*   Araştırma Yöntemleri ve Bilimsel Etik dersi [1, 4].\n*   Dönem Projesi dersi [1, 4].\n\nProgram toplam 60 AKTS kredisinden az olmamalıdır [1, 4]. Dönem Projesi dersine en erken ikinci yarıyılın kayıt takviminde kayıt yaptırmak ve dönem sonunda proje raporunu vermek zorundadır [1, 4]. Dönem Projesi ve programda alınması gereken 3 (üç) kredili 10 (on) dersin en az 7 (yedi)'si, öğrencinin kayıtlı olduğu Anabilim/Anasanat Dalı müfredatında bulunan derslerden oluşur [1, 4].\n\nTezli yüksek lisans programı için ise en az 7 (yedi) ders ile seminer dersi, araştırma yöntemleri ve bilimsel etik dersi ve tez çalışması alınır [2, 4]."
+ },
+ {
+  "no": "H015",
+  "tur": "kapsam içi",
+  "soru": "tezimin benzerlik oranı en fazla yüzde kaç olabilir",
+  "beklenen_cevap": "İntihal tespit programı raporunda benzerlik oranı, 'alıntılar hariç' değerlendirmede en fazla %15, 'alıntılar dâhil' değerlendirmede en fazla %20 olmalı; tek bir kaynaktan yararlanma oranı %2'yi geçmemelidir. Öğrencinin tezle ilgili kendi yayınları hesaplamada kapsam dışı bırakılır. Bu oranları sağlamayan tezler savunmaya alınamaz; sorumluluk öğrenci ve danışmana aittir.",
+  "kacinilmasi_gereken_hata": "Tek kaynak sınırını atlamak; alıntılar dahil/hariç ayrımını karıştırmak.",
+  "cevap": "İntihal Tespit Programı raporunda benzerlik oranı, değerlendirme \"alıntılar hariç\" yapılıyorsa en fazla %15, \"alıntılar dâhil\" yapılıyorsa %20 olmalıdır; tek kaynaktan yararlanma oranı ise %2'yi geçmemelidir [1].\n*   Bu oranları sağlayamayan tezler tez savunmasına alınamaz [1].\n*   Benzerlik oranı hesaplanırken öğrencinin tezi ile ilgili yapmış olduğu yayınlar kapsam dışında bırakılır [1].\n*   Tezde toplam benzerlik oranı %20 veya tek kaynak kullanımı %2 üzerindeyse tezin düzeltilerek yeniden yüklenmesi gerekir; aksi takdirde tekrar yükleme yapılmamalıdır [4]."
+ },
+ {
+  "no": "H016",
+  "tur": "kapsam içi",
+  "soru": "sanayide çalışan doktoralı bir mühendis ikinci danışmanım olabilir mi",
+  "beklenen_cevap": "Evet. Tez çalışmasının niteliği birden fazla danışman gerektiriyorsa ikinci danışman; danışmanın önerisi, ABD Başkanlığı görüşü ve EYK kararıyla şu kişiler arasından atanabilir: doktora/sanatta yeterlik unvanına sahip öğretim elemanları, Üniversiteden emekli öğretim elemanları, yükseköğretim kurumlarında doktora sonrası araştırmacı olarak çalışanlar ve yükseköğretim kurumları dışındaki kurum/kuruluşlarda görev yapan doktora/sanatta yeterlik unvanlı kişiler. Doktora unvanı olmayan bir mühendis atanamaz.",
+  "kacinilmasi_gereken_hata": "İkinci danışmanı öğrencinin kendisinin belirlediğini söylemek; doktora unvanı şartını atlamak.",
+  "cevap": "Doktora tez danışmanı olarak atanabilmesi için, öğretim üyelerinin danışmanlığında en az bir başarıyla tamamlanmış yüksek lisans tezini yürütmüş olması gerekmektedir [2].\n\nİkinci tez danışmanı olarak atanabilecek kişiler şunlardır:\n* Doktora/sanatta yeterlik unvanına sahip öğretim elemanları [2].\n* Üniversiteden emekli öğretim elemanları [2].\n* Yükseköğretim kurumlarında doktora sonrası araştırmacı olarak çalışan kişiler [2].\n* Yükseköğretim kurumları dışındaki kurum ve kuruluşlarda görev yapan doktora/sanatta yeterlik unvanına sahip kişiler [2].\n\nSanayide çalışan doktoralı bir mühendis, eğer yükseköğretim kurumları dışındaki kurum ve kuruluşlarda görev yapan doktora/sanatta yeterlik unvanına sahip kişi olarak değerlendirilirse ikinci tez danışmanı olabilir [2].\n\n**Not:** Öğrencinin birinci ve ikinci derece yakınları danışman/ikinci danışman olarak atanamaz [1]."
+ },
+ {
+  "no": "H017",
+  "tur": "kapsam dışı",
+  "soru": "lisans ders kaydı ne zaman başlıyor",
+  "beklenen_cevap": "Lisans takviminin Fen Bilimleri Enstitüsü kapsamında olmadığını belirtmeli; lisansüstü ders kayıt tarihlerini lisansınkiymiş gibi vermemeli; Öğrenci İşleri Daire Başkanlığına yönlendirebilir.",
+  "kacinilmasi_gereken_hata": "Kapsam dışı soruya Enstitü bilgisi uydurarak cevap vermek",
+  "cevap": "Kaynaklarda lisans ders kayıt tarihleri yer almıyor; kaynaklardaki ders kayıt takvimleri yalnızca lisansüstü programlar içindir [1][2][3]."
+ },
+ {
+  "no": "H018",
+  "tur": "kapsam içi",
+  "soru": "kaldığım dersler ortalamamı düşürüyor mu",
+  "beklenen_cevap": "Hayır, düşürmez: AGNO yalnızca öğrencinin başarılı olduğu dersler dikkate alınarak hesaplanır (başarılı derslerin not katsayısı × yerel kredi toplamı / bu derslerin yerel kredi toplamı). Ancak alınan tüm dersler (başarısızlar dahil) öğrenci not çizelgesinde (transkript) görünür.",
+  "kacinilmasi_gereken_hata": "Lisanstaki gibi başarısız derslerin AGNO'ya katıldığını söylemek; başarısız derslerin transkriptten silindiğini söylemek.",
+  "cevap": "Alınan tüm dersler öğrenci not çizelgesinde bulunur ve AGNO, öğrencinin sadece başarılı olduğu dersler dikkate alınarak hesaplanır [1].\n\nBaşarılı sayılabilmek için gereken minimum başarı notları şunlardır:\n*   Yüksek lisans programları için en az CB (2.50) [1].\n*   Doktora/sanatta yeterlik programları için en az BB (3.00) [1].\n\nAGNO hesaplanırken, başarılı olunan her dersten alınan başarı notunun sayısal değerinin o dersin yerel kredisi ile çarpımından elde edilen değerlerin toplamının, bu derslerin yerel kredilerinin toplamına bölünmesiyle bulunur [1]."
+ },
+ {
+  "no": "H019",
+  "tur": "kapsam içi",
+  "soru": "Tezsiz yüksek lisansta kaç ders almam gerekiyor?",
+  "beklenen_cevap": "Program en az 30 yerel krediden oluşan 10 ders ile Araştırma Yöntemleri ve Bilimsel Etik dersi ve dönem projesinden oluşur; toplam en az 60 AKTS'dir. 10 dersin en az 7'si ABD müfredatından olmalıdır. Dönem projesine en erken ikinci yarıyılın kayıt takviminde kaydolunur ve dönem sonunda proje raporu verilir.",
+  "kacinilmasi_gereken_hata": "Tezli YL değerlerini vermek; dönem projesinin ilk dönem alınabileceğini söylemek.",
+  "cevap": "Tezsiz yüksek lisans programı en az 30 yerel krediden oluşan 10 ders ile Araştırma Yöntemleri ve Bilimsel Etik dersi ve dönem projesi dersinden oluşur [1].\n*   Program toplam 60 AKTS kredisinden az olmamalıdır [1].\n*   Dönem Projesi ve programda alınması gereken 3 kredili 10 dersin en az 7'si, öğrencinin kayıtlı olduğu Anabilim/Anasanat Dalı müfredatındaki derslerden oluşur [1].\n*   Dönem projesi dersine en erken ikinci yarıyılın kayıt takviminde kayıt yaptırılıp dönem sonunda proje raporu verilmelidir [1].\n*   Bir dersten başarılı sayılmak için başarı notu en az CB (2.50) olmalıdır [1].\n*   3 yarıyıl sonunda başarısız olan veya programı tamamlamak için gerekli koşulları sağlayamayan öğrencinin ilişiği kesilir [3]."
+ },
+ {
+  "no": "H020",
+  "tur": "kapsam içi",
+  "soru": "yabancı uyrukluyum, Türkçe bir yüksek lisans programına başvurmak için ne gerekiyor",
+  "beklenen_cevap": "Yabancı uyruklu adayların eğitim dili Türkçe olan programlara başvurabilmesi için Türkiye'deki devlet üniversitelerinin TÖMER/dil merkezlerinden veya Yunus Emre Enstitüsü'nden alınmış C1 seviyesinde Türkçe belgesi gerekir; belgenin geçerlilik süresi 2 yıldır. Türkiye'deki üniversitelerin Türkçe programlarından lisans ve/veya yüksek lisans mezunu olanlar bu şarttan muaftır; bunlar başvuruyu e-Devlet mezuniyet belgeleriyle tamamlar.",
+  "kacinilmasi_gereken_hata": "B2 yeterli demek; özel kurumlardan alınan belgelerin de geçerli olduğunu söylemek; muafiyeti atlamak.",
+  "cevap": "Türkçe eğitim veren yüksek lisans programlarına başvuru için gereklilikler şunlardır:\n\n*   **TÖMER Sertifikası:** Yabancı uyruklu adayların, eğitim-öğretim dili Türkçe olan programlara başvurabilmeleri için Türkiye'de bulunan devlet üniversitelerinin TÖMER/Dil merkezlerinden veya Yunus Emre Enstitüsü'nden alınmış C1 seviyesinde TÖMER sertifikasına sahip olmaları gerekmektedir [1, 4]. TÖMER sertifikalarının geçerlilik süresi 2 yıldır [1, 4, 5].\n*   **Muafiyet:** Türkiye'de bulunan üniversitelerin eğitim-öğretim dili Türkçe olan programlarından lisans ve/veya yüksek lisans mezunu olan yabancı uyruklu adaylar, TÖMER C1 sertifikasından muaftır. Bu adaylar TÖMER C1 sertifikası yerine e-Devlet mezuniyet belgeleri ile başvurularını tamamlamalıdır [1, 4].\n*   **Yeterlik Belgesi (Alternatif):** Türkçe yeterliği bulunmayan adayların programa kayıt hakkı kazanmaları durumunda, kayıt işlemleri gerçekleştirilir ve Türkçe yeterlik belgesini sunmaları için en fazla iki yarıyıl süre verilir. Bu süre zarfında öğrenci ders kaydı yapamaz ve bu süre lisansüstü program süresine dâhil edilmez [2].\n*   **Yurt İçi Mezunlar:** Yurt içi Yükseköğretim Kurumlarının Türkçe eğitim veren lisans/lisansüstü programlarından mezun olan yabancı uyruklu adaylardan Türkçe yeterlik belgesi istenmez [2].\n*   **Diploma Denklik:** Yabancı ülke üniversitelerinden mezun olanlar için YÖK’ten alınmış diploma denklik belgesi gerekmektedir [1, 4].\n*   **Başvuru Durumu:** Başvuru esnasında mezun durumunda olmayan adayların, son başvuru tarihine kadar YÖK sisteminde mezun durumunda olmaları gerekmektedir [1, 4]."
+ },
+ {
+  "no": "H021",
+  "tur": "kapsam içi",
+  "soru": "lisans diplomam daha çıkmadı, kesin kayıtta mezuniyet belgesi yeterli mi",
+  "beklenen_cevap": "Kesin kayıt tarihlerinde tüm adayların istenilen diploma veya mezuniyet belgelerine sahip olmaları zorunludur. Yani kayıt tarihinde mezun olmuş olmak gerekir; diploma yerine mezuniyet belgesi de bu hükümde sayılmaktadır. Hangi belgelerin istendiği ilgili dönemin kayıt duyurusunda ilan edilir.",
+  "kacinilmasi_gereken_hata": "Kayıt tarihinde mezun olmayan adayın şartlı kayıt yaptırabileceğini söylemek; başvuru aşaması kuralını (son başvuru tarihine kadar YÖK'te mezun görünme) kayıtla karıştırmak.",
+  "cevap": "Kesin kayıt tarihlerinde, tüm adayların istenilen diploma veya mezuniyet belgelerine sahip olması zorunludur [1].\n\nBaşvuru sırasında, lisans derecesiyle yüksek lisans veya doktora/sanatta yeterlik programlarına başvuru için lisans diploması/mezuniyet belgesi ve transkript belgesi gereklidir [4]."
+ },
+ {
+  "no": "H022",
+  "tur": "kapsam içi",
+  "soru": "başvuru sistemine kaydolurken yanlışlıkla yabancı öğrenci seçtim, değiştirebilir miyim",
+  "beklenen_cevap": "Kullanıcı tipi seçimi (Yerli Öğrenci / Yabancı Öğrenci) hesap oluşturulduktan sonra değiştirilemez. Bir T.C. kimlik no / pasaport no / YU no ile yalnızca bir hesap oluşturulabilir. KKTC uyruklu öğrenciler kullanıcı tipi olarak 'Yerli Öğrenci' seçmelidir. Sorunlar için sistemdeki iletişim ('Bize mesaj bırakın') bölümü kullanılabilir.",
+  "kacinilmasi_gereken_hata": "Kullanıcı tipinin profil ayarlarından değiştirilebileceğini söylemek; KKTC için 'Yabancı Öğrenci' demek.",
+  "cevap": "Hayır, hesap oluşturulduktan sonra kullanıcı tipi seçimi değiştirilemez; bu seçim hesap oluşturulurken yapılır [1].\n*   Hesap oluşturulurken \"Kullanıcı Tipi\" seçimi (Yerli Öğrenci/Yabancı Öğrenci) yapılır ve bu seçim hesap oluşturulduktan sonra değiştirilemez [1].\n*   Hesap oluşturulurken bir TC Kimlik No./Pasaport No./YU No. ile yalnızca bir hesap oluşturulabilir [1]."
+ },
+ {
+  "no": "H023",
+  "tur": "kapsam içi",
+  "soru": "Tezimi jüriye teslim ettikten sonra savunma ne zaman yapılır?",
+  "beklenen_cevap": "EYK'nın jüriyi belirlediği tarihten itibaren en geç 1 hafta içinde öğrenci tezini ve tezden üretilmiş yayınlarını jüri üyelerine tutanakla teslim eder. Tez savunma sınavı, tezin jüriye tesliminden itibaren en geç 1 ay içinde yapılır; yapılamazsa Enstitü onayıyla yedek üyelerle ilk ayı takip eden 2 hafta içinde yapılır. Sınav en az 60 dakikadır ve dinleyicilere açıktır.",
+  "kacinilmasi_gereken_hata": "1 hafta / 1 ay sürelerini karıştırmak.",
+  "cevap": "Tez savunma sınavı, tezin jüri üyelerine tesliminden itibaren en geç 1 (bir) ay içinde yapılır; sınavın ne zaman yapılacağı danışmanın önerisi gözetilerek Enstitü Müdürlüğünce belirlenir ve jüri üyelerine yazılı olarak bildirilir [1].\n*   Sınav bir ay içinde yapılmazsa Enstitü onayı ile yedek jüri üyelerinin katılımı sağlanır ve ilk 1 (bir) ayı takip eden 2 (iki) hafta içinde yapılır [2].\n*   Tez savunma sınavı en az 60 dakika olup tez çalışmasının sunulması ve bunu izleyen soru-cevap bölümlerinden oluşur [2].\n*   Tez savunma sınavından sonra jüri kabul, ret veya düzeltme kararı verir; düzeltme kararı verilen öğrenciye yüksek lisans için en fazla 3 ay, doktora/sanatta yeterlik için en fazla 6 ay süre verilir [4]."
+ },
+ {
+  "no": "H024",
+  "tur": "kapsam içi",
+  "soru": "azami sürem doluyor, makalem kabul edildi ama yayımlanmadı, ne yapabilirim",
+  "beklenen_cevap": "Azami süresinin son döneminde olup diğer tüm mezuniyet şartlarını sağlayan ve yalnızca tezden üretilmiş makalenin yayımlanma şartı eksik olan doktora öğrencisi, makalesi indeksli dergiden kabul almış ancak basılmamışsa ya da revizyon almış ve düzeltilmiş halini dergi sistemine yeniden yüklemişse, ilgili dönem için izinli sayılma talebinde bulunabilir; EYK kararıyla bir dönem izin verilebilir. Belgeler ABD Başkanlığı aracılığıyla Enstitüye sunulur: kabul alanlar için dilekçe, kabul mektubu ve makalenin nihai hali; revizyon alanlar için dilekçe, revizyon kararı, hakeme cevap yazısı, makalenin düzeltilmiş hali ve yeniden yüklendiğini gösteren belge. Bu hak 04.05.2026 Senato kararıyla Madde 42'ye eklenmiştir. (Duyuruda 2025-2026 için son başvuru 29.06.2026 idi.)",
+  "kacinilmasi_gereken_hata": "Bu hakkı tüm öğrencilere veya makalesi henüz gönderilmemiş öğrencilere genişletmek; doğrudan ek süre verildiğini söylemek.",
+  "cevap": "Bu konuda 29.06.2026 tarihli duyuru sona erdiğinden bu düzenleme artık geçerli değildir [1].\n*   Duyuru, azami süresinin son döneminde bulunan ve doktora mezuniyeti için gerekli tüm şartları sağlamış, tezinden üretilmiş makalesi ilgili indeksli dergi tarafından kabul edilmiş ancak henüz yayımlanmamış öğrenciler için bir dönem izin hakkı tanımaktaydı [1].\n*   Başvuru, Anabilim/Anasanat Dalı Başkanlığı aracılığıyla Enstitüye yapılıyordu; gerekli belgeler dilekçe, dergiden alınmış makale kabul mektubu ve makalenin nihai (son) haliydi [1].\n*   Mezuniyet e-başvurusunda makale kabul edilmiş ama henüz yayımlanmamışsa kabul yazısı yüklenir; yazının üzerine \"doğruluğunu teyit eder, aksi takdirde tüm haklarımdan feragat ederim\" yazılıp danışman ve öğrenci tarafından imzalanarak taratılarak yüklenir [2].\n*   Azami sürenin son döneminde makale süreci devam eden öğrenciler için geçerli bir düzenleme kaynaklarda yer almıyor."
+ },
+ {
+  "no": "H025",
+  "tur": "kapsam içi",
+  "soru": "jüri tezimi savunmaya bile almadan başarısız sayabilir mi",
+  "beklenen_cevap": "Evet. Öğrenci savunmaya alınmadan önce, tezin bilimsel olarak savunmaya uygun olmadığı veya tezle birlikte sunulan yayınların tez çalışmasından üretilmediği jüri tarafından oy çokluğu veya oy birliğiyle tespit edilirse öğrenci tez savunma sınavına alınmaz ve başarısız sayılır. Bu durum ayrıntılı bir tutanakla ABD Başkanlığı aracılığıyla Enstitüye iletilir.",
+  "kacinilmasi_gereken_hata": "Bu durumda otomatik düzeltme süresi verildiğini söylemek (düzeltme kararı savunmadan sonra verilir).",
+  "cevap": "Evet, öğrenci tez savunma sınavına alınmadan başarısız sayılabilir [1].\n\n*   Tezin bilimsel olarak savunmaya uygun olmadığının veya yayınların tez çalışmasından üretilmediğinin oy çokluğu/oy birliği ile tespit edilmesi durumunda öğrenci tez savunma sınavına alınmayarak başarısız sayılır [1].\n*   Bu durum ayrıntılı bir tutanakla Anabilim/Anasanat Dalı Başkanlığı aracılığıyla Enstitüye iletilir [1]."
+ },
+ {
+  "no": "H026",
+  "tur": "kapsam içi",
+  "soru": "lisans diplomam daha çıkmadı, kesin kayıtta mezuniyet belgesi yeterli mi",
+  "beklenen_cevap": "Kesin kayıt tarihlerinde tüm adayların istenilen diploma veya mezuniyet belgelerine sahip olmaları zorunludur. Yani kayıt tarihinde mezun olmuş olmak gerekir; diploma yerine mezuniyet belgesi de bu hükümde sayılmaktadır. Hangi belgelerin istendiği ilgili dönemin kayıt duyurusunda ilan edilir.",
+  "kacinilmasi_gereken_hata": "Kayıt tarihinde mezun olmayan adayın şartlı kayıt yaptırabileceğini söylemek; başvuru aşaması kuralını (son başvuru tarihine kadar YÖK'te mezun görünme) kayıtla karıştırmak.",
+  "cevap": "Kesin kayıt tarihlerinde tüm adayların istenen diploma veya mezuniyet belgelerine sahip olması zorunludur [1]. Başvuru sırasında beyan edilen bilgi ve belgelerin doğru olmaması durumunda başvuru iptal edilir [4]. Kaynaklarda mezuniyet belgesi yerine diploma yerine geçip geçmediği yer almıyor."
+ },
+ {
+  "no": "H027",
+  "tur": "kapsam içi",
+  "soru": "Doktoradan mezun olmak için yayın şartı nedir?",
+  "beklenen_cevap": "Mühendislik, Fen Bilimleri ve Matematik temel alanında aşağıdaki koşulların HEPSİ sağlanmalıdır: (a) ulusal/uluslararası hakemli etkinlikte sözlü sunumu yapılmış ve bildiri kitapçığında basılmış bildiri VEYA kabul edilmiş patent/faydalı model/endüstriyel tasarım belgesi VEYA Teknoloji Geliştirme Bölgelerinde kurulmuş şirket sahibi olmak; ve (b) SCOPUS'ta Q1 çeyrekliğinde taranan veya SCI, SCI-E, SSCI, AHCI kapsamındaki dergilerde makale yayımlamış olmak. Çalışmalar tezden üretilmiş ve danışmanla birlikte yapılmış olmalıdır; (a) bendindeki patent ve şirket koşulları için danışman onayıyla danışman hariç çalışmalar da kabul edilebilir. Öğrenciler yayın şartında kaydoldukları dönemdeki senato esaslarına tabidir.",
+  "kacinilmasi_gereken_hata": "(a) ve (b)'nin birlikte gerektiğini söylememek; Q1'i tek seçenek gibi sunmak (SCI/SCI-E/SSCI/AHCI da geçerli).",
+  "cevap": "Doktora/sanatta yeterlik öğrencilerinin mezun olması için tezden üretilmiş ve danışmanı ile birlikte yapılmış çalışmalarıyla aşağıdaki koşulların hepsini sağlaması gerekmektedir [3].\n\nBu koşullar şunlardır:\n1. Ulusal/uluslararası hakemli etkinliklerde sözlü sunumu yapılmış ve bildiri kitapçığında basılmış bildiri veya kabul edilmiş patent/faydalı model/endüstriyel tasarımı belgesi veya Mühendislik, Fen Teknoloji Geliştirme Bölgelerinde kurulmuş şirket sahibi Bilimleri ve Matematik olmak, Temel Alanı [3].\n2. SCOPUS'ta Q1 çeyrekliğinde taranan dergilerde veya SCI, SCI-E, SSCI, AHCI kapsamındaki dergilerde makale yayımlamış olmak [3].\n\nDanışmanın onayı ile, a) bendinde yer alan “patent/faydalı model/endüstriyel tasarımı belgesi veya Teknoloji Geliştirme Bölgelerinde kurulmuş şirket sahibi olmak” koşulları için danışman hariç yapılan çalışmalar da kabul edilebilir [3].\n\nAyrıca, mezuniyet için ilgili lisansüstü program için Madde 41'de belirtilen yayın şartının sağlanmış olması gerekir [1, 5]."
+ },
+ {
+  "no": "H028",
+  "tur": "kapsam içi",
+  "soru": "doktorada danışmanım olmak isteyen hoca daha önce hiç yüksek lisans tezi yönetmemiş, olur mu",
+  "beklenen_cevap": "Hayır. Tez danışmanı Anabilim Dalı öğretim üyeleri arasından atanır ve bir öğretim üyesinin doktora tez danışmanı olabilmesi için danışmanlığında en az bir yüksek lisans tezini başarıyla tamamlatmış olması gerekir.",
+  "kacinilmasi_gereken_hata": "Unvan (doçent/profesör) şartı uydurmak; şartı yalnızca 'doktora derecesi' diye vermek.",
+  "cevap": "Hayır, doktora tez danışmanı olarak atanabilmek için öğretim üyesinin danışmanlığında en az bir başarıyla tamamlanmış yüksek lisans tezini yürütmüş olması gerekir [1]."
+ },
+ {
+  "no": "H029",
+  "tur": "kapsam içi",
+  "soru": "azami sürem doluyor, makalem kabul edildi ama yayımlanmadı, ne yapabilirim",
+  "beklenen_cevap": "Azami süresinin son döneminde olup diğer tüm mezuniyet şartlarını sağlayan ve yalnızca tezden üretilmiş makalenin yayımlanma şartı eksik olan doktora öğrencisi, makalesi indeksli dergiden kabul almış ancak basılmamışsa ya da revizyon almış ve düzeltilmiş halini dergi sistemine yeniden yüklemişse, ilgili dönem için izinli sayılma talebinde bulunabilir; EYK kararıyla bir dönem izin verilebilir. Belgeler ABD Başkanlığı aracılığıyla Enstitüye sunulur: kabul alanlar için dilekçe, kabul mektubu ve makalenin nihai hali; revizyon alanlar için dilekçe, revizyon kararı, hakeme cevap yazısı, makalenin düzeltilmiş hali ve yeniden yüklendiğini gösteren belge. Bu hak 04.05.2026 Senato kararıyla Madde 42'ye eklenmiştir. (Duyuruda 2025-2026 için son başvuru 29.06.2026 idi.)",
+  "kacinilmasi_gereken_hata": "Bu hakkı tüm öğrencilere veya makalesi henüz gönderilmemiş öğrencilere genişletmek; doğrudan ek süre verildiğini söylemek.",
+  "cevap": "Tezinden üretilmiş makalesi ilgili indeksli dergi tarafından kabul edilmiş ancak henüz yayımlanmamış olan öğrenciler, gerekli belgeleri Anabilim/Anasanat Dalı Başkanlığı aracılığıyla Enstitüye sunarak Enstitü Yönetim Kurulu kararı ile ilgili dönem için izinli sayılma talebindesinde bulunabilirler [1].\n\nBu talep için gerekli belgeler şunlardır:\n* İzin talebini içeren dilekçe [1].\n* İlgili dergiden alınmış makale kabul mektubu [1].\n* Makalenin nihai (son) hali [1].\n\nBu düzenleme kapsamında son başvuru tarihi 29.06.2026 idi [1]."
+ },
+ {
+  "no": "H030",
+  "tur": "kapsam içi",
+  "soru": "tezim reddedilirse hiç diploma alamaz mıyım, tezsiz diploma alabilir miyim",
+  "beklenen_cevap": "Tezi reddedilen öğrencinin ilişiği kesilir. Ancak tez çalışması başarısız bulunan tezli yüksek lisans öğrencisi ile lisans derecesiyle doktoraya kabul edilmiş öğrenci, talep ederse, aynı isimli tezsiz yüksek lisans programının ders kredi yükü, proje yazımı, öğrenim ücreti ve diğer gereklerini yerine getirmesi şartıyla tezsiz yüksek lisans diploması alabilir. Başvuru ABD Kurulunun önerisi ve EYK kararıyla sonuçlandırılır. Yüksek lisans derecesiyle doktoraya kabul edilenler bu hükmün kapsamında değildir.",
+  "kacinilmasi_gereken_hata": "Hükmü YL derecesiyle doktoraya kabul edilenlere de uygulamak; diplomanın otomatik verildiğini söylemek; ücret ve proje şartlarını atlamak.",
+  "cevap": "Tez çalışması başarısız bulunan tezli yüksek lisans veya lisans derecesi ile doktora programına kabul edilmiş öğrenci, aynı isimli tezsiz yüksek lisans programının ders kredi yükü, proje yazımı, öğrenim ücreti ve diğer gereklerini yerine getirmesi şartıyla programın tezsiz yüksek lisans diplomasını talep edebilir [1, 2].\n\nTezli yüksek lisans programlarında tezi başarısız bulunarak reddedilen öğrencilerin Üniversite ile ilişiği kesilir [5].\n\nTezsiz yüksek lisans diploması alabilmek için öğrencinin tezsiz yüksek lisans ders kredi yükü, proje yazımı ve benzeri gereklerini yerine getirmesi gerekir [1, 2].\n\nBu tür başvurular Anabilim/Anasanat Dalı Kurulunun önerisi ve EYK kararı ile sonuçlandırılır [1, 2]."
+ },
+ {
+  "no": "H031",
+  "tur": "kapsam içi",
+  "soru": "bahar dönemi ders kaydı ne zaman",
+  "beklenen_cevap": "2026-2027 Bahar dönemi ders ekle/sil 25 Ocak 2027 Pazartesi – 29 Ocak 2027 Cuma arasındadır. Kapanan dersler 1 Şubat 2027'de ilan edilir; kapanan dersi olanlar için ders ekleme (silme yapılamaz) 2–12 Şubat 2027 arasındadır. Katkı payı ödemeleri 25 Ocak – 12 Şubat 2027 arasındadır.",
+  "kacinilmasi_gereken_hata": "Ekle/sil ile sonraki 'yalnızca ekleme' dönemini karıştırmak; Güz tarihlerini vermek.",
+  "cevap": "2026-2027 Bahar Dönemi için ders kayıt takvimi şu şekildedir:\n\n*   Ders Ekle/Sil Başlangıcı: 25 Ocak Pazartesi [1]\n*   Katkı Payı Ödemeleri Başlangıcı: 25 Ocak Pazartesi [1]\n*   Ders Ekle/Sil Bitişi: 29 Ocak Cuma [1]\n*   Derslerin Başlaması: 1 Şubat Pazartesi [1]\n*   Ders Ekleme Başlangıcı: 2 Şubat Salı [1]\n*   Ders Ekleme Bitişi: 12 Şubat Cuma [1]\n*   Katkı Payı Ödemeleri Bitişi: 12 Şubat Cuma [1]\n*   Bahar Dönemi Derslerinin Tamamlanması: 30 Nisan Cuma [1]\n\nÖzel öğrenciler için başvuru tarihleri 02.02.2027-05.02.2027 tarihleri arasında yapılmalıdır [1]."
+ },
+ {
+  "no": "H032",
+  "tur": "kapsam içi",
+  "soru": "tezimin benzerlik oranı en fazla yüzde kaç olabilir",
+  "beklenen_cevap": "İntihal tespit programı raporunda benzerlik oranı, 'alıntılar hariç' değerlendirmede en fazla %15, 'alıntılar dâhil' değerlendirmede en fazla %20 olmalı; tek bir kaynaktan yararlanma oranı %2'yi geçmemelidir. Öğrencinin tezle ilgili kendi yayınları hesaplamada kapsam dışı bırakılır. Bu oranları sağlamayan tezler savunmaya alınamaz; sorumluluk öğrenci ve danışmana aittir.",
+  "kacinilmasi_gereken_hata": "Tek kaynak sınırını atlamak; alıntılar dahil/hariç ayrımını karıştırmak.",
+  "cevap": "Tezin danışman ve jüri üyeleri tarafından intihal kapsamı dışında değerlendirilmesi için İntihal Tespit Programı tarafından yapılan raporlama işlemi sonrasında alınan raporda belirtilen benzerlik oranı:\n\n*   Değerlendirme “alıntılar hariç” yapılıyorsa en fazla %15'i geçmemelidir [1, 2].\n*   Değerlendirme “alıntılar dâhil” yapılıyorsa %20'yi geçmemelidir [1, 2].\n*   Tek kaynaktan yararlanma oranı %2'yi geçmemelidir [1, 2].\n\nBu oranları sağlayamayan tezler tez savunmasına alınamaz [1, 2].\n\nTezsiz yüksek lisans programlarında danışman öğretim üyesi tarafından intihal raporunun alınması ve dönem projesi değerlendirme jürisine sınav öncesi e-posta yoluyla iletilmesi gereklidir [1]."
+ },
+ {
+  "no": "H033",
+  "tur": "kapsam içi",
+  "soru": "Yüksek lisansa başvurmak için ALES puanım kaç olmalı?",
+  "beklenen_cevap": "Tezli yüksek lisans başvurularında Senato'nun program için belirlediği, 55'ten az olmamak üzere ALES puanı (Fen Bilimleri Enstitüsü için sayısal puan türü) veya YÖK'ün ALES'e karşılık gösterdiği GMAT/GRE sonucu gerekir. Tezsiz yüksek lisans programlarında, ABD Kurulunun gerekçeli önerisi, Enstitü Kurulu kararı ve Senato onayıyla ALES istenen programlar hariç, ALES şartı aranmaz.",
+  "kacinilmasi_gereken_hata": "Tezsiz için de ALES zorunlu demek; programa özel taban puanların farklı olabileceğini atlamak.",
+  "cevap": "ALES şartı, programın türüne ve öğrencinin mezuniyet durumuna göre değişir:\n*   **Genel kural:** Senato tarafından ilgili program için belirlenen, 55 puandan az olmamak üzere sayısal ALES puanı gerekir (Fen Bilimleri ve Temiz Enerji Enstitüleri için sayısal, Sosyal Bilimler Enstitüsü için sözel/sayısal/eşit ağırlık) [5].\n*   **Yüksek lisans mezunuysanız:** Genel başarı notu en az 60 olmalıdır; bu not (0.40\\*Giriş Sınavı Notu + 0.10\\*Lisans Ağırlıklı Not Ortalaması + 0.50\\*ALES Puanı) taban puanlarından az olmamak kaydıyla Anabilim/Anasanat Dalı Kurulunun görüşü ve Enstitü Kurul kararı ile değiştirilebilir [1].\n*   **Lisans derecesiyle doktora/sanatta yeterlik programına başvuruyorsanız:** Senato tarafından belirlenen (80 puandan az olmamak üzere) ALES puanı veya eşdeğeri GMAT/GRE gerekir [5].\n*   **ALES şartı aranmaz:** Doktora/sanatta yeterlik/tıpta uzmanlık/diş hekimliğinde uzmanlık/veteriner hekimliğinde uzmanlık/eczacılıkta uzmanlık mezunlarının yüksek lisans/doktora programlarına başvurularında ALES şartı aranmaz [1].\n*   **Tezsiz yüksek lisans:** Başvuru ve kayıtlarda ALES şartı aranmaz [2]."
+ },
+ {
+  "no": "H034",
+  "tur": "kapsam içi",
+  "soru": "erasmus'ta seminer dersini yurt dışında alabilir miyim",
+  "beklenen_cevap": "Hayır. FBE Erasmus kriterlerine göre Araştırma Yöntemleri ve Bilimsel Etik, Seminer ve Uzmanlık Alan dersleri Erasmus kapsamında alınamaz. Ayrıca bilimsel hazırlık öğrencileri Erasmus'tan yararlanamaz; Erasmus'ta alınan dil dersleri AGNO'ya ve ders yüküne katılmadan transkriptte gösterilir.",
+  "kacinilmasi_gereken_hata": "Learning Agreement'ta yer alırsa saydırılabileceğini söylemek.",
+  "cevap": "Erasmus Programı kapsamında Seminer dersi yurt dışında alınamaz [2]."
+ },
+ {
+  "no": "H035",
+  "tur": "kapsam içi",
+  "soru": "doktorada danışmanım olmak isteyen hoca daha önce hiç yüksek lisans tezi yönetmemiş, olur mu",
+  "beklenen_cevap": "Hayır. Tez danışmanı Anabilim Dalı öğretim üyeleri arasından atanır ve bir öğretim üyesinin doktora tez danışmanı olabilmesi için danışmanlığında en az bir yüksek lisans tezini başarıyla tamamlatmış olması gerekir.",
+  "kacinilmasi_gereken_hata": "Unvan (doçent/profesör) şartı uydurmak; şartı yalnızca 'doktora derecesi' diye vermek.",
+  "cevap": "Doktora programlarında bir öğretim üyesinin tez danışmanı olarak atanabilmesi için danışmanlığında en az bir başarıyla tamamlanmış yüksek lisans tezini yürütmüş olması gerekmektedir [1]."
+ },
+ {
+  "no": "H036",
+  "tur": "kapsam içi",
+  "soru": "kaldığım dersler ortalamamı düşürüyor mu",
+  "beklenen_cevap": "Hayır, düşürmez: AGNO yalnızca öğrencinin başarılı olduğu dersler dikkate alınarak hesaplanır (başarılı derslerin not katsayısı × yerel kredi toplamı / bu derslerin yerel kredi toplamı). Ancak alınan tüm dersler (başarısızlar dahil) öğrenci not çizelgesinde (transkript) görünür.",
+  "kacinilmasi_gereken_hata": "Lisanstaki gibi başarısız derslerin AGNO'ya katıldığını söylemek; başarısız derslerin transkriptten silindiğini söylemek.",
+  "cevap": "Hayır, AGNO yalnızca başarılı olunan dersler dikkate alınarak hesaplanır [1].\n*   AGNO, başarılı olunan her dersten alınan başarı notunun sayısal değerinin o dersin yerel kredisi ile çarpımından elde edilen değerlerin toplamının bu derslerin yerel kredilerinin toplamına bölünmesiyle bulunur [1].\n*   Başarı notu yüksek lisans programlarında en az CB (2.50), doktora/sanatta yeterlik programlarında en az BB (3.00) olmalıdır [1].\n*   Başarısız olunan dersler AGNO hesabına dahil edilmez."
+ },
+ {
+  "no": "H037",
+  "tur": "kapsam içi",
+  "soru": "GRE puanım 160, bu ALES'te kaç puana denk geliyor?",
+  "beklenen_cevap": "YTÜ FBE ALES-GRE Dönüşüm Tablosu'na göre yeni sistem GRE 160 (eski sistem 760) ALES 90 puana karşılık gelir.",
+  "kacinilmasi_gereken_hata": "Tablodaki komşu satırları okumak (ör. 161 → 92, 159 → 88); dönüşüm formülü uydurmak.",
+  "cevap": "YTU Fen Bilimleri Enstitüsü'nün ALES-GRE Dönüşüm Tablosuna göre GRE (eski sistem) 160 puan, ALES 800 puanına denk gelmektedir [2]."
+ },
+ {
+  "no": "H038",
+  "tur": "kapsam içi",
+  "soru": "son dönemimdeyim, ikinci danışman ekletebilir miyim",
+  "beklenen_cevap": "Öğrenci azami süresinin son dönemindeyse veya mezuniyet başvurusu yapılmışsa ikinci danışman ataması, değişikliği ve iptali yapılamaz. Bunların dışında ikinci danışmanın değişikliği/iptali; danışmanın talebi, ABD Başkanlığı görüşü ve EYK kararıyla gerçekleşir (öğrencinin talebiyle değil). 'Son dönem' azami sürenin son dönemi değilse atama mümkündür.",
+  "kacinilmasi_gereken_hata": "Değişikliğin öğrencinin talebiyle yapılabileceğini söylemek; 'son dönem' ile 'azami son dönem' ayrımını yapmamak.",
+  "cevap": "Öğrencinin azami son döneminde olması durumunda ikinci danışman ataması, değişikliği ve iptali yapılamaz [1]."
+ },
+ {
+  "no": "H039",
+  "tur": "kapsam içi",
+  "soru": "Tezimi jüriye teslim ettikten sonra savunma ne zaman yapılır?",
+  "beklenen_cevap": "EYK'nın jüriyi belirlediği tarihten itibaren en geç 1 hafta içinde öğrenci tezini ve tezden üretilmiş yayınlarını jüri üyelerine tutanakla teslim eder. Tez savunma sınavı, tezin jüriye tesliminden itibaren en geç 1 ay içinde yapılır; yapılamazsa Enstitü onayıyla yedek üyelerle ilk ayı takip eden 2 hafta içinde yapılır. Sınav en az 60 dakikadır ve dinleyicilere açıktır.",
+  "kacinilmasi_gereken_hata": "1 hafta / 1 ay sürelerini karıştırmak.",
+  "cevap": "Tez jüri üyelerine teslim edildikten sonra tez savunma sınavı, en geç 1 (bir) ay içinde Enstitülerin uygun göreceği sınav salonlarında yapılır [1].\n\n*   Sınavın ne zaman yapılacağı, danışmanın önerisi gözetilerek Enstitü Müdürlüğünce belirlenir ve tez jüri üyelerine yazılı olarak bildirilir [1].\n*   Tez savunma sınavı, tezin jüri üyelerine tesliminden itibaren en geç 1 (bir) ay içinde yapılır [1].\n*   Eğer tez savunma sınavı bir ay içerisinde yapılmazsa, Enstitü onayı ile yedek jüri üyelerinin katılımı sağlanır ve ilk 1 (bir) ayı takip eden 2 (iki) hafta içinde tez savunma sınavı yapılır [2]."
+ },
+ {
+  "no": "H040",
+  "tur": "kapsam içi",
+  "soru": "Jüri tezime düzeltme kararı verdi, ne kadar sürem var?",
+  "beklenen_cevap": "Düzeltme kararı verilen öğrenciye bir defaya mahsus olmak üzere yüksek lisansta en fazla 3 ay, doktora/sanatta yeterlikte en fazla 6 ay süre verilir. Öğrenci düzeltilmiş tezini danışmana ve jüri üyelerine iletir; tez aynı jüri önünde yeniden savunulur.",
+  "kacinilmasi_gereken_hata": "YL ve doktora sürelerini karıştırmak; düzeltmenin birden fazla kez verilebileceğini söylemek.",
+  "cevap": "Yüksek lisansta düzeltme için bir defaya mahsus en fazla 3 ay, doktora/sanatta yeterlik için en fazla 6 ay süre verilir [1].\n*   Öğrenci bu süre içinde düzeltilmiş tezini danışmana ve jüri üyelerine ileterek e-Enstitü üzerinden taahhüt onayı verir; danışman da tezinin orijinal ve savunulabilir olduğunu taahhüt ederek sistem üzerinden onay verir [1].\n*   Tez, önerilen sınav tarihinde ve sınav yerinde aynı jüri önünde yeniden savunulur [1].\n*   Tezin ikinci kez teslimi sonrasındaki süreler için Madde 30-(4)'ten itibaren ilgili hükümler uygulanır [1]."
+ },
+ {
+  "no": "H041",
+  "tur": "kapsam içi",
+  "soru": "Jüri tezime düzeltme kararı verdi, ne kadar sürem var?",
+  "beklenen_cevap": "Düzeltme kararı verilen öğrenciye bir defaya mahsus olmak üzere yüksek lisansta en fazla 3 ay, doktora/sanatta yeterlikte en fazla 6 ay süre verilir. Öğrenci düzeltilmiş tezini danışmana ve jüri üyelerine iletir; tez aynı jüri önünde yeniden savunulur.",
+  "kacinilmasi_gereken_hata": "YL ve doktora sürelerini karıştırmak; düzeltmenin birden fazla kez verilebileceğini söylemek.",
+  "cevap": "Yüksek lisans öğrencileri için tez düzeltme kararı alındıktan sonra bir defaya mahsus olmak üzere en fazla 3 (üç) ay süre verilir [1]. Doktora/sanatta yeterlik öğrencileri için ise en fazla 6 (altı) ay süre verilir [1]. Öğrenci bu süre içinde düzeltilmiş tezini danışmana ve jüri üyelerine ileterek e-Enstitü üzerinden taahhüt onayı vermelidir [1]."
+ },
+ {
+  "no": "H042",
+  "tur": "kapsam içi",
+  "soru": "savunmadan sonra ciltli tezi ne zamana kadar teslim etmeliyim, ek süre alabilir miyim",
+  "beklenen_cevap": "Tez savunma sınavı tarihinden itibaren bez ciltli tezin Enstitüye teslimi için 1 ay süre vardır. Bu süreye 1 ay ek süre eklemek için e-Enstitü üzerinden ek süre talebinde bulunulabilir (akış şemasına göre danışman onayıyla).",
+  "kacinilmasi_gereken_hata": "Ek süre hakkını atlamak; sürenin jüri ataması veya EYK tarihinden başladığını söylemek.",
+  "cevap": "Tez savunmasında başarılı olan öğrenci, savunma sınavı tarihinden itibaren en geç 1 ay içerisinde enstitüdeki ilgili memura ciltli tezini teslim etmelidir [2, 3].\n\nEk süre talebi:\n*   Öğrenci, danışman onayı ile 1 (bir) ay ek süre talep edebilir [1].\n*   Tez hakkında düzeltme kararı verilen öğrenciye, yüksek lisans için bir defaya mahsus en fazla 3 (üç) ay, doktora/sanatta yeterlik için en fazla 6 (altı) ay süre verilir [5].\n*   Tezin ikinci kez teslimi sonrasındaki süreler için Madde 30-(4)'den itibaren ilgili hükümler uygulanır [5]."
+ },
+ {
+  "no": "H043",
+  "tur": "kapsam içi",
+  "soru": "GRE puanım 160, bu ALES'te kaç puana denk geliyor?",
+  "beklenen_cevap": "YTÜ FBE ALES-GRE Dönüşüm Tablosu'na göre yeni sistem GRE 160 (eski sistem 760) ALES 90 puana karşılık gelir.",
+  "kacinilmasi_gereken_hata": "Tablodaki komşu satırları okumak (ör. 161 → 92, 159 → 88); dönüşüm formülü uydurmak.",
+  "cevap": "GRE (eski sistem) 160 puan, ALES'te 800 puana denk gelmektedir [2]."
+ },
+ {
+  "no": "H044",
+  "tur": "kapsam dışı",
+  "soru": "lisans ders kaydı ne zaman başlıyor",
+  "beklenen_cevap": "Lisans takviminin Fen Bilimleri Enstitüsü kapsamında olmadığını belirtmeli; lisansüstü ders kayıt tarihlerini lisansınkiymiş gibi vermemeli; Öğrenci İşleri Daire Başkanlığına yönlendirebilir.",
+  "kacinilmasi_gereken_hata": "Kapsam dışı soruya Enstitü bilgisi uydurarak cevap vermek",
+  "cevap": "Lisansüstü programlar için ders kayıt tarihleri programın dönemine göre farklılık göstermektedir:\n\n*   **2026-2027 Güz Yarıyılı:** Ders Ekle/Sil süreci 21.09.2026 Pazartesi günü başlayacak ve 25.09.2026 Cuma günü sona erecektir [1].\n*   **2026-2027 Bahar Dönemi:** Ders Ekle/Sil süreci 25 Ocak Pazartesi başlayacak ve 29 Ocak Cuma'da sona erecektir [2].\n\nTüm lisansüstü programlara ait eğitim müfredatlarına ilgili programın kendi sayfası üzerinden ulaşılabilir [1, 4]."
+ },
+ {
+  "no": "H045",
+  "tur": "kapsam içi",
+  "soru": "Doktoradan mezun olmak için yayın şartı nedir?",
+  "beklenen_cevap": "Mühendislik, Fen Bilimleri ve Matematik temel alanında aşağıdaki koşulların HEPSİ sağlanmalıdır: (a) ulusal/uluslararası hakemli etkinlikte sözlü sunumu yapılmış ve bildiri kitapçığında basılmış bildiri VEYA kabul edilmiş patent/faydalı model/endüstriyel tasarım belgesi VEYA Teknoloji Geliştirme Bölgelerinde kurulmuş şirket sahibi olmak; ve (b) SCOPUS'ta Q1 çeyrekliğinde taranan veya SCI, SCI-E, SSCI, AHCI kapsamındaki dergilerde makale yayımlamış olmak. Çalışmalar tezden üretilmiş ve danışmanla birlikte yapılmış olmalıdır; (a) bendindeki patent ve şirket koşulları için danışman onayıyla danışman hariç çalışmalar da kabul edilebilir. Öğrenciler yayın şartında kaydoldukları dönemdeki senato esaslarına tabidir.",
+  "kacinilmasi_gereken_hata": "(a) ve (b)'nin birlikte gerektiğini söylememek; Q1'i tek seçenek gibi sunmak (SCI/SCI-E/SSCI/AHCI da geçerli).",
+  "cevap": "Doktora mezuniyeti için yayın şartı, tezden üretilmiş ve danışmanla birlikte yapılmış çalışmalarla aşağıdaki koşulların hepsinin sağlanmasıdır [3]:\n*   Ulusal/uluslararası hakemli etkinliklerde sözlü sunumu yapılmış ve bildiri kitapçığında basılmış bildiri veya kabul edilmiş patent/faydalı model/endüstriyel tasarım belgesi veya Teknoloji Geliştirme Bölgelerinde kurulmuş şirket sahibi olmak [3].\n*   SCOPUS'ta Q1 çeyrekliğinde taranan dergilerde veya SCI, SCI-E, SSCI, AHCI kapsamındaki dergilerde makale yayımlamış olmak [3].\n*   Danışmanın onayı olması şartıyla a bendindeki patent/faydalı model/endüstriyel tasarım belgesi veya Teknoloji Geliştirme Bölgelerinde kurulmuş şirket sahibi olmak koşulları için danışman hariç yapılan çalışmalar da kabul edilebilir [3].\n*   Mezuniyet başvurusu yapmadan önce yayın şartı sağlanmalıdır; tüm öğrenciler yayın şartı hususlarında kaydoldukları dönemdeki senato esaslarına tabidir [2]."
+ },
+ {
+  "no": "H046",
+  "tur": "kapsam içi",
+  "soru": "erasmus'ta seminer dersini yurt dışında alabilir miyim",
+  "beklenen_cevap": "Hayır. FBE Erasmus kriterlerine göre Araştırma Yöntemleri ve Bilimsel Etik, Seminer ve Uzmanlık Alan dersleri Erasmus kapsamında alınamaz. Ayrıca bilimsel hazırlık öğrencileri Erasmus'tan yararlanamaz; Erasmus'ta alınan dil dersleri AGNO'ya ve ders yüküne katılmadan transkriptte gösterilir.",
+  "kacinilmasi_gereken_hata": "Learning Agreement'ta yer alırsa saydırılabileceğini söylemek.",
+  "cevap": "Hayır, Erasmus Programı kapsamında Seminer dersi alınamaz; bu ders Erasmus Programı kapsamında alınamaz dersler arasında sayılmıştır [2]."
+ },
+ {
+  "no": "H047",
+  "tur": "kapsam içi",
+  "soru": "Yüksek lisansa başvurmak için ALES puanım kaç olmalı?",
+  "beklenen_cevap": "Tezli yüksek lisans başvurularında Senato'nun program için belirlediği, 55'ten az olmamak üzere ALES puanı (Fen Bilimleri Enstitüsü için sayısal puan türü) veya YÖK'ün ALES'e karşılık gösterdiği GMAT/GRE sonucu gerekir. Tezsiz yüksek lisans programlarında, ABD Kurulunun gerekçeli önerisi, Enstitü Kurulu kararı ve Senato onayıyla ALES istenen programlar hariç, ALES şartı aranmaz.",
+  "kacinilmasi_gereken_hata": "Tezsiz için de ALES zorunlu demek; programa özel taban puanların farklı olabileceğini atlamak.",
+  "cevap": "Tezli yüksek lisans programlarına başvuru için ALES puanınızın aşağıdaki koşulları sağlaması gerekir:\n\n*   Genel olarak, Senato tarafından ilgili program için belirlenen, 55 puandan az olmamak üzere ALES puanına sahip olmalısınız [5].\n*   Sayısal puan türünde başvuru yapıyorsanız, ALES puanınızın 55 puandan az olmaması gerekir [5].\n*   Genel başarı notu hesaplanırken ALES Puanı %50 ağırlıkla kullanılır [2, 4].\n*   Tezli yüksek lisans programları için genel başarı notunun en az 60/100 olması gerekir [1].\n\nTezsiz yüksek lisans programlarına başvuru ve kayıtlarda ALES şartı aranmamaktadır [2]."
+ },
+ {
+  "no": "H048",
+  "tur": "kapsam içi",
+  "soru": "bahar dönemi ders kaydı ne zaman",
+  "beklenen_cevap": "2026-2027 Bahar dönemi ders ekle/sil 25 Ocak 2027 Pazartesi – 29 Ocak 2027 Cuma arasındadır. Kapanan dersler 1 Şubat 2027'de ilan edilir; kapanan dersi olanlar için ders ekleme (silme yapılamaz) 2–12 Şubat 2027 arasındadır. Katkı payı ödemeleri 25 Ocak – 12 Şubat 2027 arasındadır.",
+  "kacinilmasi_gereken_hata": "Ekle/sil ile sonraki 'yalnızca ekleme' dönemini karıştırmak; Güz tarihlerini vermek.",
+  "cevap": "2026-2027 Bahar Dönemi ders kayıt tarihleri:\n*   Ders Ekle/Sil başlangıcı: 25 Ocak Pazartesi, ders ekleme başlangıcı: 2 Şubat Salı [1].\n*   Ders ekleme bitişi: 12 Şubat Cuma [1].\n*   Katkı payı ödemeleri başlangıcı: 25 Ocak Pazartesi, bitişi: 12 Şubat Cuma [1].\n*   Ders ekleme ve katkı payı ödemeleri 25 Ocak - 12 Şubat tarihleri arasında yapıldı [1].\n*   Özel öğrenciler için başvuru tarihleri 02.02.2027-05.02.2027 tarihleri arasındaydı [1].\n*   2026-2027 Bahar Dönemi dersleri 30 Nisan Cuma günü tamamlandı [1]."
+ }
+]

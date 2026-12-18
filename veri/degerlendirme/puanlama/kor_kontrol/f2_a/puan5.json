@@ -1,0 +1,266 @@
+{
+ "G179": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Güz final not giriş tarihleri (28 Aralık–9 Ocak) doğru; bütünleme not girişleri eksik."
+ },
+ "G180": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "eksik_kosul",
+  "gerekce": "1 hafta ve 1 ay doğru ama tezden üretilen yayınların da teslimi atlanmış."
+ },
+ "G181": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Ekle/sil, ekleme ve katkı payı tarihleri doğru; ekleme süresinin kapanan dersler için olduğu ve silme yapılamadığı belirtilmemiş."
+ },
+ "G182": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "1 hafta içinde yazılı bildirim ve yedek üyenin asıl üye atanması doğru; 1 ay+2 hafta kuralı eksik."
+ },
+ "G183": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "Geçiş şartları, değerlendirme, ders saydırma ve sürenin dahil edilmesi eksiksiz verilmiş."
+ },
+ "G184": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "konu_kaymasi",
+  "gerekce": "Lisans (3XXX/4XXX) dersi yerine başka kurumlardan lisansüstü ders alma kuralı anlatılmış."
+ },
+ "G185": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "yanlis_bilgi",
+  "gerekce": "Formun ilk kez tez önerisi kabulünden sonra doldurulduğu söylenmemiş; doldurma zamanı savunma sonrası olarak sunulmuş."
+ },
+ "G186": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "Hayır denmiş, ikinci başarısızlıkta ilişik kesildiği ve girmeyenin başarısız sayıldığı doğru verilmiş."
+ },
+ "G187": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Güz final not giriş tarihleri doğru; bütünleme not girişleri eksik."
+ },
+ "G188": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Bahar ekle/sil, ekleme ve katkı payı tarihleri doğru; ekleme süresinde silme yapılamadığı belirtilmemiş."
+ },
+ "G189": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "Dilekçeyle Enstitüye başvuru ve başlama tarihine EYK'nin karar vermesi doğru."
+ },
+ "G190": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "konu_kaymasi",
+  "gerekce": "Evet deniyor ama lisans dersleri (en çok 2, 3XXX/4XXX) yerine lisansüstü ders kuralları anlatılmış."
+ },
+ "G191": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "Mazeret bildirimi, yedek üye ataması ve 1 ay+2 hafta kuralı doğru verilmiş."
+ },
+ "G192": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "eksik_kosul",
+  "gerekce": "1 hafta içinde tutanakla teslim doğru ama tezden üretilen yayınların teslimi atlanmış."
+ },
+ "G193": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "yanlis_bilgi",
+  "gerekce": "Formun tez önerisi kabulünden sonra doldurulduğu verilmemiş; yalnızca savunma sonrası güncelleme anlatılmış."
+ },
+ "G194": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "konu_kaymasi",
+  "gerekce": "Vize mazereti yerine tez izleme mazeret süreci anlatılmış."
+ },
+ "G195": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Jüri nüshalarına intihal çıktısı ve danışman onaylı orijinallik raporu eklenmesi doğru; savunma sonrası ikinci rapor belirtilmemiş."
+ },
+ "G196": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Dilekçeyle ekleme yapılamayacağı doğru; kapanan ders istisnası eksik."
+ },
+ "G197": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "yanlis_bilgi",
+  "gerekce": "Yüksek lisans derecesiyle kabul edilenler için süre 4 yerine 6 yarıyıl olarak verilmiş."
+ },
+ "G198": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "Dilimleme tanımı yönergeyle uyumlu ve doğru."
+ },
+ "G199": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "İki yarıyıl sınırı ve EYK önerisi + ÜYK onayıyla iki yarıyıl uzatma doğru verilmiş."
+ },
+ "G200": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "eksik_kosul",
+  "gerekce": "İmzalı teyit notlu kabul yazısı doğru ama makalenin kabul edilmiş nihai halinin de yüklenmesi gerektiği eksik."
+ },
+ "G201": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "Ders seçilemeyeceği ve öğrencilik haklarından yararlanılamayacağı örneklerle doğru verilmiş."
+ },
+ "G202": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "En fazla 5 anahtar kelime ve koyu başlık doğru verilmiş."
+ },
+ "G203": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "Dilimleme tanımı doğru verilmiş."
+ },
+ "G204": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Ders seçilemeyeceği ve haklardan yararlanılamayacağı doğru; örnekler ve iletişim bilgisi eksik."
+ },
+ "G205": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "eksik_kosul",
+  "gerekce": "Lisans derecesiyle kabul için 6 yarıyıl/3.00 doğru ama yüksek lisansla kabul edilenler için 4 yarıyıl verilmemiş."
+ },
+ "G206": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "eksik_kosul",
+  "gerekce": "İmzalı teyit notlu kabul yazısı doğru ama mezuniyet için nihai halin yüklenmesi belirtilmemiş (yalnızca izin talebinde geçiyor)."
+ },
+ "G207": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "En fazla 5 anahtar kelime doğru verilmiş."
+ },
+ "G208": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "10 ders/30 kredi, AYBE, dönem projesi, 60 AKTS, 7 ders şartı ve proje zamanlaması doğru."
+ },
+ "G209": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "İki yarıyıl sınırı ve EYK önerisi + ÜYK onayıyla uzatma doğru."
+ },
+ "G210": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "Geçiş koşulları ve sürenin dahil edilmesi eksiksiz ve doğru."
+ },
+ "G211": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Renk kodlu bez cilt ve baskı yönü doğru; ıslak imza/şablon ve CD'de imza sayfası olmaması eksik."
+ },
+ "G212": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "Aktif katkısı olmayanı yazar yapmanın etiğe aykırı olduğu doğru belirtilmiş."
+ },
+ "G213": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Savunmadan itibaren 1 ay ve danışman onayıyla 1 ay ek süre doğru; e-Enstitü üzerinden talep ayrıntısı eksik."
+ },
+ "G214": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Son teslimde renk kodlu bez cilt doğru; baskı ve imza sayfası kuralları eksik."
+ },
+ "G215": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "1 ay teslim ve danışman onayıyla 1 ay ek süre doğru; e-Enstitü ayrıntısı eksik."
+ },
+ "G216": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Takvimden sonra ekleme/silme yapılmayacağı doğru; kapanan ders için ekleme istisnası eksik."
+ },
+ "G217": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "Haksız yazarlık olarak etik ihlal olduğu doğru belirtilmiş."
+ },
+ "G218": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "İkinci başarısızlıkta ilişik kesildiği doğru; açık bir 'hayır' ifadesi yok."
+ },
+ "G219": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "konu_kaymasi",
+  "gerekce": "Vize mazereti yerine dönem projesi ve tez izleme konuları anlatılmış."
+ },
+ "G220": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Jüri nüshalarına intihal çıktısı ve danışman onaylı orijinallik raporu doğru; ikinci rapor belirtilmemiş."
+ },
+ "G221": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "Dilekçeyle başvuru ve EYK'nin başlama tarihine karar vermesi doğru."
+ },
+ "G222": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "celiskili",
+  "gerekce": "10 ders ve 60 AKTS doğru ama AYBE ve dönem projesini 10 dersin içindeymiş gibi anlatıyor; 30 kredi ve proje zamanlaması eksik."
+ }
+}

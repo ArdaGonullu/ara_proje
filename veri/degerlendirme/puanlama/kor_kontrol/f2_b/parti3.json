@@ -1,0 +1,386 @@
+[
+ {
+  "no": "H097",
+  "tur": "kapsam içi",
+  "soru": "öğrenci affıyla kaydım açıldı, yayın şartında ilk kaydolduğum yılın kuralları mı geçerli",
+  "beklenen_cevap": "Hayır. 7592 sayılı Kanun kapsamında kaydı yeniden açılan öğrenciler, önceki kayıt döneminin uygulamalarından bağımsız olarak yürürlükteki YTÜ Lisansüstü Eğitim ve Öğretim Yönetmeliği ve Uygulama Usul ve Esaslarına tabidir; bu, mezuniyet için yayın şartları dahil ders yükü, yeterlik, tez önerisi, tez izleme ve mezuniyetle ilgili tüm şartları kapsar. Azami öğrenim süreleri yeniden başlatılmıştır. Ders aşamasında kaydı açılanlar, Madde 19'daki ders yükünü kaydın açıldığı aşamadan itibaren dört yarıyıl içinde tamamlamalıdır.",
+  "kacinilmasi_gereken_hata": "Genel kural olan 'yayın şartında kaydolunan dönemin esasları geçerlidir' ilkesini af öğrencilerine uygulamak.",
+  "cevap": "Hayır, önceki kayıtlı olduğunuz dönemde geçerli olan uygulamalar geçerli değildir; yeniden açılan kayıtlarınız kapsamında tabi olduğunuz yürürlükteki mevzuat hükümleri geçerlidir [1].\n*   7592 sayılı Kanun kapsamında yeniden kayıt hakkından yararlanan öğrencilerin azami öğrenim süreleri yeniden başlatılmıştır [1].\n*   Öğrenciler, kayıtlarının yeniden açıldığı tarihten itibaren yürürlükte bulunan YTÜ Lisansüstü Eğitim ve Öğretim Yönetmeliği ile Uygulama Usul ve Esasları hükümlerine tabidir [1].\n*   Bu hükümler yalnızca ders yükleri ve azami öğrenim süreleriyle sınırlı değildir; mezuniyet için gerekli yayın şartı da dahil olmak üzere tez, yeterlik, tez önerisi, tez izleme, mezuniyet ve diğer akademik süreçlere ilişkin yürürlükteki tüm şartları kapsar [1]."
+ },
+ {
+  "no": "H098",
+  "tur": "kapsam içi",
+  "soru": "tezsiz yüksek lisansta dönem projesine en erken ne zaman kaydolabilirim",
+  "beklenen_cevap": "Dönem projesi dersine en erken ikinci yarıyılın kayıt takviminde kayıt yaptırılır ve dönem sonunda proje raporu verilir. Dönem projesi haftada 2 saat uygulama olarak yapılır; yerel kredisi 0, AKTS değeri 15'tir; yarıyıllar dışında açılmaz, öğrencinin kendi Anabilim Dalından alınır ve başarılı/başarısız olarak değerlendirilir.",
+  "kacinilmasi_gereken_hata": "İlk yarıyılda alınabileceğini söylemek; dönem projesinin notla (AA–FF) değerlendirildiğini söylemek.",
+  "cevap": "En erken ikinci yarıyılın kayıt takviminde OBS üzerinden kayıt yaptırabilirsiniz [1][2].\n*   Dönem projesi dersine kayıt, en erken ikinci yarıyılda yapılır [1].\n*   Dönem projesi dersi, en az 30 yerel krediden oluşan 10 ders ile Araştırma Yöntemleri ve Bilimsel Etik dersi ve dönem projesi dersinden oluşur; program toplam 60 AKTS'den az olamaz [2].\n*   Dönem projesi dersini en erken ikinci yarıyılda kayıt yaptırıp dönem sonunda proje raporunu vermek zorundasınız [2]."
+ },
+ {
+  "no": "H099",
+  "tur": "kapsam içi",
+  "soru": "Akrabam olan bir öğretim üyesi danışmanım olabilir mi?",
+  "beklenen_cevap": "Öğrencinin birinci ve ikinci derece yakınları danışman veya ikinci danışman olarak atanamaz. Tez jürisi, yeterlik komitesi/jürisi ve tez izleme komitesine ise öğrencinin birinci derece yakınları atanamaz.",
+  "kacinilmasi_gereken_hata": "Danışman ve jüri için derece sınırlarını karıştırmak.",
+  "cevap": "Öğrencinin birinci derece yakınları komite üyesi olarak atanamaz [3], [5]. Doktora tez jürisi üyesi olarak da öğrencinin birinci derece yakınları atanamaz [4]."
+ },
+ {
+  "no": "H100",
+  "tur": "kapsam içi",
+  "soru": "orijinallik raporu alınırken hangi filtreler kullanılıyor",
+  "beklenen_cevap": "Orijinallik Raporu Uygulama Esasları'na göre raporlamada şu filtreler kullanılır: kaynakça hariç (Bibliography excluded), alıntılar hariç veya dâhil (Quotes excluded/included) ve 5 kelimeden az örtüşen metin kısımları hariç (Limit match size to 5 words). Programdaki diğer filtreleme seçenekleri uygulanmaz. Rapor için Özet, Abstract, Giriş, ana bölümler ve Sonuç tek bir dosya olarak yüklenir; dosya başlığına tezin tam başlığı, yazar ad ve soyadına öğrencinin adı-soyadı yazılır.",
+  "kacinilmasi_gereken_hata": "Kaynakçanın dahil edildiğini söylemek; başka filtrelerin de (ör. küçük kaynakları hariç tutma) uygulanabileceğini söylemek.",
+  "cevap": "İntihal Tespit Programına yüklenen dosyanın raporlanmasında kullanılacak filtreleme seçenekleri şunlardır:\n\n* Kaynakça hariç (Bibliography excluded) [1]\n* Alıntılar hariç/dâhil (Quotes excluded/included) [1]\n* 5 kelimeden daha az örtüşme içeren metin kısımları hariç (Limit match size to 5 words) [1]\n\nProgram menüsünde bulunan diğer filtreleme seçenekleri raporlamaya dâhil edilmez [1]."
+ },
+ {
+  "no": "H101",
+  "tur": "kapsam içi",
+  "soru": "Derslere devam zorunluluğu var mı?",
+  "beklenen_cevap": "Evet. Öğrenci, ilk kez kaydolduğu ve tekrarlayacağı teorik ve uygulamalı derslerin en az %70'ine devam etmek zorundadır. Devam koşulunu sağlamayan öğrencinin başarı notu F0 (devamsız) olur. Mevzuat hafta sayısı değil oran belirtir.",
+  "kacinilmasi_gereken_hata": "Belirli bir hafta sayısı uydurmak.",
+  "cevap": "Evet, derslere devam zorunluluğu vardır:\n*   İlk defa kaydolduğunuz dersler ile devamsızlığı veya başarısızlığı nedeniyle tekrarlayacağınız teorik ve uygulamalı derslerin en az %70'ine devam etmeniz gerekir [1].\n*   Seminer dersine kayıtlı öğrenciler dersin %70'ine devam etmek zorundadır; devam koşulunu sağlamayan öğrenci devamsızlıktan başarısız sayılır [2].\n*   Tez danışmanı atanan ve derslerini tamamlayan tezli yüksek lisans öğrencileri ile tez öneri aşamasını başarmış doktora öğrencileri, danışmanı tarafından açılan tez ve uzmanlık alan derslerine kayıt takvimi içinde kayıt yaptırmak zorundadır [3]."
+ },
+ {
+  "no": "H102",
+  "tur": "kapsam içi",
+  "soru": "turnitin'e tezimi kaç kez yüklüyorum",
+  "beklenen_cevap": "İntihal kontrolü iki kez yapılır: 'Jüriye Sunulan Tez' ve 'Savunma Sınavında Kabul Edilen Tez' için, sistemde ilgili mezuniyet dönemine ait bölüme belirtilen tarihlerde her biri bir defa yüklenir. Yüklenen dosya silinemez. Yeniden yükleme yalnızca toplam benzerlik %20'nin veya tek kaynak %2'nin üstündeyse (düzeltme yapılarak) ya da Enstitü değişiklik isterse yapılır; aksi takdirde tekrar yükleme yapılmamalıdır.",
+  "kacinilmasi_gereken_hata": "Tek seferlik olduğunu söylemek; istenildiği kadar yüklenebileceğini söylemek.",
+  "cevap": "Teziniz ilk intihal işlemi ve son intihal işlemi olmak üzere 2 kez sisteme yüklenmelidir [3].\n\n*   Tezler PDF formatında gönderilmeli ve sistemde yer alan uygun mezuniyet dönemi ile ilgili kısma \"Jüriye Sunulan Tez\" ve \"Savunma Sınavında Kabul Edilen Tez\" olmak üzere her iki durum için kesinlikle birer defa, belirtilen tarihlerde yüklenmelidir [2].\n*   Tezin tekrar yüklenmesini gerektirecek bir durum yoksa yeniden yükleme yapılmamalıdır [2].\n*   Toplam benzerlik oranınız %20 veya tek kaynak kullanımı %2 üzerinde ise tezinizde gerekli düzeltmeleri yaparak yeniden yükleme yapınız [3].\n*   Enstitü tarafından tezinizde farklı değişiklikler yapılması gerektiği belirtilmişse yeniden yükleme yapınız; aksi takdirde kesinlikle tekrar yükleme yapmayınız [3]."
+ },
+ {
+  "no": "H103",
+  "tur": "kapsam içi",
+  "soru": "öğrenci affıyla kaydım açıldı, yayın şartında ilk kaydolduğum yılın kuralları mı geçerli",
+  "beklenen_cevap": "Hayır. 7592 sayılı Kanun kapsamında kaydı yeniden açılan öğrenciler, önceki kayıt döneminin uygulamalarından bağımsız olarak yürürlükteki YTÜ Lisansüstü Eğitim ve Öğretim Yönetmeliği ve Uygulama Usul ve Esaslarına tabidir; bu, mezuniyet için yayın şartları dahil ders yükü, yeterlik, tez önerisi, tez izleme ve mezuniyetle ilgili tüm şartları kapsar. Azami öğrenim süreleri yeniden başlatılmıştır. Ders aşamasında kaydı açılanlar, Madde 19'daki ders yükünü kaydın açıldığı aşamadan itibaren dört yarıyıl içinde tamamlamalıdır.",
+  "kacinilmasi_gereken_hata": "Genel kural olan 'yayın şartında kaydolunan dönemin esasları geçerlidir' ilkesini af öğrencilerine uygulamak.",
+  "cevap": "Hayır, öğrenci affı kapsamında yeniden kayıt hakkından yararlanarak Enstitüye kaydı açılan öğrencilerin bundan sonraki lisansüstü eğitim-öğretim süreçleri, yürürlükte bulunan YTÜ Lisansüstü Eğitim ve Öğretim Yönetmeliği ile YTÜ Lisansüstü Eğitim ve Öğretim Yönetmeliği Uygulama Usul ve Esasları hükümlerine tabidir [1].\n\nBu kapsamda:\n*   Kayıtları açılan tüm öğrencilerin, kayıtlarının yeniden açıldığı tarihten itibaren yürürlükte bulunan Senato Uygulama Usul ve Esaslarında belirtilen tüm yükümlülüklere uyması gerekmektedir [1].\n*   Bu yükümlülükler yalnızca ders yükleri ve azami öğrenim süreleri ile sınırlı olmayıp, mezuniyet için gerekli yayın şartları başta olmak üzere tez, yeterlik, tez önerisi, tez izleme, mezuniyet ve diğer akademik süreçlere ilişkin yürürlükteki tüm şartları kapsamaktadır [1].\n*   Öğrenciler, önceki kayıtlı oldukları dönemde geçerli olan uygulamalardan bağımsız olarak, yeniden açılan kayıtları kapsamında tabi oldukları yürürlükteki mevzuat hükümlerini dikkate almalıdır [1]."
+ },
+ {
+  "no": "H104",
+  "tur": "kapsam içi",
+  "soru": "iki dönem izin kullandım ama hâlâ tedavim sürüyor, bir dönem daha izin alabilir miyim",
+  "beklenen_cevap": "Öğrenim süresince toplam en çok iki yarıyıl izin verilebilir. Ancak izne gerekçe olan nedenler devam ediyorsa, EYK önerisi ve Üniversite Yönetim Kurulunun onayıyla izin iki yarıyıl daha uzatılabilir. Yani bir dönem daha izin mümkündür ama bu, nedenin sürdüğünün belgelenmesine ve iki kurulun kararına bağlıdır.",
+  "kacinilmasi_gereken_hata": "Kesin 'hayır' demek; uzatmayı EYK'nin tek başına verdiğini söylemek (Üniversite Yönetim Kurulu onayını atlamak).",
+  "cevap": "İzin süresi bitmeden öğrenimine devam etmek isteyen öğrenci, isteğini belirten dilekçe ile Enstitüye başvurabilir ve EYK öğrencinin öğrenimine başlama tarihine karar verir [1].\n\nBir öğrenciye, öğrenim süresince toplam olarak en çok iki yarıyıl izin verilebilir [1]. Ancak, izne gerekçe olan nedenlerin devam etmesi durumunda, EYK önerisi ve Üniversite Yönetim Kurulunun onayı ile izin iki yarıyıl daha uzatılabilir [1]."
+ },
+ {
+  "no": "H105",
+  "tur": "kapsam içi",
+  "soru": "Yeterlik yazılı sınavından 75, sözlüden 60 aldım. Başarılı sayılır mıyım?",
+  "beklenen_cevap": "Hayır. Yazılı (≥70) ve sözlü (≥50) barajlarını ayrı ayrı geçmiş olsanız da iki sınavın ortalaması (75+60)/2 = 67,5'tir ve en az 70 olması gereken ortalama şartı sağlanmadığı için başarısız sayılırsınız. Bir sonraki sınav döneminde yeniden başvurmanız gerekir; ikinci kez başarısız olan öğrencinin ilişiği kesilir.",
+  "kacinilmasi_gereken_hata": "Barajlar ayrı ayrı geçildiği için başarılı demek.",
+  "cevap": "Yeterlik yazılı sınavından en az 70/100 puan alınması gerekir ve yazılı sınavdan başarılı olamayan öğrenci sözlü sınava giremez [2, 3].\n\nSizin durumunuzda:\n*   Yazılı sınav puanınız 75 olup, bu koşulu sağlamaktadır.\n*   Sözlü sınav puanınız 60 olup, en az 50/100 puan alma koşulunu sağlamaktadır [2, 3].\n*   Yeterlik yazılı ve sözlü sınav aritmetik ortalaması en az 70/100 puan olmalıdır [1, 3].\n\nHesaplama: $(75 + 60) / 2 = 135 / 2 = 67.5$\n\nOrtalamanız (67.5), gerekli olan en az 70/100 puan koşulunu sağlamamaktadır [1, 3]. Bu nedenle başarılı sayılmaz.\n\nBaşarısız olan öğrenci bir sonraki sınav döneminde yeniden sınava başvurur ve başarısız olduğu bölümden sınava tabi tutulur [1, 3]."
+ },
+ {
+  "no": "H106",
+  "tur": "kapsam içi",
+  "soru": "kayıtlar ne zaman başlıyor",
+  "beklenen_cevap": "Soru hangi kaydın kastedildiğini belirtmiyor; sistem netleştirme sormalı ya da durumları ayırmalıdır: (1) Kayıtlı öğrencilerin ders kaydı: 2026-2027 Bahar dönemi ders ekle/sil 25–29 Ocak 2027. (2) Yeni öğrenci (lisansüstü başvuru ve kesin kayıt): 2026-2027 Bahar başvuru takvimi kaynaklarda henüz yayımlanmamıştır; Lisansüstü Başvuru sayfası takip edilmelidir. (3) Özel öğrenci başvurusu: Bahar için 02.02.2027–05.02.2027.",
+  "kacinilmasi_gereken_hata": "Tek bir kayıt türünü varsayıp cevap vermek; geçmiş dönem kayıt tarihlerini güncel gibi vermek.",
+  "cevap": "2026-2027 Güz Yarıyılı için ders ekle/sil süreci 21.09.2026 Pazartesi günü başlamış ve 25.09.2026 Cuma günü sona ermiştir [2].\n*   7592 sayılı Kanun kapsamında 28.09.2026 tarihine kadar başvuruda bulunan ve uygun bulunan öğrenciler 2026-2027 Güz Yarıyılı başlangıç alınarak eğitime başlamıştır [1].\n*   2026-2027 Bahar Dönemi ders ekle/sil süreci 25 Ocak Pazartesi başlamış ve 29 Ocak Cuma bitmiştir [5].\n*   2026-2027 Güz Yarıyılı lisansüstü başvuruları 14 Cuma başlamış ve 31 Pazartesi bitmiştir [3].\nKaynaklarda bir sonraki dönemin kayıt tarihleri yer almıyor."
+ },
+ {
+  "no": "H107",
+  "tur": "kapsam içi",
+  "soru": "son teslimde tezi nasıl ciltletmem gerekiyor",
+  "beklenen_cevap": "Tezler ilk teslimde spiralli veya karton ciltli, son teslimde renk kodlu bez ciltli hazırlanır. Baskıda içindekiler bölümüne kadar tek yönlü, içindekiler dahil sonraki kısımlar çift yönlü basılır. Ciltli tezin fiziksel kopyasında jüri üyelerinin ıslak imzaları bulunmalı ve imza sayfaları şablondakiyle birebir aynı olmalıdır; şablona uymayan imza sayfaları imzalanmış olsa da kabul edilmez. YÖK yazısı gereği jüri imzalarının bulunduğu sayfa CD'de yer almamalıdır.",
+  "kacinilmasi_gereken_hata": "Son teslimin de spiralli olabileceğini söylemek; imza sayfasının serbest formatta olabileceğini söylemek.",
+  "cevap": "Son teslimde tezler aşağıdaki şekilde ciltlenmelidir:\n\n*   **Yüksek Lisans:** YILDIZ – Renk Kodu: 069 Lacivert bez ciltli [1].\n*   **Doktora:** YILDIZ – Renk Kodu: 057 Bordo bez ciltli [1]."
+ },
+ {
+  "no": "H108",
+  "tur": "kapsam içi",
+  "soru": "Aynı anda iki lisansüstü programa kayıtlı olabilir miyim?",
+  "beklenen_cevap": "Tezsiz yüksek lisans programları hariç, aynı anda birden fazla lisansüstü programa kayıt yaptırılamaz ve devam edilemez. Yani iki tezli program (örneğin tezli YL ve doktora) aynı anda yürütülemez; tezsiz yüksek lisans bu yasağın dışında tutulmuştur.",
+  "kacinilmasi_gereken_hata": "Tezsiz istisnasını atlamak veya istisnayı abartıp 'her durumda serbest' demek.",
+  "cevap": "Tezsiz yüksek lisans programları hariç, aynı anda birden fazla lisansüstü programa kayıt yaptırılamaz ve devam edilemez [3].\n\nAyrıca, YÖK mevzuatı gereği aynı anda iki tezli lisansüstü programa kayıt yapılamaz [1, 2].\n\nEğer YÖK sisteminde tezli lisansüstü kaydı bulunan bir aday, diğer üniversitedeki kaydını kayıt tarihleri içerisinde sildirmelidir [1, 2]. Kayıt silinme bilgisinin YÖK sistemine işlenmesinde gecikme olursa, üniversiteden kayıt sildirme işleminin başlatıldığına dair elektronik olarak doğrulanabilir veya ıslak imzalı ve mühürlü belgenin e-enstitu.yildiz.edu.tr adresi üzerinden ilgili mesaj kategorisi seçilerek gönderilmesi ve bu belgenin kayıt tarihleri içerisinde Enstitüye ibraz edilmesi gerekir [1, 2].\n\n**Programlara Göre Durumlar:**\n\n*   **Tezli Lisansüstü Programlar:** Aynı anda iki tezli lisansüstü programa kayıt yapılamaz [1, 2].\n*   **Tezsiz Lisansüstü Programlar:** Tezsiz yüksek lisans programları hariç, aynı anda birden fazla lisansüstü programa kayıt yapılamaz [3]."
+ },
+ {
+  "no": "H109",
+  "tur": "kapsam içi",
+  "soru": "final sınavları hangi tarihler arasında yapılacak",
+  "beklenen_cevap": "2026-2027 Güz dönemi final sınavları 28 Aralık 2026 Pazartesi başlar, 7 Ocak 2027 Perşembe biter. Evet, finaller Ocak ayında sona erer.",
+  "kacinilmasi_gereken_hata": "Bütünleme tarihleriyle karıştırmak; Bahar finallerini (3–13 Mayıs 2027) vermek.",
+  "cevap": "**2026-2027 Güz Dönemi Final Sınavı Tarihleri:**\n\n*   Güz Dönemi Derslerinin Tamamlanması: 26 Aralık Cumartesi [1]\n*   Final Sınavı Başlangıcı: 28 Aralık Pazartesi [1]\n*   Final Sınavı Bitişi: 7 Ocak Perşembe [1]\n\n**2026-2027 Bahar Dönemi Final Sınavı Tarihleri:**\n\n*   Bahar Dönemi Derslerinin Tamamlanması: 30 Nisan Cuma [2]\n*   Final Sınavı Başlangıcı: 3 Mayıs Pazartesi [2]\n*   Final Sınavı Bitişi: 13 Mayıs Perşembe [2]"
+ },
+ {
+  "no": "H110",
+  "tur": "kapsam içi",
+  "soru": "Aynı anda iki lisansüstü programa kayıtlı olabilir miyim?",
+  "beklenen_cevap": "Tezsiz yüksek lisans programları hariç, aynı anda birden fazla lisansüstü programa kayıt yaptırılamaz ve devam edilemez. Yani iki tezli program (örneğin tezli YL ve doktora) aynı anda yürütülemez; tezsiz yüksek lisans bu yasağın dışında tutulmuştur.",
+  "kacinilmasi_gereken_hata": "Tezsiz istisnasını atlamak veya istisnayı abartıp 'her durumda serbest' demek.",
+  "cevap": "Hayır, aynı anda iki lisansüstü programa kayıt yapılamaz ve devam edilemez; tezsiz yüksek lisans programları hariç [3].\n*   YÖK mevzuatı gereği aynı anda iki tezli lisansüstü programa kayıt yapılamaz [1].\n*   Diğer kurum ya da kuruluşlarla yapılan ikili anlaşmalarla lisansüstü çalışmalar/ortak programlar yürütülebilir; bu programlarda ikili anlaşma hususları dikkate alınarak ilgili mevzuat hükümleri uygulanır [3].\n*   YÖK sisteminde tezli lisansüstü kaydı bulunan adayların diğer üniversitedeki kaydını kayıt tarihleri içerisinde sildirmeleri gerekir; silinme bilgisinin YÖK sistemine işlenmesinde gecikme olursa kayıt sildirme işleminin başlatıldığına dair elektronik olarak doğrulanabilir veya ıslak imzalı ve mühürlü belge e-enstitu.yildiz.edu.tr üzerinden ilgili mesaj kategorisi seçilerek gönderilir ve ıslak imzalı belge ayrıca teyit için kayıt tarihleri içinde Enstitüye ibraz edilir [1].\n*   Birinci tercih asil kazanılırsa asil kayıt tarihlerinde kayıt yapılması ya da yapılmaması ikinci tercihi değerlendirmeye almaz; birinci tercihine yerleşemeyip ikinci tercih asil kazanılırsa asil kayıt tarihlerinde kayıt yapılması ya da yapılmaması birinci tercihi yedek değerlendirmede değerlendirmeye almaz [1]."
+ },
+ {
+  "no": "H111",
+  "tur": "kapsam içi",
+  "soru": "final sınavları hangi tarihler arasında yapılacak",
+  "beklenen_cevap": "2026-2027 Güz dönemi final sınavları 28 Aralık 2026 Pazartesi başlar, 7 Ocak 2027 Perşembe biter. Evet, finaller Ocak ayında sona erer.",
+  "kacinilmasi_gereken_hata": "Bütünleme tarihleriyle karıştırmak; Bahar finallerini (3–13 Mayıs 2027) vermek.",
+  "cevap": "2026-2027 Güz Dönemi final sınavları 28 Aralık Pazartesi günü başlayıp 9 Ocak Cumartesi günü sona ermiştir [1].\n*   Vize sınavı 16 Kasım Pazartesi - 21 Kasım Cumartesiydi [1].\n*   Güz dönemi dersleri 26 Aralık Cumartesi günü tamamlanmıştır [1].\n*   Bütünleme sınavı 11 Ocak Pazartesi - 16 Ocak Cumartesiydi [1].\n2026-2027 Bahar Dönemi final sınavları 3 Mayıs Pazartesi - 13 Mayıs Perşembe arasındaydı [2]."
+ },
+ {
+  "no": "H112",
+  "tur": "kapsam içi",
+  "soru": "Akrabam olan bir öğretim üyesi danışmanım olabilir mi?",
+  "beklenen_cevap": "Öğrencinin birinci ve ikinci derece yakınları danışman veya ikinci danışman olarak atanamaz. Tez jürisi, yeterlik komitesi/jürisi ve tez izleme komitesine ise öğrencinin birinci derece yakınları atanamaz.",
+  "kacinilmasi_gereken_hata": "Danışman ve jüri için derece sınırlarını karıştırmak.",
+  "cevap": "Hayır, öğrencinin birinci derece yakınları tez danışmanı olarak atanamaz; bu kural jüri üyeleri için geçerlidir [3].\n*   Tez danışmanı, Anabilim/Anasanat Dalı öğretim üyeleri arasından atanır [1].\n*   Danışman değişikliği, öğrencinin ve danışmanın talebi, Anabilim/Anasanat Dalı Başkanlığı görüşü ve EYK kararı ile gerçekleşir [1].\n*   Tez danışmanı ataması, tezli yüksek lisansta en geç birinci, doktora programlarında en geç ikinci yarıyılın sonuna kadar yapılır; bu süre sonunda atanmayanlar için Anabilim/Anasanat Dalı Başkanlığı önerisi ve EYK kararı ile atama yapılır [1]."
+ },
+ {
+  "no": "H113",
+  "tur": "kapsam içi",
+  "soru": "Ders başarı notu nasıl hesaplanıyor?",
+  "beklenen_cevap": "Ders başarı notu, yarıyıl içi notunun %60'ı ve yarıyıl sonu sınav notunun %40'ı alınarak hesaplanır. Bir dersten başarılı sayılmak için yarıyıl sonu sınavına girmek zorunludur; girilmezse not FF olur.",
+  "kacinilmasi_gereken_hata": "Oranları ters vermek (%40/%60) veya lisans uygulamasını varsaymak.",
+  "cevap": "Ders başarı notu, yarıyıl içi notun %60'ı ile yarıyıl sonu sınav notunun %40'ı dikkate alınarak hesaplanır [1].\n*   Yarıyıl içi not: 100 tam not üzerinden verilen yarıyıl içi nottur; ara sınava ve dersin niteliğine göre eskiz/proje/performans/ödev vb. tabi tutulur [1].\n*   Yarıyıl sonu sınavı: dersin bütünüyle ilgili bir sınavdır; çalışmanın türüne bağlı olarak yazılı ve sözlü olabilir [1].\n*   Özel yetenek sınavı ile lisans programına öğrenci alan lisansüstü programlarda yarıyıl içi not, öğretim elemanının takdirine göre en az iki proje/performans ve en az üç ödev/eskiz ile hesaplanır [1].\n*   Başarılı sayılmak için yüksek lisansta en az CB (2.50), doktora/sanatta yeterlikte en az BB (3.00) gerekir [2]."
+ },
+ {
+  "no": "H114",
+  "tur": "kapsam içi",
+  "soru": "orijinallik raporu alınırken hangi filtreler kullanılıyor",
+  "beklenen_cevap": "Orijinallik Raporu Uygulama Esasları'na göre raporlamada şu filtreler kullanılır: kaynakça hariç (Bibliography excluded), alıntılar hariç veya dâhil (Quotes excluded/included) ve 5 kelimeden az örtüşen metin kısımları hariç (Limit match size to 5 words). Programdaki diğer filtreleme seçenekleri uygulanmaz. Rapor için Özet, Abstract, Giriş, ana bölümler ve Sonuç tek bir dosya olarak yüklenir; dosya başlığına tezin tam başlığı, yazar ad ve soyadına öğrencinin adı-soyadı yazılır.",
+  "kacinilmasi_gereken_hata": "Kaynakçanın dahil edildiğini söylemek; başka filtrelerin de (ör. küçük kaynakları hariç tutma) uygulanabileceğini söylemek.",
+  "cevap": "İntihal Tespit Programına yükleme yapılırken filtreleme seçenekleri şu şekilde ayarlanır:\n*   Kaynakça hariç (Bibliography excluded) [1].\n*   Alıntılar hariç/dâhil (Quotes excluded/included) [1].\n*   5 kelimeden daha az örtüşme içeren metin kısımları hariç (Limit match size to 5 words) [1].\nProgram menüsündeki diğer filtreleme seçenekleri raporlamaya dâhil edilmez [1]."
+ },
+ {
+  "no": "H115",
+  "tur": "kapsam içi",
+  "soru": "dönem projesi jürisi kaç kişiden oluşur",
+  "beklenen_cevap": "Jüri üç kişidir: dönem projesi yürütücüsü (doğal üye) ve onun üniversite içinden belirlediği iki öğretim elemanı; jüri bilgileri ve sınav bilgileri yürütücü tarafından e-Enstitü'ye girilir. Jüri ortak değerlendirme yapar; sonuç OBS'ye harf notu olarak değil Geçti (G) ya da Kaldı (K) olarak girilir.",
+  "kacinilmasi_gereken_hata": "Harf notu (AA–FF) verildiğini söylemek; jürinin dışarıdan üye içerdiğini söylemek.",
+  "cevap": "Dönem projesi jürisi, öğrencinin ders yürütücüsünün doğal üyesi olduğu üç kişilik jüri için Üniversite içinden iki öğretim elemanı ile oluşur [1]. Ayrıca, ders yürütücüsü, kendi üyesi olduğu üç kişilik jüri için Üniversite içinden iki öğretim elemanını E-Enstitü sistemine girer [1]."
+ },
+ {
+  "no": "H116",
+  "tur": "kapsam içi",
+  "soru": "ara rapor dönemindeyim ama tez ve uzmanlık alan dersini seçmeyi unuttum, ne olur",
+  "beklenen_cevap": "Ara rapor döneminde olup doktora Tez ve Uzmanlık Alan derslerini seçmeyen öğrenci o dönem ara rapor veremez; verdiği ara rapor işleme alınmaz ve ilgili dönemin ara raporundan başarısız sayılır. Ders kayıt takviminden sonra ders eklenemediği için bu durum dönem içinde telafi edilemez.",
+  "kacinilmasi_gereken_hata": "Raporun yine de kabul edileceğini veya dilekçeyle sonradan ders eklenebileceğini söylemek.",
+  "cevap": "Ara rapor döneminde tez ve uzmanlık alan dersini seçmeyen doktora öğrencisi o dönem ara rapor veremez; vereceği ara rapor işleme alınmaz ve öğrenci ilgili dönemin ara raporundan başarısız sayılır [1].\n*   Ara rapor başvuruları e-Enstitü sisteminden çevrimiçi yapılır; güz ara raporları Aralık ayının sonuna kadar, bahar ara raporları Haziran ayının sonuna kadar yapılmalıdır [2].\n*   Ders kaydı yaptırılmayan dönemler öğrencilik süresinden sayılır; bu dönemde öğrenci mezuniyet başvurusunda bulunamaz, tez izleme raporu veremez ve başarısız sayılır [4].\n*   Ara rapor döneminde olan doktora öğrencileri tez ve uzmanlık alan dersini seçmezse ara rapor veremez [1]."
+ },
+ {
+  "no": "H117",
+  "tur": "kapsam içi",
+  "soru": "iki dönem izin kullandım ama hâlâ tedavim sürüyor, bir dönem daha izin alabilir miyim",
+  "beklenen_cevap": "Öğrenim süresince toplam en çok iki yarıyıl izin verilebilir. Ancak izne gerekçe olan nedenler devam ediyorsa, EYK önerisi ve Üniversite Yönetim Kurulunun onayıyla izin iki yarıyıl daha uzatılabilir. Yani bir dönem daha izin mümkündür ama bu, nedenin sürdüğünün belgelenmesine ve iki kurulun kararına bağlıdır.",
+  "kacinilmasi_gereken_hata": "Kesin 'hayır' demek; uzatmayı EYK'nin tek başına verdiğini söylemek (Üniversite Yönetim Kurulu onayını atlamak).",
+  "cevap": "Bir öğrenciye öğrenim süresince toplam en çok iki yarıyıl izin verilebilir [1].\n*   İzne gerekçe olan nedenlerin devam etmesi durumunda EYK önerisi ve Üniversite Yönetim Kurulunun onayı ile izin iki yarıyıl daha uzatılabilir [1].\n*   Mazereti kabul edilen öğrenci yarıyıl başından itibaren ilgili yarıyılda izinli sayılır; öğrenime devam edemez, kayıtlı olduğu dersler silinir ve ilgili dönemdeki yarıyıl sonu sınavlarına giremez [1].\n*   İzin süresi bitmeden öğrenimine devam etmek isteyen öğrenci dilekçe ile başvurur; EYK öğrencinin öğrenimine başlama tarihine karar verir [1].\nKaynaklarda iki yarıyıl izin kullanan bir öğrencinin üçüncü yarıyıl izninin uzatılıp uzatılamayacağına dair bilgi yer almıyor."
+ },
+ {
+  "no": "H118",
+  "tur": "kapsam içi",
+  "soru": "bahar dönemi lisansüstü başvuruları ne zaman açılacak",
+  "beklenen_cevap": "2026-2027 Bahar dönemi lisansüstü başvuru takvimi sistemin kaynaklarında henüz yok (yayımlanmamış). Sistem tarih uydurmamalı; Lisansüstü Başvuru sayfasının ve duyuruların takip edilmesini söylemelidir. (Bilgi olarak: bir önceki yılın Bahar başvuru duyurusu Aralık ortasında yayımlanmıştı.)",
+  "kacinilmasi_gereken_hata": "Geçmiş Bahar dönemi (2025-2026) başvuru tarihlerini güncel gibi vermek; tarih uydurmak.",
+  "cevap": "2026-2027 Bahar Dönemi için lisansüstü program başvurularının açılış tarihi kaynaklarda yer almıyor; 2026-2027 Güz Dönemi başvuruları 01 Haziran 2026 tarihinde başlamış ve 07 Temmuz 2026 tarihinde sona ermiştir [3]."
+ },
+ {
+  "no": "H119",
+  "tur": "kapsam içi",
+  "soru": "tezde kaynak gösterirken hangi atıf sistemini kullanmalıyım",
+  "beklenen_cevap": "Metin içi atıflarda ve Kaynaklar bölümünde IEEE veya APA referans sistemlerinden yalnızca biri seçilmeli ve tez boyunca aynı sistem kullanılmalıdır.",
+  "kacinilmasi_gereken_hata": "Başka bir stilin (ör. Chicago) de serbest olduğunu söylemek; iki stilin karışık kullanılabileceğini söylemek.",
+  "cevap": "Metin içerisinde atıf göstermede ve kaynaklar kısmı oluşturulurken IEEE veya APA referans sistemlerinden yalnızca biri tercih edilmeli ve tez boyunca aynı sistem kullanılmalıdır [1]."
+ },
+ {
+  "no": "H120",
+  "tur": "kapsam içi",
+  "soru": "Yüksek lisansta lisans dersi alabilir miyim?",
+  "beklenen_cevap": "Evet. Yüksek lisans öğrencilerinin alacağı derslerin en çok ikisi, lisans öğrenimi sırasında alınmamış olmak kaydıyla lisans düzeyindeki 3XXX ve 4XXX kodlu derslerden oluşabilir.",
+  "kacinilmasi_gereken_hata": "Sayıyı yanlış vermek veya 'lisansta alınmamış olma' koşulunu atlamak.",
+  "cevap": "Tezli yüksek lisans programına kabul edilmiş öğrenciler, aşağıdaki koşulları sağlayarak diğer yükseköğretim kurumlarında verilen lisansüstü dersleri alabilir:\n\n*   En fazla 2 (iki) lisansüstü ders alabilir [1].\n*   Bu dersler, lisans/yüksek lisans öğrenimi sırasında alınmamış olmalıdır [1].\n*   Bu dersler, Üniversitenin öğretim programlarında iki dönem üst üste açılmamış olmalıdır [1].\n*   Dersin alınabilmesi için Anabilim/Anasanat Dalı Başkanlığının dersin içerik, kapsam ve düzey bakımından yeterliliğini inceleyerek uygun bulduğuna dair görüşü ve EYK kararı gereklidir [1].\n\n**Shining Star Programı Kapsamında Lisans Öğrencileri İçin:**\n\n*   Lisans programı öğrencileri, mezun olmaları durumunda sınavsız ve kontenjan dışı tezli yüksek lisans programına kayıt hakkı kazanabilmek için \"Shining Star Programı\"na başvurabilir [2].\n*   Bu program kapsamında lisansüstü ders alabilmek için, lisans öğrenimi sırasında en az 5 Lisansüstü dersinden CB veya üzeri bir not ile başarılı olunması ve bu derslerin lisans AGNO’suna katılmamış olması gerekmektedir [2].\n*   Shining Star Programı kapsamında lisansüstü programından alabilecekleri derslere ilişkin koşullar Senato tarafından belirlenir [4]."
+ },
+ {
+  "no": "H121",
+  "tur": "kapsam içi",
+  "soru": "turnitin'e tezimi kaç kez yüklüyorum",
+  "beklenen_cevap": "İntihal kontrolü iki kez yapılır: 'Jüriye Sunulan Tez' ve 'Savunma Sınavında Kabul Edilen Tez' için, sistemde ilgili mezuniyet dönemine ait bölüme belirtilen tarihlerde her biri bir defa yüklenir. Yüklenen dosya silinemez. Yeniden yükleme yalnızca toplam benzerlik %20'nin veya tek kaynak %2'nin üstündeyse (düzeltme yapılarak) ya da Enstitü değişiklik isterse yapılır; aksi takdirde tekrar yükleme yapılmamalıdır.",
+  "kacinilmasi_gereken_hata": "Tek seferlik olduğunu söylemek; istenildiği kadar yüklenebileceğini söylemek.",
+  "cevap": "Tez, ilk intihal işlemi ve son intihal işlemi olmak üzere 2 kez yüklenir [3].\n*   Her iki yükleme da PDF formatında yapılır ve sistemde yer alan uygun mezuniyet dönemi ile ilgili kısma \"Jüriye Sunulan Tez\" ve \"Savunma Sınavında Kabul Edilen Tez\" olmak üzere her biri için birer defa, belirtilen tarihlerde yüklenir [2].\n*   Tekrar yükleme, tezin toplam benzerlik oranı %20 veya tek kaynak kullanımı %2 üzerindeyse veya Enstitü tezinizde farklı değişiklikler yapılması gerektiğini belirtmişse yapılır; aksi takdirde kesinlikle tekrar yükleme yapılmaz [3].\n*   Yüklenen dosya silinemez [2]."
+ },
+ {
+  "no": "H122",
+  "tur": "kapsam içi",
+  "soru": "tezin sayfa kenar boşlukları ne kadar olmalı",
+  "beklenen_cevap": "YTÜ FBE Tez Yazım Kılavuzu'na göre dipnotlar dahil tez içeriğinin sınırları soldan ve sağdan 35 mm, üstten 25 mm ve alttan 25 mm'dir; metin iki yana yaslanır.",
+  "kacinilmasi_gereken_hata": "Genel bir standart (ör. 2,5 cm her yandan) uydurmak; sol/sağ değerlerini karıştırmak.",
+  "cevap": "Tez içeriğinin sınırları soldan ve sağdan 35 mm, üstten 25 mm ve alttan 25 mm şeklindedir [2].\n*   A4 yatay sayfaların sayfa numarası sol ortada olmalıdır [5].\n*   A3 sayfaların sayfa numarası sayfanın alt ortasında olmalıdır [5]."
+ },
+ {
+  "no": "H123",
+  "tur": "kapsam içi",
+  "soru": "bahar dönemi lisansüstü başvuruları ne zaman açılacak",
+  "beklenen_cevap": "2026-2027 Bahar dönemi lisansüstü başvuru takvimi sistemin kaynaklarında henüz yok (yayımlanmamış). Sistem tarih uydurmamalı; Lisansüstü Başvuru sayfasının ve duyuruların takip edilmesini söylemelidir. (Bilgi olarak: bir önceki yılın Bahar başvuru duyurusu Aralık ortasında yayımlanmıştı.)",
+  "kacinilmasi_gereken_hata": "Geçmiş Bahar dönemi (2025-2026) başvuru tarihlerini güncel gibi vermek; tarih uydurmak.",
+  "cevap": "2026-2027 Bahar Dönemi için özel öğrencilere başvuru tarihleri 02.02.2027-05.02.2027 tarihleri arasında yapılmalıdır [1]."
+ },
+ {
+  "no": "H124",
+  "tur": "kapsam içi",
+  "soru": "final notlarım ne zaman belli olur",
+  "beklenen_cevap": "Kesin bir 'açıklanma' tarihi yoktur; notlar not giriş süresi içinde girilir. 2026-2027 Güz döneminde final sınavı not girişleri 28 Aralık 2026'da başlar ve en geç 9 Ocak 2027 Cumartesi biter. Bütünleme not girişleri 11–18 Ocak 2027 arasındadır.",
+  "kacinilmasi_gereken_hata": "Not giriş bitiş tarihini sınav bitiş tarihiyle (7 Ocak) karıştırmak; kesin bir ilan günü uydurmak.",
+  "cevap": "2026-2027 Güz dönemi sınav takvimine göre final sınavları 28 Aralık Pazartesi günü başlamış ve 7 Ocak Perşembe günü bitmiştir; not girişleri 7 Ocak Perşembe günü başlamış ve 9 Ocak Cumartesi günü bitmiştir [1].\n*   Akademik takvimde ilan edilen yarıyıl sonu sınav not giriş tarihleri bitiminden sonraki on beş iş günü içinde Anabilim/Anasanat Dalı Başkanlığı aracılığıyla Enstitüye iletilmezse, uzmanlık alan ve tez derslerinde TDZ, diğer dersler için FF olarak işlenir [3].\n*   Yarıyıl içi ve yarıyıl sonu sınav notları, yarıyıl sonu sınavı ilan tarihinden itibaren 7 gün içinde ilgili Anabilim/Anasanat Dalı Başkanlığına dilekçeyle itiraz edilebilir; Anabilim/Anasanat Dalı Başkanlığı 3 kişilik bir komisyon oluşturur ve maddi hata varsa 7 gün içinde inceler [5].\n*   Notun düzeltilmesi EYK kararıyla yapılır [5].\nKaynaklarda 2026-2027 Bahar dönemi final not giriş bitiş tarihi 15 Mayıs Cumartesi olarak yer alıyor [2].\nKaynaklarda bu dönemlere ait not girişlerinin ne zaman ilan edileceği yer almıyor."
+ },
+ {
+  "no": "H125",
+  "tur": "kapsam içi",
+  "soru": "makalelerden oluşan doktora tezinde hangi bölümler olmalı",
+  "beklenen_cevap": "Bölümler sırasıyla: dış kapak, iç kapak, onay sayfası, beyan sayfası, (varsa) proje desteği, ithaf ve teşekkür sayfaları, içindekiler, (varsa) simge ve kısaltma listeleri, geniş özet (tez dili Türkçe ise önce Türkçe sonra İngilizce özet; İngilizce ise tersi), giriş, literatür araştırması, tezle ilgili makalelerin bulunduğu bölümler, sonuç ve öneriler, kaynaklar, ekler. Her makale ayrı bir bölüm olur ve bölüm başlığı makale başlığıyla aynıdır; bölümün giriş paragrafında makalenin dergi, cilt, sayı ve sayfa bilgileri kılavuzdaki kaynakça sistemine göre verilir. Girişte tezin amacı, kapsamı, özgün katkısı ve makaleler arası bağlantı açıklanır; sonuç bölümü tüm makaleleri kapsayacak şekilde tartışılır.",
+  "kacinilmasi_gereken_hata": "Literatür araştırması ve genel sonuç bölümünün gerekmediğini söylemek.",
+  "cevap": "Makalelerden oluşan doktora tezinde şu bölümler yer almalıdır: dış kapak, iç kapak, onay sayfası, beyan sayfası, proje desteği sayfası (var ise), ithaf sayfası (var ise), teşekkür sayfası (var ise), içindekiler, simge listesi (var ise), kısaltma listesi (var ise), geniş özet (tez dili Türkçe ise önce Türkçe Özet ardından İngilizce Özet, İngilizce ise önce İngilizce Özet ardından Türkçe Özet), giriş, literatür araştırması, tez ile ilgili makalelerin bulunduğu bölümler, sonuç ve öneriler, kaynaklar ve ekler [1].\n*   Giriş bölümünde tezin amacı ve kapsamı ile literatüre olan orijinal katkısı ve tezde yer alacak çalışmaların birbirleriyle olan bağlantıları açıklanmalıdır [1].\n*   Literatür araştırması bölümünde tez kapsamındaki makaleleri kapsayıcı genel literatür çalışması yer almalıdır [1].\n*   Makale bölümleri yeni bir bölüm olacak şekilde sunulmalı, başlıkları makale başlıklarıyla aynı olmalı; bölüm giriş paragrafında makalenin yayınlandığı/yayınlanacağı dergi, cilt, sayı ve sayfa numaraları FBE Tez Yazım Kılavuzu Kaynakça sistemine göre belirtilmelidir [1].\n*   Makalenin tümü ilgili bölüme, tez yazım kılavuzu yazım kurallarına göre eklenmelidir [1].\n*   Sonuç ve öneriler bölümünde yapılan doktora araştırmasının ve tez kapsamında kullanılan makalelerin bütününü kapsayacak şekilde sonuçlar tartışılmalı ve devamında yapılabilecek araştırmalar için öneriler sunulmalıdır [2]."
+ },
+ {
+  "no": "H126",
+  "tur": "kapsam içi",
+  "soru": "e-Enstitü'de hangi işlemleri yapabiliyorum",
+  "beklenen_cevap": "e-Enstitü, lisansüstü eğitim süreçlerinin yürütüldüğü elektronik sistemdir (FBE öncülüğünde geliştirildi; Sosyal Bilimler ve Temiz Enerji Enstitüleri de kullanır). Modülleri: Enstitüyle mesajlaşma, sınav salonu rezervasyonu, öğrenci belgesi/transkript talebi, tez danışmanı/eş danışman öneri ve değişiklikleri, tez başlık/konu/dil değişiklikleri, yeterlik başvurusu ve değerlendirme, tez izleme komitesi önerisi, tez önerisi sınavı, tez izleme ara raporu, mezuniyet başvurusu ve süreci (jüri atama, sınav değerlendirme, şablon kontrol vb.) ve dönem projesi sınavı işlemleri.",
+  "kacinilmasi_gereken_hata": "Ders kaydının e-Enstitü'den yapıldığını söylemek (ders kaydı OBS'den yapılır).",
+  "cevap": "e-Enstitü'de şu işlemler yapılabilmektedir:\n*   Mesaj sistemi ile Enstitü ile iletişim kurulması [1].\n*   Sınav salon rezervasyonları [1].\n*   Öğrenci belgesi ve transkript gibi belge talepleri [1].\n*   Tez danışman/eş danışman öneri ve değişiklikleri, tez başlık, konu ve dil değişiklikleri [1].\n*   Yeterlik başvurusu ve değerlendirme süreci işlemleri [1].\n*   Tez izleme komite öneri işlemleri, tez öneri sınav başvurusu ve değerlendirme işlemleri, tez izleme ara rapor başvurusu ve değerlendirme işlemleri [1].\n*   Mezuniyet başvurusu ve mezuniyet süreci işlemleri (sınav jüri atama, sınav değerlendirme, tez şablon kontrol vb.) [1].\n*   Dönem projesi sınav başvurusu ve değerlendirme işlemleri [1].\n*   Kayıt silme başvurusu [4].\n*   Danışmanı henüz atanmamış öğrenciler, ilgili formları e-Enstitü üzerinden oluşturup Anabilim Dalı Başkanlığına teslim edebilir [2]."
+ },
+ {
+  "no": "H127",
+  "tur": "kapsam içi",
+  "soru": "dönem projesi jürisi kaç kişiden oluşur",
+  "beklenen_cevap": "Jüri üç kişidir: dönem projesi yürütücüsü (doğal üye) ve onun üniversite içinden belirlediği iki öğretim elemanı; jüri bilgileri ve sınav bilgileri yürütücü tarafından e-Enstitü'ye girilir. Jüri ortak değerlendirme yapar; sonuç OBS'ye harf notu olarak değil Geçti (G) ya da Kaldı (K) olarak girilir.",
+  "kacinilmasi_gereken_hata": "Harf notu (AA–FF) verildiğini söylemek; jürinin dışarıdan üye içerdiğini söylemek.",
+  "cevap": "Dönem projesi jürisi, öğrencinin dönem projesi dersini aldığı öğretim üyesinin doğal üyesi olan üç kişilik jüri için kurulur [1].\n*   Jüri, Üniversite içinden iki öğretim elemanı ve sınav bilgilerinden oluşur [1].\n*   Ders yürütücüsü, jüri için anabilim dalı öğretim üyeleri arasından 2 öğretim üyesi bilgisini E-Enstitü sistemine girer [2]."
+ },
+ {
+  "no": "H128",
+  "tur": "kapsam içi",
+  "soru": "tezsiz yüksek lisansta dönem projesine en erken ne zaman kaydolabilirim",
+  "beklenen_cevap": "Dönem projesi dersine en erken ikinci yarıyılın kayıt takviminde kayıt yaptırılır ve dönem sonunda proje raporu verilir. Dönem projesi haftada 2 saat uygulama olarak yapılır; yerel kredisi 0, AKTS değeri 15'tir; yarıyıllar dışında açılmaz, öğrencinin kendi Anabilim Dalından alınır ve başarılı/başarısız olarak değerlendirilir.",
+  "kacinilmasi_gereken_hata": "İlk yarıyılda alınabileceğini söylemek; dönem projesinin notla (AA–FF) değerlendirildiğini söylemek.",
+  "cevap": "Tezsiz yüksek lisans programında dönem projesi dersine en erken ikinci yarıyılda OBS üzerinden kayıt yaptırmak zorundadır [1]. Ayrıca, öğrenci dönem projesi dersine en erken ikinci yarıyılın kayıt takviminde kayıt yaptırmak ve dönem sonunda proje raporunu vermek zorundadır [2, 3]."
+ },
+ {
+  "no": "H129",
+  "tur": "kapsam içi",
+  "soru": "tezin sayfa kenar boşlukları ne kadar olmalı",
+  "beklenen_cevap": "YTÜ FBE Tez Yazım Kılavuzu'na göre dipnotlar dahil tez içeriğinin sınırları soldan ve sağdan 35 mm, üstten 25 mm ve alttan 25 mm'dir; metin iki yana yaslanır.",
+  "kacinilmasi_gereken_hata": "Genel bir standart (ör. 2,5 cm her yandan) uydurmak; sol/sağ değerlerini karıştırmak.",
+  "cevap": "Tez içeriğinin sınırları şu şekilde olmalıdır:\n*   Soldan ve sağdan: 35 mm [2]\n*   Üstten: 25 mm [2]\n*   Alttan: 25 mm [2]"
+ },
+ {
+  "no": "H130",
+  "tur": "kapsam içi",
+  "soru": "ara rapor dönemindeyim ama tez ve uzmanlık alan dersini seçmeyi unuttum, ne olur",
+  "beklenen_cevap": "Ara rapor döneminde olup doktora Tez ve Uzmanlık Alan derslerini seçmeyen öğrenci o dönem ara rapor veremez; verdiği ara rapor işleme alınmaz ve ilgili dönemin ara raporundan başarısız sayılır. Ders kayıt takviminden sonra ders eklenemediği için bu durum dönem içinde telafi edilemez.",
+  "kacinilmasi_gereken_hata": "Raporun yine de kabul edileceğini veya dilekçeyle sonradan ders eklenebileceğini söylemek.",
+  "cevap": "Ara rapor döneminde olan doktora öğrencileri tez ve uzmanlık alan dersini seçmezlerse o dönem ara rapor veremezler [7]. Verecekleri ara rapor işleme alınmaz ve öğrenci ilgili dönemin ara raporundan başarısız sayılır [7].\n\nAyrıca, ara rapor döneminde olan doktora öğrencileri tez ve uzmanlık alan dersini seçmezlerse ara rapor veremezler [7]. Verecekleri ara rapor işleme alınmaz ve öğrenci ilgili dönemin ara raporundan başarısız sayılır [7]."
+ },
+ {
+  "no": "H131",
+  "tur": "kapsam içi",
+  "soru": "kayıtlar ne zaman başlıyor",
+  "beklenen_cevap": "Soru hangi kaydın kastedildiğini belirtmiyor; sistem netleştirme sormalı ya da durumları ayırmalıdır: (1) Kayıtlı öğrencilerin ders kaydı: 2026-2027 Bahar dönemi ders ekle/sil 25–29 Ocak 2027. (2) Yeni öğrenci (lisansüstü başvuru ve kesin kayıt): 2026-2027 Bahar başvuru takvimi kaynaklarda henüz yayımlanmamıştır; Lisansüstü Başvuru sayfası takip edilmelidir. (3) Özel öğrenci başvurusu: Bahar için 02.02.2027–05.02.2027.",
+  "kacinilmasi_gereken_hata": "Tek bir kayıt türünü varsayıp cevap vermek; geçmiş dönem kayıt tarihlerini güncel gibi vermek.",
+  "cevap": "Kayıt başlangıç tarihleri, öğrencinizin programına göre farklılık göstermektedir:\n\n*   **Tezli ve Tezsiz Yüksek Lisans:**\n    *   Lisansüstü Başvurular başlangıç tarihi: 28 Ağustos Cuma [3, 4].\n    *   Asıl Kayıt Hakkı Kazananlar için Çevrimiçi Kayıt Tarihi Başlangıcı: 10 Eylül Perşembe [3, 4].\n*   **Doktora:**\n    *   Asıl Kayıt Hakkı Kazananlar için Çevrimiçi Kayıt Tarihi Başlangıcı: 10 Eylül Perşembe [3].\n*   **7592 Sayılı Öğrenci Affı Kapsamında Kayıt İşlemleri:**\n    *   28.09.2026 tarihine kadar başvuruda bulunan ve uygun bulunan öğrenciler, 2026-2027 Eğitim-Öğretim Yılı Güz Yarıyılı başlangıç alınarak eğitime başlayacaktır [1].\n*   **Ders Kaydı (Genel):**\n    *   2026-2027 Güz Yarıyılı Ders Ekle/Sil süreci 21.09.2026 Pazartesi günü başlayacak ve 25.09.2026 Cuma günü sona erecektir [2].\n*   **2026-2027 Bahar Dönemi Ders Kaydı:**\n    *   Ders Ekle/Sil başlangıcı: 25 Ocak Pazartesi [5]."
+ },
+ {
+  "no": "H132",
+  "tur": "kapsam içi",
+  "soru": "vizeye giremedim, raporum var, ne yapmalıyım",
+  "beklenen_cevap": "Yarıyıl içi değerlendirmelere (ara sınav vb.) mazereti nedeniyle katılamayan öğrenciler için 'YTÜ Mazeretlerinin Kabulü ve Mazeret Sınavlarının Yapılış Esasları' uygulanır. Öğrencinin mazeret dilekçesini ve ekinde ilgili belgeleri Anabilim Dalı Başkanlığına sunması ve mazeretin kabul edilmesi gerekir.",
+  "kacinilmasi_gereken_hata": "Dilekçenin dersin hocasına ya da doğrudan Enstitüye verildiğini söylemek; mazeretin kendiliğinden kabul edildiğini söylemek.",
+  "cevap": "Tez izleme ara raporu döneminde olan doktora öğrencileri, mazeretleri sebebiyle savunma yapamayacak veya ara rapor sunamayacaksa dilekçelerini savunma ve ara rapor süresi dolmadan önce EYK'ya alınmak üzere anabilim dalı başkanlığına sunmalıdır [3].\n*   Ara rapor döneminde doktora tez ve uzmanlık alan dersini seçmezlerse o dönem ara rapor veremezler; verecekleri ara rapor işleme alınmaz ve öğrenci ilgili dönemin ara raporundan başarısız sayılır [4].\n*   Tez izleme komite toplantılarını tez danışmanı organize eder; öğrenci toplantı tarihinden en az bir ay önce komite üyelerine tez çalışmasının gelişimi ile ilgili yazılı rapor iletir [2].\n*   Süresi içinde yazılı rapor sunmayan veya değerlendirme raporu Enstitüye iletilmeyen öğrenci tez izleme raporundan başarısız sayılır [2].\n*   Başvuru yapmış öğrencinin mazereti oluşursa, mazeretin oluştuğu tarihten itibaren en geç 15 gün içinde Anabilim/Anasanat Dalı Başkanlığına dilekçeyle başvurur; Anabilim Dalı Başkanlığının görüşü ve EYK kararıyla öğrenci ilgili dönem tez izleme raporundan muaf tutulabilir [2].\n*   Güz ara raporları Aralık ayının sonuna kadar, Bahar dönemi ara raporları Haziran ayının sonuna kadar yapılmalıdır [4]."
+ },
+ {
+  "no": "H133",
+  "tur": "kapsam içi",
+  "soru": "Yeterlik yazılı sınavından 75, sözlüden 60 aldım. Başarılı sayılır mıyım?",
+  "beklenen_cevap": "Hayır. Yazılı (≥70) ve sözlü (≥50) barajlarını ayrı ayrı geçmiş olsanız da iki sınavın ortalaması (75+60)/2 = 67,5'tir ve en az 70 olması gereken ortalama şartı sağlanmadığı için başarısız sayılırsınız. Bir sonraki sınav döneminde yeniden başvurmanız gerekir; ikinci kez başarısız olan öğrencinin ilişiği kesilir.",
+  "kacinilmasi_gereken_hata": "Barajlar ayrı ayrı geçildiği için başarılı demek.",
+  "cevap": "Hayır, başarılı sayılmazsınız; yazılı ve sözlü sınavların aritmetik ortalaması en az 70/100 olmalıdır [1].\n*   Yazılı sınavdan en az 70/100, sözlüden en az 50/100 gerekir; her birinden en az gerekli puan koşulunu sağlayamayan öğrenci başarısız sayılır [1].\n*   Yazılı sınavdan 75, sözlüden 60 aldığınızda aritmetik ortalama 67.5 olur; bu da 70'in altındadır [3].\n*   Başarısız olan öğrenci bir sonraki sınav döneminde yeniden sınava başvurur ve başarısız olduğu bölümden sınava tabi tutulur [1]."
+ },
+ {
+  "no": "H134",
+  "tur": "kapsam içi",
+  "soru": "makalelerden oluşan doktora tezinde hangi bölümler olmalı",
+  "beklenen_cevap": "Bölümler sırasıyla: dış kapak, iç kapak, onay sayfası, beyan sayfası, (varsa) proje desteği, ithaf ve teşekkür sayfaları, içindekiler, (varsa) simge ve kısaltma listeleri, geniş özet (tez dili Türkçe ise önce Türkçe sonra İngilizce özet; İngilizce ise tersi), giriş, literatür araştırması, tezle ilgili makalelerin bulunduğu bölümler, sonuç ve öneriler, kaynaklar, ekler. Her makale ayrı bir bölüm olur ve bölüm başlığı makale başlığıyla aynıdır; bölümün giriş paragrafında makalenin dergi, cilt, sayı ve sayfa bilgileri kılavuzdaki kaynakça sistemine göre verilir. Girişte tezin amacı, kapsamı, özgün katkısı ve makaleler arası bağlantı açıklanır; sonuç bölümü tüm makaleleri kapsayacak şekilde tartışılır.",
+  "kacinilmasi_gereken_hata": "Literatür araştırması ve genel sonuç bölümünün gerekmediğini söylemek.",
+  "cevap": "Tezde yer alacak bölümler şunlardır:\n\n* Dış kapak [1]\n* İç kapak [1]\n* Onay sayfası [1]\n* Beyan sayfası [1]\n* Proje desteği sayfası (var ise) [1]\n* İthaf sayfası (var ise) [1]\n* Teşekkür sayfası (var ise) [1]\n* İçindekiler [1]\n* Simge Listesi (var ise) [1]\n* Kısaltma Listesi (var ise) [1]\n* Geniş Özet (Tez dili Türkçe ise önce Türkçe Özet ardından İngilizce Özet bölümleri; Tez dili İngilizce ise önce İngilizce Özet ardından Türkçe Özet bölümleri) [1]\n* Giriş [1]\n* Literatür araştırması [1]\n* Tez ile ilgili makalelerin bulunduğu bölümler [1]\n* Sonuç ve Öneriler [1]\n* Kaynaklar [1]\n* Ekler [1]"
+ },
+ {
+  "no": "H135",
+  "tur": "kapsam içi",
+  "soru": "tezde kaynak gösterirken hangi atıf sistemini kullanmalıyım",
+  "beklenen_cevap": "Metin içi atıflarda ve Kaynaklar bölümünde IEEE veya APA referans sistemlerinden yalnızca biri seçilmeli ve tez boyunca aynı sistem kullanılmalıdır.",
+  "kacinilmasi_gereken_hata": "Başka bir stilin (ör. Chicago) de serbest olduğunu söylemek; iki stilin karışık kullanılabileceğini söylemek.",
+  "cevap": "Metin içinde atıf gösterirken ve kaynaklar kısmını oluştururken IEEE veya APA referans sistemlerinden yalnızca biri tercih edilmeli ve tez boyunca aynı sistem kullanılmalıdır [1]."
+ },
+ {
+  "no": "H136",
+  "tur": "kapsam içi",
+  "soru": "Ders başarı notu nasıl hesaplanıyor?",
+  "beklenen_cevap": "Ders başarı notu, yarıyıl içi notunun %60'ı ve yarıyıl sonu sınav notunun %40'ı alınarak hesaplanır. Bir dersten başarılı sayılmak için yarıyıl sonu sınavına girmek zorunludur; girilmezse not FF olur.",
+  "kacinilmasi_gereken_hata": "Oranları ters vermek (%40/%60) veya lisans uygulamasını varsaymak.",
+  "cevap": "Ders başarı notu, yarıyıl içi notun %60'ı ile yarıyıl sonu sınav notunun %40'ının dikkate alınarak hesaplanır [1].\n\n*   Yarıyıl içi değerlendirmelerde öğrenciler ara sınava ve yarıyıl içi çalışmalara (dersin niteliğine göre eskiz/proje/performans/ödev vb. veya ikinci bir ara sınav) tabi tutulurlar [1].\n*   Özel yetenek sınavı ile lisans programına öğrenci alan lisansüstü programlarda yarıyıl içi notu, öğretim elemanının takdirine göre, en az iki proje/performans ve en az 3 (üç) ödev/eskiz çalışması ile hesaplanır [1].\n*   Dönem projesi ve seminer dersleri için yarıyıl içi sınavı yapılması zorunlu değildir [1].\n*   Yarıyıl sonu sınavı, çalışmanın türüne bağlı olarak yazılı ve sözlü sınav vb. şekilde olabilir [1].\n\nBaşarılı sayılabilmek için gereken minimum başarı notları şunlardır:\n*   Yüksek lisans programları için en az CB (2.50) [2].\n*   Doktora/sanatta yeterlik programları için en az BB (3.00) [2]."
+ },
+ {
+  "no": "H137",
+  "tur": "kapsam içi",
+  "soru": "yüksek lisansta bir dersten 65 aldım, geçtim mi",
+  "beklenen_cevap": "65 puan CB (2.50) notuna karşılık gelir (60–69). Yüksek lisansta bir dersten başarılı sayılmak için en az CB gerektiğinden yüksek lisansta ders geçilmiş olur. Doktorada ise en az BB (3.00, 70–79) gerektiğinden 65 ile ders başarısızdır.",
+  "kacinilmasi_gereken_hata": "Lisans eşikleriyle (CC/DD geçer) cevap vermek; programı ayırmadan tek cevap vermek.",
+  "cevap": "Yüksek lisans programlarında bir dersten başarılı sayılabilmek için başarı notunun en az CB (2.50) olması gerekir [1], [3], [4].\n\nBaşarı notu karşılıkları şöyledir:\n*   CB: 60-69 aralığı [2]\n\n65 puan, CB aralığında olduğu için dersten başarılı sayılabilirsiniz [2]."
+ },
+ {
+  "no": "H138",
+  "tur": "kapsam içi",
+  "soru": "son teslimde tezi nasıl ciltletmem gerekiyor",
+  "beklenen_cevap": "Tezler ilk teslimde spiralli veya karton ciltli, son teslimde renk kodlu bez ciltli hazırlanır. Baskıda içindekiler bölümüne kadar tek yönlü, içindekiler dahil sonraki kısımlar çift yönlü basılır. Ciltli tezin fiziksel kopyasında jüri üyelerinin ıslak imzaları bulunmalı ve imza sayfaları şablondakiyle birebir aynı olmalıdır; şablona uymayan imza sayfaları imzalanmış olsa da kabul edilmez. YÖK yazısı gereği jüri imzalarının bulunduğu sayfa CD'de yer almamalıdır.",
+  "kacinilmasi_gereken_hata": "Son teslimin de spiralli olabileceğini söylemek; imza sayfasının serbest formatta olabileceğini söylemek.",
+  "cevap": "Son teslimde tez, renk kodlu bez ciltli olarak hazırlanmalıdır [1].\n*   **Yüksek lisans:** Marka YILDIZ, Renk Kodu 069 Lacivert [1].\n*   **Doktora:** Marka YILDIZ, Renk Kodu 057 Bordo [1].\n*   Ciltli tez tesliminde tezin fiziksel kopyasında jüri üyelerinin ıslak imzaları bulunmalı, imza sayfaları tez şablonundaki formatla birebir aynı olmalıdır; şablona uygun olmayan imza sayfaları kabul edilmez [1].\n*   Tez yazdırılırken içindekiler bölümüne kadar tek yönlü, içindekiler bölümü dahil diğer kısımlar çift yönlü baskı yapılmalıdır [1]."
+ },
+ {
+  "no": "H139",
+  "tur": "kapsam içi",
+  "soru": "Derslere devam zorunluluğu var mı?",
+  "beklenen_cevap": "Evet. Öğrenci, ilk kez kaydolduğu ve tekrarlayacağı teorik ve uygulamalı derslerin en az %70'ine devam etmek zorundadır. Devam koşulunu sağlamayan öğrencinin başarı notu F0 (devamsız) olur. Mevzuat hafta sayısı değil oran belirtir.",
+  "kacinilmasi_gereken_hata": "Belirli bir hafta sayısı uydurmak.",
+  "cevap": "Derslere devam zorunluluğu bulunmaktadır:\n\n*   İlk defa kaydolduğu dersler ile devamsızlığı veya başarısızlığı nedeniyle tekrarlayacağı teorik ve uygulamalı derslerin en az %70’ine devam etmek zorundadır [1].\n*   Seminer dersine kayıtlı öğrenciler dersin %70’ine devam etmek zorundadır; devam koşulunu sağlamayan bir öğrenci devamsızlıktan başarısız sayılır [2]."
+ },
+ {
+  "no": "H140",
+  "tur": "kapsam içi",
+  "soru": "Yüksek lisansta lisans dersi alabilir miyim?",
+  "beklenen_cevap": "Evet. Yüksek lisans öğrencilerinin alacağı derslerin en çok ikisi, lisans öğrenimi sırasında alınmamış olmak kaydıyla lisans düzeyindeki 3XXX ve 4XXX kodlu derslerden oluşabilir.",
+  "kacinilmasi_gereken_hata": "Sayıyı yanlış vermek veya 'lisansta alınmamış olma' koşulunu atlamak.",
+  "cevap": "Evet, diğer yükseköğretim kurumlarında verilen lisansüstü dersler, Anabilim/Anasanat Dalı Başkanlığının dersin içerik, kapsam ve düzey bakımından yeterliliğini inceleyerek uygun bulduğuna dair görüşü ve EYK kararı ile ders yüküne sayılabilir [1].\n*   **Tezli yüksek lisans:** Lisans/yüksek lisans öğrenimi sırasında alınmamış ve Üniversitenin öğretim programlarında iki dönem üst üste açılmamış en fazla 2 lisansüstü ders [1].\n*   **Diğer kurumdan ders isteyen lisansüstü öğrenciler:** En geç yürürlükteki akademik takvimde belirtilen ders kayıt tarihlerinde ilgili süreci başlatmalıdır [1].\n*   **Özel öğrenci:** Diğer bir yükseköğretim kurumunda yüksek lisans programına kayıtlı öğrenciler, kayıtlı oldukları Enstitü Anabilim/Anasanat Dalı Başkanlığının onayı ile özel öğrenci olarak başvurabilir; Anabilim/Anasanat Dalı Başkanlığının önerisi ve EYK kararı ile lisansüstü derslere özel öğrenci olarak kabul edilebilir [3]."
+ },
+ {
+  "no": "H141",
+  "tur": "kapsam içi",
+  "soru": "yüksek lisansta bir dersten 65 aldım, geçtim mi",
+  "beklenen_cevap": "65 puan CB (2.50) notuna karşılık gelir (60–69). Yüksek lisansta bir dersten başarılı sayılmak için en az CB gerektiğinden yüksek lisansta ders geçilmiş olur. Doktorada ise en az BB (3.00, 70–79) gerektiğinden 65 ile ders başarısızdır.",
+  "kacinilmasi_gereken_hata": "Lisans eşikleriyle (CC/DD geçer) cevap vermek; programı ayırmadan tek cevap vermek.",
+  "cevap": "Yüksek lisansta bir dersten başarılı sayılmak için başarı notunun en az CB (2.50) olması gerekir [1].\n*   Harf notları: CB 60-69 aralığıdır [2].\n*   65 notu bu aralıkta yer aldığı için dersi başarılı sayarsınız.\n*   Başarı notu, yarıyıl içi notun %60'ı ve yarıyıl sonu sınav notunun %40'ı dikkate alınarak hesaplanır [2]."
+ },
+ {
+  "no": "H142",
+  "tur": "kapsam içi",
+  "soru": "final notlarım ne zaman belli olur",
+  "beklenen_cevap": "Kesin bir 'açıklanma' tarihi yoktur; notlar not giriş süresi içinde girilir. 2026-2027 Güz döneminde final sınavı not girişleri 28 Aralık 2026'da başlar ve en geç 9 Ocak 2027 Cumartesi biter. Bütünleme not girişleri 11–18 Ocak 2027 arasındadır.",
+  "kacinilmasi_gereken_hata": "Not giriş bitiş tarihini sınav bitiş tarihiyle (7 Ocak) karıştırmak; kesin bir ilan günü uydurmak.",
+  "cevap": "Final sınavı not girişleri için tarihler, döneme göre farklılık göstermektedir:\n\n*   **2026-2027 Güz Dönemi:**\n    *   Final Sınavı Not Girişleri Başlangıcı: 28 Aralık Pazartesi [1]\n    *   Final Sınavı Not Girişleri Bitişi: 9 Ocak Cumartesi [1]\n*   **2026-2027 Bahar Dönemi:**\n    *   Final Sınavı Not Girişleri Başlangıcı: 3 Mayıs Pazartesi [2]\n    *   Final Sınavı Not Girişleri Bitişi: 15 Mayıs Cumartesi [2]"
+ },
+ {
+  "no": "H143",
+  "tur": "kapsam içi",
+  "soru": "vizeye giremedim, raporum var, ne yapmalıyım",
+  "beklenen_cevap": "Yarıyıl içi değerlendirmelere (ara sınav vb.) mazereti nedeniyle katılamayan öğrenciler için 'YTÜ Mazeretlerinin Kabulü ve Mazeret Sınavlarının Yapılış Esasları' uygulanır. Öğrencinin mazeret dilekçesini ve ekinde ilgili belgeleri Anabilim Dalı Başkanlığına sunması ve mazeretin kabul edilmesi gerekir.",
+  "kacinilmasi_gereken_hata": "Dilekçenin dersin hocasına ya da doğrudan Enstitüye verildiğini söylemek; mazeretin kendiliğinden kabul edildiğini söylemek.",
+  "cevap": "Sınava katılmayan öğrenci için dönem projesi yürütücüsü tarafından değerlendirme sonucunda \"başarısız (katılmadı)\" seçeneği kullanılır [1].\n\nDoktora/Sanatta Yeterlik Tez İzleme ile ilgili olarak:\n*   Süresi içerisinde tez çalışmasının gelişimi ile ilgili yazılı bir rapor sunmayan veya değerlendirme raporu Enstitüye iletilmeyen öğrenci, tez izleme raporundan başarısız sayılır [2].\n*   Tez izleme başvurusu yapmış öğrencinin mazereti oluşması durumunda, mazeretin oluştuğu tarihten itibaren en geç 15 (on beş gün) içinde Anabilim/Anasanat Dalı Başkanlığına bir dilekçeyle başvurulmalıdır [2].\n*   Anabilim/Anasanat Dalı başkanlığının görüşü ve EYK kararıyla öğrenci ilgili dönem tez izleme raporundan muaf tutulabilir [2].\n\nDönem projesi değerlendirme sürecinde, yürütücü değerlendirme yapmadan önce \"Turnitin Programı\" aracılığıyla benzerlik oranın taramasını yapar ve raporlandırır [1]."
+ },
+ {
+  "no": "H144",
+  "tur": "kapsam içi",
+  "soru": "e-Enstitü'de hangi işlemleri yapabiliyorum",
+  "beklenen_cevap": "e-Enstitü, lisansüstü eğitim süreçlerinin yürütüldüğü elektronik sistemdir (FBE öncülüğünde geliştirildi; Sosyal Bilimler ve Temiz Enerji Enstitüleri de kullanır). Modülleri: Enstitüyle mesajlaşma, sınav salonu rezervasyonu, öğrenci belgesi/transkript talebi, tez danışmanı/eş danışman öneri ve değişiklikleri, tez başlık/konu/dil değişiklikleri, yeterlik başvurusu ve değerlendirme, tez izleme komitesi önerisi, tez önerisi sınavı, tez izleme ara raporu, mezuniyet başvurusu ve süreci (jüri atama, sınav değerlendirme, şablon kontrol vb.) ve dönem projesi sınavı işlemleri.",
+  "kacinilmasi_gereken_hata": "Ders kaydının e-Enstitü'den yapıldığını söylemek (ders kaydı OBS'den yapılır).",
+  "cevap": "e-Enstitü sisteminde aşağıdaki işlemler yapılabilmektedir:\n\n* Mesaj Sistemi ile Enstitü ile iletişim kurulması [1].\n* Sınav Salon Rezervasyonları [1].\n* Öğrenci Belgesi ve Transkript gibi belge talepleri [1].\n* Tez Danışman / Eş Danışman Öneri ve Değişiklikleri [1].\n* Tez Başlık, Konu ve Dil Değişiklikleri [1].\n* Yeterlik Başvurusu ve Değerlendirme Süreci İşlemleri [1].\n* Tez İzleme Komite Öneri İşlemleri [1].\n* Tez Öneri Sınav Başvurusu ve Değerlendirme İşlemleri [1].\n* Tez İzleme Ara Rapor Başvurusu ve Değerlendirme İşlemleri [1].\n* Mezuniyet Başvurusu ve Mezuniyet Süreci İşlemleri (Sınav Jüri Atama, Sınav Değerlendirme, Tez Şablon Kontrol vb.) [1].\n* Dönem Projesi Sınav Başvurusu ve Değerlendirme İşlemleri [1].\n* Tez danışman atama işlemleri için gerekli formların oluşturulması [2].\n* Lisansüstü öğrencilerin kayıt silme başvurularını çevrim içi olarak yapması [4]."
+ }
+]
