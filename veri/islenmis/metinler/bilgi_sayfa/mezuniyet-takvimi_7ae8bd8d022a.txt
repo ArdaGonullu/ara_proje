@@ -1,7 +1,0 @@
-BAŞLIK : Mezuniyet Takvimi
-URL    : https://fbe.yildiz.edu.tr/node/27690
-TÜR    : bilgi_sayfa
-RAG    : uygun
-UYARI  : -
-================================================================================
-Sadece Mezuniyet Takvimimizde belirtilen tarihler arasında e-başvuru alınmaktadır.

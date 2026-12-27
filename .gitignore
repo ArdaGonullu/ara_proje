@@ -1,36 +1,34 @@
-# --- Python ortamı ve önbellekler (her bilgisayarda yeniden kurulur) ---
+# Python ortamı ve önbellekler
 .venv/
 venv/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
-
-# --- Mac'in gizli dosyaları ---
 .DS_Store
 
-# --- Yedekler ve geçici çıktılar ---
+# Betiklerin ürettiği dosyalar (yeniden üretilebilir)
+loglar/
 yedek/
-
-# --- Ham indirilen belgeler (tarama betiğiyle yeniden iner; telif Enstitü'nün) ---
 veri/ham/belgeler/
 veri/ham/sayfalar/
+veri/indeks/
+veri/degerlendirme/
+veri/degerlendirme_titan/
+veri/kesif/
 
-# --- Model dosyaları (çok büyük; asla repoya girmez) ---
+# Model dosyaları
 *.gguf
 *.safetensors
 *.bin
 *.pt
 
-# --- Yerel ayarlar ve gizli bilgiler (asla repoya girmez) ---
-config.yerel.yaml
+# Gizli bilgiler ve gerçek kişilere ait veriler (hiçbir zaman yüklenmez)
 .env
 *.pem
 *.key
-
-# --- Web demo dışa aktarımları (maskelenmiş memur metinleri; asla repoya girmez) ---
-veri/web_disa_aktarim/
-veri/web_kayitlari/
-
-# --- Enstitü yazışma verisi (öğrenci mesajları; repoya asla girmez) ---
+config.yerel.yaml
 veri/gercek/
+veri/ft/
+veri/web_kayitlari/
+veri/web_disa_aktarim/
 *GelenMesajListesi*

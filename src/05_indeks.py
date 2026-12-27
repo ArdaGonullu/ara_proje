@@ -53,7 +53,7 @@ from ortak import PROJE_KOKU, VERI, ayarlari_yukle, log_kur, url_normallestir
 from rag_ortak import (YENIDEN_YAZMA_SURUMU, BaglantiHatasi, Indeks, ModelIstemcisi, indeks_ayarla,
                        sorgu_yeniden_yaz)
 
-TEST_SETI = PROJE_KOKU / "test_seti" / "test_seti_v1.xlsx"
+TEST_SETI = PROJE_KOKU / "test_seti" / "test_seti_v1_1.xlsx"
 SONUC = VERI / "degerlendirme"
 MADDE_REF = re.compile(r"(Geçici\s+)?Madde\s+(\d+)", re.IGNORECASE)
 KUME_ADI = {"gelistirme": "Geliştirme", "kilitli": "Kilitli", "tumu": None}

@@ -12,7 +12,7 @@ Neden ayrı bir başlatıcı:
 
 Ayarlar (sunucu/web/kapi_baslat.sh, ~/.fbe_kapi/yayin.env dosyası varsa onu okur):
   KAPI_PORT            varsayılan 8000
-  KAPI_TAILNET_ADRESI  Titan'ın Tailscale IPv4'ü (ör. 100.67.25.37); boşsa yalnızca 127.0.0.1 dinlenir
+  KAPI_TAILNET_ADRESI  Titan'ın Tailscale IPv4'ü (ör. 100.x.y.z); boşsa yalnızca 127.0.0.1 dinlenir
   KAPI_IZINLI          virgülle ek izinli adresler ya da ağlar (ör. 100.64.0.0/10 = tüm Tailscale ağı)
   KAPI_GUVENILIR       virgülle güvenilir aracı adresleri (VPS'in Tailscale IPv4'ü; bilinmiyorsa boş)
 """

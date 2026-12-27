@@ -1,55 +1,0 @@
-Başlangıç 27.11 22:26
-===== Q1: indirme (22:26) =====
-boş disk: 1,7T
-Fetching 1 files:   0%|          | 0/1 [00:00<?, ?it/s]Fetching 1 files: 100%|██████████| 1/1 [01:28<00:00, 88.78s/it]Fetching 1 files: 100%|██████████| 1/1 [01:28<00:00, 88.78s/it]
-Fetching 1 files:   0%|          | 0/1 [00:00<?, ?it/s]Fetching 1 files: 100%|██████████| 1/1 [00:08<00:00,  8.83s/it]Fetching 1 files: 100%|██████████| 1/1 [00:08<00:00,  8.83s/it]
-indirildi: /home/hi-lab-titan/fbe-rag/modeller/gemma4-e4b-qat
-      4916.1 MB  /home/hi-lab-titan/fbe-rag/modeller/gemma4-e4b-qat/gemma-4-E4B_q4_0-it.gguf
-        56.9 MB  /home/hi-lab-titan/fbe-rag/modeller/gemma4-e4b-qat/mtp-gemma-4-E4B-it.gguf
-model: gemma-4-E4B_q4_0-it.gguf | MTP: mtp-gemma-4-E4B-it.gguf
-===== Q2: tensör tipleri (22:28) =====
-        342 Q4_0
-        321 F32
-          2 Q6_K
-          1 F16
-          4: 2818572288 | 10752, 262144,     1,     1 | Q6_K    | per_layer_token_embd.weight
-          6:  671088640 |  2560, 262144,     1,     1 | Q6_K    | token_embd.weight
-         10:    5242880 |  2048,  2560,     1,     1 | Q4_0    | blk.0.attn_output.weight
-===== Q3: llama-bench ggml-Q4_0 / QAT / ggml-Q4_0 / QAT (22:28) =====
---- gemma-4-E4B-it-Q4_0.gguf
-| gemma4 E4B Q4_0                |   4.26 GiB |     7.46 B | CUDA       |  99 |     2048 |   1 |          pp2048 |        822.01 ± 1.51 |
-| gemma4 E4B Q4_0                |   4.26 GiB |     7.46 B | CUDA       |  99 |     2048 |   1 |           tg128 |         42.69 ± 0.01 |
-| gemma4 E4B Q4_0                |   4.26 GiB |     7.46 B | CUDA       |  99 |     2048 |   1 |   tg128 @ d2700 |         40.59 ± 0.70 |
---- gemma-4-E4B_q4_0-it.gguf
-| gemma4 E4B Q4_0                |   4.79 GiB |     7.46 B | CUDA       |  99 |     2048 |   1 |          pp2048 |       746.54 ± 13.87 |
-| gemma4 E4B Q4_0                |   4.79 GiB |     7.46 B | CUDA       |  99 |     2048 |   1 |           tg128 |         36.57 ± 0.05 |
-| gemma4 E4B Q4_0                |   4.79 GiB |     7.46 B | CUDA       |  99 |     2048 |   1 |   tg128 @ d2700 |         35.85 ± 0.66 |
---- gemma-4-E4B-it-Q4_0.gguf
-| gemma4 E4B Q4_0                |   4.26 GiB |     7.46 B | CUDA       |  99 |     2048 |   1 |          pp2048 |        741.59 ± 1.41 |
-| gemma4 E4B Q4_0                |   4.26 GiB |     7.46 B | CUDA       |  99 |     2048 |   1 |           tg128 |         36.96 ± 0.06 |
-| gemma4 E4B Q4_0                |   4.26 GiB |     7.46 B | CUDA       |  99 |     2048 |   1 |   tg128 @ d2700 |         35.73 ± 0.66 |
---- gemma-4-E4B_q4_0-it.gguf
-| gemma4 E4B Q4_0                |   4.79 GiB |     7.46 B | CUDA       |  99 |     2048 |   1 |          pp2048 |        737.46 ± 0.43 |
-| gemma4 E4B Q4_0                |   4.79 GiB |     7.46 B | CUDA       |  99 |     2048 |   1 |           tg128 |         36.59 ± 0.05 |
-| gemma4 E4B Q4_0                |   4.79 GiB |     7.46 B | CUDA       |  99 |     2048 |   1 |   tg128 @ d2700 |         35.38 ± 0.65 |
-===== Q4: uçtan uca 30 soru (22:31) =====
-Sohbet sunucusu başlatıldı: gemma4:e4b-qat (port 8080, 1 yuva, draft-mtp (mtp-gemma-4-E4B-it.gguf), düşünme bütçesi 0)
-HIZ ÖZETİ qat: 30 soru | reranker 0.97 sn | okuma 2.55 sn (644 tok/sn, ort. 1643 yeni tok) | yazma 3.08 sn (58.7 tok/sn, ort. 181 tok, kabul 71%) | ilk kelime ~3.55 sn | toplam 6.72 sn
-Sohbet sunucusu başlatıldı: gemma4:e4b-qat (port 8080, 1 yuva, draft-mtp (mtp-gemma-4-E4B-it-Q4_0.gguf), düşünme bütçesi 0)
-HIZ ÖZETİ qat_ggmlmtp: 30 soru | reranker 0.97 sn | okuma 2.55 sn (644 tok/sn, ort. 1643 yeni tok) | yazma 3.09 sn (58.6 tok/sn, ort. 181 tok, kabul 71%) | ilk kelime ~3.55 sn | toplam 6.72 sn
-===== Q5: kalite — geliştirme kümesi tamamı, üretim ayarları, QAT (22:38) =====
-Sohbet sunucusu başlatıldı: gemma4:e4b-qat (port 8080, 1 yuva, draft-mtp (mtp-gemma-4-E4B-it.gguf), düşünme bütçesi 0)
-22:56:27 | INFO    | ======================================================================
-22:56:27 | INFO    | BİTTİ — gemma4:e4b-qat: rag5 düzenleri cevaplandı. Dosyalar: veri/degerlendirme/cevaplar/
-22:56:27 | INFO    | ======================================================================
-sohbet durduruldu
-embedding durduruldu
-reranker durduruldu
-===== ÖZET =====
-HIZ ÖZETİ taban: 30 soru | reranker 0.97 sn | okuma 2.50 sn (656 tok/sn, ort. 1643 yeni tok) | yazma 4.13 sn (47.2 tok/sn, ort. 195 tok, kabul 73%) | ilk kelime ~3.51 sn | toplam 7.72 sn
-HIZ ÖZETİ q40_ggmlmtp: 30 soru | reranker 0.97 sn | okuma 2.54 sn (647 tok/sn, ort. 1643 yeni tok) | yazma 3.08 sn (60.6 tok/sn, ort. 187 tok, kabul 70%) | ilk kelime ~3.54 sn | toplam 6.70 sn
-HIZ ÖZETİ qat: 30 soru | reranker 0.97 sn | okuma 2.55 sn (644 tok/sn, ort. 1643 yeni tok) | yazma 3.08 sn (58.7 tok/sn, ort. 181 tok, kabul 71%) | ilk kelime ~3.55 sn | toplam 6.72 sn
-HIZ ÖZETİ qat_ggmlmtp: 30 soru | reranker 0.97 sn | okuma 2.55 sn (644 tok/sn, ort. 1643 yeni tok) | yazma 3.09 sn (58.6 tok/sn, ort. 181 tok, kabul 71%) | ilk kelime ~3.55 sn | toplam 6.72 sn
-======================================================================
-HIZ QAT BİTTİ (27.11 22:56) — cevaplar: veri/degerlendirme/cevaplar/*d38_qat*.jsonl ; ayrıntı: ~/fbe-rag/hiz/
-======================================================================

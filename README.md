@@ -1,135 +1,122 @@
-# Ara Proje — FBE Mevzuat Soru-Cevap Sistemi (deneme çalışma alanı)
+# FBE Mevzuat Asistanı
 
-BLM3010 Bilgisayar (Ara) Projesi: *Kuruma Özel Mevzuata Dayalı Hibrit (RAG + İnce Ayar) Türkçe Soru-Cevap Sistemi*
+Yıldız Teknik Üniversitesi Fen Bilimleri Enstitüsü (FBE) öğrencilerinin idari sorularını, enstitünün kendi belgelerine dayanarak Türkçe cevaplayan ve her bilginin kaynağını gösteren bir soru-cevap sistemi. İnternetteki bir yapay zekâ servisine bağlı değildir; 2015 model tek bir ekran kartında çalışır.
 
-## Klasör yapısı
+BLM3010 Bilgisayar Projesi, Aralık 2026. Hazırlayanlar: Şerif Arda Gönüllü ve Defne Yıldız. Danışman: Doç. Dr. Hamza Osman İlhan.
 
-```
-ara proje deneme/
-├── config.yaml          # Tüm ayarlar ve tarama kapsamı (kapsam buradan değişir)
-├── requirements.txt     # Gerekli Python kütüphaneleri
-├── src/
-│   ├── ortak.py         # Ortak yardımcılar (kibar HTTP oturumu, robots.txt, log)
-│   ├── 01_kesif.py      # Adım 1: siteyi tanıma (toplu indirme yok)
-│   ├── 02_tarama.py     # Adım 2: plan (kuru çalışma) + ham indirme
-│   ├── 03_ayiklama.py   # Adım 3: ham dosyalardan temiz metin + metadata
-│   ├── html_ayiklayici.py   # sayfa → metin (içerik bloğu, başlık, tarih, breadcrumb)
-│   ├── belge_ayiklayici.py  # PDF/DOCX → metin (e-imza zarfı, üst/alt bilgi temizliği)
-│   ├── 04_parcalama.py  # Adım 4: madde/paragraf bazlı parçalar (chunks.jsonl)
-│   ├── 05_indeks.py     # Adım 5: embedding indeksi + arama değerlendirmesi
-│   ├── 06_sor.py        # Adım 6: soru-cevap demosu (RAG)
-│   └── rag_ortak.py     # OpenAI uyumlu model istemcisi + vektör indeksi
-├── veri/
-│   ├── kesif/           # Keşif çıktıları (rapor, örnek HTML'ler, link envanteri)
-│   ├── ham/             # Ham indirilen sayfa ve belgeler (tarama adımında)
-│   ├── islenmis/        # Temizlenmiş metin + metadata, parçalar
-│   ├── indeks/          # Embedding vektörleri
-│   └── degerlendirme/   # Arama ve model karşılaştırma raporları
-├── test_seti/           # Değerlendirme soru seti
-└── loglar/              # Çalışma kayıtları
-```
+## Hangi sorunu çözüyor?
 
-## Kurulum (bir kez yapılır)
+Bir yüksek lisans öğrencisi "Kaydımı nasıl dondururum?" diye merak ettiğinde cevap bir yerlerde yazılıdır, ama nerede? Yönetmelik, usul ve esaslar, kılavuzlar, duyurular ve program sayfaları yüzlerce belgeye dağılmış durumda. Üstelik mevzuatta "dondurmak" diye bir kelime yoktur, konu "izin" başlığı altındadır.
 
-Terminal'i aç ve sırayla çalıştır:
+ChatGPT gibi genel bir modele sormak da çözüm değildir. Bu modeller enstitünün kurallarını bilmez ve bilmediğinde inandırıcı bir cevap uydurabilir. Bizim sistemimiz önce ilgili belgeyi bulur, sonra yalnızca o belgeye bakarak cevap yazar.
 
-```bash
-cd ~/Downloads/"ara proje deneme"
-python3 --version                  # 3.9 veya üstü olmalı
-python3 -m venv .venv              # projeye özel sanal ortam oluştur
-source .venv/bin/activate          # sanal ortamı aktif et (satır başında (.venv) görünür)
-pip install -r requirements.txt    # kütüphaneleri kur
+![Web arayüzü](docs/arayuz.png)
+
+Sistemin verdiği cevaplardan bir örnek:
+
+> **Soru:** jüri tezimi savunmaya bile almadan başarısız sayabilir mi
+>
+> **Cevap:** Evet, tez savunma sınavına alınmadan önce jüri tezinizi başarısız sayabilir: tezin bilimsel olarak savunmaya uygun olmadığının veya yayınların tez çalışmasından üretilmediğinin oy çokluğu/oy birliği ile tespit edilmesi durumunda öğrenci tez savunma sınavına alınmayarak başarısız sayılır [1]. Bu durum ayrıntılı bir tutanakla Anabilim/Anasanat Dalı Başkanlığı aracılığıyla Enstitüye iletilir [1].
+>
+> **[1]** Lisansüstü Eğitim ve Öğretim Yönetmeliği Uygulama Usul ve Esasları, Madde 30
+
+## Nasıl çalışıyor?
+
+```mermaid
+flowchart LR
+    subgraph hazirlik["Hazırlık (belgeler değişince)"]
+        A[Enstitü sitesi] --> B[İndir ve temizle] --> C[Parçalara böl] --> D[(Arama dizini<br>951 parça)]
+    end
+    subgraph cevap["Her soruda"]
+        S[Soru] --> E[Hibrit arama<br>10 aday] --> F[Yeniden sıralama] --> G{Yeterince<br>ilgili mi?}
+        G -- hayır --> H[Kapsam dışı mesajı]
+        G -- evet --> I[İnce ayarlı<br>dil modeli] --> J[Kaynaklı cevap]
+    end
+    D -.-> E
 ```
 
-Sonraki her çalışmada sadece `cd ...` ve `source .venv/bin/activate` yeterli.
+1. **Belgeler hazırlanır.** Enstitü sitesindeki mevzuat, bilgi sayfaları, kılavuzlar ve duyurular indirilip temizlenir. 332 belge, her biri tek bir konuyu anlatan 951 kısa parçaya bölünür.
+2. **Soru gelince arama yapılır.** Hem anlamca yakın hem de aynı kelimeleri içeren parçalar aranır, en iyi 10 aday seçilir. Küçük bir sözlük öğrenci dilini mevzuat diline bağlar ("vize" → "yarıyıl içi değerlendirme").
+3. **Adaylar yeniden sıralanır.** Başka bir model soruyla her parçayı birlikte okuyup puanlar. En iyi puan bile düşükse sistem konunun kapsam dışında olduğunu söyler, cevap uydurmaya çalışmaz.
+4. **Cevap yazılır.** En uygun 2–5 parça dil modeline verilir. Model yalnızca bunlara dayanarak yazar ve her bilginin yanına kaynak numarası koyar.
 
-## Çalıştırma
+### Terimler
 
-| Adım | Komut | Ne yapar | Durum |
-|---|---|---|---|
-| 1. Keşif | `python src/01_kesif.py` | robots.txt, sitemap, örnek sayfalar, link envanteri, mevzuat belge boyutları, duyuru sayıları (~30-40 istek, ~1 dk) | hazır |
-| 2a. Plan | `python src/02_tarama.py --plan` | Hiçbir içerik indirmeden indirilecekleri listeler → `veri/ham/plan_ozeti.md` | hazır |
-| 2b. Deneme | `python src/02_tarama.py --indir --limit 10` | İlk 10 adresi indirir | hazır |
-| 2c. Tarama | `python src/02_tarama.py --indir` | Plandaki her şeyi indirir; yarıda kalırsa aynı komut kaldığı yerden devam eder → `veri/ham/tarama_raporu.md` | hazır |
-| 3. Ayıklama | `python src/03_ayiklama.py` | Siteye istek atmaz. HTML/PDF/DOCX'ten temiz metin + metadata → `veri/islenmis/documents.jsonl`, okunabilir metinler → `veri/islenmis/metinler/`, rapor → `veri/islenmis/ayiklama_raporu.md` | hazır |
-| 4. Parçalama | `python src/04_parcalama.py` | Mevzuat madde madde, diğerleri ~250 kelimelik parçalar → `veri/islenmis/chunks.jsonl` | hazır |
-| 5a. İndeks | `python src/05_indeks.py` | Parçaları bge-m3 ile vektöre çevirir (Ollama gerekir) | hazır |
-| 5b. Değerlendirme | `python src/05_indeks.py --degerlendir` | Test seti v1'in **geliştirme** kümesiyle Hit@1/3/5/10, Kısmi@5, MRR ve benzerlik eşiği önerisi → `veri/degerlendirme/retrieval_raporu_gelistirme.md`. Kaynak kontrolü: `--kontrol`. Kilitli küme yalnızca final ölçümünde: `--kume kilitli --final`. Ayar karşılaştırma: `--guncellik yok,ceza:0.1`, `--arama yogun,rrf,agirlik:0.2` (seçilen ayarlar config'te: `rag.guncellik`, `rag.arama`; gerekçeler `deney_kaydi.md` D18–D20) | hazır |
-| 6. Soru-cevap | `python src/06_sor.py` | Etkileşimli demo; `--soru "..."`, `--model ...`, `--karsilastir`, `--toplu N` | hazır |
-
-## RAG demosu için ön koşul (Ollama)
-
-1. ollama.com'dan Ollama'yı kurup açın (menü çubuğunda lama simgesi).
-2. Modeller: `ollama pull bge-m3`, `ollama pull qwen3.5:9b`, `ollama pull gemma4:e4b`
-3. Bağlam uzunluğu: `launchctl setenv OLLAMA_CONTEXT_LENGTH 8192`, ardından Ollama'yı kapatıp yeniden açın.
-
-Modellere OpenAI uyumlu API ile bağlanılır (`config.yaml` → `rag.api_adresi`). GPU sunucusuna (vLLM) geçişte yalnızca bu adres ve model adları değişir.
-
-## Tasarım ilkeleri
-
-- **Kibar tarama:** robots.txt'ye uyulur, istekler arasında en az 1,5 sn beklenir, kendimizi tanıtan bir User-Agent kullanılır.
-- **Ham ve işlenmiş veri ayrı:** Temizleme kuralları değişince siteyi yeniden taramak gerekmez.
-- **Kapsam ayar dosyasında:** Genişletme/daraltma kod değiştirmeden yapılır.
-- **Kişisel veri koruması:** Excel/CSV ekleri (öğrenci listeleri) hiçbir koşulda indirilmez. Bilgi sayfaları ve duyurularda, dosya adı/bağlantı metni öğrenci listesi, kayıt açma, asil/yedek, EYK kararı gibi ifadeler içeren belgeler de indirilmez; `veri/ham/atlanan_kisisel_veri_riskli.csv` dosyasına yazılır (elle gözden geçirilmeli).
-- **Bilgi havuzuna uygunluk:** Her belge `rag_uygun` alanıyla işaretlenir (kopya, boş, gezinme menüsü, ekran görüntüsü ağırlıklı, şablon, İngilizce, mevzuat kılıf sayfası vb. uygun değil). Uygun olmayanlar silinmez, sadece işaretlenir.
-- **Site erişilemezse:** Art arda 5 bağlantı hatasında tarama durur; aynı komutla sonra devam edilir.
-- **Arşiv ayrımı:** Yürürlükten kalkmış mevzuat ayrı etiketlenir, varsayılan olarak cevaplarda kullanılmaz.
-
----
-
-## Titan sunucusu kılavuzu
-
-Model sunucuları ve RAG sistemi laboratuvardaki `node2` makinesinde, **NVIDIA GeForce GTX TITAN X (12 GB)** üzerinde çalışır.
-
-### Bağlantı
-
-1. Tailscale'i aç ve bağlı olduğundan emin ol (menü çubuğunda "Connected").
-2. `~/.ssh/config` dosyasına bir kez şunu ekle:
-   ```
-   Host titan
-       HostName 100.67.25.37
-       User hi-lab-titan
-       ServerAliveInterval 30
-       ServerAliveCountMax 6
-       ConnectTimeout 15
-   ```
-3. Bağlan: `ssh titan` (şifreyi Arda'dan al; şifreyi hiçbir dosyaya veya sohbete yazma).
-
-Bağlanamıyorsan: Tailscale'de `node2` "Not Connected" görünüyorsa laboratuvarda elektrik/ağ kesintisi vardır; bir süre bekle, düzelmezse laboratuvara sor.
-
-### Sunucudaki klasörler (`~/fbe-rag`)
-
-| Klasör | İçerik |
+| Terim | Ne demek? |
 |---|---|
-| `proje/` | Bu proje (Mac'ten `sunucuya_gonder.sh` ile gelir) + sunucuya özel `config.yerel.yaml` |
-| `llama/` | Model sunucularının `baslat.sh` / `durdur.sh` betikleri ve logları |
-| `llama.cpp/` | CUDA 12.2 ile Titan X (sm_52) için derlenmiş llama.cpp |
-| `cuda-12.2/` | CUDA araç seti (yalnızca bu klasöre kurulu; sisteme kurulmadı) |
-| `ollama/` | İlk Vulkan denemesi; model dosyaları (`modeller/`) buradan kullanılıyor |
+| Dil modeli | Metin yazan yapay zekâ. Burada Google'ın herkese açık Gemma 4 E4B modeli kullanılıyor. |
+| RAG | "Önce bul, sonra yaz" yöntemi. Model cevabı ezberinden değil, o an önüne konan belgeden yazar. |
+| Embedding | Bir metnin anlamını sayılarla ifade etmek. Anlamı yakın metinlerin sayıları da yakın olur, böylece anlama göre arama yapılır. |
+| BM25 | Kelime eşleşmesine dayanan klasik arama. "ALES", "F0" gibi kısa terimlerde anlam aramasından iyidir. |
+| İnce ayar | Hazır bir modeli örneklerle eğitip davranışını değiştirmek. Burada bilgi öğretmek için değil, soruya nasıl cevap verileceğini öğretmek için kullanıldı. |
+| LoRA | İnce ayarı küçük bir ek parçayla yapan, tek ekran kartına sığan yöntem. |
+| Niceleme (4 bit) | Modeli sıkıştırmak. Bellekten yer kazandırır ve hızlandırır. |
 
-### Günlük kullanım
+RAG ile ince ayarın birlikte kullanılmasının sebebi şudur: mevzuat sık değişir, bu yüzden **bilgi** belgelerde durmalıdır. Eksik bilgi karşısında ne yapılacağı, koşulların nasıl aktarılacağı gibi **davranışlar** ise örnekle öğretilir.
+
+## Sonuçlar
+
+| Ne ölçüldü? | Sonuç |
+|---|---|
+| Belge verilmeden, modelin kendi bilgisiyle doğruluk | %9,3 |
+| Aynı model, RAG ile | %78,9 |
+| Doğru belgenin ilk 5 sonuçta bulunması | %67 → %88 |
+| İnce ayar, gerçek öğrenci sorularında (90 soru) | %51,7 → %68,3 (p = 0,002) |
+| İnce ayar, test setinde | anlamlı fark yok |
+| Cevap süresi (ortanca) | ilk kelime 3,4 sn, tamamı 6,9 sn |
+| Kapasite | dakikada 8,5 cevap |
+
+En büyük katkıyı RAG sağladı. İnce ayar ise gerçek öğrencilerin uzun, kişisel ve kaynaklarda yalnızca kısmen cevabı olan sorularında işe yaradı. Karşılaştırma puanlarını kendiniz hesaplayabilirsiniz, kurulum gerekmez:
 
 ```bash
-ssh titan
-~/fbe-rag/llama/baslat.sh          # model sunucularını başlat (8080: gemma4:e4b, 8081: bge-m3)
-cd ~/fbe-rag/proje && source .venv/bin/activate
-python src/06_sor.py               # soru-cevap demosu
-~/fbe-rag/llama/durdur.sh          # iş bitince GPU'yu boşalt
+python src/sonuc_tablosu.py
 ```
 
-### Çalışma düzeni
+Cevaplar, hangi sistemden geldiği gizlenerek bir dil modeline puanlatıldı. Yöntemin ayrıntısı ve bütün deneyler [final raporunda](docs/final_rapor.pdf) ve [deney kaydında](docs/deney_kaydi.md).
 
-1. Kodu **Mac'te** düzenle (ana kopya Mac'teki klasör).
-2. Mac'te `./sunucuya_gonder.sh` ile sunucuya gönder.
-3. Sunucuda çalıştır.
-4. Mac'te `./sunucudan_al.sh` ile sonuçları `veri/degerlendirme_titan/` altına çek.
-5. Her denemeyi `deney_kaydi.md` dosyasına yaz.
+### Sınırlılıklar
 
-### Dikkat edilecekler
+- Puanların insan değerlendirmesiyle uyumu henüz ölçülmedi.
+- Danışmanımızın yazdığı 17 zor soruda doğruluk daha düşük: %61,8 (diğer sorularda %86,7).
+- Model bazen doğru hükmü verip bir koşulu atlayabiliyor. Bu yüzden cevaplar bağlayıcı değildir, sayfada da böyle yazar.
+- Sunucu soruları sırayla cevaplar. Aynı anda çok soru gelirse bekleme uzar.
 
-- **Ortak hesap:** `hi-lab-titan` hesabını başkaları da kullanabilir. Her şeyimiz `~/fbe-rag` altında; başka klasörlere dokunma.
-- **Sistem ayarları:** Sunucu, GPU sürücüsünün çalıştığı **6.8.0-110** çekirdeğiyle açılacak şekilde ayarlandı ve çekirdek ile NVIDIA 535 paketleri sabitlendi (`apt-mark hold`). `apt upgrade`, sürücü kurulumu veya `apt-mark unhold` **yapma**. Paket kaynaklarında Ubuntu 24.04 (noble) deposu ekli olduğu için apt şu an paket kuramıyor; bu sistem yöneticisinin işi.
-- **Uzun işler:** Bağlantı koparsa terminalde çalışan komut da durur. Uzun işleri `nohup komut > log 2>&1 &` ile arka planda başlat, `tail -f log` ile izle.
-- **Sıcaklık:** Kart yük altında 80°C'yi geçebiliyor. Uzun testlerde `nvidia-smi --query-gpu=temperature.gpu --format=csv -l 5` ile izle.
-- **Güvenlik:** Model sunucuları yalnızca `127.0.0.1`'e açık; ağdan erişilemez. Bu ayarı değiştirme.
-- **GPU görünmüyorsa:** `uname -r` çıktısı `6.8.0-110-generic` olmalı. Değilse sunucu yanlış çekirdekle açılmıştır; Arda'ya haber ver.
+## Klasörler
+
+| Klasör | İçinde ne var? |
+|---|---|
+| [`src/`](src) | Sistemin kendisi: belge toplama, arama, cevap üretimi, ince ayar verisi, değerlendirme |
+| [`web/`](web) | Kullanıcının gördüğü site ve giriş, kayıt, güvenlik işleri |
+| [`sunucu/`](sunucu) | Laboratuvar sunucusunda kurulum ve çalıştırma betikleri |
+| [`egitim/`](egitim) | İnce ayarın yapıldığı Colab defterleri |
+| [`test_seti/`](test_seti) | 225 soruluk test seti |
+| [`veri/`](veri) | Belge parçaları ve soru bazında sonuçlar |
+| [`docs/`](docs) | Final raporu, deney kaydı, literatür taraması |
+| `config.yaml` | Bütün ayarlar, her birinin neden seçildiği yanında yazar |
+
+Kodu ilk kez inceliyorsanız önce `src/06_sor.py` dosyasına bakın: bir sorunun cevaba dönüştüğü yer orası.
+
+## Kendi bilgisayarında dene
+
+Python 3.9 veya üstü ve [Ollama](https://ollama.com) yeterli. Belgeler hazır parçalar hâlinde depoda durduğu için siteyi yeniden taramak gerekmez.
+
+```bash
+git clone https://github.com/ArdaGonullu/ara_proje.git
+cd ara_proje
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+
+ollama pull bge-m3            # arama modeli
+ollama pull gemma4:e4b        # cevap modeli
+
+python src/05_indeks.py       # arama dizinini kurar (bir kez)
+python src/06_sor.py --model gemma4:e4b --soru "Tezli yüksek lisansın süresi ne kadar?"
+```
+
+Bu kurulum raporda ölçülen sistemin sade hâlidir: ince ayarlı model ve yeniden sıralama sunucusu olmadan çalışır, sonuçlar bu yüzden biraz farklıdır. Tam kurulum için [`sunucu/`](sunucu) klasörüne bakın.
+
+## Tüm çalışma nerede?
+
+Burada yalnızca sistemi anlamak ve çalıştırmak için gerekenler var. Bütün deney betikleri, ara sonuçlar, model cevapları, puanlamalar ve ince ayar verisi **[`arsiv` etiketinde](https://github.com/ArdaGonullu/ara_proje/tree/arsiv)** duruyor. Oradaki `ARSIV.md` neyin nerede olduğunu anlatır.
+
+Öğrencilerin enstitüye yazdığı mesajların kendisi hiçbir sürümde yoktur, çünkü bu mesajlar gerçek kişilere ait. Arşivde yalnızca onlardan ayıklanan, ad ve iletişim bilgisi içermeyen sorular bulunur.

@@ -1,7 +1,0 @@
-BAŞLIK : Tüm Anabilim Dalları Lisansüstü Eğitim Müfredatı
-URL    : https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/tum-anabilim-dallari-egitim-mufredati-2_0_0.xlsx
-TÜR    : bilgi_belge
-RAG    : UYGUN DEĞİL — ayiklama_hatasi
-UYARI  : desteklenmeyen_bicim_.xlsx
-================================================================================
-

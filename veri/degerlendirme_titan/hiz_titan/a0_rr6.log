@@ -1,8 +1,0 @@
-15:03:49 | INFO    | Kontrol: 200 soru, 0 sorun.
-15:03:49 | INFO    | Küme: gelistirme | 140 soru, 420 sorgu, 17 kapsam dışı soru
-15:03:52 | INFO    | Güncellik: havuzda eski dönem olarak işaretlenen 77 parça (46 belge)
-15:03:53 | INFO    | [gelistirme | güncellik=ceza:0.1 | arama=agirlik:0.2 | genişletme=rr | reranker=6 | yazma=yok] Hit@1 60% | Hit@3 78% | Hit@5 85% | Hit@10 85% | Hit@20 85% | Kısmi@5 87% | MRR 0.70 — önerilen eşik: 0.592. Rapor: veri/degerlendirme/retrieval_raporu_gelistirme.md
-15:03:53 | INFO    | ======================================================================
-15:03:53 | INFO    | BİTTİ — 1 ayar ölçüldü. En iyi Hit@5: 85% (MRR 0.70)
-15:03:53 | INFO    | Rapor: veri/degerlendirme/retrieval_raporu_gelistirme.md
-15:03:53 | INFO    | ======================================================================

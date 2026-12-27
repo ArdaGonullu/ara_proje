@@ -1,9 +1,0 @@
-BAŞLIK : Tezsiz yuksek lisans kontenjan listesi
-URL    : https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/tezsiz-yuksek-lisans-kontenjan-listesi.pdf
-TÜR    : bilgi_belge
-RAG    : uygun
-UYARI  : -
-================================================================================
-YILDIZ TEKNİK ÜNİVERSİTESİ
-FEN BİLİMLERİ ENSTİTÜSÜ
-2026-2027 GÜZ YARIYILI LİSANSÜSTÜ ÖĞRENCİ KONTENJANLARI T.C. UYRUKLU YABANCI UYRUKLU ANABİLİM DALI PROGRAM ÖĞRETİM TÜRÜ TOPLAM KONTENJAN (ALAN İÇİ) (ALAN DIŞI) (TOPLAM) (ALAN İÇİ) (ALAN DIŞI) (TOPLAM) 1 Bilgisayar Mühendisliği Bilgi Teknolojileri II. Öğr. Tezsiz YL 11 10 21 5 3 8 29 2 Elektronik ve Haberleşme Mühendisliği Elektronik ve Haberleşme Mühendisliği II. Öğr. Tezsiz YL 18 16 34 9 10 19 53 Endüstri Mühendisliği İşletme Mühendisliği II. Öğr. Tezsiz YL 15 10 25 3 0 3 28 3 Teknoloji ve İnovasyon Endüstri Mühendisliği II. Öğr. Tezsiz YL 20 11 31 3 0 3 34 Yönetim 4 İnşaat Mühendisliği Yapı İşletmesi II. Öğr. Tezsiz YL 50 65 115 10 10 20 135 5 Makine Mühendisliği Makine Mühendisliği II. Öğr. Tezsiz YL 93 0 93 2 0 2 95 6 Mimarlık Yapı Fiziği I. Öğr. Tezsiz YL 0 0 0 0 0 0 0

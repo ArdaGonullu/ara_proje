@@ -1,8 +1,0 @@
-BAŞLIK : Tezsiz yuksek lisans kontenjanlar 2026 2027 bahar
-URL    : https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/tezsiz-yuksek-lisans-kontenjanlar-2026-2027-bahar.pdf
-TÜR    : bilgi_belge
-RAG    : uygun
-UYARI  : -
-================================================================================
-T.C. Uyruklu Yabancı Uyruklu
-Sıra No Anabilim Dalı Program Öğrenim Türü Toplam Kontenjan Alan içi Alan Dışı Alan İçi Alan Dışı Toplam Alan İçi Alan Dışı Toplam Yatay Geçiş Yatay Geçiş 1 Bilgisayar Mühendisliği Bilgi Teknolojileri II. Öğr. Tezsiz YL 15 0 45 0 60 5 5 10 70 2 Elektronik ve Haberleşme Mühendisliği Elektronik ve Haberleşme Mühendisliği II. Öğr. Tezsiz YL 30 0 20 0 50 10 10 20 70 Endüstri Mühendisliği İş Güvenliği II. Öğr. Tezsiz YL 0 0 0 0 0 0 0 0 0 3 Endüstri Mühendisliği İşletme Mühendisliği II. Öğr. Tezsiz YL 20 0 30 0 50 5 5 10 60 Endüstri Mühendisliği Teknoloji ve İnovasyonYönetim II. Öğr. Tezsiz YL 20 0 30 0 50 5 5 10 60 4 Matematik ve Fen Bilimleri Eğitimi Fen Bilgisi Eğitimi II. Öğr. Tezsiz YL 0 0 0 0 0 0 0 0 0 5 İnşaat Mühendisliği Yapı İşletmesi II. Öğr. Tezsiz YL 75 0 75 0 150 10 10 20 170 6 Makine Mühendisliği Makine Mühendisliği II. Öğr. Tezsiz YL 50 0 0 0 50 5 0 5 55 7 Metalürji ve Malzeme Mühendisliği Metalürji ve Malzeme Mühendisliği II. Öğr. Tezsiz YL 0 0 0 0 0 0 0 0 0 8 Mimarlık Yapı Fiziği I. Öğr. Tezsiz YL 0 0 0 0 0 0 0 0 0

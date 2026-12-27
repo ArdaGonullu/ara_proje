@@ -81,8 +81,8 @@ def main():
     ap.add_argument("--kademeler", default="1,2,4,8")
     ap.add_argument("--sure", type=int, default=90, help="Her kademenin süresi (sn)")
     ap.add_argument("--isitma", type=int, default=45, help="Isıtma süresi (sn), ölçülmez")
-    ap.add_argument("--sla-ilk", type=float, default=10.0, help="İlk kelime için %95'lik sınır (sn)")
-    ap.add_argument("--sla-toplam", type=float, default=30.0, help="Toplam süre için %95'lik sınır (sn)")
+    ap.add_argument("--sla-ilk", type=float, default=10.0, help="İlk kelime için %%95'lik sınır (sn)")
+    ap.add_argument("--sla-toplam", type=float, default=30.0, help="Toplam süre için %%95'lik sınır (sn)")
     arg = ap.parse_args()
     kademeler = [int(x) for x in arg.kademeler.split(",")]
     ayarlar = ayarlari_yukle()

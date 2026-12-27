@@ -1,9 +1,0 @@
-BAŞLIK : Acil Durum Yönetimi
-URL    : https://fbe.yildiz.edu.tr/node/27700
-TÜR    : bilgi_sayfa
-RAG    : UYGUN DEĞİL — bos_veya_cok_kisa
-UYARI  : -
-================================================================================
-## Acil Durum Eylem Planı
-
-## Acil Durum Ekipleri

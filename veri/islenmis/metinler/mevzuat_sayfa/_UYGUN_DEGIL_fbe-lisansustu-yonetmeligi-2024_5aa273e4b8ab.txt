@@ -1,9 +1,0 @@
-BAŞLIK : FBE Lisansüstü Yönetmeliği (2024)
-URL    : https://fbe.yildiz.edu.tr/mevzuat/fbe-lisansustu-yonetmeligi-2024
-TÜR    : mevzuat_sayfa
-RAG    : UYGUN DEĞİL — mevzuat_kilif_sayfasi
-UYARI  : -
-================================================================================
-“YTÜ Lisansüstü Eğitim ve Öğretim Yönetmeliği” 02 Eylül 2024 tarih ve 32650 sayılı Resmi Gazetede yayımlanarak yürürlüğe girmiştir.
-
-📄 Yönetmeliği Görüntüle

@@ -13,7 +13,7 @@ if a.kume == "g100":
     R = {x["id"]: x for x in map(json.loads, open("veri/ft/f2/gercek_100_beklenen.jsonl", encoding="utf-8"))}
     ref = lambda i: (R[i]["durum"], R[i]["beklenen_cevap"], R[i]["kacinilmasi_gereken_hata"])
 else:
-    wb = openpyxl.load_workbook("test_seti/test_seti_v1.xlsx", read_only=True)
+    wb = openpyxl.load_workbook("test_seti/test_seti_v1_1.xlsx", read_only=True)
     def oku(ad):
         s = list(wb[ad].iter_rows(values_only=True)); b = [str(x).strip() if x else "" for x in s[0]]
         return {r[0]: dict(zip(b, r)) for r in s[1:] if r and r[0]}

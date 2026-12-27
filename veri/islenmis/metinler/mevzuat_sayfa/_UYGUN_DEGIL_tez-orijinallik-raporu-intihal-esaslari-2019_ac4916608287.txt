@@ -1,8 +1,0 @@
-BAŞLIK : Tez Orijinallik Raporu (İntihal) Esasları (2019)
-URL    : https://fbe.yildiz.edu.tr/mevzuat/tez-orijinallik-raporu-intihal-esaslari-2019
-TÜR    : mevzuat_sayfa
-RAG    : UYGUN DEĞİL — mevzuat_kilif_sayfasi
-UYARI  : -
-================================================================================
-- Tez ve Dönem Projesi Orijinallik (İntihal) Raporu Uygulama Esasları için tıklayınız.
-- İlgili EYK Kararı için tıklayınız.
