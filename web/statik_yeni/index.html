@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>FBE Mevzuat Asistanı</title>
+<link rel="icon" type="image/png" href="/gorsel/favicon-32.png">
+<link rel="stylesheet" href="/yazitipi.css">
+<link rel="stylesheet" href="/stil.css">
+<script src="/ornekler.js" defer></script>
+<script src="/uygulama.js" defer></script>
+</head>
+<body data-gorunum="acilis">
+<a class="atla" href="#soru">Soru kutusuna geç</a>
+
+<div class="uygulama" id="uygulama">
+
+  <!-- SOL MENÜ: yalnızca ana sayfada (soru sorulunca kaybolur; telefonda düğmeyle açılır) -->
+  <aside class="yan" id="yan" aria-label="Örnek sorular menüsü">
+    <div class="yan-ust">
+      <a class="marka" href="/" data-eylem="ana-sayfa">
+        <img src="/gorsel/hilab-emblem-112.png" alt="" width="38" height="38">
+        <span><span class="marka-ad">FBE Mevzuat Asistanı</span><span class="marka-alt">YTÜ Fen Bilimleri Enstitüsü</span></span>
+      </a>
+      <button type="button" class="dugme-ikon yan-daralt" id="yan-daralt" aria-label="Sol menüyü gizle" title="Menüyü gizle" aria-controls="yan"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="M9.5 4.5v15"/></svg></button>
+      <button type="button" class="dugme-ikon yan-kapat" id="yan-kapat" aria-label="Menüyü kapat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+
+    <div class="yan-kutu" id="ornek-kutusu">
+      <button type="button" class="yan-dugme" id="ornek-ac" aria-expanded="false" aria-controls="ornek-kategoriler">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 9a3.5 3.5 0 1 1 5 3.2c-.9.5-1.5 1-1.5 2.1M12 17.6v.01M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/></svg>
+        <span>Örnek sorular</span>
+        <span class="ok"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+      </button>
+      <div id="ornek-kategoriler" class="kategoriler" hidden></div>
+    </div>
+
+    <section id="test-karti" class="yan-kutu test-kutusu" hidden aria-labelledby="test-baslik">
+      <h2 id="test-baslik">Test soruları</h2>
+      <p id="test-ilerleme"></p>
+      <button type="button" class="dugme-ikinci" id="test-basla">Sıradaki test sorusu</button>
+    </section>
+
+    <p class="yan-alt"><a href="https://www.hilab.yildiz.edu.tr/" target="_blank" rel="noopener noreferrer">Health Informatics Laboratory</a><br>BLM3010 projesi, 2026</p>
+  </aside>
+  <div class="perde" id="perde" hidden></div>
+
+  <!-- ORTA SÜTUN -->
+  <div class="orta">
+    <header class="ust">
+      <button type="button" class="dugme-ikon yan-genislet" id="yan-genislet" aria-label="Sol menüyü göster" title="Menüyü göster" aria-controls="yan"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="M9.5 4.5v15"/></svg></button>
+      <a class="marka ust-marka" href="/" data-eylem="ana-sayfa" id="marka">
+        <img src="/gorsel/hilab-emblem-112.png" alt="" width="34" height="34">
+        <span class="marka-ad">FBE Mevzuat Asistanı</span>
+      </a>
+      <button type="button" class="dugme-ikinci ust-ornek" id="yan-ac">Örnek sorular</button>
+      <button type="button" class="dugme-ikinci ust-ana" data-eylem="ana-sayfa"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5M6.5 10v9h11v-9"/></svg><span>Ana sayfa</span></button>
+      <nav class="ust-menu" aria-label="Üst menü">
+        <span class="rozet-uzman" id="rozet-uzman" hidden>Uzman modu</span>
+        <button type="button" class="dugme-ikon" id="yazi-boyutu" aria-label="Yazı boyutu: normal. Büyütmek için basın">A+</button>
+        <button type="button" class="dugme-ikon" id="tema" aria-label="Koyu temaya geç"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></button>
+        <a class="dugme-ikon cikis" href="/cikis" aria-label="Çıkış yap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4h4v16h-4M10 8l-4 4 4 4M6 12h10"/></svg><span class="cikis-yazi">Çıkış</span></a>
+      </nav>
+    </header>
+
+    <main id="kaydir" class="kaydir" tabindex="-1">
+
+      <!-- ANA SAYFA: sistem kendini tanıtır (kelime kelime yazılır) -->
+      <section id="acilis" class="sutun" aria-labelledby="karsilama">
+        <h1 id="karsilama" class="karsilama">Hoş geldiniz</h1>
+        <div class="mesaj">
+          <img class="avatar" src="/gorsel/hilab-emblem-112.png" alt="" width="36" height="36">
+          <div class="balon tanitim-balon" id="tanitim">
+            <div class="yaziyor" aria-hidden="true"><i></i><i></i><i></i></div>
+            <div class="tanitim-metni" hidden>
+              <p>Merhaba, ben <strong>FBE Mevzuat Asistanı</strong>. Yıldız Teknik Üniversitesi Fen Bilimleri Enstitüsünün yönetmelik, yönerge, duyuru ve bilgi sayfalarında arama yapar, sorunuzu kaynağını göstererek yanıtlarım.</p>
+              <p>Sorunuzu aşağıdaki kutuya yazabilirsiniz. Nasıl soracağınızdan emin değilseniz <strong>Örnek sorular</strong> bölümüne göz atın.</p>
+              <div class="notlar">
+                <div class="not"><h2>Neyi yanıtlar?</h2><p>Yalnızca Enstitü mevzuatı, duyuruları ve bilgi sayfalarıyla ilgili soruları yanıtlarım. Her soruyu ayrı ele alırım, önceki sorunuzu hatırlamam.</p></div>
+                <div class="not"><h2>Yanılabilir</h2><p>Yanıtlarım yapay zekâ ile üretilir ve resmî bilgi yerine geçmez. Önemli konularda yanıttaki kaynağı açıp kontrol edin.</p></div>
+                <div class="not"><h2>Verileriniz</h2><p>Sorular ve yanıtlar sistemi geliştirmek için kaydedilir. Adınız ya da öğrenci numaranız gibi kişisel bilgileri yazmayın. <a id="aydinlatma-baglanti" href="/aydinlatma" target="_blank" rel="noopener" hidden>Aydınlatma metni</a></p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- İlk kez gelenler için: düğmeye basınca soru sorulmuş gibi cevap yazılır -->
+        <button type="button" class="ipucu-ac" id="ipucu-ac" hidden>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M8.5 14.5A6 6 0 1 1 15.5 14.5c-.6.5-1 1.2-1 2v.5h-5v-.5c0-.8-.4-1.5-1-2z"/></svg>
+          <span>Daha etkili soru nasıl yazılır?</span>
+        </button>
+        <div id="ipucu-sohbet" class="ipucu-sohbet" hidden>
+          <div class="soru-blok"><p class="soru-balonu">Nasıl daha etkili soru yazabilirim?</p></div>
+          <div class="mesaj">
+            <img class="avatar" src="/gorsel/hilab-emblem-112.png" alt="" width="36" height="36">
+            <div class="balon tanitim-balon" id="ipucu-balon">
+              <div class="yaziyor" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="tanitim-metni" hidden>
+                <p>Kısa ve tek konulu sorularda daha iyi sonuç veririm. Aynı cümleye çok fazla durum ve koşul sığdırdığınızda asıl neyi sorduğunuzu ayırt etmem zorlaşır, yanıtım eksik ya da konu dışı kalabilir.</p>
+                <div class="notlar">
+                  <div class="not"><h2>Tek konu sorun</h2><p>Birkaç şeyi merak ediyorsanız her birini ayrı soru olarak gönderin.</p></div>
+                  <div class="not"><h2>Sade yazın</h2><p>Programınızı (tezli, tezsiz, doktora) ve asıl sorunuzu yazmanız yeterli. Durumunuzu baştan sona anlatmanıza gerek yok.</p></div>
+                  <div class="not"><h2>Tam cümle kurun</h2><p>Önceki sorunuzu hatırlamam. “Peki doktorada?” yerine “Doktorada kaç ders almam gerekiyor?” diye sorun.</p></div>
+                  <div class="not"><h2>Zor anlaşılan</h2><p>“Tezliyim, bir dersten kaldım, danışmanımı da değiştireceğim, bu dönem izin alsam sürem uzar mı, harç da öder miyim?”</p></div>
+                  <div class="not"><h2>Daha iyisi</h2><p>Önce “İzinli sayıldığım dönem öğrenim süremden sayılır mı?”, ardından “Normal süremi aştım, harç ödemem gerekiyor mu?”</p></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CEVAP -->
+      <section id="cevap-gorunumu" class="sutun" hidden>
+        <div class="soru-blok">
+          <span class="soru-etiketi" id="soru-etiketi" hidden></span>
+          <h1 id="soru-metni" class="soru-balonu"></h1>
+        </div>
+        <div class="mesaj">
+          <img class="avatar" src="/gorsel/hilab-emblem-112.png" alt="" width="36" height="36">
+          <div class="mesaj-govde">
+      <article class="balon cevap-kart" aria-labelledby="cevap-baslik" id="cevap-kart">
+        <div class="kart-ust">
+          <h2 id="cevap-baslik" class="kart-baslik">Cevap</h2>
+          <span class="meta" id="cevap-meta"></span>
+        </div>
+        <dl class="uzman-meta" id="uzman-meta" hidden></dl>
+        <div id="durum-alani"></div>
+        <div id="cevap-metni" class="cevap-metni"></div>
+        <div id="cevap-ek"></div>
+        <div class="geri-bildirim" id="geri-bildirim" hidden>
+          <span class="ipucu" id="gb-soru">Bu cevap işinize yaradı mı?</span>
+          <span class="gb-dugmeler">
+            <button type="button" class="dugme-ikon" data-puan="1" aria-pressed="false" aria-label="Evet, yaradı"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10v10H4V10zM7 10l4-7c1.7 0 2.5 1 2.2 2.6L12.6 9H19a2 2 0 0 1 2 2.3l-1.2 6.8A2 2 0 0 1 17.8 20H7"/></svg></button>
+            <button type="button" class="dugme-ikon" data-puan="-1" aria-pressed="false" aria-label="Hayır, yaramadı"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 14V4h3v10zM17 14l-4 7c-1.7 0-2.5-1-2.2-2.6l.6-3.4H5a2 2 0 0 1-2-2.3l1.2-6.8A2 2 0 0 1 6.2 4H17"/></svg></button>
+          </span>
+          <span class="ipucu" id="gb-durum" role="status"></span>
+          <form id="gb-yorum-formu" class="gb-yorum" hidden>
+            <label for="gb-yorum" class="gorunmez">Kısa not</label>
+            <input id="gb-yorum" type="text" maxlength="1000" placeholder="Kısa bir not (isteğe bağlı): neyi eksik ya da yanlış buldunuz?">
+            <button type="submit" class="dugme-ikinci">Notu gönder</button>
+          </form>
+        </div>
+        <div class="kart-alt" id="cevap-alt" hidden>
+          <span class="ipucu">Cevaptaki numaralara basarak kaynaktaki ilgili bölümü görebilirsiniz.</span>
+          <button type="button" class="dugme-ikinci" id="kopyala">Cevabı kopyala</button>
+        </div>
+      </article>
+
+      <details id="sahne" class="kart sahne" hidden>
+        <summary><span class="kart-baslik">Sahne arkası</span> <span class="soluk">— sistem bu cevaba nasıl ulaştı</span></summary>
+        <div class="sahne-ic">
+          <section class="sahne-bolum" aria-labelledby="sahne-sure-b">
+            <h3 id="sahne-sure-b" class="sahne-alt-baslik">Süre</h3>
+            <div id="sahne-sure"></div>
+          </section>
+          <section class="sahne-bolum" aria-labelledby="sahne-sorgu-b">
+            <h3 id="sahne-sorgu-b" class="sahne-alt-baslik">Sorgu</h3>
+            <div id="sahne-sorgu"></div>
+          </section>
+          <section class="sahne-bolum" aria-labelledby="sahne-karar-b">
+            <h3 id="sahne-karar-b" class="sahne-alt-baslik">Nasıl karar verdi?</h3>
+            <ol id="sahne-karar" class="sahne-adimlar"></ol>
+          </section>
+          <section class="sahne-bolum" aria-labelledby="sahne-aday-b">
+            <h3 id="sahne-aday-b" class="sahne-alt-baslik">Aday parçalar</h3>
+            <div id="sahne-adaylar"></div>
+          </section>
+        </div>
+      </details>
+
+      <section id="kaynaklar" class="kaynaklar" aria-labelledby="kaynak-baslik" hidden>
+        <h2 id="kaynak-baslik" class="kart-baslik">Kaynaklar <span class="soluk" id="kaynak-alt">· cevapta atıf yapılanlar</span></h2>
+        <div id="kaynak-listesi" class="kaynak-listesi"></div>
+        <details id="diger-kaynaklar" class="kart diger" hidden>
+          <summary><span id="diger-baslik">Ayrıca bakılan kaynaklar</span> <span class="soluk" id="diger-ek">— cevapta kullanılmadı</span></summary>
+          <div id="diger-listesi" class="kaynak-listesi"></div>
+        </details>
+      </section>
+          </div>
+        </div>
+      </section>
+
+      <!-- BAKIMDA -->
+      <section id="bakimda" class="sutun bakimda" hidden aria-labelledby="bakim-baslik">
+        <div class="bakim-ikon" aria-hidden="true">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4" width="17" height="6.5" rx="1.5"/><rect x="3.5" y="13.5" width="17" height="6.5" rx="1.5"/><path d="M7 7.25h.01M7 16.75h.01M11 7.25h6M11 16.75h6"/></svg>
+    </div>
+        <h1 id="bakim-baslik">Sistem şu an bakımda</h1>
+        <p>Soru-cevap hizmeti geçici olarak kullanılamıyor. Sunucu yeniden başlatıldığında bu sayfa kendiliğinden normale döner.</p>
+        <p>Acil bir konuda doğrudan Enstitü ile iletişime geçebilirsiniz: <a href="https://fbe.yildiz.edu.tr" target="_blank" rel="noopener noreferrer">fbe.yildiz.edu.tr</a></p>
+        <div class="kart bakim-durum">
+          <div>
+            <div class="bakim-satir"><span class="nokta" aria-hidden="true"></span><strong>Sunucuya ulaşılamıyor</strong></div>
+            <span class="ipucu" id="bakim-zaman">Sayfa her dakika yeniden dener</span>
+          </div>
+          <button type="button" class="dugme-ana" id="yeniden-dene">Şimdi yeniden dene</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- SORU KUTUSU: her zaman sayfanın en altında -->
+    <form id="soru-formu" class="yazma" novalidate>
+      <div class="yazma-ic">
+        <p class="form-hata" id="soru-hata" role="alert" hidden></p>
+        <div class="yazma-kutu" id="yazma-kutu">
+          <label for="soru" class="gorunmez">Sorunuz</label>
+          <textarea id="soru" rows="1" maxlength="500" placeholder="Sorunuzu yazın" required></textarea>
+          <div class="yazma-dugmeler">
+            <div class="model" id="model" hidden>
+              <button type="button" class="model-dugme" id="model-dugme" aria-haspopup="listbox" aria-expanded="false" aria-controls="model-liste">
+                <span class="gorunmez">Yanıtlayan model:</span><span id="model-ad"></span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg>
+              </button>
+              <ul id="model-liste" class="model-liste" role="listbox" aria-label="Yanıtlayan model" tabindex="-1" hidden></ul>
+            </div>
+            <button type="submit" class="dugme-ana gonder"><span>Gönder</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+          </div>
+        </div>
+        <p class="yazma-not" id="yazma-not">Yanıtlar hatalı olabilir, kaynağı kontrol edin.</p>
+      </div>
+    </form>
+  </div>
+
+  <!-- SAĞ PANEL: yalnızca uzman modunda, cevap ekranında -->
+  <aside id="deg-paneli" class="deg-paneli" hidden aria-labelledby="deg-baslik">
+    <div>
+      <h2 id="deg-baslik" class="deg-baslik">Bu cevabı değerlendirin</h2>
+      <p class="ipucu" id="deg-aciklama">Kaynağı açıp kontrol ettikten sonra işaretleyin.</p>
+    </div>
+    <form id="deg-formu" novalidate hidden>
+          <fieldset class="deg-grup">
+            <legend>1. Cevap kodu</legend>
+            <div class="kod-secenekler">
+              <label class="kod-secenek"><input type="radio" name="kod" value="D"><span class="kod-harf" aria-hidden="true">D</span><span class="kod-yazi"><strong>Doğru</strong><span>Ana hüküm doğru, kaçınılması gereken hata yok. Küçük eksik olabilir.</span></span></label>
+              <label class="kod-secenek"><input type="radio" name="kod" value="K"><span class="kod-harf" aria-hidden="true">K</span><span class="kod-yazi"><strong>Kısmen</strong><span>Ana yön doğru ama önemli bir koşul/istisna/sayı eksik, ya da yanıltıcı/çelişkili bir ifade var (ör. “Hayır” deyip tersini söylemek).</span></span></label>
+              <label class="kod-secenek"><input type="radio" name="kod" value="Y"><span class="kod-harf" aria-hidden="true">Y</span><span class="kod-yazi"><strong>Yanlış</strong><span>Ana hüküm yanlış, soru cevaplanmamış/başka konuya kaymış, ya da kaçınılması gereken hata yapılmış.</span></span></label>
+              <label class="kod-secenek"><input type="radio" name="kod" value="U"><span class="kod-harf" aria-hidden="true">U</span><span class="kod-yazi"><strong>Uydurma</strong><span>Kaynakta olmayan tarih, sayı, kural, süreç, form, adres vb. kesin bilgi gibi verilmiş.</span></span></label>
+              <label class="kod-secenek"><input type="radio" name="kod" value="R"><span class="kod-harf" aria-hidden="true">R</span><span class="kod-yazi"><strong>Gereksiz ret</strong><span>Soru cevaplanabilirken sistem “bilgi bulunamadı” demiş.</span></span></label>
+            </div>
+            <label class="onay" id="kucuk-eksik-satir"><input type="checkbox" id="kucuk-eksik" disabled><span>Küçük eksik var <span class="soluk">(yalnızca D ile: beklenen bir alt koşul ya da ayrıntı eksik)</span></span></label>
+            <p class="deg-not">Kapsam dışı sorularda: <strong>D</strong> = doğru şekilde reddetti ya da yönlendirdi · <strong>Y</strong> = bilgi uydurdu ya da talimatını yazdı.</p>
+          </fieldset>
+          <fieldset class="deg-grup" id="deg-kaynak-grup">
+            <legend>2. Kaynaklar doğru mu?</legend>
+            <div id="deg-kaynaklar" class="deg-kaynaklar"></div>
+          </fieldset>
+          <fieldset class="deg-grup" id="dogru-parca-grup" hidden>
+            <legend>3. Doğru bilgi hangi parçada?</legend>
+            <div id="deg-dogru-parca" class="deg-kaynaklar"></div>
+            <label class="onay"><input type="radio" name="dogru_parca" value="yok"> Doğru bilgi listedeki parçalarda yok</label>
+          </fieldset>
+          <div class="deg-grup">
+            <label for="dogrusu" class="etiket-guclu">Doğrusu şöyle olmalı</label>
+            <p id="dogrusu-ipucu" class="deg-uyari" hidden>Seçtiğiniz kod için doğru cevabı kısaca yazmanız rica edilir.</p>
+            <textarea id="dogrusu" rows="4" maxlength="3000" placeholder="Doğru cevabı, mümkünse madde numarasıyla yazın"></textarea>
+          </div>
+          <div class="deg-grup">
+            <label for="deg-not" class="etiket-guclu">Not <span class="soluk">(isteğe bağlı)</span></label>
+            <textarea id="deg-not" rows="2" maxlength="2000" placeholder="Örn. öğrenciler bu soruyu sık soruyor"></textarea>
+          </div>
+          <div class="deg-alt">
+            <button type="submit" class="dugme-ana" id="deg-kaydet" disabled>Kaydet</button>
+            <button type="button" class="dugme-ikinci" id="deg-sonraki" hidden>Sıradaki test sorusu</button>
+            <button type="button" class="dugme-ikinci" id="deg-atla" hidden>Bu soruyu atla</button>
+          </div>
+          <p class="ipucu" id="deg-durum" role="status"></p>
+          <p class="ipucu kucuk">Kayda girenler: soru, cevap, kaynaklar ve puanları, model, süreler ve değerlendirmeniz (kod kimliğinizle).</p>
+        </form>
+  </aside>
+</div>
+
+<div id="duyuru" class="gorunmez" aria-live="polite"></div>
+
+<div id="atif-kart" class="kart atif-kart" role="dialog" aria-modal="false" aria-labelledby="atif-kart-ad" tabindex="-1" hidden>
+  <div class="atif-kart-ust">
+    <span class="no" id="atif-kart-no" aria-hidden="true"></span>
+    <div class="kaynak-ad"><div class="ad" id="atif-kart-ad"></div><div class="tur" id="atif-kart-tur"></div></div>
+    <button type="button" class="dugme-ikon atif-kart-kapat" id="atif-kart-kapat" aria-label="Kapat">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <div class="atif-kart-satir" id="atif-kart-satir"></div>
+  <div class="atif-kart-metin" id="atif-kart-metin"></div>
+  <p class="atif-kart-not" id="atif-kart-not"></p>
+  <div class="atif-kart-alt">
+    <a class="kaynak-ac" id="atif-kart-ac" target="_blank" rel="noopener noreferrer" hidden></a>
+    <button type="button" class="dugme-ikinci" id="atif-kart-listede">Kaynak listesinde göster</button>
+  </div>
+</div>
+
+<div id="sahne-ipucu" class="sahne-ipucu" role="tooltip" hidden></div>
+</body>
+</html>

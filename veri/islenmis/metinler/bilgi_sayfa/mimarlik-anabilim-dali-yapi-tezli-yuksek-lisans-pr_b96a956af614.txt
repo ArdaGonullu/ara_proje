@@ -1,0 +1,97 @@
+BAŞLIK : Mimarlık Anabilim Dalı Yapı Tezli Yüksek Lisans Programı
+URL    : https://fbe.yildiz.edu.tr/node/27513
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Mimarlık
+
+Alan Dışı Sayılacak Programlar
+
+Diğer Tüm Programlar
+
+Minimum ALES (Sayısal) Puanı
+
+65
+
+Minimum Yabancı Dil Puanı
+
+50
+
+Adaylardan Giriş Sınavında İstenenler
+
+Sözlü; Özgeçmiş, Niyet Mektubu
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+MIM5000 | Yüksek Lisans Tezi
+
+MIM5001 | Seminer
+
+MIM5003 | Uzmanlık Alan Dersi (Yüksek Lisans)
+
+MIM5004 | Araştırma Yöntemleri ve Bilimsel Etik
+
+MIM5701 | Afet Sonrası Barınma ve Sürdürülebilirlik
+
+MIM5702 | Ahşap Yapılar
+
+MIM5703 | Asma Germe Taşıyıcı Sistemler
+
+MIM5705 | Çelik Yapılar
+
+MIM5706 | Depreme Dayanıklı Yapı Tasarımı
+
+MIM5708 | Tarihi Yapılarda Malzeme Özellikleri
+
+MIM5709 | Ürün Seçim Yöntemleri I
+
+MIM5710 | Yangın Güvenlikli Tasarım
+
+MIM5711 | Yapı Biyolojisi
+
+MIM5712 | Yapı İçi Hava Niteliği
+
+MIM5714 | Yapılarda Bakım Onarım
+
+MIM5715 | Yapılarda Cephe Kuruluşu
+
+MIM5717 | Yüksek Yapılarda Taşıyıcı Sistem Tasarımı
+
+MIM6701 | Gereç Teknolojisi
+
+MIM6703 | Şişme (Pnömatik) Yapılar
+
+MIM6704 | Ürün Seçim Yöntemleri II
+
+MIM6705 | Yapıda Beton Ürünler
+
+MIM6707 | Mimarlıkta İleri Taşıyıcı Sistem Teknolojileri
+
+MIM6708 | Afet Sonrası Geçici Yapı Tasarım Kararları
+
+MIM6709 | Yapıda Yaşam Döngüsü Değerlendirmesi (Eski Kod: MIM5713)
+
+MIM6710 | İleri Araştırma Metodolojileri (Eski Kod: MIM5302)
+
+MIM6711 | Yığma Yapı Davranışı
+
+MIM6712 | Yüzeysel Taşıyıcı Sistemler
+
+MIM6713 | Konut Araştırmalarında Kuram ve Yöntem
+
+MIM6714 | Konut Piyasası ve Konut Geliştirme
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

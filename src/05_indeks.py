@@ -129,7 +129,8 @@ class Eslestirici:
     """Kaynak kodlarını indeksteki parçalarla eşleştirir."""
 
     def __init__(self, indeks, kaynaklar, ayarlar):
-        self.kod_url = {kod: url_anahtari(r["URL"]) for kod, r in kaynaklar.items() if r.get("URL")}
+        yeni = ayarlar["rag"].get("kaynak_yeni_adres") or {}
+        self.kod_url = {kod: url_anahtari(yeni.get(r["URL"], r["URL"])) for kod, r in kaynaklar.items() if r.get("URL")}
         self.kod_tur = {kod: r.get("Tür") or "?" for kod, r in kaynaklar.items()}
         # Eski test setleri (Kaynaklar sayfası olmayan v0) için config'teki kısaltmalar
         self.eski = ayarlar["rag"].get("kaynak_kisaltmalari") or {}

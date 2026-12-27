@@ -1,0 +1,101 @@
+BAŞLIK : Rölöve ve Restorasyon Tezli Yüksek Lisans Programı
+URL    : https://fbe.yildiz.edu.tr/node/27507
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Mimarlık
+
+Alan Dışı Sayılacak Programlar
+
+Diğer Tüm Programlar
+
+Minimum ALES (Sayısal) Puanı
+
+65
+
+Minimum Yabancı Dil Puanı
+
+50
+
+Adaylardan Giriş Sınavında İstenenler
+
+Sözlü; Referans Mektubu (En az 1 adet), Özgeçmiş ve Portfolyo
+
+Yazılı; Eskiz Kağıdı (70*100 cm), Çizim Malzemeleri
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+MIM5000 | Yüksek Lisans Tezi
+
+MIM5001 | Seminer
+
+MIM5003 | Uzmanlık Alan Dersi (Yüksek Lisans)
+
+MIM5004 | Araştırma Yöntemleri ve Bilimsel Etik
+
+MIM5601 | Geleneksel Yapım Teknikleri 1
+
+MIM5602 | Geleneksel Yapım Teknikleri 2
+
+MIM5603 | Koruma Kavramları
+
+MIM5604 | Koruma Projesi 1
+
+MIM5605 | Koruma Projesi 2
+
+MIM5606 | Koruma ve Restorasyon Teknolojisi 1
+
+MIM5607 | Koruma ve Restorasyon Teknolojisi 2
+
+MIM5608 | Osmanlı Mimarlığı
+
+MIM5609 | Restorasyonda Araştırma
+
+MIM5610 | Restorasyonda Belgeleme Yöntemleri
+
+MIM5611 | Tarihi Çevre Değerlendirme 1
+
+MIM5612 | Tarihi Çevre Değerlendirme 2
+
+MIM6507 | Türkiye'nin Kentsel Tarihi
+
+MIM6601 | Anadolu Uygarlıkları
+
+MIM6602 | Bozulma Nedenleri
+
+MIM6603 | Dünya Mirası Alanlarında Koruma ve Restorasyon
+
+MIM6604 | Kazı Bilgisi
+
+MIM6605 | Osmanlı Mimarisinde Malzeme
+
+MIM6606 | Restorasyonda Strüktür Sorunları
+
+MIM6607 | Risk Durumlarında Kültürel Mirasın Koruma ve Yönetimi
+
+MIM6608 | Sayısal Analiz
+
+MIM6609 | Tarihsel Bahçeler
+
+MIM6610 | Yöresel Mimari
+
+MIM6611 | 19. Yüzyıl Osmanlı Kentlerinde Dönüşüm
+
+MIM6612 | Koruma Alanında Güncel Sorunlar
+
+MIM6613 | İstanbul'un Tarihi Kent Dokusunun Oluşumu, Gelişimi ve Korunması
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

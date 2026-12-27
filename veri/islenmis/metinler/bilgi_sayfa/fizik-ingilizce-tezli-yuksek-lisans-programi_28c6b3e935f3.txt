@@ -1,0 +1,147 @@
+BAŞLIK : Fizik (İngilizce) Tezli Yüksek Lisans Programı
+URL    : https://fbe.yildiz.edu.tr/node/27695
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Fizik
+
+Fizik Eğitimi
+
+Fizik Mühendisliği
+
+Fizik Öğretmenliği
+
+Alan Dışı Sayılacak Programlar
+
+Diğer Tüm Programlar
+
+Minimum ALES (Sayısal) Puanı
+
+55
+
+Minimum Yabancı Dil Puanı
+
+55
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+FIZ5000 | Yüksek Lisans Tezi
+
+FIZ5001 | Seminer
+
+FIZ5003 | Uzmanlık Alan Dersi (Yüksek Lisans)
+
+FIZ5004 | Araştırma Yöntemleri ve Bilimsel Etik
+
+FIZ5101 | İleri İstatistik Fizik 1
+
+FIZ5102 | Çekirdek Teorisi 1
+
+FIZ5103 | Çok Parçacık Fiziği
+
+FIZ5104 | Elektromagnetik Teori 1
+
+FIZ5105 | Fizikte Sayısal Analiz Yöntemleri 1
+
+FIZ5106 | Fizikte Sayısal Analiz Yöntemleri 2
+
+FIZ5107 | Fizikte Uygulamalı Matematik Metodlar 1
+
+FIZ5108 | İleri Atom Ve Molekül Fiziği
+
+FIZ5109 | İleri Fizikte Matematik Yöntemler
+
+FIZ5111 | İnce Film Fiziği 1
+
+FIZ5112 | Kuantum Mekaniği 1
+
+FIZ5113 | Laser Fiziği
+
+FIZ5114 | Manyetik Malzemeler
+
+FIZ5115 | Teorik Klasik Mekanik
+
+FIZ5116 | X-Işını Uygulamaları-I
+
+FIZ5117 | X-Işını Uygulamaları-II
+
+FIZ5118 | Yukarı Atmosfer Fiziği 1
+
+FIZ5119 | İnce Film Fiziği 2
+
+FIZ5120 | Genel İzafiyet Teorisi
+
+FIZ5121 | Parçacık Fiziğinde Monte Carlo Yöntemi
+
+FIZ5122 | Yüksek Enerji Fiziğinde Bilgisayar Uygulamaları
+
+FIZ5123 | Fizikte Kimyasal Yöntemler
+
+FIZ5124 | Radyasyon Dozimetrisi
+
+FIZ5125 | Parçacık Dedektörleri
+
+FIZ5126 | Kozmolojiye Giriş
+
+FIZ5127 | Sıvı Kristallerin Fiziksel Özellikleri I
+
+FIZ5128 | Sıvı Kristallerin Fiziksel Özellikleri II
+
+FIZ5130 | Kuantum Bilgisayarlar ve Programlama
+
+FIZ5404 | Radyasyon Fiziği
+
+FIZ5405 | Radyasyondan Korunma
+
+FIZ5409 | Tıbbi Görüntüleme Teknikleri 1
+
+FIZ5707 | Radyobiyoloji
+
+FIZ6101 | Çekirdek Teorisi 2
+
+FIZ6102 | Elektromagnetik Teori-2
+
+FIZ6103 | Galaksi Kümeleri X-ışını Analizleri
+
+FIZ6104 | İleri Fotonik
+
+FIZ6105 | Kuantum Mekaniği 2
+
+FIZ6106 | Organik Elektronik
+
+FIZ6107 | Uygulamalı Katıhal Fiziği 1
+
+FIZ6108 | Uygulamalı Katıhal Fiziği 2
+
+FIZ6110 | Yarıiletken Fiziği-1
+
+FIZ6111 | Yarıiletken Fiziği-2
+
+FIZ6112 | İleri İstatistik Fizik 2
+
+FIZ6113 | Hesaplamalı Yoğun Madde Fiziği
+
+FIZ6114 | Veri tabanlı yüksek enerji fizik
+
+FIZ6192 | Sıvıhal Fiziği
+
+FIZ6194 | Nükleer Reaktör Fiziği
+
+FIZ6195 | Nötron Fiziği
+
+FIZ6209 | Yarıiletken Elektroniği I
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

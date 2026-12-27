@@ -1,0 +1,9 @@
+BAŞLIK : Acil Durum Ekipleri
+URL    : https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/fbe-ekip-listesi.pdf
+TÜR    : bilgi_belge
+RAG    : UYGUN DEĞİL — elle_cikarildi
+UYARI  : elle_cikarildi: acil durum ekip listesi: personel adları, öğrenci sorularıyla ilgisiz
+================================================================================
+FEN BİLİMLERİ ENTSİTÜSÜ ACİL DURUM EKİP LİSTESİ KORUMA EKİBİ Adı Ekipteki Sorumluluk CepSıra No İş-Ev Tel İmza Alanı Tel Soyadı Görevi 1 Yasin IRBIK Fen Bilimleri Ekip Başı** 383 88 54 Enstitüsü (Koordinasyonla görevli) 2 Hatun Fen Bilimleri Ekip Personeli 383 31 04 ÖZCAN Enstitüsü 3 Tolgahan Fen Bilimleri Ekip Personeli 383 31 87 AYYILDIZ Enstitüsü KURTARMA EKİBİ Adı Ekipteki SorumlulukSıra No İş-Ev Tel Cep Tel İmza Alanı Soyadı Görevi 1 Zekiye Fen Bilimleri Ekip Başı 383 31 00 TAYDAŞ Enstitüsü 2 Sibel GÜMÜŞ Fen Bilimleri Ekip Personeli 383 88 50 TOMBUL Enstitüsü 3 Zeynep Fen Bilimleri Ekip Personeli 383 31 05 CANTÜRK Enstitüsü
+
+FEN BİLİMLERİ ENTSİTÜSÜ ACİL DURUM EKİP LİSTESİ İLK YARDIM EKİBİ Adı EkiptekiSıra Sorumluluk İş-Ev Tel Cep Tel İmzaNo Alanı Soyadı Görevi 1 Neslihan Fen Bilimleri Ekip Başı 383 31 01 ÇAKIR Enstitüsü 2 Merve Fen Bilimleri Ekip Personeli 383 31 03 KARATAŞ Enstitüsü SÖNDÜRME EKİBİ Adı Ekipteki Sıra Sorumluluk İş-Ev Tel Cep Tel İmza No Alanı* Soyadı Görevi 1 Oğuzhan Fen Bilimleri Ekip Başı 383 31 12 YILDIZ Enstitüsü 2 Eda Fen Bilimleri Ekip Personeli 383 31 10 KIRTORUN Enstitüsü 3 Berna AKYAR Fen Bilimleri Ekip Personeli 383 31 11 Enstitüsü

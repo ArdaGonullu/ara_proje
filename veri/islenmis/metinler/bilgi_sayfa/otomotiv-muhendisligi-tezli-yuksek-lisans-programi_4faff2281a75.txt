@@ -1,0 +1,115 @@
+BAŞLIK : Otomotiv Mühendisliği Tezli Yüksek Lisans Programı
+URL    : https://fbe.yildiz.edu.tr/node/27417
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Havacılık ve Uzay Mühendisliği
+
+Makine Mühendisliği
+
+Mekatronik Mühendisliği
+
+Otomotiv Mühendisliği
+
+Alan Dışı Sayılacak Programlar
+
+Elektrik Mühendisliği
+
+Elektronik Mühendisliği
+
+Gemi İnşaatı ve Gemi Makineleri Mühendisliği
+
+Kimya Mühendisliği
+
+Kontrol Mühendisliği
+
+Kontrol ve Otomasyon Mühendisliği
+
+Metalurji ve Malzeme Mühendisliği
+
+Uçak Mühendisliği
+
+Minimum ALES (Sayısal) Puanı
+
+70
+
+Minimum Yabancı Dil Puanı
+
+50
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+MAK5000 | Yüksek Lisans Tezi
+
+MAK5001 | Seminer
+
+MAK5003 | Uzmanlık Alan Dersi (Yüksek Lisans)
+
+MAK5004 | Araştırma Yöntemleri Ve Bilimsel Etik
+
+MAK5106 | İçten Yanmalı Motorlarda Aşınma, Yağlama Ve Yağ Analiz Teknikleri
+
+MAK5116 | Taşıt Sürüş Dinamiği
+
+MAK5117 | Taşıtlarda Enerji Ekonomisi
+
+MAK5121 | Triboloji
+
+MAK5125 | Motorlarda Performans Ve Emisyon Test Sistemleri
+
+MAK5515 | Mühendislik Matematiği
+
+MAK5700 | Alternatif Ve Elektrikli Taşıt Tahrik Sistemleri
+
+MAK5701 | Döner Pistonlu Motorlar
+
+MAK5702 | İçten Yanmalı Motorlarda Karışım Teşkili
+
+MAK5703 | Motorlarda Aşırı Doldurma Sistemleri
+
+MAK5704 | Otomotiv Mühendisliği I
+
+MAK5705 | Otomotiv Mühendisliği II
+
+MAK5706 | Otomotiv Uygulamalarında Bilgisayar Destekli Simülasyon
+
+MAK5707 | Taşıt Kaynaklı Kirleticiler
+
+MAK5708 | Taşıtlarda Alternatif Enerji Kaynakları
+
+MAK5709 | Taşıtlarda Doğrultu Kontrolü
+
+MAK5710 | Taşıtlarda Frenleme, Aktif Ve Pasif Güvenlik
+
+MAK5711 | Taşıtlarda Güç İletimi
+
+MAK5712 | Yarış Aracı Tasarımı
+
+MAK6700 | İçten Yanmalı Motorlarda Isı Transferi
+
+MAK6701 | İçten Yanmalı Motorlarda Yanma Modellemesi
+
+MAK6702 | Mobilite Ve Ulaşım
+
+MAK6703 | Otomotiv Sistemlerinin Analizi
+
+MAK6704 | Otonom Taşıtlar
+
+MAK6705 | Taşıtlarda Geliştirme Ve Ömür Testleri
+
+MAK6706 | Taşıtlarda Gürültü, Titreşim Ve Katılık
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

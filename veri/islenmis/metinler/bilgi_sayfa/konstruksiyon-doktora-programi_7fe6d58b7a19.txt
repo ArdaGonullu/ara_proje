@@ -1,0 +1,135 @@
+BAŞLIK : Konstrüksiyon Doktora Programı
+URL    : https://fbe.yildiz.edu.tr/node/27408
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Havacılık ve Uzay Mühendisliği
+
+Makine Mühendisliği
+
+Alan Dışı Sayılacak Programlar
+
+Endüstri Mühendisliği
+
+Endüstriyel Tasarım Mühendisliği
+
+Enerji Sistemleri Mühendisliği
+
+Gemi İnşaatı ve Gemi Makineleri Mühendisliği
+
+İmalat Mühendisliği
+
+Mekatronik Mühendisliği
+
+Metalurji ve Malzeme Mühendisliği
+
+Otomotiv Mühendisliği
+
+Raylı Sistemler Mühendisliği
+
+Tekstil Mühendisliği
+
+Uçak Mühendisliği
+
+Minimum ALES (Sayısal) Puanı
+
+55
+
+Minimum Yabancı Dil Puanı
+
+55
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+MAK6000 | Doktora Tezi
+
+MAK6001 | Seminer
+
+MAK6003 | Uzmanlık Alan Dersi (Doktora)
+
+MAK5004 | Araştırma Yöntemleri Ve Bilimsel Etik
+
+MAK5401 | Dişli Çark Mekanizmalarının Optimizasyonu
+
+MAK5402 | Düşey Taşıma Ve İletme Sistemleri
+
+MAK5403 | Güç İletimi
+
+MAK5404 | İleri Mekanik II
+
+MAK5405 | Konstrüksiyon Tekniğinde Gelişmeler
+
+MAK5406 | Konstrüksiyonda Güvenirlik
+
+MAK5407 | Özel Transportörler
+
+MAK5408 | Planet Mekanizmaları
+
+MAK5409 | Polimerik Malzemelerle Mekanik Tasarım
+
+MAK5410 | Sistematik Konstrüksiyon
+
+MAK5411 | Sürekli Ortam Mekaniği Ve Uygulamaları
+
+MAK5412 | Sürtünme Ve Aşınma Teorileri
+
+MAK5413 | Transport Tekniğinde Gelişmeler
+
+MAK5414 | Viskoelastisite
+
+MAK5415 | Konstrüksiyonda Hasar Türleri
+
+MAK5515 | Mühendislik Matematiği
+
+MAK5542 | Yorulma
+
+MAK5543 | Tasarıma Yönelik Modelleme
+
+MAK5544 | Konstrüksiyonda Optimizasyon
+
+MAK5545 | Konstrüksiyonda Mukavemet Ve Emniyet Problemleri
+
+MAK5546 | Makina Parçalarında Yüzey Tasarımı
+
+MAK5547 | Konstrüksiyonda Özel Konular
+
+MAK5548 | Mikrosistemlerin Tasarımı
+
+MAK5549 | Uygulamalı Elastisite
+
+MAK5550 | Kompozit Malzemeler Mekaniği
+
+MAK5551 | Mekanikte Enerji Ve Varyasyon Metotları
+
+MAK5553 | İleri Rulman Teknolojısı
+
+MAK5554 | Makine Elemanlarının Sonlu Elemanlar Yöntemi İle Analizi
+
+MAK5556 | İleri Malzemelerin Temel Mekanik Davranışları İçin Sonlu Elemanlar Analizleri
+
+MAK5556 | İleri Malzemelerin Temel Mekanik Davranışları İçin Sonlu Elemanlar Analizleri
+
+MAK5557 | Polimer Matrisli Kompozitler
+
+MAK5558 | Tahribatsız Test Yöntemleri
+
+MAK5559 | Kompozit Malzemelerin Kırılma Davranışları
+
+MAK6493 | Kırılma Mekaniğine Giriş
+
+MAK6499 | İleri Mekanik I
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

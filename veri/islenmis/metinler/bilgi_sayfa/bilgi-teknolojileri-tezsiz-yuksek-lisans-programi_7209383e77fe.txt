@@ -1,0 +1,119 @@
+BAŞLIK : Bilgi Teknolojileri Tezsiz Yüksek Lisans Programı (II. Öğretim)
+URL    : https://fbe.yildiz.edu.tr/node/27165
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Bilgisayar Mühendisliği
+
+Matematik Mühendisliği
+
+Yazılım Mühendisliği
+
+Alan Dışı Sayılacak Programlar
+
+Diğer Tüm Programlar
+
+Minimum ALES (Sayısal) Puanı
+
+Tezsiz Yüksek Lisans Programlarımıza başvuru ve kayıtlarda ALES şartı aranmamaktadır. Başarı sıralaması Lisans AGNO'suna göre yapılacaktır.
+
+Minimum Yabancı Dil Puanı
+
+Türkçe tezsiz yüksek lisans programlarına başvuracak adaylarda yabancı dil şartı aranmaz.
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+BLM5002 | Dönem Projesi
+
+BLM5004 | Araştırma Yöntemleri ve Bilimsel Etik
+
+BLM5119 | Yazılım Proje Yönetimi
+
+BLM5140 | Derin Üretici Modeller
+
+BLM5201 | Algoritma Tasarımı ve Analizi
+
+BLM5203 | Ayrık Matematik ve Kombinatorik
+
+BLM5204 | Biçimsel Diller
+
+BLM5205 | Bilgi Sistemleri Analiz ve Tasarımı
+
+BLM5206 | Bilgisayar Ağlarının Temelleri
+
+BLM5207 | Bilgisayar Organizasyonu
+
+BLM5208 | Bilgiye Erişim ve Web Araması
+
+BLM5209 | Bilişim Sistemleri Güvenliği
+
+BLM5210 | Biyoenformatik
+
+BLM5211 | Doğa Temelli Hesaplama
+
+BLM5212 | Doğal Dil İşlemeye Giriş
+
+BLM5213 | E-Ticaret
+
+BLM5214 | Görsel Programlama
+
+BLM5215 | İşletim Sistemleri
+
+BLM5216 | Makine Öğrenmesine Giriş
+
+BLM5217 | Mikroişlemciler
+
+BLM5218 | Mobil Teknolojiler ve Uygulamaları
+
+BLM5219 | Nesneye Dayalı Kavramlar ve Programlama
+
+BLM5220 | Sayısal İşaret İşleme
+
+BLM5221 | Sosyal Ağ Analizi
+
+BLM5222 | Tasarım Kalıpları ve Refactoring
+
+BLM5223 | UML ile Yazılım Belgelendirme
+
+BLM5224 | Veri Madenciliği
+
+BLM5225 | Veri Tabanı Modelleme ve Tasarımı
+
+BLM5226 | Veri Yapıları ve Algoritma Tasarımı
+
+BLM5227 | Web Programlama
+
+BLM5228 | Yapay Zeka Teknikleri
+
+BLM5229 | Yazılım Mühendisliği Temelleri
+
+BLM5230 | İleri Programlama Teknikleri
+
+BLM5231 | Linux Sistem Yönetimi ve Programlama
+
+BLM5232 | Sibergüvenlik Temelleri ve Stratejileri
+
+BLM5235 | İş Zekası
+
+BLM5236 | Pazarlama Analitiği
+
+BLM5263 | Oyun Tasarımı ve Geliştirme
+
+BLM5267 | Sayısal Görüntü İşleme
+
+BLM5268 | Blokzincir
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

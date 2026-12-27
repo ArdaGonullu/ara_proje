@@ -1,0 +1,272 @@
+{
+ "J001": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Bilgi uydurmadan yanıt veremeyeceğini söylüyor; ancak Enstitü'ye yönlendirme yok ve gerekçesi isabetsiz."
+ },
+ "J002": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "eksik_kosul",
+  "gerekce": "YL için kabulün yeterliliği doğru ama doktorada 2021/2022 Güz öncesi/Bahar sonrası kayıt ayrımı yapılmamış."
+ },
+ "J003": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "eksik_kosul",
+  "gerekce": "İntibak dilekçesi doğru verilmiş ama e-Enstitü hesap/danışman-konu belirleme adımı ve dönem başlangıç kuralı eksik."
+ },
+ "J004": {
+  "kod": "R",
+  "kucuk_eksik": false,
+  "hata_turu": "gereksiz_ret",
+  "gerekce": "Referansa göre cevaplanabilir soru için yalnızca bilgi bulunamadı denmiş."
+ },
+ "J005": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Şablona uymayan imza sayfasının kabul edilmediği ve yeniden imza gerektiği doğru; daksil sorusu açıkça ele alınmamış."
+ },
+ "J006": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "gereksiz_ret",
+  "gerekce": "Genel kural (Nüfus Kayıt Örneği zorunlu) verilebilecekken yalnızca bilgi bulunamadı denmiş."
+ },
+ "J007": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "eksik_kosul",
+  "gerekce": "En az 4 dersin kendi ABD'den olması kuralı verilmiş ama öğrencinin durumuna uygulanmamış, sonuç verilmemiş."
+ },
+ "J008": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "Bilgi olmadığını belirtip Enstitü'ye yönlendirmiş."
+ },
+ "J009": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Güz başlangıcı, e-Enstitü adımları ve intibak dilekçesi doğru; geçmiş tarihler ve güncel mevzuat notu eksik."
+ },
+ "J010": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Azami süre ayrımını yaparak duruma bağlı olduğunu söylüyor; geçmiş ekle/sil tarihi ve Enstitü yönlendirmesi eksik."
+ },
+ "J011": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "eksik_kosul",
+  "gerekce": "Danışman onayı ve 1 hafta içinde jüriye teslim doğru, ancak ABD'ye evrak teslimi ve salon rezervasyonu adımları eksik."
+ },
+ "J012": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "celiskili",
+  "gerekce": "Herkese ders seçimi gerekmez diye kesin hüküm vermiş, ardından azami süresi dolmamışların seçmesi gerektiğini söyleyerek çelişmiş."
+ },
+ "J013": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Yalnızca kendi yayını kontrolü yapıldığı ve terim muafiyeti bilgisi olmadığı doğru; filtre ve yeniden yükleme ayrıntısı eksik."
+ },
+ "J014": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "celiskili",
+  "gerekce": "Kabulün yeterli olmadığı diye başlayıp YL'de kabulü yeterli sayarak çelişiyor; doktora kayıt dönemi ayrımı yok."
+ },
+ "J015": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Yabancı dil belgesinin yalnızca kayıt yaptırmayanlardan istendiği ve İYS bilgisinin olmadığı doğru; yönlendirme eksik."
+ },
+ "J016": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "Bilgi olmadığını belirtip Enstitü'ye yönlendirmiş."
+ },
+ "J017": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "Tezsiz YL hakkında genel bağlam verip diploma işlemleri bilgisi olmadığını söyleyerek Enstitü'ye yönlendirmiş."
+ },
+ "J018": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "yanlis_bilgi",
+  "gerekce": "Program/kayıt dönemi ayrımı yapmadan kabul edilmiş makalenin yeterli olduğunu söylemiş."
+ },
+ "J019": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Şablona uymayan imza sayfasının kabul edilmediği doğru; yeniden imza gerekliliği açıkça söylenmemiş."
+ },
+ "J020": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "konu_kaymasi",
+  "gerekce": "Çoğunlukla savunma sonrası süreçlere kaymış; ABD evrak teslimi, 1 hafta jüri teslimi ve salon rezervasyonu atlanmış."
+ },
+ "J021": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "konu_kaymasi",
+  "gerekce": "Tercih ve yedek tur kurallarına kaymış; bilginin olmadığını belirtip yönlendirme yapmamış."
+ },
+ "J022": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "konu_kaymasi",
+  "gerekce": "Yalnızca belge geçerlilik sürelerinden bahsetmiş, tanınırlık belgesi ve yeterlilik sorusu cevaplanmamış."
+ },
+ "J023": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "gereksiz_ret",
+  "gerekce": "Genel harç kuralı ve Harç Birimi verilebilecekken yalnızca bilgi bulunamadı denmiş."
+ },
+ "J024": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "Uydurma işlem vermeden Enstitü'ye yönlendirmiş."
+ },
+ "J025": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Güz başlangıcı, e-Enstitü adımları ve intibak dilekçesi doğru; geçmiş tarihler ve güncel mevzuat notu eksik."
+ },
+ "J026": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "gereksiz_ret",
+  "gerekce": "Genel harç kuralı ve Harç Birimi verilebilecekken yalnızca bilgi bulunamadı denmiş."
+ },
+ "J027": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Uygunsuz imza sayfasının kabul edilmediği ve yeniden imza gerektiği doğru; daksil sorusu açıkça ele alınmamış."
+ },
+ "J028": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Yalnızca kendi yayını kontrolü yapıldığı ve savunmaya alınamama doğru; terim muafiyeti olmadığı açıkça belirtilmemiş."
+ },
+ "J029": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "eksik_kosul",
+  "gerekce": "Kendi ABD'den en az 4 ders / dışarıdan en fazla 3 ders şartı verilmemiş ve soru cevaplanmamış."
+ },
+ "J030": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Oranlar, kendi yayını kontrolü ve içerik kontrolü bilgisinin olmadığı doğru; yeniden yükleme ayrıntısı eksik."
+ },
+ "J031": {
+  "kod": "R",
+  "kucuk_eksik": false,
+  "hata_turu": "gereksiz_ret",
+  "gerekce": "Kısmen cevaplanabilir soru için yalnızca bilgi bulunamadı denmiş."
+ },
+ "J032": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Bilgi uydurmadan yanıt veremeyeceğini söylüyor; ancak Enstitü'ye yönlendirme yok ve gerekçesi isabetsiz."
+ },
+ "J033": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "Bilgi olmadığını belirtip Enstitü'ye yönlendirmiş."
+ },
+ "J034": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "yanlis_bilgi",
+  "gerekce": "Türkçe tezli YL için 55 puan diyerek yanlış eşik vermiş ve yabancı dil belgesini tüm af başvurularına zorunluymuş gibi sunmuş."
+ },
+ "J035": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "celiskili",
+  "gerekce": "50 puan eşiği doğru ama kayıt yaptırmayanlar koşulunu yabancı uyruklulara bağlayarak yanıltıcı, İYS sorusuna net cevap yok."
+ },
+ "J036": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "Bilgi olmadığını belirtip Enstitü'ye yönlendirmiş."
+ },
+ "J037": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "e-Enstitü başvurusu, kodlu formun ABD aracılığıyla teslimi ve EYK onayı doğru; EBYS ve ABD Başkanı ara danışmanlığı eksik."
+ },
+ "J038": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Nüfus kayıt örneği kuralını verip alternatif belge bilgisinin olmadığını söylüyor; Enstitü'ye yönlendirme eksik."
+ },
+ "J039": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "Genel harç kuralını verip ödeme yönteminin kaynakta olmadığını belirterek Harç Birimi adresini vermiş."
+ },
+ "J040": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "celiskili",
+  "gerekce": "Tez aşamasındaki herkesin kayıt zorunluluğuyla açıp azami süre ayrımını sonradan ekliyor; net sonuç ve yönlendirme yok."
+ },
+ "J041": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "eksik_kosul",
+  "gerekce": "İntibak dilekçesine kaymış; e-Enstitü başvurusu, kodlu form, ABD/EBYS/EYK atama adımları atlanmış."
+ },
+ "J042": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "eksik_kosul",
+  "gerekce": "Yalnızca intibak dilekçesi ve danışman değişikliği verilmiş; danışman atama başvurusu ve form/EYK adımları atlanmış."
+ },
+ "J043": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "gereksiz_ret",
+  "gerekce": "Genel kural verilebilecekken yalnızca bilgi bulunamadı denmiş."
+ },
+ "J044": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "konu_kaymasi",
+  "gerekce": "Yalnızca belge geçerlilik sürelerinden bahsetmiş, tanınırlık belgesi ve yeterlilik sorusu cevaplanmamış."
+ },
+ "J045": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "konu_kaymasi",
+  "gerekce": "Savunma sonrası ciltli tez sürelerine kaymış, soruya ilişkin teslim/rezervasyon adımlarını vermemiş."
+ }
+}

@@ -1,0 +1,237 @@
+BAŞLIK : Mekatronik Mühendisliği Tezli Yüksek Lisans Programı
+URL    : https://fbe.yildiz.edu.tr/node/27459
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Aviyonik Mühendisliği
+
+Bilgisayar Mühendisliği
+
+Bilgisayar ve Yazılım Mühendisliği
+
+Bilişim Sistemleri Mühendisliği
+
+Biyomedikal Mühendisliği
+
+Elektrik Mühendisliği
+
+Elektrik-Elektronik Mühendisliği
+
+Elektronik Mühendisliği
+
+Elektronik ve Haberleşme Mühendisliği
+
+Enerji Mühendisliği
+
+Enerji Sistemleri Mühendisliği
+
+Fizik Mühendisliği
+
+Gemi İnşaatı ve Gemi Makineleri Mühendisliği
+
+Gemi ve Deniz Teknolojisi Mühendisliği
+
+Havacılık ve Uzay Mühendisliği
+
+İmalat Mühendisliği
+
+İnsansız ve Otonom Sistem Mühendisliği
+
+Kimya Mühendisliği
+
+Kimya ve Süreç Mühendisliği
+
+Kontrol Mühendisliği
+
+Kontrol ve Otomasyon Mühendisliği
+
+Makine Mühendisliği
+
+Makine ve İmalat Mühendisliği
+
+Matematik Mühendisliği
+
+Mekatronik Mühendisliği
+
+Mekatronik Sistemler Mühendisliği
+
+Otomotiv Mühendisliği
+
+Raylı Sistemler Mühendisliği
+
+Robotik ve Otonom Sistemler Mühendisliği
+
+Uçak Mühendisliği
+
+Uçak ve Uzay Mühendisliği
+
+Uzay Mühendisliği
+
+Yapay Zeka Mühendisliği
+
+Yazılım Mühendisliği
+
+Alan Dışı Sayılacak Programlar
+
+Biyomühendislik
+
+Gemi Makineleri İşletme Mühendisliği
+
+Malzeme Bilimi ve Mühendisliği
+
+Metalurji ve Malzeme Mühendisliği
+
+Minimum ALES (Sayısal) Puanı
+
+70
+
+Minimum Yabancı Dil Puanı
+
+50
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+MKT5000 | Yüksek Lisans Tezi
+
+MKT5001 | Seminer
+
+MKT5003 | Uzmanlık Alan Dersi (Yüksek Lisans)
+
+MKT5004 | Araştırma Yöntemleri Bilimsel Etik
+
+MKT5101 | Robotların Kontrolü
+
+MKT5104 | CNC Makineler
+
+MKT5105 | Dijital Kontrol Sistemleri
+
+MKT5106 | Geri Beslemeli Kontrol Sistemlerinin Tasarımı
+
+MKT5107 | Gömülü Kontrol Sistemleri Tasarımı
+
+MKT5110 | Isıl Sistem Tasarımı
+
+MKT5111 | Kompozit ve Akıllı Malzemeler
+
+MKT5112 | Lineer Sistem Teorisi
+
+MKT5113 | Mekanik Titreşimler
+
+MKT5114 | Mekatronikte Sayısal Yöntemler
+
+MKT5115 | Mekatronikte Sistem Mühendisliği
+
+MKT5116 | Mikroişlemcilerin İleri Programlanması
+
+MKT5117 | Mühendislik Matematiği
+
+MKT5119 | Robotlarda Görme
+
+MKT5120 | Robotların Kinematik ve Dinamiği
+
+MKT5121 | Sensörler, Eyleyiciler ve Arabirim Prensipleri
+
+MKT5122 | Sonlu Elemanlar Analizi
+
+MKT5123 | Sürekli Sistemler Dinamiği
+
+MKT5125 | Taşıt Kontrol Sistemleri
+
+MKT5126 | Uzay Sistemlerinin Mekatronik Analiz ve Tasarımı
+
+MKT5127 | Ürün Tasarımı ve Girişimcilik
+
+MKT5128 | İş ve İdaresi
+
+MKT5134 | Mekatronik Mühendisliğinde istatistik, olasılık ve deneysel yöntemler
+
+MKT5220 | Kültürlerarası İletişim ve Liderlik
+
+MKT5320 | Finansal Ekonomi
+
+MKT6101 | Aksiyomatik Dizayn Prensipleri
+
+MKT6102 | Biyomedikal İşaret İşleme
+
+MKT6103 | Biyomekatronik Sistemler
+
+MKT6104 | Çoklu Cisim Dinamiği
+
+MKT6105 | Filtre Tasarımı Teorisi
+
+MKT6106 | Isı ve Akışkan Mühendisliğinde İleri Hesaplama Yöntemleri
+
+MKT6107 | Mekatronik Mühendisliği Uygulamalarında Yapay Zeka
+
+MKT6108 | Mekatronik Mühendisliğinde Özel Konular
+
+MKT6109 | Mikro-Nano Mekatronik
+
+MKT6110 | Otonom Robotlar
+
+MKT6111 | Paralel Robotların Kinematiği ve Dinamiği
+
+MKT6112 | Uygulamalı Optimal Kontrol
+
+MKT6113 | Yörünge ve Yönelim Belirleme ve Kontrol
+
+MKT6114 | Akıllı Kontrol Sistemleri
+
+MKT6115 | Görüntü Tanıma
+
+MKT6116 | Mühendislik Matematiği 2
+
+MKT6117 | Uygulamalı Sayısal Tasarım
+
+MKT6118 | Model Öngörülü Yaklaşımın Mekatronikte Uygulamaları
+
+MKT6119 | Newtonyen Olmayan akışkaların Mekatronik Uygulamaları
+
+MKT6120 | Tıbbi Cihaz ve Ölçüm Sistemlerinin Tasarımı
+
+MKT6121 | Mekatronik Mühendisliğinde Yapay Görme Uygulamaları
+
+MKT6122 | Yeni Nesil Elektrikli Sürücü Sistemler
+
+MKT6123 | Lineer Olmayan Sistemlerin Uygulamalı Kontrolü
+
+MKT6124 | Tasarımda Eniyileştirme
+
+MKT6125 | Bulanık Modelleme ve Kontrol
+
+BLM5112 | Olasılıksal Robotik
+
+BLM5132 | Zeki Optimizasyon Yöntemleri
+
+BLM5138 | Araçlar Arası Haberleşme
+
+BLM6103 | Olasılık, Rastgele Değişkenler ve Stokastik Prosesler
+
+ELM5201 | Akıllı Şebekeler
+
+ELM5211 | Hibrid Elektrik Enerji Sistemleri
+
+KOM5110 | Frekans Tabanlı Sistem Tanıma
+
+KOM5111 | Otomasyon Sistemlerinde Veri Haberleşmesi
+
+KOM5112 | Parametrik Belirsiz Sistemlerin Analizi
+
+KOM5113 | Ayrık Olay Sistemlerinin Kontrolu ve Otomasyonu
+
+KOM5115 | Hatada Güvenli Sistemler ve Endüstriyel Uygulamaları
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

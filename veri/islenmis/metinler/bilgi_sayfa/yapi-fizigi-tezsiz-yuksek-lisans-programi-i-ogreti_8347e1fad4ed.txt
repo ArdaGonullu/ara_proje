@@ -1,0 +1,81 @@
+BAŞLIK : Yapı Fiziği Tezsiz Yüksek Lisans Programı (I. Öğretim)
+URL    : https://fbe.yildiz.edu.tr/node/27525
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Mimarlık
+
+Alan Dışı Sayılacak Programlar
+
+Diğer Tüm Programlar
+
+Minimum ALES (Sayısal) Puanı
+
+Tezsiz Yüksek Lisans Programlarımıza başvuru ve kayıtlarda ALES şartı aranmamaktadır. Başarı sıralaması Lisans AGNO'suna göre yapılacaktır.
+
+Minimum Yabancı Dil Puanı
+
+Türkçe tezsiz yüksek lisans programlarına başvuracak adaylarda yabancı dil şartı aranmaz.
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+MIM5002 | Dönem Projesi
+
+MIM5004 | Araştırma Yöntemleri ve Bilimsel Etik
+
+MIM5104 | Aydınlık Düzenleme 2
+
+MIM5105 | Aydınlık Düzenleme 1
+
+MIM5110 | Güneş Denetim Yöntemleri
+
+MIM5111 | Günışığı ile Aydınlatma
+
+MIM5112 | Gürültü Denetimi 1
+
+MIM5113 | Gürültü Denetimi 2
+
+MIM5114 | Hacim Akustiği Kuramı
+
+MIM5117 | Isısal Konfor
+
+MIM5118 | İklim ve Tasarım Etkenleri
+
+MIM5119 | Kent ve Yapı Akustiğinde Gürültü Modellemeleri
+
+MIM5120 | Mimari Akustik
+
+MIM5121 | Mimari Aydınlatma
+
+MIM5122 | Mimaride Güneş Enerjisi
+
+MIM5123 | Mimaride Renk
+
+MIM5124 | Oditoryum Akustiği
+
+MIM5127 | Renk Kuramları
+
+MIM5129 | Yapı Fiziği Uygulama Eleştirileri
+
+MIM5131 | Yerleşim Tasarımında Fizik Etkenler
+
+MIM5801 | Yapı Fiziği Projesi 1
+
+MIM5802 | Yapı Fiziği Projesi 2
+
+MIM5803 | Yapılarda Edilgen Soğutma İlkeleri
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

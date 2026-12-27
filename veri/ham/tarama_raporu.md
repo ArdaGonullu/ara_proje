@@ -1,18 +1,18 @@
 # Tarama Raporu
 
-Oluşturulma: 2026-11-14T22:35:35  
-Bu çalıştırma: {'atlandi_zaten_var': 220, 'http_404': 1, 'ok': 8} — 0.2 dk, 10 istek
+Oluşturulma: 2026-12-24T18:44:35  
+Bu çalıştırma: {'atlandi_zaten_var': 239, 'ok': 148, 'http_404': 1} — 3.7 dk, 150 istek
 
 ## Toplam (tüm çalıştırmalar, manifest'e göre)
 
 | tür | adet | ham boyut |
 |---|---|---|
-| duyuru | 103 | 10.5 MB |
-| bilgi_belge | 61 | 79.8 MB |
-| bilgi_sayfa | 50 | 5.1 MB |
-| mevzuat_sayfa | 8 | 798.3 KB |
-| mevzuat_belge | 6 | 2.1 MB |
-| **toplam** | **228** | **98.2 MB** |
+| bilgi_sayfa | 191 | 19.3 MB |
+| duyuru | 109 | 11.2 MB |
+| bilgi_belge | 78 | 91.6 MB |
+| mevzuat_sayfa | 8 | 801.5 KB |
+| mevzuat_belge | 7 | 2.4 MB |
+| **toplam** | **393** | **125.2 MB** |
 
 ## Hatalı / atlanan kayıtlar: 1
 

@@ -20,7 +20,7 @@ Prof. Dr. Mine Elif KARSLIGİL | Bilgisayar Mühendisliği
 
 Prof. Dr. Serhat Bahadır KERT | Bilgisayar ve Öğretim Teknolojileri Eğitimi
 
-Prof. Dr. Mihrigül EKŞİ ALTAN | Biyomedikal Mühendisliği
+Prof. Dr. Osman GÜNAY | Biyomedikal Mühendisliği
 
 Prof. Dr. Mehmet Burçin PİŞKİN | Biyomühendislik
 
@@ -32,7 +32,7 @@ Prof. Dr. Ozan ERDİNÇ | Elektrik Mühendisliği
 
 Prof. Dr. Ahmet KIZILAY | Elektronik ve Haberleşme Mühendisliği
 
-Prof. Dr. Nihan ÇETİN DEMİREL | Endüstri Mühendisliği
+Prof. Dr. Ali Fuat GÜNERİ | Endüstri Mühendisliği
 
 Prof. Dr. Ozan ERDİNÇ | Enerji Teknolojileri
 
@@ -44,7 +44,7 @@ Prof. Dr. Osman SAĞDIÇ | Gıda Mühendisliği
 
 Prof. Dr. Cüneyt AYDIN | Harita Mühendisliği
 
-Prof. Dr. Bilge DORAN | İnşaat Mühendisliği
+Prof. Dr. Yusuf AYVAZ | İnşaat Mühendisliği
 
 Prof. Dr. Fatma NOYAN TEKELİ | İstatistik
 
@@ -54,7 +54,7 @@ Prof. Dr. Emek DERUN | Kimya Mühendisliği
 
 Prof. Dr. Gökhan Bora ESMER | Kontrol ve Otomasyon Mühendisliği
 
-Prof. Dr. Mustafa DÜLDÜL | Matematik
+Prof. Dr. Erdoğan Mehmet ÖZKAN | Matematik
 
 Prof. Dr. Fatih TAŞÇI | Matematik Mühendisliği
 

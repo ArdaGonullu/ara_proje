@@ -1,0 +1,95 @@
+BAŞLIK : Isı Proses Doktora Programı
+URL    : https://fbe.yildiz.edu.tr/node/27396
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Havacılık ve Uzay Mühendisliği
+
+Makine Mühendisliği
+
+Uçak Mühendisliği
+
+Alan Dışı Sayılacak Programlar
+
+Endüstri Mühendisliği
+
+Gemi İnşaatı ve Gemi Makineleri Mühendisliği
+
+Gemi Makineleri İşletme Mühendisliği
+
+Kimya Mühendisliği
+
+Mekatronik Mühendisliği
+
+Minimum ALES (Sayısal) Puanı
+
+55
+
+Minimum Yabancı Dil Puanı
+
+55
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+MAK6000 | Doktora Tezi
+
+MAK6001 | Seminer
+
+MAK6003 | Uzmanlık Alan Dersi (Doktora)
+
+MAK5004 | Araştırma Yöntemleri Ve Bilimsel Etik
+
+MAK5204 | Enerji Sistemlerinin İkinci Kanun Analizi Ve Ekserji
+
+MAK5205 | Güneş Enerjisinden Yararlanma Teknikleri
+
+MAK5207 | İleri Akışkanlar Mekaniği
+
+MAK5208 | İleri Isı Transferi
+
+MAK5209 | Sınır Tabaka
+
+MAK5210 | İleri Kütle Transferi
+
+MAK5211 | İki Fazlı Akışlar
+
+MAK5212 | Endüstriyel Sistemlerde Isı Değiştiricileri
+
+MAK5213 | Gıda İşleme Teknolojileri
+
+MAK5515 | Mühendislik Matematiği
+
+MAK5537 | İletim İle Isı Transferi
+
+MAK5538 | Hesaplamalı Akışkanlar Dinamiği
+
+MAK5539 | Endüstriyel Soğutma Ve Klima
+
+MAK5540 | Mekanik Tesisatlarda Test Ayar Dengeleme
+
+MAK5552 | Işınım
+
+MAK6205 | Kaynama
+
+MAK6290 | Kurutma Tekniği
+
+MAK6601 | Taşınım Isı Transferi
+
+MAK6602 | İleri Termodinamik
+
+MAK6603 | İklimlendirme Ve Akıllı Sistemler
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

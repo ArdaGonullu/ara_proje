@@ -1,0 +1,364 @@
+/* Yalnızca giriş ekranı (giris.html). Ana uygulama: stil.css */
+:root {
+  --hilab-navy: #002a45;
+  --hilab-navy-koyu: #161b39;
+  --hilab-kirmizi: #d30015;
+  --hilab-kirmizi-koyu: #b00012;
+
+  --zemin: #F4F4F4;
+  --yuzey: #FFFFFF;
+  --cizgi: #DDE3EA;
+  --cizgi-ic: #E9EDF2;
+  --cizgi-girdi: #D8D8D8;
+
+  --yazi: #0E0E0E;
+  --baslik-renk: #161B39;
+  --govde: #383838;
+  --ikincil: #595959;
+
+  --vurgu: #002a45;
+  --vurgu-koyu: #161b39;
+  --vurgu-ust: #FFFFFF;
+  --vurgu-acik: #E8EFF5;
+
+  --cta: #d30015;
+  --cta-hover: #002a45;
+  --cta-yazi: #FFFFFF;
+
+  --uyari-zemin: #EFF1FF;
+  --uyari-cizgi: #D5DCF0;
+  --uyari-yazi: #002a45;
+  --uyari-guclu: #B00012;
+
+  --hata-zemin: #FEE2E2;
+  --hata-yazi: #991B1B;
+  --hata-nokta: #D30015;
+
+  --notr-zemin: #ECECEC;
+  --cip-zemin: #ECECEC;
+  --basari: #1E7E34;
+
+  /* Grafik serileri (dataviz referans paleti; sıra sabit) */
+  --seri-1: #257de0; --seri-2: #f47230; --seri-3: #00b894; --seri-4: #f2a600; --seri-5: #ee7fac; --seri-notr: #A3A7AD;
+  --seri-1-yazi: #FFFFFF; --seri-yazi: #1A1D21;
+
+  --baslik-font: "Poppins", "Roboto", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --sans: "Roboto", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --serif: "Roboto", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --golge-kart: 0 6px 20px rgba(0, 42, 69, 0.05);
+  --golge-kart-hover: 0 16px 26px rgba(0, 42, 69, 0.1);
+  --golge-dugme: 0 7px 16px rgba(211, 0, 21, 0.22);
+  --gecis: 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+
+  color-scheme: light;
+}
+
+:root[data-tema="koyu"] {
+  --zemin: #0B1622;
+  --yuzey: #112233;
+  --cizgi: #1E364D;
+  --cizgi-ic: #1A2F44;
+  --cizgi-girdi: #2F4D6B;
+
+  --yazi: #F0F4F8;
+  --baslik-renk: #F0F4F8;
+  --govde: #CBD5E1;
+  --ikincil: #94A8BC;
+
+  --vurgu: #68B8E8;
+  --vurgu-koyu: #A8D8F0;
+  --vurgu-ust: #081523;
+  --vurgu-acik: #173049;
+
+  --cta: #E01E31;
+  --cta-hover: #0A8A96;
+  --cta-yazi: #FFFFFF;
+
+  --uyari-zemin: #13283D;
+  --uyari-cizgi: #21405F;
+  --uyari-yazi: #D6E8F8;
+  --uyari-guclu: #F48A95;
+
+  --hata-zemin: #3B1820;
+  --hata-yazi: #F9B8C0;
+  --hata-nokta: #F25F6E;
+
+  --notr-zemin: #182C40;
+  --cip-zemin: #1A3147;
+  --basari: #6DD592;
+
+  --seri-1: #338ced; --seri-2: #e76624; --seri-3: #00a888; --seri-4: #d28e05; --seri-5: #e24d8b; --seri-notr: #6C727A;
+  --seri-1-yazi: #081523; --seri-yazi: #081523;
+
+  --golge-kart: 0 8px 24px rgba(0, 0, 0, 0.28);
+  --golge-kart-hover: 0 16px 30px rgba(0, 0, 0, 0.38);
+  --golge-dugme: 0 7px 16px rgba(224, 30, 49, 0.28);
+
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; min-height: 100vh; font-family: var(--sans); font-size: 1rem; line-height: 1.65; }
+[hidden] { display: none !important; }
+button { font: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--vurgu); outline-offset: 2px; border-radius: 4px; }
+
+/* ==========================================================================
+   GİRİŞ EKRANI (annotater.hilab.yildiz.edu.tr — Veri Etiketleme Arayüzü)
+   ========================================================================== */
+body.sayfa-giris {
+  display: block;
+  background: linear-gradient(135deg, #001830 0%, #0b2a45 45%, #0a6b78 100%);
+  color: #ffffff;
+  color-scheme: light;
+}
+.giris-ekran {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  overflow-x: hidden;
+}
+.giris-wrap {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+  overflow: hidden;
+}
+.giris-wrap::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(600px 400px at 20% 30%, rgba(20, 184, 166, 0.25), transparent 60%),
+    radial-gradient(500px 400px at 80% 80%, rgba(228, 87, 46, 0.22), transparent 60%);
+}
+.giris-sol {
+  position: relative;
+  z-index: 1;
+  padding: 48px 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.giris-filigran {
+  position: absolute;
+  width: 460px;
+  height: 460px;
+  right: -80px;
+  bottom: -120px;
+  opacity: 0.14;
+  pointer-events: none;
+  user-select: none;
+  z-index: -1;
+}
+.giris-banner-link {
+  display: inline-block;
+  width: fit-content;
+  max-width: 100%;
+}
+.giris-banner {
+  display: block;
+  width: min(410px, 100%);
+  height: auto;
+  transition: filter 0.25s ease;
+}
+.giris-banner-link:hover .giris-banner {
+  filter: drop-shadow(0 0 8px rgba(168, 216, 240, 0.6));
+}
+.giris-uygulama-ad {
+  margin: 4px 0 0;
+  font-family: var(--baslik-font);
+  font-size: clamp(1.65rem, 2.5vw, 2.15rem);
+  font-weight: 700;
+  line-height: 1.18;
+  color: #a8d8f0;
+}
+.giris-aciklama {
+  margin: 0;
+  max-width: 520px;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.86);
+}
+.giris-ozellikler {
+  margin: 4px 0 0;
+  padding-left: 1.2rem;
+  max-width: 520px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.86);
+}
+.giris-ozellikler strong {
+  color: #ffffff;
+  font-weight: 600;
+}
+.giris-panel {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 32px 24px 64px;
+}
+.giris-kart {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 400px;
+  background: #ffffff;
+  color: #12263a;
+  border: 1px solid #dde6ee;
+  border-radius: 14px;
+  padding: 28px 26px 24px;
+  box-shadow: 0 1px 2px rgba(11, 42, 69, 0.06), 0 12px 34px rgba(11, 42, 69, 0.16);
+}
+.giris-kart-arma {
+  display: block;
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 14px;
+  object-fit: contain;
+}
+.giris-kart-baslik {
+  margin: 0 0 6px;
+  text-align: center;
+  font-family: var(--baslik-font);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #12263a;
+}
+.giris-kart-alt {
+  margin: 0 0 22px;
+  text-align: center;
+  font-size: 0.875rem;
+  line-height: 1.45;
+  color: #5b6b7b;
+}
+.giris-hata {
+  margin: 0 0 14px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #fee2e2;
+  color: #991b1b;
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-align: center;
+}
+.giris-alan {
+  margin-bottom: 14px;
+}
+.giris-alan label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: #5b6b7b;
+}
+body.sayfa-giris input.giris-girdi {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 14px;
+  background: #f3f7fa;
+  border: 1px solid #dde6ee;
+  border-radius: 8px;
+  color: #12263a;
+  font-family: var(--sans);
+  font-size: 1rem;
+  letter-spacing: 0.06em;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+body.sayfa-giris input.giris-girdi::placeholder {
+  color: #9aa8b5;
+  letter-spacing: 0.04em;
+}
+body.sayfa-giris input.giris-girdi:focus {
+  border-color: #0a8a96;
+  box-shadow: 0 0 0 3px rgba(10, 138, 150, 0.16);
+  background: #ffffff;
+  outline: none;
+}
+.giris-dugme {
+  width: 100%;
+  min-height: 44px;
+  margin-top: 4px;
+  padding: 11px 16px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #0a8a96, #0b5d6e);
+  color: #ffffff;
+  font-family: var(--baslik-font);
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(10, 138, 150, 0.24);
+  transition: filter 0.2s ease, transform 0.1s ease;
+}
+.giris-dugme:hover:not(:disabled) {
+  filter: brightness(1.08);
+}
+.giris-dugme:active:not(:disabled) {
+  transform: translateY(1px);
+}
+.giris-dugme:disabled {
+  opacity: 0.65;
+  cursor: default;
+}
+.giris-dugme:focus-visible {
+  outline: 3px solid #0a8a96;
+  outline-offset: 2px;
+}
+.giris-kart-uyari {
+  margin: 18px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid #edf2f7;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: #5b6b7b;
+  text-align: center;
+}
+.giris-alt {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  right: 16px;
+  text-align: center;
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.68);
+}
+
+@media (max-width: 900px) {
+  .giris-wrap {
+    grid-template-columns: 1fr;
+    align-items: start;
+  }
+  .giris-sol {
+    padding: 32px 24px 8px;
+    gap: 12px;
+  }
+  .giris-filigran {
+    display: none;
+  }
+  .giris-banner {
+    width: 260px;
+  }
+  .giris-uygulama-ad {
+    font-size: 1.5rem;
+  }
+  .giris-panel {
+    min-height: auto;
+    padding: 20px 20px 64px;
+  }
+}
+
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

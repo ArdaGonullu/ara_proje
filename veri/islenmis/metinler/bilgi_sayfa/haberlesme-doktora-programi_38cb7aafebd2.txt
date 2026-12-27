@@ -1,0 +1,219 @@
+BAŞLIK : Haberleşme Doktora Programı
+URL    : https://fbe.yildiz.edu.tr/node/27144
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Bilgisayar Mühendisliği
+
+Biyomedikal Mühendisliği
+
+Elektrik Mühendisliği
+
+Elektrik-Elektronik Mühendisliği
+
+Elektronik Mühendisliği
+
+Elektronik ve Haberleşme Mühendisliği
+
+Endüstri Mühendisliği
+
+Havacılık Elektrik ve Elektroniği
+
+Havacılık Elektroniği
+
+Kontrol ve Otomasyon Mühendisliği
+
+Mekatronik Mühendisliği
+
+Telekomünikasyon Mühendisliği
+
+Yazılım Mühendisliği
+
+Alan Dışı Sayılacak Programlar
+
+Diğer Tüm Programlar
+
+Minimum ALES (Sayısal) Puanı
+
+55
+
+Minimum Yabancı Dil Puanı
+
+55
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+EHM6000 | Doktora Tezi
+
+EHM6001 | Seminer
+
+EHM6003 | Uzmanlık Alan Dersi (Doktora)
+
+EHM5004 | Araştırma Yöntemleri Ve Bilimsel Etik
+
+EHM5103 | Bulanık Kümeler Ve Bulanık Mantık
+
+EHM5105 | Görüntü İşleme Ve Yapay Sinir Ağları Uygulamaları
+
+EHM5108 | Nöron Ağları Ve Uygulamaları
+
+EHM5112 | Yapay Sinir Sistemlerinin Tasarımı
+
+EHM5113 | Fpga Temelli Gömülü Sistem Tasarımı
+
+EHM5202 | Dijital Filtreler
+
+EHM5203 | Elektrik Devrelerinde Gürültü Ve Analizi
+
+EHM5210 | Hücresel Sinir Ağları Ve Görüntü İşleme Uygulamaları
+
+EHM5211 | İki Boyutlu İşaret Ve Görüntü İşleme
+
+EHM5212 | İleri Anten Teorisi
+
+EHM5213 | İleri Elektromanyetik Teorisi 1
+
+EHM5218 | İletişim Teknolojileri
+
+EHM5219 | İstatistiksel İşaret İşleme
+
+EHM5220 | Kırınımın Geometrik Teorisinde Birinci Mertebeden Kanonik Problemler
+
+EHM5222 | Lineer Mikrodalga Devreleri I
+
+EHM5225 | Mikrodalga Radar Sistemleri
+
+EHM5226 | Mikrodalga Sistem Mühendisliği
+
+EHM5227 | Mühendislik Ve Fizik Problemlerinin Çözümünde Kompleks Fonksiyonlar Teorisi
+
+EHM5228 | Resistif Elemanlar ile Bellek İçi Hesaplama
+
+EHM5229 | Optik Örüntü Tanıma
+
+EHM5230 | Sayısal Haberleşme Sistemleri
+
+EHM5231 | Anten Dizileri İçin İşaret İşleme
+
+EHM5232 | Sayısal İşaret İşleme Ve Uygulamaları
+
+EHM5233 | Sistem Analizinde Olasılık Yöntemleri
+
+EHM5235 | Telsiz İletişim Ağları
+
+EHM5237 | Uydu Haberleşme Sistemleri
+
+EHM5238 | Veri İletişim Sistemleri
+
+EHM5239 | Yüzeyaltı Görüntüleme Radarı
+
+EHM5245 | Anten Dizilerinin Analizi Ve Sentezi
+
+EHM5248 | Davranışsal Biyometri
+
+EHM5271 | Veri Güdümlü Vekil Modelleme Teknikleri Ve Uygulamaları
+
+EHM5306 | Hesaplamalı Elektromagnetik
+
+EHM5312 | Optik Sinyal İşleme Ve Holografi
+
+EHM5313 | Optimizasyon Algoritmaları
+
+EHM5316 | Sayısal Görüntü İşleme
+
+EHM5317 | Uygulamalı Mikrodalga Pasif Devreler
+
+EHM5318 | Yeni Nesil Telsiz Haberleşme Sistemleri
+
+EHM5319 | Yüksek Frekans Devrelerinin Tasarımı
+
+EHM5403 | Biyometri
+
+EHM5404 | Elektromagnetik Uyumluluk
+
+EHM5408 | Optik Haberleşme
+
+EHM5413 | Yapay Zeka Tabanlı Sistemler
+
+EHM5414 | Akıllı Şebeke Haberleşme Devre Ve Teknolojileri
+
+EHM5420 | Mikrodalga Mühendisliği
+
+EHM5422 | Rf Devre Tasarımı
+
+EHM5423 | Rf/Mikrodalga Devrelerinin Akıllı Sistemler İle Analizi
+
+EHM5427 | Bilgisayar Destekli Sayısal Analiz Yöntemleri
+
+EHM6104 | Lineer Mikrodalga Devreleri II
+
+EHM6108 | Biyometrik Sistem Tasarımı
+
+EHM6109 | İleri Sayısal İşaret İşleme
+
+EHM6110 | Kestirim Teorisi
+
+EHM6111 | Enformasyon Teorisi
+
+EHM6112 | Konuşma İşaretinin İşlenmesi
+
+EHM6113 | Uyarlamalı Süzgeç Kuramı
+
+EHM6114 | Telsiz Ağlar İçin Oyun Ve Bilişim Kuramı
+
+EHM6115 | Optik Dalga Kılavuzları
+
+EHM6116 | Hücresel Şebeke Planlaması Ve Optimizasyonu
+
+EHM6117 | Elektromanyetik Saçılma Kuramı
+
+EHM6202 | Genel Rölativite Teorisi
+
+EHM6203 | Kırınımın Fizik Ve Yüzey Kuramı
+
+EHM6204 | Mikroşerit Antenlerin Analizi
+
+EHM6205 | Ters Saçılma
+
+EHM6208 | Elektromagnetikde İleri Konular
+
+EHM6209 | İleri Elektromanyetik Teorisi 2
+
+EHM6210 | İleri Mikrodalga Pasif Devrelerin Gerçekleştirilmesi I
+
+EHM6211 | İleri Mikrodalga Pasif Devrelerin Gerçekleştirilmesi II
+
+EHM6212 | Lineer Olmayan Mikrodalga Devreleri
+
+EHM6213 | Şerit Ve Mikroşerit Sistemlerin Analiz Yöntemleri
+
+EHM6214 | Elektromagnetik Dalgaların Yayılımı
+
+EHM6215 | Elektromanyetik Alanda Tekillikler
+
+EHM6292 | Sayısal Haberleşme Teorisi
+
+EHM6302 | Elektromagnetikte Moment Metodu
+
+EHM6303 | Kablosuz Haberleşmede Modülasyon Ve Kodlama Teknikleri
+
+EHM6306 | Kendi Kendine Organize Olan Ağlar
+
+EHM6308 | Hareketli Bünyelerin Elektrodinamiği
+
+EHM6702 | Elektromagnetik Teoride Sayısal Yöntemler
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

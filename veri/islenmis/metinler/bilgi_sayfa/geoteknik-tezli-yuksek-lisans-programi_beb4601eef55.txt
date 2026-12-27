@@ -1,0 +1,77 @@
+BAŞLIK : Geoteknik Tezli Yüksek Lisans Programı
+URL    : https://fbe.yildiz.edu.tr/node/27276
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+İnşaat Mühendisliği
+
+Alan Dışı Sayılacak Programlar
+
+Jeoloji Mühendisliği
+
+Minimum ALES (Sayısal) Puanı
+
+55
+
+Minimum Yabancı Dil Puanı
+
+50
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+INS5000 | Yüksek Lisans Tezi
+
+INS5001 | Seminer
+
+INS5003 | Uzmanlık Alan (Yüksek Lisans)
+
+INS5004 | Araştırma Yöntemleri ve Bilimsel Etik
+
+INS5103 | Geoteknik Mühendisliğinde Uygulamalar
+
+INS5104 | Kaya Mekaniği
+
+INS5105 | Mühendisler için Jeoloji
+
+INS5106 | Mühendislik Sismolojisi ve Depremler
+
+INS5107 | Yüzeysel ve Derin Temeller
+
+INS5108 | Zemin Özellikleri ve Deneysel Zemin Mekaniği
+
+INS5109 | Zemin Yapıları
+
+INS5110 | Zeminlerin İyileştirilmesi
+
+INS5111 | Geoteknik Uygulamalarda Geosentetiklerin Kullanımı
+
+INS6101 | Geoteknik Mühendisliğinde Nümerik Yöntemler
+
+INS6102 | İleri Zemin Mekaniği
+
+INS6103 | Zemin Dinamiği (ing)
+
+INS6104 | Zeminlerin Yapısı ve Davranışı
+
+INS6105 | Dayanma Yapıları ve Derin Kazılar
+
+INS6106 | Çevre Geotekniği Uygulamaları
+
+INS6107 | Geoteknik Mühendisliğinde Aletsel Gözlem ve Arazi Ölçümleri
+
+INS6306 | İnşaat Mühendisliğinde Veri Analizi
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

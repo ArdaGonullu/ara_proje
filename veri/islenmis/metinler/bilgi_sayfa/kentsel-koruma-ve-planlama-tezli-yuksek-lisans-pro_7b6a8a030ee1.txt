@@ -1,0 +1,187 @@
+BAŞLIK : Kentsel Koruma ve Planlama Tezli Yüksek Lisans Programı
+URL    : https://fbe.yildiz.edu.tr/node/27546
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Şehir ve Bölge Planlama
+
+Alan Dışı Sayılacak Programlar
+
+Acil Yardım ve Afet Yönetimi
+
+Antropoloji
+
+Arkeoloji
+
+Arkeoloji ve Sanat Tarihi
+
+Bilim Tarihi
+
+Coğrafya
+
+Çalışma Ekonomisi ve Endüstri İlişkileri
+
+Çevre Mühendisliği
+
+Ekonomi
+
+Ekonomi ve Finans
+
+Endüstri Mühendisliği
+
+Gayrimenkul Geliştirme ve Yönetimi
+
+Geomatik Mühendisliği
+
+Harita Mühendisliği
+
+Hukuk
+
+İç Mimarlık
+
+İç Mimarlık ve Çevre Tasarımı
+
+İnşaat Mühendisliği
+
+İstatistik
+
+İşletme
+
+İşletme Mühendisliği
+
+İktisat
+
+Jeodezi ve Fotogrametri Mühendisliği
+
+Kamu Yönetimi
+
+Kentsel Tasarım
+
+Kentsel Tasarım ve Peyzaj Mimarlığı
+
+Kültür ve İletişim Bilimleri
+
+Kültür Varlıklarını Koruma ve Onarım
+
+Küresel Siyaset ve Uluslararası İlişkiler
+
+Mimarlık
+
+Peyzaj Mimarlığı
+
+Psikoloji
+
+Politika ve Ekonomi
+
+Sanat Tarihi
+
+Sanat ve Kültür Yönetimi
+
+Siyaset Bilimi
+
+Siyaset Bilimi ve Kamu Yönetimi
+
+Siyaset Bilimi ve Uluslararası İlişkiler
+
+Sosyal Hizmet
+
+Sosyoloji
+
+Tarım Ekonomisi
+
+Tarih
+
+Yerel Yönetimler
+
+Minimum ALES (Sayısal) Puanı
+
+60
+
+Minimum Yabancı Dil Puanı
+
+50
+
+Adaylardan Giriş Sınavında İstenenler
+
+- Özgeçmiş
+
+- Portfolyo
+
+- Niyet Mektubu (Aşağıdaki sorular bağlamında bir sayfayı geçmeyecek şekilde):
+
+- Yüksek lisans eğitimine devam etme gerekçesi,
+
+- Yüksek lisans eğitimi almak için Şehir ve Bölge Planlama Anabilim dalını neden seçtiği,
+
+- Yıldız Teknik Üniversitesini neden seçtiği.
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+SBP5000 | Yüksek Lisans Tezi
+
+SBP5001 | Seminer
+
+SBP5003 | Uzmanlık Alan Dersi
+
+SBP5004 | Araştırma Yöntemleri ve Bilimsel Etik
+
+SBP5012 | Kentsel Doku ve Yapı Tipolojileri Analizi
+
+SBP5013 | Konutun Evrimi
+
+SBP5014 | Planlamada Yasal Yönetsel Sistemler
+
+SBP5203 | Kentsel Kıyı Mekanlarında Dönüşüm ve Tasarım
+
+SBP5204 | Konut Alanlarının Dönüşümü ve Planlama Politikaları
+
+SBP5205 | Küreselleşme ve Kent Merkezlerinin Dönüşümü
+
+SBP5207 | Tarihi Kentlerde Büyüme ve Dönüşüm Sorunları
+
+SBP5208 | Turizm Planlaması ve Yönetimi
+
+SBP5209 | Turizm Politikaları ve Dönüşüm
+
+SBP5211 | Endüstri Devriminden Bugüne Tasarım Süreci
+
+SBP5301 | Kent Planlamada Karar Destek Sistemleri
+
+SBP5302 | Planlama, Koruma, Uygulama İlişkileri
+
+SBP5303 | Siyaset Kuramları ve Kentsel Koruma
+
+SBP5305 | Kentsel Yeniden Canlandırma Politikaları
+
+SBP5306 | Koruma Felsefesi ve Kuramı
+
+SBP5307 | Koruma Politikaları ve Uygulamaları
+
+SBP5308 | Toplum, Kimlik ve Mekan
+
+SBP5310 | Kültürel Miras Alanlarının Korunmasında Yeni Kavram ve Yaklaşımlar
+
+SBP5311 | Tarihi Çevrenin Analizi, Planlama ve Yönetimi için Yöntem ve Teknikler
+
+SBP5312 | Tarihi Çevrede Tasarım: İlke ve Yöntemler
+
+SBP5406 | Kent Arkeolojisi
+
+SBP5408 | Kentsel Morfoloji
+
+SBP5410 | Kentsel Mekan Tasarımı
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

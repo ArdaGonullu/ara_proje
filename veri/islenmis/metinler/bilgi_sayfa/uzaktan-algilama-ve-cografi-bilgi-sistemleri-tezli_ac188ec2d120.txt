@@ -1,0 +1,157 @@
+BAŞLIK : Uzaktan Algılama ve Coğrafi Bilgi Sistemleri Tezli Yüksek Lisans Programı
+URL    : https://fbe.yildiz.edu.tr/node/27270
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Çevre Mühendisliği
+
+Geomatik
+
+Geomatik Mühendisliği
+
+Harita Mühendisliği
+
+İnşaat Mühendisliği
+
+Jeodezi ve Fotogrametri Mühendisliği
+
+Mimarlık
+
+Şehir ve Bölge Planlama
+
+Alan Dışı Sayılacak Programlar
+
+Diğer Tüm Programlar
+
+Minimum ALES (Sayısal) Puanı
+
+55
+
+Minimum Yabancı Dil Puanı
+
+50
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+HRT5000 | Yüksek Lisans Tezi
+
+HRT5001 | Seminer
+
+HRT5003 | Uzmanlık Alan Dersi (Yüksek Lisans)
+
+HRT5004 | Araştırma Yöntemleri Ve Bilimsel Etik
+
+HRT5111 | Jeodezide İstatistik Analiz
+
+HRT5202 | Analitik Kartografya
+
+HRT5203 | Cbs Ve Bilgi Teknolojileri
+
+HRT5204 | Cbs İle Afet Yönetimi
+
+HRT5205 | Cbs Ve Uzaktan Algılamada Doğruluk Analizi
+
+HRT5206 | Coğrafi Bilgi İşleme Ve Analizi
+
+HRT5207 | Coğrafi Bilgi Sistemleri İle Yeryüzü Şekillerinin Değerlendirilmesi
+
+HRT5208 | Coğrafi Bilgi Sistemlerinde Özel Konular
+
+HRT5209 | Coğrafi Bilgi Sistemlerinde Veri Kalitesi Ve Güvenirliği
+
+HRT5210 | Harita Projeksiyonları Ve Koordinat Sistemleri
+
+HRT5211 | İnternet Tabanlı Kartografya Ve Cbs
+
+HRT5212 | Kıyı Alanları Yönetiminde Coğrafi Bilgi Sistemleri (Cbs) Teknolojisi
+
+HRT5215 | Konum Temelli Servisler
+
+HRT5217 | Lazer Tarama Teknolojisi
+
+HRT5218 | Mekansal Veri Tabanları
+
+HRT5219 | Mikrodalga Algılama Sistemleri
+
+HRT5220 | Mobil Algılama Sistemleri İle Veri Toplama
+
+HRT5222 | Sayısal Arazi Modelleri
+
+HRT5223 | Sayısal Fotogrametri
+
+HRT5226 | Üç Boyutlu Modelleme
+
+HRT5227 | Çoklu Algılama Sistem Verileri İle Obje Çıkarımı
+
+HRT5228 | Coğrafi Hesaplamada Özel Konular
+
+HRT5229 | Mobil Aygıtlarda Jeodezik Uygulamalar
+
+HRT5230 | Uzaktan Algılamada Derin Öğrenme
+
+HRT5231 | Hidromorfolojik İzleme için Coğrafi Analizler ve Karar Destek Sistemleri
+
+HRT5240 | Coğrafi Verilerin Geometrik Entegrasyonu
+
+HRT5250 | Tematik Kartografya Ve Görselleştirme
+
+HRT5313 | Cbs Algoritmaları Ve Programlama
+
+HRT6000 | Doktora Tezi
+
+HRT6001 | Seminer
+
+HRT6003 | Uzmanlık Alan Dersi (Doktora)
+
+HRT6193 | Uzaktan Algıalmada Özel Konular
+
+HRT6195 | Fotogrametride Özel Konular
+
+HRT6197 | Foto-Triangülasyon
+
+HRT6198 | Analitik Fotogrametri
+
+HRT6199 | Fotogrametrik Bilgi Sistemleri
+
+HRT6201 | Cbs'Nin Geometrik Temelleri
+
+HRT6202 | Çok Çözünürlüklü Mekansal Veri Modelleme Ve Üretimi
+
+HRT6203 | Fotogrametri Ve Uzaktan Algılamada Inersiyal Navigasyon Sistemleri Ve Uygulamaları
+
+HRT6204 | Fotogrametrik Harita Ve Cbs Projelerinin Yönetimi
+
+HRT6205 | Görüntü Bütünleştirme Teknikleri Ve Uygulamaları
+
+HRT6206 | Kartografyada Özel Konular
+
+HRT6207 | Mekansal Semantik Web
+
+HRT6208 | Sayısal Kartografya
+
+HRT6209 | Tıpta Görüntü İşleme
+
+HRT6210 | Fotogrametri Ve Uzaktan Algılamada Görüntü İşleme
+
+HRT6295 | Mekansal Veri Altyapısı
+
+HRT6296 | Topografik Bilgi Sistemi
+
+HRT6303 | Havza Esaslı Arazi Modelleme Ve Analiz
+
+HRT6307 | Mekansal İstatistik
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

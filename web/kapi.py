@@ -9,8 +9,11 @@ Geliştirme (🖥️ MAC):  bash web/baslat_mac.sh   → http://localhost:8000  
 
 Ayarlar (ortam değişkenleri):
   MOTOR_URL         motorun adresi (varsayılan http://127.0.0.1:8090)
+  KAPI_STATIK       sayfa dosyalarının klasörü (varsayılan statik)
   KAPI_VERI_DIZINI  kodlar ve gizli anahtar (varsayılan ~/.fbe_kapi; proje klasörünün DIŞINDA)
 """
+import asyncio
+import html
 import json
 import logging
 import random
@@ -24,7 +27,7 @@ from urllib.parse import urlsplit
 
 import httpx
 from fastapi import FastAPI, Request
-from fastapi.responses import FileResponse, JSONResponse, RedirectResponse, StreamingResponse
+from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, RedirectResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 
 KLASOR = Path(__file__).resolve().parent
@@ -33,7 +36,7 @@ import erisim  # noqa: E402
 import kayit  # noqa: E402
 import vurgu  # noqa: E402
 
-STATIK = KLASOR / "statik"
+STATIK = KLASOR / os.environ.get("KAPI_STATIK", "statik")      # yerel denemede: KAPI_STATIK=statik_yeni
 MOTOR_URL = os.environ.get("MOTOR_URL", "http://127.0.0.1:8090").rstrip("/")
 SORU_EN_AZ, SORU_EN_FAZLA = 3, 500
 
@@ -49,6 +52,13 @@ depo = None
 kayitci = None
 hiz = erisim.HizSiniri()
 UZMAN_ROLLER = {"uzman", "yonetici"}
+
+# Model seçimi: yalnızca uzman ve yönetici. İlk sıradaki varsayılandır; motora yalnızca dış modellerin adı gönderilir.
+MODELLER = [
+    {"id": "gemma-4", "ad": "Gemma 4", "aciklama": "Bizim ince ayarlı modelimiz. Laboratuvarda çalışır, sorunuz dışarı çıkmaz.",
+     "dis": False},
+]
+MODEL_SOZLUGU = {m["id"]: m for m in MODELLER}
 
 
 class TestSorulari:
@@ -92,6 +102,12 @@ async def omur(_app):
     # Bağlanma 5 sn; okuma 150 sn (motor iki olay arasında en fazla 120 sn bekler)
     istemci = httpx.AsyncClient(timeout=httpx.Timeout(10.0, connect=5.0, read=150.0))
     yield
+    if ARKA_PLAN:                                        # kapanırken süren cevaplar: kısa süre bekle, kaydı mutlaka yaz
+        _, kalan = await asyncio.wait(ARKA_PLAN, timeout=5)
+        for g in kalan:
+            g.cancel()
+        if kalan:
+            await asyncio.wait(kalan, timeout=3)
     await istemci.aclose()
 
 
@@ -166,13 +182,13 @@ def kaynak_kamu(k, uzman=False):
     return d
 
 
-UZMAN_BITTI = ("ilk_token", "ilk_metin", "girdi_token", "cikti_token", "en_iyi_rr", "en_iyi_uygunluk", "esik",
+UZMAN_BITTI = ("dis_model", "dusunme_token", "en_fazla_token", "ilk_token", "ilk_metin", "girdi_token", "cikti_token", "en_iyi_rr", "en_iyi_uygunluk", "esik",
                "model", "talimat_surumu", "ayar_parmak_izi", "yeniden_yazma", "cekince", "komsu_eklenen",
                "ret_kalibi_temizlendi")
 
 
 def bitti_kamu(b, kayit_id, uzman=False, kuyruk_bekleme=None, kaynaklar=None):
-    d = {a: b.get(a) for a in ("cevap", "kapsam_disi", "bilgi_yok", "kisaltildi", "atiflar", "sure")}
+    d = {a: b.get(a) for a in ("cevap", "kapsam_disi", "bilgi_yok", "kisaltildi", "atiflar", "sure", "suzgec")}
     d["kayit_id"] = kayit_id
     d["vurgular"] = None
     if kaynaklar and not b.get("kapsam_disi"):
@@ -201,9 +217,10 @@ def sse(tur, veri):
     return f"event: {tur}\ndata: {json.dumps(veri, ensure_ascii=False)}\n\n"
 
 
-async def motor_olaylari(soru):
-    """Motorun SSE akışını okur; (tür, veri) çiftleri üretir."""
-    async with istemci.stream("POST", MOTOR_URL + "/api/sor", json={"soru": soru}) as yanit:
+async def motor_olaylari(soru, model=None):
+    """Motorun SSE akışını okur; (tür, veri) çiftleri üretir. model: dış model adı (None → bizim model)."""
+    govde = {"soru": soru, "model": model} if model else {"soru": soru}
+    async with istemci.stream("POST", MOTOR_URL + "/api/sor", json=govde) as yanit:
         tur, veri = None, []
         async for satir in yanit.aiter_lines():
             if satir.startswith("event:"):
@@ -243,6 +260,33 @@ async def giris_sayfasi(request: Request):
     return FileResponse(STATIK / "giris.html", headers={"Cache-Control": "no-store"})
 
 
+def aydinlatma_metni():
+    """aydinlatma.html + web/aydinlatma_bilgi.json. Bilgilerden biri boşsa None (sayfa yayımlanmaz, bağlantısı görünmez)."""
+    try:
+        bilgi = json.loads((KLASOR / "aydinlatma_bilgi.json").read_text(encoding="utf-8"))
+        sayfa = (STATIK / "aydinlatma.html").read_text(encoding="utf-8")
+    except (OSError, ValueError):
+        return None
+    for ad in set(re.findall(r"\{\{(\w+)\}\}", sayfa)):
+        if not str(bilgi.get(ad) or "").strip():
+            return None
+        sayfa = sayfa.replace("{{" + ad + "}}", html.escape(str(bilgi[ad]).strip()))
+    return sayfa
+
+
+@app.get("/aydinlatma")
+async def aydinlatma():                                  # girişsiz de okunabilir
+    sayfa = aydinlatma_metni()
+    if sayfa is None:
+        return JSONResponse({"hata": "hazir_degil"}, status_code=404)
+    return HTMLResponse(sayfa, headers={"Cache-Control": "no-store"})
+
+
+@app.get("/aydinlatma.html")
+async def aydinlatma_ham():                              # doldurulmamış şablon görünmesin
+    return RedirectResponse("/aydinlatma", status_code=303)
+
+
 @app.post("/api/giris")
 async def giris(request: Request):
     ip = istemci_ip(request)
@@ -275,8 +319,80 @@ async def cikis():
 @app.get("/api/oturum")
 async def oturum_bilgisi(request: Request):
     o = oturum(request)
-    return JSONResponse({"rol": o["rol"], "kid": o["kid"]} if o else {"hata": "oturum_yok"},
-                        status_code=200 if o else 401)
+    if not o:
+        return JSONResponse({"hata": "oturum_yok"}, status_code=401)
+    d = {"rol": o["rol"], "kid": o["kid"], "aydinlatma": aydinlatma_metni() is not None}
+    if o["rol"] in UZMAN_ROLLER:
+        d["modeller"] = MODELLER
+    return JSONResponse(d)
+
+
+ARKA_PLAN = set()          # süren soru görevleri (kapanışta beklenir ki kayıtları yazılsın)
+
+
+async def _soruyu_isle(o, uzman, soru, test_id, secilen, dis, kuyruk, izle):
+    """Soruyu motora iletir, olayları süzüp kuyruğa koyar, sonunda kaydı yazar. Kuyruğa en son None konur."""
+    def gonder(tur, veri):
+        kuyruk.put_nowait(sse(tur, veri))
+
+    t0, son, kid = time.time(), None, kayit.Kayitci.yeni_id()
+    ham = {"kaynaklar": None, "bitti": None, "hata": None, "isleme_basi": None, "sahne": None}
+    try:
+        async for tur, veri in motor_olaylari(soru, dis):
+            if tur == "durum" and ham["isleme_basi"] is None:
+                ham["isleme_basi"], izle["basladi"] = time.time(), True
+            if tur == "kaynaklar":
+                ham["kaynaklar"] = veri
+                veri = [kaynak_kamu(k, uzman) for k in veri]
+            elif tur == "bitti":
+                if dis and veri.get("model") != dis:   # motor eski sürümse seçimi yok sayar: yanlış model adı göstermeyelim
+                    ham["hata"] = son = "hata"
+                    gonder("hata", {"tur": "dis_istek", "mesaj": "Sunucudaki motor model seçimini henüz desteklemiyor (eski sürüm)."})
+                    break
+                ham["bitti"] = veri
+                bekleme = round(ham["isleme_basi"] - t0, 2) if ham["isleme_basi"] else None
+                veri = bitti_kamu(veri, kid, uzman, bekleme, ham["kaynaklar"])
+                if uzman:
+                    veri["model_adi"] = secilen["ad"]
+            elif tur == "sahne":            # sahne arkası: yalnızca uzman/yönetici görür; herkes için kaydedilir
+                if (veri or {}).get("asama") == "tamam":
+                    ham["sahne"] = veri
+                if not uzman:
+                    continue
+                veri = sahne_kamu(veri) if not veri.get("hata") else veri
+            elif tur == "hata":
+                ham["hata"] = (veri or {}).get("tur", "bilinmiyor")
+                if not uzman:                       # öğrenciye iç ayrıntı gitmez; arayüz türe göre yazar
+                    veri = {"tur": ham["hata"]}
+            son = tur
+            gonder(tur, veri)
+    except httpx.ConnectError:
+        ham["hata"] = son = "bakimda"
+        gonder("hata", {"tur": "bakimda", "mesaj": "Soru-cevap sunucusuna ulaşılamıyor."})
+    except (httpx.HTTPError, ValueError):
+        ham["hata"] = son = "baglanti"
+        gonder("hata", {"tur": "baglanti", "mesaj": "Sunucuyla bağlantı kesildi."})
+    finally:
+        toplam = time.time() - t0
+        bekleme = (ham["isleme_basi"] - t0) if ham["isleme_basi"] else None
+        if ham["bitti"] is None and ham["hata"] is None:
+            ham["hata"] = "yarida_kaldi"
+        try:   # kayıt kuralı kayit.py'de (hangi rolün metni yazılır, maskeleme, yazılamazsa yedek dosya)
+            durum = kayitci.soru_yaz(kid, o, soru, ham["kaynaklar"], ham["bitti"] or ({"model": dis} if dis else None), hata=ham["hata"],
+                                     kuyruk_bekleme=None if bekleme is None else round(bekleme, 3),
+                                     toplam_sure=round(toplam, 3), kaynak_turu="test" if test_id else "serbest",
+                                     test_id=test_id, sahne=ham["sahne"], ayrildi=izle["ayrildi"])
+        except Exception as e:                      # noqa: BLE001  — kayıt hatası cevabı bozmasın
+            durum = "yazilamadi"
+            LOG.error(f"KAYIT UYARISI: kayıt yazılamadı ({kid}): {type(e).__name__}: {e}")
+        if durum != "tamam" and uzman:
+            gonder("kayit", {"durum": durum})
+        if son not in ("bitti", "hata", "bakimda", "baglanti"):
+            gonder("hata", {"tur": "baglanti", "mesaj": "Cevap tamamlanmadan bağlantı kapandı."})
+        # İşletme kaydı: soru METNİ yazılmaz
+        LOG.info(f"soru: {o['kid']} · {secilen['id']} · {toplam:.1f} sn · son olay: {son} · kayıt {kid}"
+                 + (" · kullanıcı ayrıldı" if izle["ayrildi"] else ""))
+        kuyruk.put_nowait(None)
 
 
 @app.post("/api/sor")
@@ -289,8 +405,15 @@ async def sor(request: Request):
         govde = await request.json()
         soru = " ".join(str(govde.get("soru", "")).split())
         test_id = str(govde.get("test_id") or "") or None
+        model_id = str(govde.get("model") or "") or None
     except Exception:                                   # noqa: BLE001
-        soru, test_id = "", None
+        soru, test_id, model_id = "", None, None
+    if model_id and not uzman:                          # model seçimi öğrenciye kapalı (arayüzde de görünmez)
+        return JSONResponse({"hata": "model_yetkisi_yok"}, status_code=403)
+    if model_id and model_id not in MODEL_SOZLUGU:
+        return JSONResponse({"hata": "bilinmeyen_model"}, status_code=400)
+    secilen = MODEL_SOZLUGU.get(model_id, MODELLER[0])
+    dis = secilen["id"] if secilen["dis"] else None
     if test_id:   # test sorusu: metin sunucunun listesinden alınır, tarayıcıdan gelene güvenilmez
         test_sorulari.yukle()
         t = test_sorulari.sozluk.get(test_id) if uzman else None
@@ -308,53 +431,25 @@ async def sor(request: Request):
             yield sse("hata", {"tur": "sinir", "bekle": bekle,
                                "mesaj": f"Çok sık soru soruldu; {bekle} saniye sonra tekrar deneyin."})
             return
-        t0, son, kid = time.time(), None, kayit.Kayitci.yeni_id()
-        ham = {"kaynaklar": None, "bitti": None, "hata": None, "isleme_basi": None, "sahne": None}
+        # Asıl iş ayrı bir görevde yapılır: kullanıcı cevap bitmeden sayfayı kapatsa da cevap tamamlanıp KAYDEDİLİR.
+        # (Sırada beklerken ayrılırsa cevap üretilmez; soru yine kaydedilir.)
+        kuyruk, izle = asyncio.Queue(), {"ayrildi": False, "basladi": False}
+        gorev = asyncio.create_task(_soruyu_isle(o, uzman, soru, test_id, secilen, dis, kuyruk, izle))
+        ARKA_PLAN.add(gorev)
+        gorev.add_done_callback(ARKA_PLAN.discard)
+        bitti = False
         try:
-            async for tur, veri in motor_olaylari(soru):
-                if tur == "durum" and ham["isleme_basi"] is None:
-                    ham["isleme_basi"] = time.time()
-                if tur == "kaynaklar":
-                    ham["kaynaklar"] = veri
-                    veri = [kaynak_kamu(k, uzman) for k in veri]
-                elif tur == "bitti":
-                    ham["bitti"] = veri
-                    bekleme = round(ham["isleme_basi"] - t0, 2) if ham["isleme_basi"] else None
-                    veri = bitti_kamu(veri, kid, uzman, bekleme, ham["kaynaklar"])
-                elif tur == "sahne":            # sahne arkası: yalnızca uzman/yönetici görür; herkes için kaydedilir
-                    if (veri or {}).get("asama") == "tamam":
-                        ham["sahne"] = veri
-                    if not uzman:
-                        continue
-                    veri = sahne_kamu(veri) if not veri.get("hata") else veri
-                elif tur == "hata":
-                    ham["hata"] = (veri or {}).get("tur", "bilinmiyor")
-                son = tur
-                yield sse(tur, veri)
-        except httpx.ConnectError:
-            ham["hata"] = "bakimda"
-            yield sse("hata", {"tur": "bakimda", "mesaj": "Soru-cevap sunucusuna ulaşılamıyor."})
-            return
-        except (httpx.HTTPError, ValueError):
-            ham["hata"] = "baglanti"
-            yield sse("hata", {"tur": "baglanti", "mesaj": "Sunucuyla bağlantı kesildi."})
-            return
+            while True:
+                olay = await kuyruk.get()
+                if olay is None:
+                    bitti = True
+                    return
+                yield olay
         finally:
-            toplam = time.time() - t0
-            bekleme = (ham["isleme_basi"] - t0) if ham["isleme_basi"] else None
-            if son is None and ham["hata"] is None:
-                ham["hata"] = "yarida_kaldi"
-            try:   # kayıt kuralı kayit.py'de: öğrenci kodlarında metin yazılmaz, diğerlerinde maskelenir
-                kayitci.soru_yaz(kid, o, soru, ham["kaynaklar"], ham["bitti"], hata=ham["hata"],
-                                 kuyruk_bekleme=None if bekleme is None else round(bekleme, 3),
-                                 toplam_sure=round(toplam, 3), kaynak_turu="test" if test_id else "serbest",
-                                 test_id=test_id, sahne=ham["sahne"])
-            except Exception as e:                      # noqa: BLE001  — kayıt hatası cevabı bozmasın
-                LOG.error(f"kayıt yazılamadı ({kid}): {type(e).__name__}: {e}")
-            # İşletme kaydı: soru METNİ yazılmaz
-            LOG.info(f"soru: {o['kid']} · {toplam:.1f} sn · son olay: {son} · kayıt {kid}")
-        if son not in ("bitti", "hata"):
-            yield sse("hata", {"tur": "baglanti", "mesaj": "Cevap tamamlanmadan bağlantı kapandı."})
+            if not bitti:
+                izle["ayrildi"] = True
+                if not izle["basladi"]:
+                    gorev.cancel()
 
     return StreamingResponse(akis(), media_type="text/event-stream", headers=basliklar)
 
@@ -375,7 +470,7 @@ async def geri_bildirim(request: Request):
             or not kayitci.soru_sahibi_mi(soru_id, o["kid"]):
         return JSONResponse({"hata": "gecersiz"}, status_code=400)
     kayitci.geri_bildirim_yaz(soru_id, o, puan, str(yorum) if yorum else None)
-    return JSONResponse({"tamam": True, "yorum_kaydedilir": o["rol"] in kayit.METIN_YAZILAN_ROLLER})
+    return JSONResponse({"tamam": True, "yorum_kaydedilir": kayit.metin_yazilir(o["rol"])})
 
 
 # ---------------------------------------------------------------------------

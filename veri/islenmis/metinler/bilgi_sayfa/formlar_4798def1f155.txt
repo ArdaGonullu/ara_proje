@@ -51,3 +51,5 @@ FR-1985 | Doktora Yeterlik ve Tez Önerisi İntibak Formu | İntibak İşlemleri
 FR-2005 | Makale Nedeniyle İzinli Sayılma Talep Formu | İzinli Sayılma Talep İşlemleri
 
 FR-2026 | Ar-Ge Projesi Tabanlı Lisansüstü Öğrenci Kabul Başvuru Formu | Başvuru İşlemleri
+
+FR-2032 | 7592 Sayılı Kanun Kapsamında Tez Önerisi ve Başarılı Tez İzleme Ara Raporları İntibak Talep Formu | İntibak İşlemleri

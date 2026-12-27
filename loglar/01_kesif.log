@@ -1,0 +1,7 @@
+19:23:27 | INFO    | 1/6 robots.txt kontrol ediliyor
+19:23:28 | INFO    | 2/6 site haritası aranıyor
+19:23:29 | INFO    | 3/6 örnek sayfaların ham HTML'i kaydediliyor
+19:23:47 | INFO    | 4/6 link envanteri çıkarılıyor
+19:23:47 | INFO    | 5/6 mevzuat sayfaları ve belgeleri inceleniyor
+19:24:05 | INFO    | 6/6 duyuru listesi, filtreler ve sayfalama inceleniyor
+19:24:05 | INFO    | Bitti. Toplam 26 istek atıldı. Rapor: veri/kesif/kesif_raporu.md

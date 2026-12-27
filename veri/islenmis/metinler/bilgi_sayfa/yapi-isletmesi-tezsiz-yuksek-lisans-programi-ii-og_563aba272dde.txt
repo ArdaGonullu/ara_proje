@@ -1,0 +1,121 @@
+BAŞLIK : Yapı İşletmesi Tezsiz Yüksek Lisans Programı (II. Öğretim)
+URL    : https://fbe.yildiz.edu.tr/node/27324
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+İnşaat Mühendisliği
+
+Alan Dışı Sayılacak Programlar
+
+Diğer Tüm Programlar
+
+Minimum ALES (Sayısal) Puanı
+
+Tezsiz Yüksek Lisans Programlarımıza başvuru ve kayıtlarda ALES şartı aranmamaktadır. Başarı sıralaması Lisans AGNO'suna göre yapılacaktır.
+
+Minimum Yabancı Dil Puanı
+
+Türkçe tezsiz yüksek lisans programlarına başvuracak adaylarda yabancı dil şartı aranmaz.
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+INS5002 | Dönem Projesi
+
+INS5004 | Araştırma Yöntemleri ve Bilimsel Etik
+
+INS5516 | Ulaştırma Projelerinde Finans Yöntemleri
+
+INS5801 | İnşaat Projelerinin Geliştirilmesi ve Yatırım Yönetimi
+
+INS5802 | Devam Eden İnşaat Projelerinde Yapı İşletmesi Uygulamaları
+
+INS5803 | İnşaat Proje Yönetiminde ERP (Kurumsal Kaynak Planlaması)
+
+INS5804 | İnşaat Projeleri Çevresel Etki Değerlendirmesi
+
+INS5805 | İnşaat Projelerinde Değer Mühendisliği
+
+INS5806 | İnşaat Projelerinde İhale Mevzuatı ve Teklif Hazırlama
+
+INS5807 | İnşaat Projelerinde Sözleşme ve Talep Yönetimi
+
+INS5808 | İnşaat Projelerinde Uyuşmazlık Çözüm Teknikleri
+
+INS5809 | İnşaat Projelerinde Yapı – Çevre İlişkileri Yönetimi
+
+INS5810 | İnşaat Projelerinde Planlama
+
+INS5811 | İnşaat Sektöründe Çalışan Sağlığı ve Güvenliği
+
+INS5812 | İnşaat Sektöründe Ekonomik Sorunlar ve Çözümler
+
+INS5813 | İnşaat Sektöründe İnsan Kaynakları ve İşçi İşveren İlişkileri
+
+INS5814 | İnşaat Sektöründe İş Hukuku ve Etik Değerler
+
+INS5815 | İnşaat Sektöründe Kalite Uygulamaları
+
+INS5816 | İnşaat Sektöründe Risklerin Tanımı ve Önlemleri
+
+INS5817 | İnşaat Sektöründe Satın Alma Sistemleri
+
+INS5818 | İnşaat Sektöründe Stratejik Planlama
+
+INS5819 | İnşaat Sektöründe Veri Değerlendirme Yöntemleri
+
+INS5820 | İnşaat Sektöründe Yöneticiler İçin Muhasebe ve Finans Yönetimi
+
+INS5821 | İnşaat Şirketleri İçin Performans Değerlendirme ve Yönetimi
+
+INS5822 | İnşaat Şirketlerinde Çağdaş Yönetim İlkeleri
+
+INS5823 | İnşaat Yatırımlarının Planlanmasında ve Kontrolünde Proje Yönetimi
+
+INS5824 | Konut İnşaatlarında Süreç ve Döküman Yönetimi
+
+INS5825 | Nanoteknolojinin İnşaat Ve İnşaat Malzemelerinde Uygulamaları ve Enerji Verimliliğine Etki
+
+INS5826 | Önüretimli Yapı Tasarımı ve Uygulamaları
+
+INS5827 | Şantiye Yönetimi (Kuruluş, İşletme ve Kapanış)
+
+INS5828 | Tamamlanmış İnşaat Projelerinde Yapı İşletmesi Uygulamaları
+
+INS5829 | Tasarım Yönetimi
+
+INS5830 | Yapı Malzemeleri ve Yalıtım
+
+INS5831 | Yapılarda Mekanik Tesisat
+
+INS5832 | Yapılarda Otomasyon ve Enerji Yönetimi
+
+INS5833 | Yapılarda Sürdürülebilirlik
+
+INS5834 | Yurtdışı Yapım Projelerinde Yapı İşletmesi
+
+INS5835 | İnşaat Projelerini Yatırım Açısından İrdeleme Yöntemleri
+
+INS5836 | İnşaat Projeleri Açısından İmar ve Belediye Mevzuatı
+
+INS5837 | Yapım Yönetiminde Seçme Konular
+
+INS5840 | İnşaat Mühendisliğinde Geoteknik Konular
+
+INS5841 | Yapı Bilgi Modellemesi
+
+INS6801 | Yapım Yönetiminde Çoklu Karar Verme Yöntemleri
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

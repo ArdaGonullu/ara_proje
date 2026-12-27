@@ -1,0 +1,181 @@
+BAŞLIK : Geomatik Tezli Yüksek Lisans Programı
+URL    : https://fbe.yildiz.edu.tr/node/27264
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Çevre Mühendisliği
+
+Geomatik
+
+Geomatik Mühendisliği
+
+Harita Mühendisliği
+
+İnşaat Mühendisliği
+
+Jeodezi ve Fotogrametri Mühendisliği
+
+Mimarlık
+
+Şehir ve Bölge Planlama
+
+Alan Dışı Sayılacak Programlar
+
+Diğer Tüm Programlar
+
+Minimum ALES (Sayısal) Puanı
+
+55
+
+Minimum Yabancı Dil Puanı
+
+50
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+HRT5000 | Yüksek Lisans Tezi
+
+HRT5001 | Seminer
+
+HRT5003 | Uzmanlık Alan Dersi (Yüksek Lisans)
+
+HRT5004 | Araştırma Yöntemleri Ve Bilimsel Etik
+
+HRT5101 | Jeodezik Altyapı
+
+HRT5102 | Çoklu Gnss Ağları Ve Sürekli Çalışan Referans İstasyonları(Cors)
+
+HRT5103 | Deformasyon Ölçülerinin Analizi
+
+HRT5105 | Endüstriyel Tesislerde Jeodezik Ölçmeler
+
+HRT5106 | Gravite Ölçme Ve Değerlendirme
+
+HRT5107 | Hassas Yükseklik Ölçmeleri
+
+HRT5108 | İleri Hidrografik Ölçmeler
+
+HRT5109 | İleri Madencilik Ölçmeleri
+
+HRT5110 | Mühendislik Ölçmelerinde Özel Konular
+
+HRT5111 | Jeodezide İstatistik Analiz
+
+HRT5112 | Jeodezide Robust İstatistik Yöntemler
+
+HRT5113 | Kadastroda İleri Teknikler
+
+HRT5114 | Karayolu Tasarımında Coğrafi Ve Jeodezik Veri Altyapısı
+
+HRT5115 | Kentsel Toprak Tüzesinde Teknik Konular
+
+HRT5116 | Kırsal Toprak Düzenlemesinde Cbs
+
+HRT5117 | Kırsal Toprak Düzenlemesinde Teknik Konular
+
+HRT5118 | Modern Gözlem Teknikleri
+
+HRT5119 | Multipath Etkisi Ve Giderilmesi
+
+HRT5120 | Mühendislik Jeodezisinde Sistem Analizi
+
+HRT5121 | Mühendislik Ölçmelerinde Rtk Ve Cors Tekniği
+
+HRT5122 | Taşınmaz Değerlemesinde Özel Yöntemler
+
+HRT5123 | Taşınmaz Yatırımlarında Startejik Planlama
+
+HRT5124 | Tektonik Hareketlerin Modellenmesi
+
+HRT5125 | Uydu Jeodezisinde Özel Konular
+
+HRT5126 | Üç Boyutlu Jeodezi
+
+HRT5127 | Yüksek Duyarlıklı Gps Jeodezisi
+
+HRT5128 | Zamansal Tapu -Kadastro Bilgi Sistemleri
+
+HRT5129 | Düşey Yer Kabuğu Hareketlerinin Jeodezik Yöntemlerle Belirlenmesi
+
+HRT5130 | Keşifler Çağında Haritacılık
+
+HRT5151 | Arazi Değer Kazanımı
+
+HRT5152 | Mühendislikte Mesleki Yeterlilik, Personel Belgelendirme Ve Akreditasyon
+
+HRT5312 | Batimetrik Veriler İle Hidrografik Mühendislik Uygulamaları
+
+HRT5314 | Kent Bilgi Sistemi Tasarımı
+
+HRT5315 | Kentsel Dönüşüm Uygulamalarında Teknik Konular
+
+HRT5316 | Raylı Sistemlerde Konum Ve Deformasyon Ölçmeleri
+
+HRT6101 | Derinlik Ölçümünde Güncel Sistemler
+
+HRT6102 | Gnss Tekniğinde Özel Konular
+
+HRT6103 | Hibrit Ölçme Sistemleriyle Yapılarının İzlenmesi
+
+HRT6104 | İleri Fiziksel Jeodezi
+
+HRT6105 | Jeodezide En Küçük Kareler Yöntemine Göre Enterpolasyon , Filtreleme Ve Kollkasyon
+
+HRT6106 | Kinematik Konumlamada Özel Konular
+
+HRT6107 | Küresel Jeodezik Gözlem Sistemleri
+
+HRT6108 | Mühedislik Yapılarındaki Sürekli Ölçülerin Değerlendirilmesi
+
+HRT6109 | Tünel Aplikasyonu Ve Kontrol Ölçmeleri
+
+HRT6110 | Yüksek Duyarlıklı Gps İçin Değerlendirme Modelleri
+
+HRT6111 | Yüksek Hızlı Raylı Sistemlerin Geometrisinin Belirlenmesi Ve Aplikasyonu
+
+HRT6112 | Yüksek Yapılarda Ölçmeler
+
+HRT6113 | Barajlarda Deformasyon Ölçmeleri
+
+HRT6180 | Gnss Ağlarında Ölçme Ve Değerlendirme
+
+HRT6181 | Arazi Toplulaştırmasında Teknik Yöntemler
+
+HRT6182 | Jeodezik Ağların Optimizasyonu
+
+HRT6183 | Dengelemede Özel Konular
+
+HRT6184 | Korelasyonlu Ölçüler Dengelemesi
+
+HRT6185 | Modern Gözlem Yöntemlerinde Özel Konular
+
+HRT6191 | İleri Yeralatı Ölçmeleri
+
+HRT6192 | Teknik Altyapı Planlaması
+
+HRT6301 | Arazi Düzenlemelerinde Özel Konular
+
+HRT6302 | Arazi Yönetimi İçin Bilgi Organizasyon Sistemleri
+
+HRT6304 | Kadastral Bilgi Sistemlerinde Programlama
+
+HRT6305 | Mühendislikte Sayısal Çözüm Yöntemleri
+
+HRT6306 | Tapu Ve Kadastro Veri Altyapılarının Ukva İçerisinde Tanımlanması Ve Modellenmesi
+
+HRT6308 | Arazi Yönetiminde Anlamsal Web Uygulamaları
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

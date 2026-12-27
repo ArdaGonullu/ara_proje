@@ -1,0 +1,73 @@
+BAŞLIK : Mekanik Doktora Programı
+URL    : https://fbe.yildiz.edu.tr/node/27306
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+İnşaat Mühendisliği
+
+Alan Dışı Sayılacak Programlar
+
+Diğer Tüm Programlar
+
+Minimum ALES (Sayısal) Puanı
+
+55
+
+Minimum Yabancı Dil Puanı
+
+55
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı |
+
+INS6000 | Doktora Tezi |
+
+INS6001 | Seminer |
+
+INS6003 | Uzmanlık Alan (Doktora) |
+
+INS5004 | Araştırma Yöntemleri ve Bilimsel Etik |
+
+INS5401 | Elastik Stabilite 1 |
+
+INS5402 | Elastik Stabilite 2 |
+
+INS5403 | Elastisite |
+
+INS5404 | Elastisite Teorisinde Özel Konular |
+
+INS5405 | Sürekli Ortam Mekaniği |
+
+INS5406 | Uygulamalı Mühendislik Matematiği |
+
+INS5407 | Yapı Mekaniğinde Özel Problemler |
+
+INS5408 | Titreşim Teorisi |
+
+INS6401 | Doğrusal Olmayan Titreşimler |
+
+INS6402 | Elastik Ortamlarda Dalga Yayılımı |
+
+INS6403 | Gelişmiş Plak Teorileri |
+
+INS6404 | İnşaat Mühendisliğinde Kompozit Malzemeler Mekaniği |
+
+INS6405 | Kırılma Mekaniği |
+
+INS6406 | Hesaplamalı Plastisite |
+
+INS6407 | Lineer Viskoelastisite |
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

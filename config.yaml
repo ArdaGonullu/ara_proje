@@ -63,6 +63,15 @@ kapsam:
       - "/iletisim"
       - "/enstitu"
     dosyalari_indir: true            # bu sayfalara bağlı PDF/DOCX'ler (kılavuzlar vb.)
+    # Kaynak 3 (24.12.2026): program sayfaları. Menüde ve site haritasında YOKLAR; yalnızca bu üç listenin
+    # içinden bağlantı veriliyor. "1. Başvuru Koşulları" (ALES, dil puanı, alan içi / alan dışı bölümler) ve
+    # "2. Eğitim Müfredatı" açılır pencereleri bu sayfalardadır.
+    program_listeleri:
+      - "/lisansustu-programlar/tezsiz-yuksek-lisans"
+      - "/lisansustu-programlar/tezli-yuksek-lisans"
+      - "/lisansustu-programlar/doktora"
+    ek_sayfalar:
+      - "/node/27474"                # Üretim Doktora: listedeki bağlantı yanlışlıkla tezli programa (27471) gidiyor
   duyurular:
     aktif: true
     liste_sayfasi: "/duyurular"
@@ -92,6 +101,35 @@ kapsam:
       # Mezuniyet Başvuru Kılavuzu ve Mezuniyet Akış Şeması (2024-2025 Bahar duyurusu; güncelliği kontrol edilecek)
       - "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Mezuniyet%20Ba%C5%9Fvuru%20K%C4%B1lavuzu(1).pdf"
       - "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Mezuniyet%20Ak%C4%B1%C5%9F%20%C5%9Eemas%C4%B1(8).pdf"
+
+  # Enstitü sayfalarının bağlantı verdiği ama kuralların dışında kalan belgeler (24.12.2026, tek tek elle seçildi):
+  # SKS ücret duyuruları, ÖSYM ve YÖK belgeleri. Müfredat Excel'i ders listesidir, öğrenci bilgisi içermez;
+  # Excel yasağının TEK istisnası budur.
+  secili_belgeler:
+    - url: "https://sks.yildiz.edu.tr/sites/sks.yildiz.edu.tr/files/2026-12/tezli-yl-programlarina-kayit-yaptiracak-ogrencilerimiz-.pdf"
+      baslik: "2026-2027 Bahar tezli yüksek lisans katkı payı ve ödeme tarihleri"
+      kaynak_sayfa: "https://sks.yildiz.edu.tr/node/13918"
+    - url: "https://sks.yildiz.edu.tr/sites/sks.yildiz.edu.tr/files/2026-12/tezli-2.ogretim-programlarina-kayit-yaptiracak-ogrencilerimiz-.pdf"
+      baslik: "2026-2027 Bahar II. öğretim tezli yüksek lisans öğrenim ücretleri"
+      kaynak_sayfa: "https://sks.yildiz.edu.tr/node/13918"
+    - url: "https://sks.yildiz.edu.tr/sites/sks.yildiz.edu.tr/files/2026-12/tezsiz-yl-programlarina-kayit-yaptiracak-ogrencilerimiz-.pdf"
+      baslik: "2026-2027 Bahar tezsiz yüksek lisans öğrenim ücretleri"
+      kaynak_sayfa: "https://sks.yildiz.edu.tr/node/13918"
+    - url: "https://sks.yildiz.edu.tr/sites/sks.yildiz.edu.tr/files/2026-12/doktora-programlarina-kayit-yaptiracak-ogrencilerimiz-1.pdf"
+      baslik: "2026-2027 Bahar doktora katkı payı ve ödeme tarihleri"
+      kaynak_sayfa: "https://sks.yildiz.edu.tr/node/13918"
+    - url: "https://sks.yildiz.edu.tr/sites/sks.yildiz.edu.tr/files/2026-12/yabanci-uyruklu-ogrenciler-1.pdf"
+      baslik: "2026-2027 Bahar yabancı uyruklu öğrenci öğrenim ücretleri"
+      kaynak_sayfa: "https://sks.yildiz.edu.tr/node/13918"
+    - url: "https://dokuman.osym.gov.tr/pdfdokuman/2025/GENEL/esdegerlikdokuman_14032025.pdf"
+      baslik: "ÖSYM yabancı dil sınavları eşdeğerlik tablosu"
+      kaynak_sayfa: "https://fbe.yildiz.edu.tr/aday-ogrenci/genel-basvuru-bilgileri"
+    - url: "https://proje.yok.gov.tr/documentFiles/17539645334.Yükseköğretimde üretken yapay zeka kullanımı-tr.pdf"
+      baslik: "YÖK Üretken Yapay Zeka Kullanımına Dair Etik Rehber"
+      kaynak_sayfa: "https://fbe.yildiz.edu.tr/mezuniyet/tez-yazim-kurallari"
+    - url: "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/tum-anabilim-dallari-egitim-mufredati-2_0_0.xlsx"
+      baslik: "Tüm Anabilim Dalları Lisansüstü Eğitim Müfredatı"
+      kaynak_sayfa: "https://fbe.yildiz.edu.tr/iletisim/hizli-erisim/egitim-mufredati"
 
   site_haritasi: "/sitemap.xml"
   # Site haritasındaki adresler yanlış alan adıyla yazılmış (egf.yildiz.edu.tr);
@@ -128,6 +166,26 @@ kapsam:
   # İndirilmiş ama bilgi havuzuna (RAG) ALINMAYACAK belgeler ve nedeni (03_ayiklama.py işaretler,
   # silmez). Ölçütler: kopya, alakasız aramalarda gürültü, hedef kullanıcıya (öğrenci) yönelik olmama.
   rag_disi_belgeler:
+    # 24.12.2026 belge denetimi
+    - url: "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Mezuniyet%20Ak%C4%B1%C5%9F%20%C5%9Eemas%C4%B1(12).pdf"
+      neden: "eski kopya, yazılar üst üste binmiş (okunamıyor); temiz ve güncel sürümü (16) havuzda"
+    # 22.12.2026 taraması: siteden kaldırılan / yerine yenisi gelen belgeler
+    - url: "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/2026_04-15-lisansustu-egitim-ve-ogretim-yonetmeligi-uygulama-usul-ve-esaslari.pdf"
+      neden: "yerine 19.11.2026 tarihli sürüm geldi"
+    - url: "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yay%C4%B1n%20%C5%9Eartlar%C4%B1%20G%C3%BCncel%2022_12_2025(1).pdf"
+      neden: "yerine 01.12.2026 tarihli sürüm geldi"
+    - url: "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/doktora-kontenjan-listesi_1.pdf"
+      neden: "2026-2027 Güz listesi siteden kaldırıldı; yerine Bahar listesi geldi"
+    - url: "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/tezli-yuksek-lisans-kontenjan-listesi.pdf"
+      neden: "2026-2027 Güz listesi siteden kaldırıldı; yerine Bahar listesi geldi"
+    - url: "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/tezsiz-yuksek-lisans-kontenjan-listesi.pdf"
+      neden: "2026-2027 Güz listesi siteden kaldırıldı; yerine Bahar listesi geldi"
+    - url: "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/2026-2027-ek-yerlestirme-guz-aday-degerlendirme-jurisi_1.pdf"
+      neden: "Güz ek yerleştirme jürileri; siteden kaldırıldı"
+    - url: "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/fbe-ekip-listesi.pdf"
+      neden: "acil durum ekip listesi: personel adları, öğrenci sorularıyla ilgisiz"
+    - url: "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/fen-bilimleri-enstitusu-acil-durum-eylem-plani.pdf"
+      neden: "acil durum planı: öğrenci sorularıyla ilgisiz, gürültü yaratır"
     - url: "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Mezuniyet%20Ak%C4%B1%C5%9F%20%C5%9Eemas%C4%B1(8).pdf"
       neden: "eski bir duyurunun eki; aynı şemanın güncel sayfalardan bağlantı verilen (12) ve (16) sürümleri zaten havuzda (kopya)"
     # Öğrenci affı (7592) genel metinleri: ön lisans/lisans/açıköğretim dahil tüm üniversiteyi kapsar
@@ -213,6 +271,9 @@ rag:
   ornekli_talimat: false
   # D34'te denenip ölçülebilir kazanç vermeyenler (seçenek olarak duruyor; ayrıntı deney_kaydi D34):
   komsu_parca: false               # bölünmüş maddenin kardeş parçaları (+0,2 sn; fark gürültü düzeyinde)
+  tekrar_temizle: true             # model aynı satırı yinelerse yalnızca ilki kalır (22.12)
+  en_fazla_cevap_token: 800        # 600'de 3 uzun yayın şartı cevabı yarıda kesiliyordu (22.12)
+  gelecek_zaman_duzelt: true       # henüz gelmemiş tarihi geçmiş zamanla anlatan fiili düzeltir (06_sor.gelecek_zamani_duzelt, 22.12)
   tarih_etiketi: false             # metindeki tarihlere GEÇMİŞ/HENÜZ GELMEDİ etiketi (S104 yine yanlış)
   cekince_esigi: null              # örn. -1: arama emin değilse "kaynaklar kısmen ilgili olabilir" uyarısı (etki yok)
   kosullu_yeniden_yazma: null      # örn. 0: en iyi reranker puanı < 0 ise soruyu yeniden yazıp tekrar ara
@@ -226,6 +287,11 @@ rag:
   # birleşimi) | "agirlik:0.3" (ağırlıklı birleşim, BM25 ağırlığı 0,3). Karşılaştırma:
   # python src/05_indeks.py --degerlendir --arama yogun,bm25,rrf,agirlik:0.2,agirlik:0.3,agirlik:0.5
   arama: "agirlik:0.2"               # 23.11.2026 (D20): yogun %73 → agirlik:0.2 %80 Hit@5, MRR 0,55 → 0,64
+  # 24.12: 140 program sayfası birbirine çok benzediği için ilk 10 aday arasında en fazla kaç program parçası olsun
+  # (0 = sınırsız). Karşılaştırma: python src/28_program_testi.py
+  en_fazla_program_parcasi: 4
+  alan_notu: true                    # "X mezunuyum" sorularında alan içi/dışı kararını listeden kod verir (alan_notu.py)
+  en_fazla_ucret_parcasi: 3          # aynı sınır SKS ücret duyuruları için (5 benzer belge)
   # Eş anlamlı genişletme (yalnızca kelime araması/BM25 için): sorguda anahtar (kelime başı) geçerse değer eklenir.
   # Günlük öğrenci dili → mevzuattaki karşılık. Etkisi: --genisletme yok,var
   genisletme: "rr"                   # D35 (27.11.2026): genişletilmiş sorgu hem BM25'e hem reranker'a verilir.
@@ -290,5 +356,12 @@ rag:
     eski_ceza: 3                     # D34: eski dönem duyurularına reranker'dan SONRA da −3 (reranker eskiyi öne çıkarabiliyordu; S105 düzeldi, kayıp yok)
     en_fazla_karakter: 4000
   # Test setindeki kaynak kısaltmalarının hangi belgeye karşılık geldiği (URL'de geçen parça)
+  # Test setindeki kaynak adresi → bugünkü adresi (belge yenilendi, konu aynı)
+  kaynak_yeni_adres:
+    "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/2026_04-15-lisansustu-egitim-ve-ogretim-yonetmeligi-uygulama-usul-ve-esaslari.pdf": "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/2026-19-11-lisansustu-uygulama-usul-ve-esaslari.pdf"
+    "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yay%C4%B1n%20%C5%9Eartlar%C4%B1%20G%C3%BCncel%2022_12_2025(1).pdf": "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/yayin-sartlari-guncel-01_12_2026_0.pdf"
+    "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/doktora-kontenjan-listesi_1.pdf": "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/doktora-kontenjanlar-2026-2027-bahar.pdf"
+    "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/tezli-yuksek-lisans-kontenjan-listesi.pdf": "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/tezli-yuksek-lisans-kontenjanlar-2026-2027-bahar_0.pdf"
+    "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/tezsiz-yuksek-lisans-kontenjan-listesi.pdf": "https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/tezsiz-yuksek-lisans-kontenjanlar-2026-2027-bahar.pdf"
   kaynak_kisaltmalari:
-    "UUE-2026": "2026_04-15-lisansustu-egitim-ve-ogretim-yonetmeligi-uygulama-usul-ve-esaslari"
+    "UUE-2026": "2026-19-11-lisansustu-uygulama-usul-ve-esaslari"

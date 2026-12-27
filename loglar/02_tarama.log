@@ -1,0 +1,657 @@
+19:49:52 | INFO    | Plan 1/3: mevzuat sayfaları
+19:50:05 | INFO    | Plan 2/3: bilgi sayfaları (ana menü + site haritası)
+19:50:08 | INFO    | Plan 3/3: 2025 duyuruları listeleniyor
+19:50:13 | INFO    |    2025: 57 duyuru (3 liste sayfası)
+19:50:13 | INFO    | Plan 3/3: 2026 duyuruları listeleniyor
+19:50:18 | INFO    |    2026: 46 duyuru (3 liste sayfası)
+19:50:18 | INFO    | Plan hazır: 170 görev. Özet: veri/ham/plan_ozeti.md
+19:51:50 | INFO    | Plan 1/3: mevzuat sayfaları
+19:52:03 | INFO    | Plan 2/3: bilgi sayfaları (ana menü + site haritası)
+19:52:06 | INFO    | Plan 3/3: 2025 duyuruları listeleniyor
+19:52:11 | INFO    |    2025: 57 duyuru (3 liste sayfası)
+19:52:11 | INFO    | Plan 3/3: 2026 duyuruları listeleniyor
+19:52:15 | INFO    |    2026: 46 duyuru (3 liste sayfası)
+19:52:15 | INFO    | Plan hazır: 167 görev. Özet: veri/ham/plan_ozeti.md
+19:52:17 | INFO    | [1/167] mevzuat_sayfa ok  104.0 KB  https://fbe.yildiz.edu.tr/mevzuat/arsiv
+19:52:19 | INFO    | [2/167] mevzuat_sayfa ok   99.2 KB  https://fbe.yildiz.edu.tr/mevzuat/doktora-tezinin-bilimsel-makalelerden-olusma-esaslari-2021
+19:52:20 | INFO    | [3/167] mevzuat_belge ok  379.3 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yonetmelik/YTU%20FBE%20Doktora%20Tezlerinin%20Bilimsel%20Makalelerden%20Hazirlanmasi%20Senato%20Esaslari.pdf
+19:52:22 | INFO    | [4/167] mevzuat_sayfa ok   98.8 KB  https://fbe.yildiz.edu.tr/mevzuat/fbe-lisansustu-yonetmeligi-2024
+19:52:23 | INFO    | [5/167] mevzuat_sayfa ok   99.0 KB  https://fbe.yildiz.edu.tr/mevzuat/tez-orijinallik-raporu-intihal-esaslari-2019
+19:52:25 | INFO    | [6/167] mevzuat_belge ok  203.9 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yonetmelik/FBE%20Orijinallik%20Raporu%20Uygulama%20Esaslari-2019.pdf
+19:52:26 | INFO    | [7/167] mevzuat_belge ok  252.2 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yonetmelik/FBE%20Orijinallik%20Raporu%20Uygulama%20Esaslari%20EYK%20Karari-2019.pdf
+19:52:28 | INFO    | [8/167] mevzuat_sayfa ok   99.3 KB  https://fbe.yildiz.edu.tr/mevzuat/tezlerin-elektronik-ortam-islemleri
+19:52:29 | INFO    | [9/167] mevzuat_belge ok  656.4 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Lisansustu%20Tezlerin%20Elektronik%20Ortamda%20Toplanmasi,%20Duzenlenmesi%20ve%20Erisime%20Acilmasina%20Iliskin%20Hususlar.pdf
+19:52:31 | INFO    | [10/167] mevzuat_sayfa ok   99.4 KB  https://fbe.yildiz.edu.tr/mevzuat/tezsiz-yuksek-lisans-programlari-donem-projesi-esaslari-2026
+19:52:31 | INFO    | Bitti: {'ok': 10} — 0.2 dk. Rapor: veri/ham/tarama_raporu.md
+19:55:12 | INFO    | [11/167] mevzuat_belge ok  124.5 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/fbe-tezsiz-programlari-donem-projesi-dersi-uygulama-esaslari_0.pdf
+19:55:14 | INFO    | [12/167] mevzuat_sayfa ok   98.7 KB  https://fbe.yildiz.edu.tr/mevzuat/yok-lisansustu-yonetmeligi-2016
+19:55:15 | INFO    | [13/167] mevzuat_sayfa ok   99.8 KB  https://fbe.yildiz.edu.tr/mevzuat/ytu-lisansustu-egitim-ve-ogretim-yonetmeligi-uygulama-usul-ve-esaslari-2026
+19:55:17 | INFO    | [14/167] mevzuat_belge ok  510.5 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/2026_04-15-lisansustu-egitim-ve-ogretim-yonetmeligi-uygulama-usul-ve-esaslari.pdf
+19:55:18 | INFO    | [15/167] bilgi_sayfa   ok   96.3 KB  https://fbe.yildiz.edu.tr/enstitu
+19:55:20 | INFO    | [16/167] bilgi_sayfa   ok   99.2 KB  https://fbe.yildiz.edu.tr/enstitu/misyon-ve-vizyon
+19:55:21 | INFO    | [17/167] bilgi_sayfa   ok  102.8 KB  https://fbe.yildiz.edu.tr/enstitu/enstitu-yonetimi
+19:55:23 | INFO    | [18/167] bilgi_sayfa   ok  103.9 KB  https://fbe.yildiz.edu.tr/enstitu/enstitu-kurulu
+19:55:24 | INFO    | [19/167] bilgi_sayfa   ok   99.9 KB  https://fbe.yildiz.edu.tr/enstitu/enstitu-yonetim-kurulu
+19:55:26 | INFO    | [20/167] bilgi_sayfa   ok   99.2 KB  https://fbe.yildiz.edu.tr/enstitu/enstitu-danisma-kurulu
+19:55:27 | INFO    | [21/167] bilgi_sayfa   ok  111.8 KB  https://fbe.yildiz.edu.tr/enstitu/personel
+19:55:29 | INFO    | [22/167] bilgi_sayfa   ok   98.2 KB  https://fbe.yildiz.edu.tr/enstitu/idari-yapi
+19:55:30 | INFO    | [23/167] bilgi_sayfa   ok  114.8 KB  https://fbe.yildiz.edu.tr/enstitu/tarihce
+19:55:32 | INFO    | [24/167] bilgi_sayfa   ok   93.4 KB  https://fbe.yildiz.edu.tr/lisansustu-programlar
+19:55:33 | INFO    | [25/167] bilgi_sayfa   ok  109.0 KB  https://fbe.yildiz.edu.tr/lisansustu-programlar/tezsiz-yuksek-lisans
+19:55:35 | INFO    | [26/167] bilgi_sayfa   ok  122.2 KB  https://fbe.yildiz.edu.tr/lisansustu-programlar/tezli-yuksek-lisans
+19:55:36 | INFO    | [27/167] bilgi_sayfa   ok  115.9 KB  https://fbe.yildiz.edu.tr/lisansustu-programlar/doktora
+19:55:38 | INFO    | [28/167] bilgi_sayfa   ok   93.5 KB  https://fbe.yildiz.edu.tr/aday-ogrenci
+19:55:39 | INFO    | [29/168] bilgi_sayfa   ok  104.6 KB  https://fbe.yildiz.edu.tr/aday-ogrenci/genel-basvuru-bilgileri
+19:55:41 | INFO    | [30/174] bilgi_sayfa   ok  104.5 KB  https://fbe.yildiz.edu.tr/iletisim/hizli-erisim/lisansustu-basvuru
+19:55:42 | INFO    | [31/174] bilgi_sayfa   ok   99.7 KB  https://fbe.yildiz.edu.tr/aday-ogrenci/lisansustu-programlara-yatay-gecis
+19:55:44 | INFO    | [32/174] bilgi_sayfa   ok   97.5 KB  https://fbe.yildiz.edu.tr/lisansustu-ogrenci
+19:55:45 | INFO    | [33/174] bilgi_sayfa   ok  100.0 KB  https://fbe.yildiz.edu.tr/iletisim/hizli-erisim/egitim-mufredati
+19:55:47 | INFO    | [34/174] bilgi_sayfa   ok   95.1 KB  https://fbe.yildiz.edu.tr/lisansustu-ogrenci/mezuniyet
+19:55:48 | INFO    | [35/174] bilgi_sayfa   ok   93.1 KB  https://fbe.yildiz.edu.tr/node/27690
+19:55:50 | INFO    | [36/175] bilgi_sayfa   ok   96.3 KB  https://fbe.yildiz.edu.tr/node/27693
+19:55:51 | INFO    | [37/176] bilgi_sayfa   ok  106.9 KB  https://fbe.yildiz.edu.tr/mezuniyet/mezuniyet-basvurusu
+19:55:53 | INFO    | [38/183] bilgi_sayfa   ok  110.9 KB  https://fbe.yildiz.edu.tr/mezuniyet/tez-yazim-kurallari
+19:55:54 | INFO    | [39/184] bilgi_sayfa   ok  110.7 KB  https://fbe.yildiz.edu.tr/mezuniyet/tez-benzerlik-kontrolu
+19:55:56 | INFO    | [40/187] bilgi_sayfa   ok  110.1 KB  https://fbe.yildiz.edu.tr/mezuniyet/tez-sablon-kontrolu
+19:55:57 | INFO    | [41/187] bilgi_sayfa   ok  108.9 KB  https://fbe.yildiz.edu.tr/tezsiz-yuksek-lisans
+19:55:59 | INFO    | [42/187] bilgi_sayfa   ok  109.9 KB  https://fbe.yildiz.edu.tr/tezli-yuksek-lisans
+19:56:00 | INFO    | [43/187] bilgi_sayfa   ok  104.4 KB  https://fbe.yildiz.edu.tr/lisansustu-ogrenci/belge-talebi
+19:56:02 | INFO    | [44/187] bilgi_sayfa   ok  106.5 KB  https://fbe.yildiz.edu.tr/lisansustu-ogrenci/formlar
+19:56:03 | INFO    | [45/188] bilgi_sayfa   ok  102.7 KB  https://fbe.yildiz.edu.tr/lisansustu-ogrenci/erasmus-ogrenim-hareketliligi
+19:56:05 | INFO    | [46/189] bilgi_sayfa   ok   96.3 KB  https://fbe.yildiz.edu.tr/iletisim
+19:56:06 | INFO    | [47/189] bilgi_sayfa   ok  158.5 KB  https://fbe.yildiz.edu.tr/iletisim/program-iletisim-bilgileri
+19:56:08 | INFO    | [48/189] bilgi_sayfa   ok   98.9 KB  https://fbe.yildiz.edu.tr/iletisim/ulasim
+19:56:09 | INFO    | [49/189] bilgi_sayfa   ok  101.6 KB  https://fbe.yildiz.edu.tr/enstitu/akademik-personel
+19:56:11 | INFO    | [50/189] bilgi_sayfa   ok   95.5 KB  https://fbe.yildiz.edu.tr/enstitu/gecmisten-gunumuze-fbe-yonetimi
+19:56:12 | INFO    | [51/189] bilgi_sayfa   ok   95.0 KB  https://fbe.yildiz.edu.tr/enstitu/kalite-politikamiz
+19:56:14 | INFO    | [52/189] bilgi_sayfa   ok   99.1 KB  https://fbe.yildiz.edu.tr/aday-ogrenci/tezli-yuksek-lisans-programlari
+19:56:15 | INFO    | [53/189] bilgi_sayfa   ok  100.5 KB  https://fbe.yildiz.edu.tr/aday-ogrenci/doktora-programlari
+19:56:17 | INFO    | [54/189] bilgi_sayfa   ok   96.5 KB  https://fbe.yildiz.edu.tr/aday-ogrenci/tezsiz-yuksek-lisans-programlari
+19:56:19 | INFO    | [55/189] bilgi_sayfa   ok   95.7 KB  https://fbe.yildiz.edu.tr/iletisim/hizli-erisim
+19:56:20 | INFO    | [56/189] bilgi_sayfa   ok  100.8 KB  https://fbe.yildiz.edu.tr/iletisim/hizli-erisim/e-enstitu
+19:56:22 | INFO    | [57/195] bilgi_sayfa   ok  103.8 KB  https://fbe.yildiz.edu.tr/iletisim/hizli-erisim/akademik-takvim
+19:56:23 | INFO    | [58/212] bilgi_sayfa   ok  105.0 KB  https://fbe.yildiz.edu.tr/iletisim/hizli-erisim/lisansustu-surec-kilavuzlari
+19:56:25 | INFO    | [59/212] bilgi_sayfa   ok   97.7 KB  https://fbe.yildiz.edu.tr/iletisim/hizli-erisim/shining-star
+19:56:26 | INFO    | [60/212] bilgi_sayfa   ok  100.5 KB  https://fbe.yildiz.edu.tr/iletisim/fbe-iletisim-bilgileri
+19:56:28 | INFO    | [61/212] bilgi_sayfa   ok   98.2 KB  https://fbe.yildiz.edu.tr/lisansustu-surec-videolari
+19:56:29 | INFO    | [62/218] bilgi_sayfa   ok  102.3 KB  https://fbe.yildiz.edu.tr/iletisim/hizli-erisim/shining-star/2025-2026-bahar-donemi-oncesinde-shining-star-programi
+19:56:31 | INFO    | [63/220] bilgi_sayfa   ok  101.6 KB  https://fbe.yildiz.edu.tr/iletisim/hizli-erisim/shining-star/2025-2026-bahar-donemi-ve-sonraki-donemlerde-shining-star
+19:56:32 | INFO    | [64/220] bilgi_sayfa   ok  116.9 KB  https://fbe.yildiz.edu.tr/doktora
+19:56:34 | INFO    | [65/220] duyuru        ok   98.5 KB  https://fbe.yildiz.edu.tr/node/27078
+19:56:35 | INFO    | [66/220] duyuru        ok   98.9 KB  https://fbe.yildiz.edu.tr/node/27063
+19:56:37 | INFO    | [67/220] duyuru        ok  105.0 KB  https://fbe.yildiz.edu.tr/node/27066
+19:56:38 | INFO    | [68/220] duyuru        ok  103.8 KB  https://fbe.yildiz.edu.tr/node/27069
+19:56:40 | INFO    | [69/220] duyuru        ok  102.7 KB  https://fbe.yildiz.edu.tr/node/27072
+19:56:41 | INFO    | [70/220] duyuru        ok  100.3 KB  https://fbe.yildiz.edu.tr/node/27075
+19:56:43 | INFO    | [71/220] duyuru        ok   97.4 KB  https://fbe.yildiz.edu.tr/node/27060
+19:56:44 | INFO    | [72/220] duyuru        ok  100.4 KB  https://fbe.yildiz.edu.tr/node/27054
+19:56:46 | INFO    | [73/220] duyuru        ok  108.7 KB  https://fbe.yildiz.edu.tr/node/27039
+19:56:47 | INFO    | [74/220] duyuru        ok  102.4 KB  https://fbe.yildiz.edu.tr/node/27042
+19:56:49 | INFO    | [75/220] duyuru        ok   97.8 KB  https://fbe.yildiz.edu.tr/node/27051
+19:56:50 | INFO    | [76/220] duyuru        ok   99.8 KB  https://fbe.yildiz.edu.tr/node/27045
+19:56:52 | INFO    | [77/220] duyuru        ok  108.5 KB  https://fbe.yildiz.edu.tr/node/27048
+19:56:53 | INFO    | [78/220] duyuru        ok   98.5 KB  https://fbe.yildiz.edu.tr/node/27036
+19:56:55 | INFO    | [79/220] duyuru        ok  107.8 KB  https://fbe.yildiz.edu.tr/node/27033
+19:56:56 | INFO    | [80/220] duyuru        ok   99.4 KB  https://fbe.yildiz.edu.tr/node/27021
+19:56:58 | INFO    | [81/220] duyuru        ok  108.9 KB  https://fbe.yildiz.edu.tr/node/27030
+19:56:59 | INFO    | [82/220] duyuru        ok  100.8 KB  https://fbe.yildiz.edu.tr/node/27009
+19:57:01 | INFO    | [83/220] duyuru        ok  108.4 KB  https://fbe.yildiz.edu.tr/node/27015
+19:57:02 | INFO    | [84/220] duyuru        ok  111.3 KB  https://fbe.yildiz.edu.tr/node/27018
+19:57:04 | INFO    | [85/220] duyuru        ok  113.3 KB  https://fbe.yildiz.edu.tr/node/27027
+19:57:05 | INFO    | [86/220] duyuru        ok  111.6 KB  https://fbe.yildiz.edu.tr/node/27024
+19:57:07 | INFO    | [87/220] duyuru        ok  107.5 KB  https://fbe.yildiz.edu.tr/node/27012
+19:57:08 | INFO    | [88/220] duyuru        ok  107.4 KB  https://fbe.yildiz.edu.tr/node/27003
+19:57:10 | INFO    | [89/220] duyuru        ok  102.8 KB  https://fbe.yildiz.edu.tr/node/27000
+19:57:11 | INFO    | [90/220] duyuru        ok  108.1 KB  https://fbe.yildiz.edu.tr/node/26997
+19:57:13 | INFO    | [91/220] duyuru        ok  106.3 KB  https://fbe.yildiz.edu.tr/node/26994
+19:57:14 | INFO    | [92/220] duyuru        ok   98.4 KB  https://fbe.yildiz.edu.tr/node/26988
+19:57:16 | INFO    | [93/220] duyuru        ok   99.2 KB  https://fbe.yildiz.edu.tr/node/26985
+19:57:17 | INFO    | [94/220] duyuru        ok  106.1 KB  https://fbe.yildiz.edu.tr/node/26982
+19:57:19 | INFO    | [95/220] duyuru        ok  108.2 KB  https://fbe.yildiz.edu.tr/node/26979
+19:57:20 | INFO    | [96/220] duyuru        ok  107.5 KB  https://fbe.yildiz.edu.tr/node/26976
+19:57:22 | INFO    | [97/220] duyuru        ok   98.2 KB  https://fbe.yildiz.edu.tr/node/26973
+19:57:23 | INFO    | [98/220] duyuru        ok   99.3 KB  https://fbe.yildiz.edu.tr/node/26970
+19:57:25 | INFO    | [99/220] duyuru        ok  100.9 KB  https://fbe.yildiz.edu.tr/node/26991
+19:57:26 | INFO    | [100/220] duyuru        ok  120.6 KB  https://fbe.yildiz.edu.tr/node/26955
+19:57:28 | INFO    | [101/220] duyuru        ok  101.9 KB  https://fbe.yildiz.edu.tr/node/26958
+19:57:29 | INFO    | [102/220] duyuru        ok  103.1 KB  https://fbe.yildiz.edu.tr/node/26961
+19:57:31 | INFO    | [103/220] duyuru        ok  103.3 KB  https://fbe.yildiz.edu.tr/node/26964
+19:57:32 | INFO    | [104/220] duyuru        ok  104.4 KB  https://fbe.yildiz.edu.tr/node/26967
+19:57:34 | INFO    | [105/220] duyuru        ok  126.5 KB  https://fbe.yildiz.edu.tr/node/26952
+19:57:35 | INFO    | [106/220] duyuru        ok   98.9 KB  https://fbe.yildiz.edu.tr/node/26949
+19:57:37 | INFO    | [107/220] duyuru        ok   99.3 KB  https://fbe.yildiz.edu.tr/node/26946
+19:57:38 | INFO    | [108/220] duyuru        ok  100.4 KB  https://fbe.yildiz.edu.tr/node/26943
+19:57:40 | INFO    | [109/220] duyuru        ok   97.8 KB  https://fbe.yildiz.edu.tr/node/26937
+19:57:41 | INFO    | [110/220] duyuru        ok  102.4 KB  https://fbe.yildiz.edu.tr/node/26934
+19:57:43 | INFO    | [111/220] duyuru        ok  109.0 KB  https://fbe.yildiz.edu.tr/node/26928
+19:57:44 | INFO    | [112/220] duyuru        ok   98.2 KB  https://fbe.yildiz.edu.tr/node/26925
+19:57:46 | INFO    | [113/220] duyuru        ok   98.0 KB  https://fbe.yildiz.edu.tr/node/26922
+19:57:47 | INFO    | [114/220] duyuru        ok  107.8 KB  https://fbe.yildiz.edu.tr/node/26916
+19:57:49 | INFO    | [115/220] duyuru        ok   97.9 KB  https://fbe.yildiz.edu.tr/node/26919
+19:57:50 | INFO    | [116/220] duyuru        ok   97.6 KB  https://fbe.yildiz.edu.tr/node/26913
+19:57:52 | INFO    | [117/220] duyuru        ok   97.8 KB  https://fbe.yildiz.edu.tr/node/26910
+19:57:53 | INFO    | [118/220] duyuru        ok  101.3 KB  https://fbe.yildiz.edu.tr/node/26907
+19:57:55 | INFO    | [119/220] duyuru        ok   98.3 KB  https://fbe.yildiz.edu.tr/node/26904
+19:57:56 | INFO    | [120/220] duyuru        ok  100.9 KB  https://fbe.yildiz.edu.tr/node/26901
+19:57:58 | INFO    | [121/220] duyuru        ok  107.2 KB  https://fbe.yildiz.edu.tr/node/26898
+19:57:59 | INFO    | [122/220] duyuru        ok  101.4 KB  https://fbe.yildiz.edu.tr/node/27694
+19:58:01 | INFO    | [123/220] duyuru        ok  112.3 KB  https://fbe.yildiz.edu.tr/node/27681
+19:58:02 | INFO    | [124/220] duyuru        ok  100.6 KB  https://fbe.yildiz.edu.tr/node/27678
+19:58:04 | INFO    | [125/220] duyuru        ok  109.8 KB  https://fbe.yildiz.edu.tr/node/27672
+19:58:05 | INFO    | [126/220] duyuru        ok   99.7 KB  https://fbe.yildiz.edu.tr/node/27675
+19:58:07 | INFO    | [127/220] duyuru        ok  102.0 KB  https://fbe.yildiz.edu.tr/node/27687
+19:58:08 | INFO    | [128/220] duyuru        ok  117.1 KB  https://fbe.yildiz.edu.tr/node/27669
+19:58:10 | INFO    | [129/220] duyuru        ok  101.5 KB  https://fbe.yildiz.edu.tr/node/27666
+19:58:11 | INFO    | [130/220] duyuru        ok  104.5 KB  https://fbe.yildiz.edu.tr/node/27684
+19:58:13 | INFO    | [131/220] duyuru        ok  106.0 KB  https://fbe.yildiz.edu.tr/node/27660
+19:58:14 | INFO    | [132/220] duyuru        ok  106.1 KB  https://fbe.yildiz.edu.tr/node/27657
+19:58:16 | INFO    | [133/220] duyuru        ok  108.0 KB  https://fbe.yildiz.edu.tr/node/27648
+19:58:17 | INFO    | [134/220] duyuru        ok  111.0 KB  https://fbe.yildiz.edu.tr/node/27642
+19:58:19 | INFO    | [135/220] duyuru        ok   99.3 KB  https://fbe.yildiz.edu.tr/node/27639
+19:58:20 | INFO    | [136/220] duyuru        ok  107.1 KB  https://fbe.yildiz.edu.tr/node/27582
+19:58:22 | INFO    | [137/220] duyuru        ok   98.7 KB  https://fbe.yildiz.edu.tr/node/27663
+19:58:23 | INFO    | [138/220] duyuru        ok  107.6 KB  https://fbe.yildiz.edu.tr/node/27654
+19:58:25 | INFO    | [139/220] duyuru        ok  103.6 KB  https://fbe.yildiz.edu.tr/node/27651
+19:58:26 | INFO    | [140/220] duyuru        ok  108.0 KB  https://fbe.yildiz.edu.tr/node/27633
+19:58:28 | INFO    | [141/220] duyuru        ok  108.0 KB  https://fbe.yildiz.edu.tr/node/27630
+19:58:29 | INFO    | [142/220] duyuru        ok  108.0 KB  https://fbe.yildiz.edu.tr/node/27627
+19:58:31 | INFO    | [143/220] duyuru        ok  108.2 KB  https://fbe.yildiz.edu.tr/node/27624
+19:58:32 | INFO    | [144/220] duyuru        ok  109.7 KB  https://fbe.yildiz.edu.tr/node/27612
+19:58:34 | INFO    | [145/220] duyuru        ok  103.5 KB  https://fbe.yildiz.edu.tr/node/27606
+19:58:35 | INFO    | [146/220] duyuru        ok  102.4 KB  https://fbe.yildiz.edu.tr/node/27600
+19:58:37 | INFO    | [147/220] duyuru        ok  100.8 KB  https://fbe.yildiz.edu.tr/node/27597
+19:58:38 | INFO    | [148/220] duyuru        ok  102.1 KB  https://fbe.yildiz.edu.tr/node/27603
+19:58:40 | INFO    | [149/220] duyuru        ok  100.4 KB  https://fbe.yildiz.edu.tr/node/27576
+19:58:41 | INFO    | [150/220] duyuru        ok  105.7 KB  https://fbe.yildiz.edu.tr/node/27579
+19:58:43 | INFO    | [151/220] duyuru        ok  105.6 KB  https://fbe.yildiz.edu.tr/node/27588
+19:58:44 | INFO    | [152/220] duyuru        ok  103.1 KB  https://fbe.yildiz.edu.tr/node/27585
+19:58:46 | INFO    | [153/220] duyuru        ok   99.4 KB  https://fbe.yildiz.edu.tr/node/27081
+19:58:47 | INFO    | [154/220] duyuru        ok  105.2 KB  https://fbe.yildiz.edu.tr/node/27123
+19:58:49 | INFO    | [155/220] duyuru        ok   98.1 KB  https://fbe.yildiz.edu.tr/node/27126
+19:58:50 | INFO    | [156/220] duyuru        ok   98.7 KB  https://fbe.yildiz.edu.tr/node/27117
+19:58:52 | INFO    | [157/220] duyuru        ok   99.6 KB  https://fbe.yildiz.edu.tr/node/27120
+19:58:53 | INFO    | [158/220] duyuru        ok   99.0 KB  https://fbe.yildiz.edu.tr/node/27114
+19:58:55 | INFO    | [159/220] duyuru        ok  109.0 KB  https://fbe.yildiz.edu.tr/node/27111
+19:58:56 | INFO    | [160/220] duyuru        ok  108.2 KB  https://fbe.yildiz.edu.tr/node/27102
+19:58:58 | INFO    | [161/220] duyuru        ok  106.9 KB  https://fbe.yildiz.edu.tr/node/27099
+19:58:59 | INFO    | [162/220] duyuru        ok  101.5 KB  https://fbe.yildiz.edu.tr/node/27105
+19:59:01 | INFO    | [163/220] duyuru        ok  108.6 KB  https://fbe.yildiz.edu.tr/node/27096
+19:59:02 | INFO    | [164/220] duyuru        ok  109.0 KB  https://fbe.yildiz.edu.tr/node/27093
+19:59:04 | INFO    | [165/220] duyuru        ok  105.2 KB  https://fbe.yildiz.edu.tr/node/27108
+19:59:06 | INFO    | [166/220] duyuru        ok  145.6 KB  https://fbe.yildiz.edu.tr/node/27087
+19:59:07 | INFO    | [167/220] duyuru        ok  102.1 KB  https://fbe.yildiz.edu.tr/node/27084
+19:59:09 | INFO    | [168/220] bilgi_belge   ok  405.9 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/ytu-fbe-gre-ales-donusumu.pdf
+19:59:11 | INFO    | [169/220] bilgi_belge   ok    1.3 MB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/lisansustu-basvuru-kilavuzu__9.pdf
+19:59:12 | WARNING | [170/220] bilgi_belge   http_404: https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/lisansustu-basvuru-kilavuzu__8.pdf
+19:59:13 | INFO    | [171/220] bilgi_belge   ok  160.5 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/tezli-yuksek-lisans-kontenjan-listesi.pdf
+19:59:15 | INFO    | [172/220] bilgi_belge   ok  180.2 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/doktora-kontenjan-listesi_1.pdf
+19:59:16 | INFO    | [173/220] bilgi_belge   ok  124.0 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/tezsiz-yuksek-lisans-kontenjan-listesi.pdf
+19:59:18 | INFO    | [174/220] bilgi_belge   ok  208.3 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/2026-2027-ek-yerlestirme-guz-aday-degerlendirme-jurisi_1.pdf
+19:59:19 | INFO    | [175/220] bilgi_belge   ok  368.4 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yay%C4%B1n%20%C5%9Eartlar%C4%B1%20G%C3%BCncel%2022_12_2025(1).pdf
+19:59:21 | INFO    | [176/220] bilgi_belge   ok  306.6 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yay%C4%B1n%20cesidine%20Gore%20Sisteme%20Yuklenmesi%20Gereken%20Belgeler%20EN%20SON(2)(3)(2).pdf
+19:59:22 | INFO    | [177/220] bilgi_belge   ok  363.2 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/YTU%20FBE%20Tez%20Yazim%20Kilavuzu-12_01_2026.pdf
+19:59:24 | INFO    | [178/220] bilgi_belge   ok  158.0 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/YTU_Tez_Sablon_Word_TR_24_02_2026.docx
+19:59:25 | INFO    | [179/220] bilgi_belge   ok  176.5 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/YTU_Thesis_Template_Word_ENG_24_02_2026.docx
+19:59:27 | INFO    | [180/220] bilgi_belge   ok  709.4 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/S%C4%B1k%C3%A7a%20Yap%C4%B1lan%20Hatalar%2024%2002%202025.pdf
+19:59:28 | INFO    | [181/220] bilgi_belge   ok   14.2 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Word_%C5%9Eablonlar%C4%B1ndaki_De%C4%9Fi%C5%9Fiklik_Raporu(3)(1).docx
+19:59:30 | INFO    | [182/220] bilgi_belge   ok  969.1 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/kilavuz(1).pdf
+19:59:31 | INFO    | [183/220] bilgi_belge   ok  242.2 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/68fb63b8b2511.pdf
+19:59:33 | INFO    | [184/220] bilgi_belge   ok  233.2 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/turnitin-tez-yukleme-asamalari.pdf
+19:59:34 | INFO    | [185/220] bilgi_belge   ok  306.2 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Mezuniyet%20Ak%C4%B1%C5%9F%20%C5%9Eemas%C4%B1(12).pdf
+19:59:36 | INFO    | [186/220] bilgi_belge   ok  669.8 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/S%C4%B1k%C3%A7a%20Yap%C4%B1lan%20Hatalar(3).pdf
+19:59:37 | INFO    | [187/220] bilgi_belge   ok  138.4 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Latex%20B%C3%BCy%C3%BCk%20%C4%B0%20harfi%20Sorununun%20%C3%87%C3%B6z%C3%BCm%C3%BC.docx
+19:59:39 | INFO    | [188/220] bilgi_belge   ok  392.6 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/ERASMUS%20KR%C4%B0TERLER%C4%B0.pdf
+19:59:40 | INFO    | [189/220] bilgi_belge   ok  664.6 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/fen-bilimleri-enstitusu-lisansustu-programlari-iletisim-bilgileri.pdf
+19:59:42 | INFO    | [190/220] bilgi_belge   ok  154.5 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/26-27-guz-basvuru-takvimi_1.pdf
+19:59:43 | INFO    | [191/220] bilgi_belge   ok   75.0 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/2026-2027-guz-donemi-basvuru-ve-kayit-takvimi-tezli_0.pdf
+19:59:45 | INFO    | [192/220] bilgi_belge   ok   68.0 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/2026-2027-guz-donemi-basvuru-ve-kayit-takvimi-tezsiz-yl_0.pdf
+19:59:46 | INFO    | [193/220] bilgi_belge   ok   64.2 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/2026-2027-egitim-yili-ders-kayit-takvimi.pdf
+19:59:48 | INFO    | [194/220] bilgi_belge   ok   77.3 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/2026-2027-egitim-yili-sinav-takvimi.pdf
+19:59:49 | INFO    | [195/220] bilgi_belge   ok  153.4 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/ek-8-2026-2027-guz-mezuniyet-takvimi.pdf
+19:59:51 | INFO    | [196/220] bilgi_belge   ok  634.6 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/YT%C3%9C%20FEN%20B%C4%B0L%C4%B0MLER%C4%B0%20ENST%C4%B0T%C3%9CS%C3%9C%20ONLINE%20BA%C5%9EVURU%20S%C4%B0STEM%C4%B0%20KULLANICI%20KAYDI_8b7f.pdf
+19:59:52 | INFO    | [197/220] bilgi_belge   ok    1.2 MB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yonetmelik/Lisansustu%20Online%20Sistem%20Tez%20Danismani%20Oneri%20Kilavuzu.pdf
+19:59:54 | INFO    | [198/220] bilgi_belge   ok    1.0 MB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Tez%20Dan%C4%B1%C5%9Fman,%20Konu,%20Dil%20De%C4%9Fi%C5%9Fikli%C4%9Fi%20K%C4%B1lavuzu(1).pdf
+19:59:55 | INFO    | [199/220] bilgi_belge   ok    2.2 MB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/YeterlikKilavuzu%20(1).pdf
+19:59:57 | INFO    | [200/220] bilgi_belge   ok    1.0 MB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Tez%20O%CC%88neri%20Savunma%20Bas%CC%A7vuru%20modu%CC%88lu%CC%88_BBE%20(1).pdf
+19:59:58 | INFO    | [201/220] bilgi_belge   ok    1.1 MB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Online%20Tez%20%C4%B0zleme%20%C4%B0%C5%9Flemleri%20K%C4%B1lavuzu(4).pdf
+20:00:00 | INFO    | [202/220] bilgi_belge   ok  640.1 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yonetmelik/Tez%20Izleme%20Komitesi%20Juri%20Oneri%20Kilavuzu.pdf
+20:00:01 | INFO    | [203/220] bilgi_belge   ok  670.5 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/D%C3%B6nem%20Projesi%20Ba%C5%9Fvuru%20K%C4%B1lavuzu(3).pdf
+20:00:03 | INFO    | [204/220] bilgi_belge   ok    1.8 MB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Mezuniyet%20Ba%C5%9Fvuru%20K%C4%B1lavuzu(2).pdf
+20:00:04 | INFO    | [205/220] bilgi_belge   ok    1.7 MB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/FBE_kayit_silme_kilavuzu(1).pdf
+20:00:06 | INFO    | [206/220] bilgi_belge   ok    2.0 MB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yonetmelik/OBS%20Ders%20Acma%20ve%20Ders%20Programi%20Tanimlama%20Kilavuzu.pdf
+20:00:07 | INFO    | [207/220] bilgi_belge   ok    4.0 MB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/OBS%20Lisansustu%20Basvuru%20Kilavuzu%20(1)(2).pdf
+20:00:09 | INFO    | [208/220] bilgi_belge   ok  820.5 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/OBS%20Lisansustu%20Ders%20Kayit%20Kilavuzu(2)(1).pdf
+20:00:10 | INFO    | [209/220] bilgi_belge   ok  489.2 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Not%20Giri%C5%9F%20K%C4%B1lavuzu.pdf
+20:00:12 | INFO    | [210/220] bilgi_belge   ok  440.3 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yonetmelik/OBS%20Tez%20ve%20Uzmanlik%20Alan%20Dersi%20Paylastirma%20Islemleri%20Kilavuzu.pdf
+20:00:13 | INFO    | [211/220] bilgi_belge   ok  421.1 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Mezuniyet%20Ak%C4%B1%C5%9F%20%C5%9Eemas%C4%B1(16).pdf
+20:00:17 | INFO    | [212/220] bilgi_belge   ok   42.4 MB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Lisans%C3%BCst%C3%BC%20Ba%C5%9Fvuru%20K%C4%B1lavuzu(1).pdf
+20:00:17 | INFO    | [213/220] bilgi_belge   ok  377.6 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Ba%C5%9Fvuru%20Yapabilecek%20Programlar(2).pdf
+20:00:18 | INFO    | [214/220] bilgi_belge   ok  733.1 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Shiningstar%20Program%C4%B1%20Basvuru%20Formu%20(2).docx
+20:00:20 | INFO    | [215/220] bilgi_belge   ok  729.4 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/FR-1910-Shiningstar%20Program%C4%B1%20Kapsam%C4%B1nda%20Kay%C4%B1t%20Ba%C5%9Fvuru%20Formu.docx
+20:00:22 | INFO    | [216/220] bilgi_belge   ok  566.4 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/FR-0650-Lisans%C3%BCst%C3%BC%20Ders%20Sayd%C4%B1rma%20Formu%20(4).docx
+20:00:23 | INFO    | [217/220] bilgi_belge   ok   32.8 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/FR-1107-Ders%20Sayd%C4%B1rma%20Dilek%C3%A7esi.docx
+20:00:24 | INFO    | [218/220] bilgi_belge   ok  178.3 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/2023-20-20_Shining_Star_Program%C4%B1na_Ba%C5%9Fvuru_Yap%C4%B1labilecek_Lisans_Programlar%C4%B1_Hk(1)%20(1).pdf
+20:00:26 | INFO    | [219/220] bilgi_belge   ok  733.1 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Shiningstar%20Program%C4%B1%20Basvuru%20Formu%20(2)(1).docx
+20:00:27 | INFO    | [220/220] bilgi_belge   ok  121.5 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/2025_12-06-senato-karari.pdf
+20:00:27 | INFO    | Bitti: {'atlandi_zaten_var': 10, 'ok': 209, 'http_404': 1} — 5.3 dk. Rapor: veri/ham/tarama_raporu.md
+20:06:39 | WARNING | [170/221] bilgi_belge   http_404: https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/lisansustu-basvuru-kilavuzu__8.pdf
+20:06:40 | INFO    | [211/221] bilgi_belge   ok  430.3 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/%20OBS%20Lisansustu%20Kayit%20Kilavuzu(2).pdf
+20:06:40 | INFO    | Bitti: {'atlandi_zaten_var': 219, 'http_404': 1, 'ok': 1} — 0.1 dk. Rapor: veri/ham/tarama_raporu.md
+22:35:23 | WARNING | [170/229] bilgi_belge   http_404: https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/lisansustu-basvuru-kilavuzu__8.pdf
+22:35:24 | INFO    | [222/229] bilgi_belge   ok    1.8 MB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Mezuniyet%20Ba%C5%9Fvuru%20K%C4%B1lavuzu(1).pdf
+22:35:26 | INFO    | [223/229] bilgi_belge   ok  290.6 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Mezuniyet%20Ak%C4%B1%C5%9F%20%C5%9Eemas%C4%B1(8).pdf
+22:35:27 | INFO    | [224/229] bilgi_belge   ok  111.5 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/2026-2027-guz-yariyili-kapanan-dersler.pdf
+22:35:29 | INFO    | [225/229] bilgi_belge   ok  268.8 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/2026_09-03-senato.pdf
+22:35:30 | INFO    | [226/229] bilgi_belge   ok  820.5 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/OBS%20Lisansustu%20Ders%20Kayit%20Kilavuzu(2)(2).pdf
+22:35:32 | INFO    | [227/229] bilgi_belge   ok  293.8 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/2026-2027-guz-donemi-ders-kayitlarinda-dikkat-edilecek-konular_2.pdf
+22:35:33 | INFO    | [228/229] bilgi_belge   ok  198.1 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/17866061441.7592-sayili_kanun-2547-sayili-kanunun-madde-85-usul-ve-esaslari_0.pdf
+22:35:35 | INFO    | [229/229] bilgi_belge   ok    1.3 MB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/lisansustu-basvuru-kilavuzu__1.pdf
+22:35:35 | INFO    | Bitti: {'atlandi_zaten_var': 220, 'http_404': 1, 'ok': 8} — 0.2 dk. Rapor: veri/ham/tarama_raporu.md
+16:04:40 | INFO    | Plan 1/3: mevzuat sayfaları
+16:04:53 | INFO    | Plan 2/3: bilgi sayfaları (ana menü + site haritası)
+16:04:56 | INFO    | Plan 3/3: 2025 duyuruları listeleniyor
+16:05:01 | INFO    |    2025: 57 duyuru (3 liste sayfası)
+16:05:01 | INFO    | Plan 3/3: 2026 duyuruları listeleniyor
+16:05:06 | INFO    |    2026: 52 duyuru (3 liste sayfası)
+16:05:06 | INFO    | Plan hazır: 174 görev. Özet: veri/ham/plan_ozeti.md
+16:05:07 | INFO    | [1/174] mevzuat_sayfa ok  104.6 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/mevzuat/arsiv
+16:05:09 | INFO    | [2/174] mevzuat_sayfa ok   99.5 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/mevzuat/doktora-tezinin-bilimsel-makalelerden-olusma-esaslari-2021
+16:05:10 | INFO    | [3/174] mevzuat_belge ok  379.3 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yonetmelik/YTU%20FBE%20Doktora%20Tezlerinin%20Bilimsel%20Makalelerden%20Hazirlanmasi%20Senato%20Esaslari.pdf
+16:05:12 | INFO    | [4/174] mevzuat_sayfa ok   99.0 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/mevzuat/fbe-lisansustu-yonetmeligi-2024
+16:05:13 | INFO    | [5/174] mevzuat_sayfa ok   99.2 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/mevzuat/tez-orijinallik-raporu-intihal-esaslari-2019
+16:05:15 | INFO    | [6/174] mevzuat_belge ok  203.9 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yonetmelik/FBE%20Orijinallik%20Raporu%20Uygulama%20Esaslari-2019.pdf
+16:05:16 | INFO    | [7/174] mevzuat_belge ok  252.2 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yonetmelik/FBE%20Orijinallik%20Raporu%20Uygulama%20Esaslari%20EYK%20Karari-2019.pdf
+16:05:18 | INFO    | [8/174] mevzuat_sayfa ok   99.5 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/mevzuat/tezlerin-elektronik-ortam-islemleri
+16:05:19 | INFO    | [9/174] mevzuat_belge ok  656.4 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Lisansustu%20Tezlerin%20Elektronik%20Ortamda%20Toplanmasi,%20Duzenlenmesi%20ve%20Erisime%20Acilmasina%20Iliskin%20Hususlar.pdf
+16:05:21 | INFO    | [10/174] mevzuat_sayfa ok   99.6 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/mevzuat/tezsiz-yuksek-lisans-programlari-donem-projesi-esaslari-2026
+16:05:22 | INFO    | [11/174] mevzuat_belge ok  124.5 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/fbe-tezsiz-programlari-donem-projesi-dersi-uygulama-esaslari_0.pdf
+16:05:24 | INFO    | [12/174] mevzuat_sayfa ok   99.0 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/mevzuat/yok-lisansustu-yonetmeligi-2016
+16:05:25 | INFO    | [13/174] mevzuat_sayfa ok  101.1 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/mevzuat/ytu-lisansustu-egitim-ve-ogretim-yonetmeligi-uygulama-usul-ve-esaslari-2026
+16:05:27 | INFO    | [14/174] mevzuat_belge ok  284.8 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/2026-19-11-lisansustu-uygulama-usul-ve-esaslari.pdf
+16:05:28 | INFO    | [15/174] bilgi_sayfa   ok   96.5 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/enstitu
+16:05:30 | INFO    | [16/174] bilgi_sayfa   ok   99.6 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/enstitu/misyon-ve-vizyon
+16:05:31 | INFO    | [17/174] bilgi_sayfa   ok  103.3 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/enstitu/enstitu-yonetimi
+16:05:33 | INFO    | [18/174] bilgi_sayfa   ok  104.3 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/enstitu/enstitu-kurulu
+16:05:34 | INFO    | [19/174] bilgi_sayfa   ok  100.3 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/enstitu/enstitu-yonetim-kurulu
+16:05:36 | INFO    | [20/174] bilgi_sayfa   ok   99.7 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/enstitu/enstitu-danisma-kurulu
+16:05:37 | INFO    | [21/174] bilgi_sayfa   ok  112.1 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/enstitu/personel
+16:05:39 | INFO    | [22/174] bilgi_sayfa   ok   98.6 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/enstitu/idari-yapi
+16:05:41 | INFO    | [23/174] bilgi_sayfa   ok  115.3 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/enstitu/tarihce
+16:05:42 | INFO    | [24/176] bilgi_sayfa   ok   94.0 KB  https://fbe.yildiz.edu.tr/node/27700
+16:05:43 | INFO    | [25/176] bilgi_sayfa   ok   93.7 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/lisansustu-programlar
+16:05:45 | INFO    | [26/176] bilgi_sayfa   ok  109.2 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/lisansustu-programlar/tezsiz-yuksek-lisans
+16:05:46 | INFO    | [27/176] bilgi_sayfa   ok  122.7 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/lisansustu-programlar/tezli-yuksek-lisans
+16:05:48 | INFO    | [28/176] bilgi_sayfa   ok  116.3 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/lisansustu-programlar/doktora
+16:05:50 | INFO    | [29/176] bilgi_sayfa   ok   93.7 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/aday-ogrenci
+16:05:51 | INFO    | [30/177] bilgi_sayfa   ok  104.8 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/aday-ogrenci/genel-basvuru-bilgileri
+16:05:53 | INFO    | [31/183] bilgi_sayfa   ok  104.6 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/iletisim/hizli-erisim/lisansustu-basvuru
+16:05:54 | INFO    | [32/183] bilgi_sayfa   ok   99.9 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/aday-ogrenci/lisansustu-programlara-yatay-gecis
+16:05:56 | INFO    | [33/183] bilgi_sayfa   ok   97.7 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/lisansustu-ogrenci
+16:05:57 | INFO    | [34/191] bilgi_sayfa   ok  109.9 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/iletisim/hizli-erisim/akademik-takvim
+16:05:59 | INFO    | [35/191] bilgi_sayfa   ok  100.2 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/iletisim/hizli-erisim/egitim-mufredati
+16:06:00 | INFO    | [36/191] bilgi_sayfa   ok   95.3 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/lisansustu-ogrenci/mezuniyet
+16:06:02 | INFO    | [37/191] bilgi_sayfa   ok   93.3 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27690
+16:06:03 | INFO    | [38/192] bilgi_sayfa   ok   96.6 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27693
+16:06:05 | INFO    | [39/193] bilgi_sayfa   ok  107.1 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/mezuniyet/mezuniyet-basvurusu
+16:06:06 | INFO    | [40/200] bilgi_sayfa   ok  111.1 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/mezuniyet/tez-yazim-kurallari
+16:06:08 | INFO    | [41/201] bilgi_sayfa   ok  110.9 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/mezuniyet/tez-benzerlik-kontrolu
+16:06:09 | INFO    | [42/204] bilgi_sayfa   ok  110.3 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/mezuniyet/tez-sablon-kontrolu
+16:06:11 | INFO    | [43/204] bilgi_sayfa   ok  109.1 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/tezsiz-yuksek-lisans
+16:06:12 | INFO    | [44/204] bilgi_sayfa   ok  110.1 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/tezli-yuksek-lisans
+16:06:14 | INFO    | [45/204] bilgi_sayfa   ok  104.6 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/lisansustu-ogrenci/belge-talebi
+16:06:15 | INFO    | [46/204] bilgi_sayfa   ok  106.9 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/lisansustu-ogrenci/formlar
+16:06:17 | INFO    | [47/205] bilgi_sayfa   ok  102.9 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/lisansustu-ogrenci/erasmus-ogrenim-hareketliligi
+16:06:18 | INFO    | [48/206] bilgi_sayfa   ok   96.5 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/iletisim
+16:06:20 | INFO    | [49/206] bilgi_sayfa   ok  163.5 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/iletisim/program-iletisim-bilgileri
+16:06:21 | INFO    | [50/206] bilgi_sayfa   ok   99.1 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/iletisim/ulasim
+16:06:23 | INFO    | [51/206] bilgi_sayfa   ok  102.0 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/enstitu/akademik-personel
+16:06:24 | INFO    | [52/206] bilgi_sayfa   ok   95.7 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/enstitu/gecmisten-gunumuze-fbe-yonetimi
+16:06:26 | INFO    | [53/206] bilgi_sayfa   ok   95.2 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/enstitu/kalite-politikamiz
+16:06:27 | INFO    | [54/206] bilgi_sayfa   ok   99.3 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/aday-ogrenci/tezli-yuksek-lisans-programlari
+16:06:29 | INFO    | [55/206] bilgi_sayfa   ok  100.7 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/aday-ogrenci/doktora-programlari
+16:06:30 | INFO    | [56/206] bilgi_sayfa   ok   96.7 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/aday-ogrenci/tezsiz-yuksek-lisans-programlari
+16:06:32 | INFO    | [57/206] bilgi_sayfa   ok   95.9 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/iletisim/hizli-erisim
+16:06:33 | INFO    | [58/206] bilgi_sayfa   ok  101.0 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/iletisim/hizli-erisim/e-enstitu
+16:06:35 | INFO    | [59/224] bilgi_sayfa   ok  105.2 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/iletisim/hizli-erisim/lisansustu-surec-kilavuzlari
+16:06:36 | INFO    | [60/224] bilgi_sayfa   ok   97.9 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/iletisim/hizli-erisim/shining-star
+16:06:38 | INFO    | [61/224] bilgi_sayfa   ok  100.8 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/iletisim/fbe-iletisim-bilgileri
+16:06:39 | INFO    | [62/224] bilgi_sayfa   ok   98.4 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/lisansustu-surec-videolari
+16:06:41 | INFO    | [63/230] bilgi_sayfa   ok  102.5 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/iletisim/hizli-erisim/shining-star/2025-2026-bahar-donemi-oncesinde-shining-star-programi
+16:06:42 | INFO    | [64/232] bilgi_sayfa   ok  101.8 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/iletisim/hizli-erisim/shining-star/2025-2026-bahar-donemi-ve-sonraki-donemlerde-shining-star
+16:06:44 | INFO    | [65/232] bilgi_sayfa   ok  117.1 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/doktora
+16:06:45 | INFO    | [66/232] duyuru        ok   98.9 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27078
+16:06:47 | INFO    | [67/232] duyuru        ok   99.3 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27063
+16:06:48 | INFO    | [68/232] duyuru        ok  105.4 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27066
+16:06:50 | INFO    | [69/232] duyuru        ok  104.2 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27069
+16:06:51 | INFO    | [70/232] duyuru        ok  103.1 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27072
+16:06:53 | INFO    | [71/232] duyuru        ok  100.8 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27075
+16:06:54 | INFO    | [72/232] duyuru        ok   97.8 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27060
+16:06:56 | INFO    | [73/232] duyuru        ok  100.8 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27054
+16:06:57 | INFO    | [74/232] duyuru        ok  109.2 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27039
+16:06:59 | INFO    | [75/232] duyuru        ok  102.8 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27042
+16:07:00 | INFO    | [76/232] duyuru        ok   98.2 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27051
+16:07:02 | INFO    | [77/232] duyuru        ok  100.2 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27045
+16:07:03 | INFO    | [78/232] duyuru        ok  108.9 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27048
+16:07:05 | INFO    | [79/232] duyuru        ok   98.9 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27036
+16:07:06 | INFO    | [80/232] duyuru        ok  108.2 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27033
+16:07:08 | INFO    | [81/232] duyuru        ok   99.8 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27021
+16:07:09 | INFO    | [82/232] duyuru        ok  109.3 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27030
+16:07:11 | INFO    | [83/232] duyuru        ok  101.2 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27009
+16:07:12 | INFO    | [84/232] duyuru        ok  108.8 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27015
+16:07:14 | INFO    | [85/232] duyuru        ok  111.7 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27018
+16:07:15 | INFO    | [86/232] duyuru        ok  113.7 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27027
+16:07:17 | INFO    | [87/232] duyuru        ok  112.0 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27024
+16:07:18 | INFO    | [88/232] duyuru        ok  108.0 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27012
+16:07:20 | INFO    | [89/232] duyuru        ok  107.9 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27003
+16:07:21 | INFO    | [90/232] duyuru        ok  103.2 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27000
+16:07:23 | INFO    | [91/232] duyuru        ok  108.5 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26997
+16:07:24 | INFO    | [92/232] duyuru        ok  106.7 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26994
+16:07:26 | INFO    | [93/232] duyuru        ok   98.8 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26988
+16:07:27 | INFO    | [94/232] duyuru        ok   99.6 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26985
+16:07:29 | INFO    | [95/232] duyuru        ok  106.5 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26982
+16:07:30 | INFO    | [96/232] duyuru        ok  108.6 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26979
+16:07:32 | INFO    | [97/232] duyuru        ok  107.9 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26976
+16:07:33 | INFO    | [98/232] duyuru        ok   98.6 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26973
+16:07:35 | INFO    | [99/232] duyuru        ok   99.7 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26970
+16:07:36 | INFO    | [100/232] duyuru        ok  101.4 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26991
+16:07:38 | INFO    | [101/232] duyuru        ok  121.0 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26955
+16:07:39 | INFO    | [102/232] duyuru        ok  102.4 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26958
+16:07:41 | INFO    | [103/232] duyuru        ok  103.6 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26961
+16:07:42 | INFO    | [104/232] duyuru        ok  103.7 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26964
+16:07:44 | INFO    | [105/232] duyuru        ok  104.8 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26967
+16:07:45 | INFO    | [106/232] duyuru        ok  127.0 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26952
+16:07:47 | INFO    | [107/232] duyuru        ok   99.3 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26949
+16:07:48 | INFO    | [108/232] duyuru        ok   99.7 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26946
+16:07:50 | INFO    | [109/232] duyuru        ok  100.8 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26943
+16:07:51 | INFO    | [110/232] duyuru        ok   98.2 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26937
+16:07:53 | INFO    | [111/234] duyuru        ok  102.8 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26934
+16:07:54 | INFO    | [112/234] duyuru        ok  109.4 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26928
+16:07:56 | INFO    | [113/234] duyuru        ok   98.6 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26925
+16:07:57 | INFO    | [114/234] duyuru        ok   98.4 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26922
+16:07:59 | INFO    | [115/234] duyuru        ok  108.2 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26916
+16:08:00 | INFO    | [116/234] duyuru        ok   98.3 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26919
+16:08:02 | INFO    | [117/234] duyuru        ok   98.0 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26913
+16:08:03 | INFO    | [118/234] duyuru        ok   98.2 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26910
+16:08:05 | INFO    | [119/234] duyuru        ok  101.8 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26907
+16:08:06 | INFO    | [120/234] duyuru        ok   98.7 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26904
+16:08:08 | INFO    | [121/234] duyuru        ok  101.3 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26901
+16:08:09 | INFO    | [122/234] duyuru        ok  107.6 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/26898
+16:08:11 | INFO    | [123/234] duyuru        ok  105.1 KB  https://fbe.yildiz.edu.tr/node/27705
+16:08:12 | INFO    | [124/234] duyuru        ok  112.4 KB  https://fbe.yildiz.edu.tr/node/27706
+16:08:14 | INFO    | [125/234] duyuru        ok  111.6 KB  https://fbe.yildiz.edu.tr/node/27704
+16:08:15 | INFO    | [126/234] duyuru        ok  111.5 KB  https://fbe.yildiz.edu.tr/node/27703
+16:08:17 | INFO    | [127/234] duyuru        ok  114.7 KB  https://fbe.yildiz.edu.tr/node/27702
+16:08:18 | INFO    | [128/234] duyuru        ok  107.0 KB  https://fbe.yildiz.edu.tr/node/27701
+16:08:20 | INFO    | [129/234] duyuru        ok  101.9 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27694
+16:08:21 | INFO    | [130/234] duyuru        ok  112.7 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27681
+16:08:23 | INFO    | [131/234] duyuru        ok  101.0 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27678
+16:08:24 | INFO    | [132/234] duyuru        ok  110.2 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27672
+16:08:26 | INFO    | [133/235] duyuru        ok  100.2 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27675
+16:08:28 | INFO    | [134/235] duyuru        ok  102.4 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27687
+16:08:29 | INFO    | [135/237] duyuru        ok  120.0 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27669
+16:08:30 | INFO    | [136/239] duyuru        ok  102.0 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27666
+16:08:32 | INFO    | [137/239] duyuru        ok  104.9 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27684
+16:08:34 | INFO    | [138/239] duyuru        ok  106.4 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27660
+16:08:35 | INFO    | [139/239] duyuru        ok  106.5 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27657
+16:08:37 | INFO    | [140/239] duyuru        ok  108.4 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27648
+16:08:38 | INFO    | [141/239] duyuru        ok  111.5 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27642
+16:08:40 | INFO    | [142/240] duyuru        ok   99.7 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27639
+16:08:41 | INFO    | [143/240] duyuru        ok  107.5 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27582
+16:08:43 | INFO    | [144/240] duyuru        ok   99.1 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27663
+16:08:44 | INFO    | [145/240] duyuru        ok  108.1 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27654
+16:08:46 | INFO    | [146/240] duyuru        ok  104.1 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27651
+16:08:47 | INFO    | [147/240] duyuru        ok  108.5 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27633
+16:08:49 | INFO    | [148/240] duyuru        ok  108.5 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27630
+16:08:50 | INFO    | [149/240] duyuru        ok  108.5 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27627
+16:08:52 | INFO    | [150/240] duyuru        ok  108.6 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27624
+16:08:53 | INFO    | [151/240] duyuru        ok  110.1 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27612
+16:08:55 | INFO    | [152/240] duyuru        ok  103.9 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27606
+16:08:56 | INFO    | [153/240] duyuru        ok  102.9 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27600
+16:08:58 | INFO    | [154/240] duyuru        ok  101.2 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27597
+16:08:59 | INFO    | [155/240] duyuru        ok  102.5 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27603
+16:09:01 | INFO    | [156/240] duyuru        ok  100.8 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27576
+16:09:02 | INFO    | [157/240] duyuru        ok  106.1 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27579
+16:09:04 | INFO    | [158/240] duyuru        ok  106.0 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27588
+16:09:05 | INFO    | [159/240] duyuru        ok  103.5 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27585
+16:09:07 | INFO    | [160/240] duyuru        ok   99.8 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27081
+16:09:08 | INFO    | [161/240] duyuru        ok  105.6 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27123
+16:09:10 | INFO    | [162/240] duyuru        ok   98.5 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27126
+16:09:11 | INFO    | [163/240] duyuru        ok   99.1 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27117
+16:09:13 | INFO    | [164/240] duyuru        ok  100.0 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27120
+16:09:14 | INFO    | [165/240] duyuru        ok   99.4 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27114
+16:09:16 | INFO    | [166/240] duyuru        ok  109.4 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27111
+16:09:17 | INFO    | [167/240] duyuru        ok  108.6 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27102
+16:09:19 | INFO    | [168/240] duyuru        ok  107.4 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27099
+16:09:20 | INFO    | [169/240] duyuru        ok  101.9 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27105
+16:09:22 | INFO    | [170/240] duyuru        ok  109.0 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27096
+16:09:23 | INFO    | [171/240] duyuru        ok  109.4 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27093
+16:09:25 | INFO    | [172/240] duyuru        ok  105.6 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27108
+16:09:26 | INFO    | [173/240] duyuru        ok  146.0 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27087
+16:09:28 | INFO    | [174/240] duyuru        ok  102.5 KB (DEĞİŞTİ)  https://fbe.yildiz.edu.tr/node/27084
+16:09:29 | INFO    | [175/240] bilgi_belge   ok    1.4 MB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/fen-bilimleri-enstitusu-acil-durum-eylem-plani.pdf
+16:09:31 | INFO    | [176/240] bilgi_belge   ok   80.0 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/fbe-ekip-listesi.pdf
+16:09:32 | INFO    | [177/240] bilgi_belge   ok  405.9 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/ytu-fbe-gre-ales-donusumu.pdf
+16:09:34 | INFO    | [178/240] bilgi_belge   ok    1.2 MB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/lisansustu-basvuru-kilavuzu.pdf
+16:09:35 | INFO    | [179/240] bilgi_belge   ok    1.3 MB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/lisansustu-basvuru-kilavuzu__9.pdf
+16:09:37 | WARNING | [180/240] bilgi_belge   http_404: https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/lisansustu-basvuru-kilavuzu__8.pdf
+16:09:38 | INFO    | [181/240] bilgi_belge   ok  159.0 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/tezli-yuksek-lisans-kontenjanlar-2026-2027-bahar_0.pdf
+16:09:40 | INFO    | [182/240] bilgi_belge   ok  186.4 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/doktora-kontenjanlar-2026-2027-bahar.pdf
+16:09:41 | INFO    | [183/240] bilgi_belge   ok  126.3 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/tezsiz-yuksek-lisans-kontenjanlar-2026-2027-bahar.pdf
+16:09:43 | INFO    | [184/240] bilgi_belge   ok   97.2 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/ek-18.1-fbe-2026-2027-bahar-donemi-basvuru-ve-kayit-takvimi-dr-yl-tezli_4.pdf
+16:09:44 | INFO    | [185/240] bilgi_belge   ok   96.5 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/ek-18.2-fbe-2026-2027-bahar-donemi-basvuru-ve-kayit-takvimi-tezsiz-yl_0.pdf
+16:09:46 | INFO    | [186/240] bilgi_belge   ok  154.5 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/26-27-guz-basvuru-takvimi_1.pdf
+16:09:47 | INFO    | [187/240] bilgi_belge   ok   75.0 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/2026-2027-guz-donemi-basvuru-ve-kayit-takvimi-tezli_0.pdf
+16:09:49 | INFO    | [188/240] bilgi_belge   ok   68.0 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/2026-2027-guz-donemi-basvuru-ve-kayit-takvimi-tezsiz-yl_0.pdf
+16:09:50 | INFO    | [189/240] bilgi_belge   ok   64.2 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/2026-2027-egitim-yili-ders-kayit-takvimi.pdf
+16:09:52 | INFO    | [190/240] bilgi_belge   ok   77.3 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/2026-2027-egitim-yili-sinav-takvimi.pdf
+16:09:53 | INFO    | [191/240] bilgi_belge   ok  153.4 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/ek-8-2026-2027-guz-mezuniyet-takvimi.pdf
+16:09:55 | INFO    | [192/240] bilgi_belge   ok  161.8 KB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/yayin-sartlari-guncel-01_12_2026_0.pdf
+16:09:56 | INFO    | [193/240] bilgi_belge   ok  306.6 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yay%C4%B1n%20cesidine%20Gore%20Sisteme%20Yuklenmesi%20Gereken%20Belgeler%20EN%20SON(2)(3)(2).pdf
+16:09:58 | INFO    | [194/240] bilgi_belge   ok  363.2 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/YTU%20FBE%20Tez%20Yazim%20Kilavuzu-12_01_2026.pdf
+16:09:59 | INFO    | [195/240] bilgi_belge   ok  158.0 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/YTU_Tez_Sablon_Word_TR_24_02_2026.docx
+16:10:01 | INFO    | [196/240] bilgi_belge   ok  176.5 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/YTU_Thesis_Template_Word_ENG_24_02_2026.docx
+16:10:02 | INFO    | [197/240] bilgi_belge   ok  709.4 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/S%C4%B1k%C3%A7a%20Yap%C4%B1lan%20Hatalar%2024%2002%202025.pdf
+16:10:04 | INFO    | [198/240] bilgi_belge   ok   14.2 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Word_%C5%9Eablonlar%C4%B1ndaki_De%C4%9Fi%C5%9Fiklik_Raporu(3)(1).docx
+16:10:05 | INFO    | [199/240] bilgi_belge   ok  969.1 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/kilavuz(1).pdf
+16:10:07 | INFO    | [200/240] bilgi_belge   ok  242.2 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/68fb63b8b2511.pdf
+16:10:08 | INFO    | [201/240] bilgi_belge   ok  233.2 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/turnitin-tez-yukleme-asamalari.pdf
+16:10:10 | INFO    | [202/240] bilgi_belge   ok  306.2 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Mezuniyet%20Ak%C4%B1%C5%9F%20%C5%9Eemas%C4%B1(12).pdf
+16:10:11 | INFO    | [203/240] bilgi_belge   ok  669.8 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/S%C4%B1k%C3%A7a%20Yap%C4%B1lan%20Hatalar(3).pdf
+16:10:13 | INFO    | [204/240] bilgi_belge   ok  138.4 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Latex%20B%C3%BCy%C3%BCk%20%C4%B0%20harfi%20Sorununun%20%C3%87%C3%B6z%C3%BCm%C3%BC.docx
+16:10:14 | INFO    | [205/240] bilgi_belge   ok  392.6 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/ERASMUS%20KR%C4%B0TERLER%C4%B0.pdf
+16:10:16 | INFO    | [206/240] bilgi_belge   ok  664.6 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/fen-bilimleri-enstitusu-lisansustu-programlari-iletisim-bilgileri.pdf
+16:10:17 | INFO    | [207/240] bilgi_belge   ok  634.6 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/YT%C3%9C%20FEN%20B%C4%B0L%C4%B0MLER%C4%B0%20ENST%C4%B0T%C3%9CS%C3%9C%20ONLINE%20BA%C5%9EVURU%20S%C4%B0STEM%C4%B0%20KULLANICI%20KAYDI_8b7f.pdf
+16:10:19 | INFO    | [208/240] bilgi_belge   ok    1.2 MB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yonetmelik/Lisansustu%20Online%20Sistem%20Tez%20Danismani%20Oneri%20Kilavuzu.pdf
+16:10:20 | INFO    | [209/240] bilgi_belge   ok    1.0 MB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Tez%20Dan%C4%B1%C5%9Fman,%20Konu,%20Dil%20De%C4%9Fi%C5%9Fikli%C4%9Fi%20K%C4%B1lavuzu(1).pdf
+16:10:22 | INFO    | [210/240] bilgi_belge   ok    2.2 MB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/YeterlikKilavuzu%20(1).pdf
+16:10:23 | INFO    | [211/240] bilgi_belge   ok    1.0 MB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Tez%20O%CC%88neri%20Savunma%20Bas%CC%A7vuru%20modu%CC%88lu%CC%88_BBE%20(1).pdf
+16:10:25 | INFO    | [212/240] bilgi_belge   ok    1.1 MB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Online%20Tez%20%C4%B0zleme%20%C4%B0%C5%9Flemleri%20K%C4%B1lavuzu(4).pdf
+16:10:26 | INFO    | [213/240] bilgi_belge   ok  640.1 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yonetmelik/Tez%20Izleme%20Komitesi%20Juri%20Oneri%20Kilavuzu.pdf
+16:10:28 | INFO    | [214/240] bilgi_belge   ok  670.5 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/D%C3%B6nem%20Projesi%20Ba%C5%9Fvuru%20K%C4%B1lavuzu(3).pdf
+16:10:29 | INFO    | [215/240] bilgi_belge   ok    1.8 MB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Mezuniyet%20Ba%C5%9Fvuru%20K%C4%B1lavuzu(2).pdf
+16:10:31 | INFO    | [216/240] bilgi_belge   ok    1.7 MB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/FBE_kayit_silme_kilavuzu(1).pdf
+16:10:32 | INFO    | [217/240] bilgi_belge   ok    2.0 MB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yonetmelik/OBS%20Ders%20Acma%20ve%20Ders%20Programi%20Tanimlama%20Kilavuzu.pdf
+16:10:34 | INFO    | [218/240] bilgi_belge   ok    4.0 MB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/OBS%20Lisansustu%20Basvuru%20Kilavuzu%20(1)(2).pdf
+16:10:35 | INFO    | [219/240] bilgi_belge   ok  820.5 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/OBS%20Lisansustu%20Ders%20Kayit%20Kilavuzu(2)(1).pdf
+16:10:37 | INFO    | [220/240] bilgi_belge   ok  489.2 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Not%20Giri%C5%9F%20K%C4%B1lavuzu.pdf
+16:10:38 | INFO    | [221/240] bilgi_belge   ok  440.3 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Yonetmelik/OBS%20Tez%20ve%20Uzmanlik%20Alan%20Dersi%20Paylastirma%20Islemleri%20Kilavuzu.pdf
+16:10:40 | INFO    | [222/240] bilgi_belge   ok  430.3 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/%20OBS%20Lisansustu%20Kayit%20Kilavuzu(2).pdf
+16:10:41 | INFO    | [223/240] bilgi_belge   ok  421.1 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Mezuniyet%20Ak%C4%B1%C5%9F%20%C5%9Eemas%C4%B1(16).pdf
+16:10:46 | INFO    | [224/240] bilgi_belge   ok   42.4 MB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Lisans%C3%BCst%C3%BC%20Ba%C5%9Fvuru%20K%C4%B1lavuzu(1).pdf
+16:10:46 | INFO    | [225/240] bilgi_belge   ok  377.6 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Ba%C5%9Fvuru%20Yapabilecek%20Programlar(2).pdf
+16:10:47 | INFO    | [226/240] bilgi_belge   ok  733.1 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Shiningstar%20Program%C4%B1%20Basvuru%20Formu%20(2).docx
+16:10:49 | INFO    | [227/240] bilgi_belge   ok  729.4 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/FR-1910-Shiningstar%20Program%C4%B1%20Kapsam%C4%B1nda%20Kay%C4%B1t%20Ba%C5%9Fvuru%20Formu.docx
+16:10:50 | INFO    | [228/240] bilgi_belge   ok  566.4 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/FR-0650-Lisans%C3%BCst%C3%BC%20Ders%20Sayd%C4%B1rma%20Formu%20(4).docx
+16:10:52 | INFO    | [229/240] bilgi_belge   ok   32.8 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/FR-1107-Ders%20Sayd%C4%B1rma%20Dilek%C3%A7esi.docx
+16:10:53 | INFO    | [230/240] bilgi_belge   ok  178.3 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/2023-20-20_Shining_Star_Program%C4%B1na_Ba%C5%9Fvuru_Yap%C4%B1labilecek_Lisans_Programlar%C4%B1_Hk(1)%20(1).pdf
+16:10:55 | INFO    | [231/240] bilgi_belge   ok  733.1 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Shiningstar%20Program%C4%B1%20Basvuru%20Formu%20(2)(1).docx
+16:10:56 | INFO    | [232/240] bilgi_belge   ok  121.5 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/2025_12-06-senato-karari.pdf
+16:10:58 | INFO    | [233/240] bilgi_belge   ok    1.8 MB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Mezuniyet%20Ba%C5%9Fvuru%20K%C4%B1lavuzu(1).pdf
+16:10:59 | INFO    | [234/240] bilgi_belge   ok  290.6 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Mezuniyet%20Ak%C4%B1%C5%9F%20%C5%9Eemas%C4%B1(8).pdf
+16:11:01 | INFO    | [235/240] bilgi_belge   ok  111.5 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/2026-2027-guz-yariyili-kapanan-dersler.pdf
+16:11:02 | INFO    | [236/240] bilgi_belge   ok  268.8 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/2026_09-03-senato.pdf
+16:11:04 | INFO    | [237/240] bilgi_belge   ok  198.1 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/17866061441.7592-sayili_kanun-2547-sayili-kanunun-madde-85-usul-ve-esaslari_0.pdf
+16:11:05 | INFO    | [238/240] bilgi_belge   ok  820.5 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/OBS%20Lisansustu%20Ders%20Kayit%20Kilavuzu(2)(2).pdf
+16:11:07 | INFO    | [239/240] bilgi_belge   ok  293.8 KB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/2026-2027-guz-donemi-ders-kayitlarinda-dikkat-edilecek-konular_2.pdf
+16:11:08 | INFO    | [240/240] bilgi_belge   ok    1.3 MB (değişmedi)  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/lisansustu-basvuru-kilavuzu__1.pdf
+16:11:08 | INFO    | Bitti: {'ok': 239, 'http_404': 1} — 6.0 dk. Rapor: veri/ham/tarama_raporu.md
+18:40:20 | INFO    | Plan 1/3: mevzuat sayfaları
+18:40:34 | INFO    | Plan 2/3: bilgi sayfaları (ana menü + site haritası)
+18:40:38 | INFO    |    /lisansustu-programlar/tezsiz-yuksek-lisans: 7 program sayfası
+18:40:40 | INFO    |    /lisansustu-programlar/tezli-yuksek-lisans: 76 program sayfası
+18:40:41 | INFO    |    /lisansustu-programlar/doktora: 57 program sayfası
+18:40:41 | INFO    | Plan 3/3: 2025 duyuruları listeleniyor
+18:40:46 | INFO    |    2025: 57 duyuru (3 liste sayfası)
+18:40:46 | INFO    | Plan 3/3: 2026 duyuruları listeleniyor
+18:40:50 | INFO    |    2026: 52 duyuru (3 liste sayfası)
+18:40:50 | INFO    | Plan hazır: 322 görev. Özet: veri/ham/plan_ozeti.md
+18:40:52 | INFO    | [66/380] bilgi_sayfa   ok  102.0 KB  https://fbe.yildiz.edu.tr/node/27165
+18:40:54 | INFO    | [67/380] bilgi_sayfa   ok  102.9 KB  https://fbe.yildiz.edu.tr/node/27147
+18:40:55 | INFO    | [68/380] bilgi_sayfa   ok  100.5 KB  https://fbe.yildiz.edu.tr/node/27231
+18:40:57 | INFO    | [69/380] bilgi_sayfa   ok  100.4 KB  https://fbe.yildiz.edu.tr/node/27234
+18:40:58 | INFO    | [70/380] bilgi_sayfa   ok  103.2 KB  https://fbe.yildiz.edu.tr/node/27324
+18:41:00 | INFO    | [71/380] bilgi_sayfa   ok  111.2 KB  https://fbe.yildiz.edu.tr/node/27423
+18:41:01 | INFO    | [72/380] bilgi_sayfa   ok  100.0 KB  https://fbe.yildiz.edu.tr/node/27525
+18:41:03 | INFO    | [73/380] bilgi_sayfa   ok  106.1 KB  https://fbe.yildiz.edu.tr/node/27150
+18:41:04 | INFO    | [74/380] bilgi_sayfa   ok  103.6 KB  https://fbe.yildiz.edu.tr/node/27153
+18:41:06 | INFO    | [75/380] bilgi_sayfa   ok  105.9 KB  https://fbe.yildiz.edu.tr/node/27189
+18:41:07 | INFO    | [76/380] bilgi_sayfa   ok  104.6 KB  https://fbe.yildiz.edu.tr/node/27237
+18:41:09 | INFO    | [77/380] bilgi_sayfa   ok  104.3 KB  https://fbe.yildiz.edu.tr/node/27537
+18:41:10 | INFO    | [78/380] bilgi_sayfa   ok  102.2 KB  https://fbe.yildiz.edu.tr/node/27558
+18:41:12 | INFO    | [79/380] bilgi_sayfa   ok  102.4 KB  https://fbe.yildiz.edu.tr/node/27561
+18:41:13 | INFO    | [80/380] bilgi_sayfa   ok  104.9 KB  https://fbe.yildiz.edu.tr/node/27159
+18:41:15 | INFO    | [81/380] bilgi_sayfa   ok  100.0 KB  https://fbe.yildiz.edu.tr/node/27168
+18:41:16 | INFO    | [82/380] bilgi_sayfa   ok  100.3 KB  https://fbe.yildiz.edu.tr/node/27171
+18:41:18 | INFO    | [83/380] bilgi_sayfa   ok  103.5 KB  https://fbe.yildiz.edu.tr/node/27180
+18:41:19 | INFO    | [84/380] bilgi_sayfa   ok  103.7 KB  https://fbe.yildiz.edu.tr/node/27192
+18:41:21 | INFO    | [85/380] bilgi_sayfa   ok  103.8 KB  https://fbe.yildiz.edu.tr/node/27201
+18:41:22 | INFO    | [86/380] bilgi_sayfa   ok  104.0 KB  https://fbe.yildiz.edu.tr/node/27198
+18:41:24 | INFO    | [87/380] bilgi_sayfa   ok  104.1 KB  https://fbe.yildiz.edu.tr/node/27135
+18:41:25 | INFO    | [88/380] bilgi_sayfa   ok  108.3 KB  https://fbe.yildiz.edu.tr/node/27138
+18:41:27 | INFO    | [89/380] bilgi_sayfa   ok  103.4 KB  https://fbe.yildiz.edu.tr/node/27210
+18:41:28 | INFO    | [90/380] bilgi_sayfa   ok  103.4 KB  https://fbe.yildiz.edu.tr/node/27255
+18:41:30 | INFO    | [91/380] bilgi_sayfa   ok  100.3 KB  https://fbe.yildiz.edu.tr/node/27219
+18:41:31 | INFO    | [92/380] bilgi_sayfa   ok  101.0 KB  https://fbe.yildiz.edu.tr/node/27216
+18:41:33 | INFO    | [93/380] bilgi_sayfa   ok  103.1 KB  https://fbe.yildiz.edu.tr/node/27243
+18:41:34 | INFO    | [94/380] bilgi_sayfa   ok  103.1 KB  https://fbe.yildiz.edu.tr/node/27695
+18:41:36 | INFO    | [95/380] bilgi_sayfa   ok  103.3 KB  https://fbe.yildiz.edu.tr/node/27249
+18:41:37 | INFO    | [96/380] bilgi_sayfa   ok  103.8 KB  https://fbe.yildiz.edu.tr/node/27258
+18:41:39 | INFO    | [97/380] bilgi_sayfa   ok  103.8 KB  https://fbe.yildiz.edu.tr/node/27697
+18:41:40 | INFO    | [98/380] bilgi_sayfa   ok  105.7 KB  https://fbe.yildiz.edu.tr/node/27264
+18:41:42 | INFO    | [99/380] bilgi_sayfa   ok  103.1 KB  https://fbe.yildiz.edu.tr/node/27270
+18:41:43 | INFO    | [100/380] bilgi_sayfa   ok  102.1 KB  https://fbe.yildiz.edu.tr/node/27444
+18:41:45 | INFO    | [101/380] bilgi_sayfa   ok  102.0 KB  https://fbe.yildiz.edu.tr/node/27450
+18:41:46 | INFO    | [102/380] bilgi_sayfa   ok   99.8 KB  https://fbe.yildiz.edu.tr/node/27456
+18:41:48 | INFO    | [103/380] bilgi_sayfa   ok  100.3 KB  https://fbe.yildiz.edu.tr/node/27276
+18:41:49 | INFO    | [104/380] bilgi_sayfa   ok   99.7 KB  https://fbe.yildiz.edu.tr/node/27282
+18:41:51 | INFO    | [105/380] bilgi_sayfa   ok  111.2 KB  https://fbe.yildiz.edu.tr/node/27291
+18:41:52 | INFO    | [106/380] bilgi_sayfa   ok  101.2 KB  https://fbe.yildiz.edu.tr/node/27297
+18:41:54 | INFO    | [107/380] bilgi_sayfa   ok   99.6 KB  https://fbe.yildiz.edu.tr/node/27303
+18:41:55 | INFO    | [108/380] bilgi_sayfa   ok  100.6 KB  https://fbe.yildiz.edu.tr/node/27309
+18:41:57 | INFO    | [109/380] bilgi_sayfa   ok  101.8 KB  https://fbe.yildiz.edu.tr/node/27315
+18:41:58 | INFO    | [110/380] bilgi_sayfa   ok  103.2 KB  https://fbe.yildiz.edu.tr/node/27321
+18:42:00 | INFO    | [111/380] bilgi_sayfa   ok   99.9 KB  https://fbe.yildiz.edu.tr/node/27327
+18:42:01 | INFO    | [112/380] bilgi_sayfa   ok  103.9 KB  https://fbe.yildiz.edu.tr/node/27330
+18:42:03 | INFO    | [113/380] bilgi_sayfa   ok  100.6 KB  https://fbe.yildiz.edu.tr/node/27336
+18:42:04 | INFO    | [114/380] bilgi_sayfa   ok  102.8 KB  https://fbe.yildiz.edu.tr/node/27342
+18:42:06 | INFO    | [115/380] bilgi_sayfa   ok   99.9 KB  https://fbe.yildiz.edu.tr/node/27348
+18:42:07 | INFO    | [116/380] bilgi_sayfa   ok  101.6 KB  https://fbe.yildiz.edu.tr/node/27354
+18:42:09 | INFO    | [117/380] bilgi_sayfa   ok  101.2 KB  https://fbe.yildiz.edu.tr/node/27366
+18:42:10 | INFO    | [118/380] bilgi_sayfa   ok  101.3 KB  https://fbe.yildiz.edu.tr/node/27360
+18:42:12 | INFO    | [119/380] bilgi_sayfa   ok  103.9 KB  https://fbe.yildiz.edu.tr/node/27375
+18:42:13 | INFO    | [120/380] bilgi_sayfa   ok  103.3 KB  https://fbe.yildiz.edu.tr/node/27381
+18:42:15 | INFO    | [121/380] bilgi_sayfa   ok  100.8 KB  https://fbe.yildiz.edu.tr/node/27387
+18:42:16 | INFO    | [122/380] bilgi_sayfa   ok  101.3 KB  https://fbe.yildiz.edu.tr/node/27393
+18:42:18 | INFO    | [123/380] bilgi_sayfa   ok  101.4 KB  https://fbe.yildiz.edu.tr/node/27399
+18:42:19 | INFO    | [124/380] bilgi_sayfa   ok  102.4 KB  https://fbe.yildiz.edu.tr/node/27405
+18:42:21 | INFO    | [125/380] bilgi_sayfa   ok  102.3 KB  https://fbe.yildiz.edu.tr/node/27411
+18:42:22 | INFO    | [126/380] bilgi_sayfa   ok  101.4 KB  https://fbe.yildiz.edu.tr/node/27417
+18:42:24 | INFO    | [127/380] bilgi_sayfa   ok  113.1 KB  https://fbe.yildiz.edu.tr/node/27426
+18:42:25 | INFO    | [128/380] bilgi_sayfa   ok  113.2 KB  https://fbe.yildiz.edu.tr/node/27432
+18:42:27 | INFO    | [129/380] bilgi_sayfa   ok  102.3 KB  https://fbe.yildiz.edu.tr/node/27438
+18:42:28 | INFO    | [130/380] bilgi_sayfa   ok  102.4 KB  https://fbe.yildiz.edu.tr/node/27699
+18:42:30 | INFO    | [131/380] bilgi_sayfa   ok  107.2 KB  https://fbe.yildiz.edu.tr/node/27459
+18:42:31 | INFO    | [132/380] bilgi_sayfa   ok  104.6 KB  https://fbe.yildiz.edu.tr/node/27471
+18:42:33 | INFO    | [133/380] bilgi_sayfa   ok  104.3 KB  https://fbe.yildiz.edu.tr/node/27465
+18:42:34 | INFO    | [134/380] bilgi_sayfa   ok  101.3 KB  https://fbe.yildiz.edu.tr/node/27486
+18:42:36 | INFO    | [135/380] bilgi_sayfa   ok   99.5 KB  https://fbe.yildiz.edu.tr/node/27492
+18:42:37 | INFO    | [136/380] bilgi_sayfa   ok  100.6 KB  https://fbe.yildiz.edu.tr/node/27528
+18:42:39 | INFO    | [137/380] bilgi_sayfa   ok  101.0 KB  https://fbe.yildiz.edu.tr/node/27501
+18:42:40 | INFO    | [138/380] bilgi_sayfa   ok  105.4 KB  https://fbe.yildiz.edu.tr/node/27480
+18:42:42 | INFO    | [139/380] bilgi_sayfa   ok  100.9 KB  https://fbe.yildiz.edu.tr/node/27507
+18:42:43 | INFO    | [140/380] bilgi_sayfa   ok  100.7 KB  https://fbe.yildiz.edu.tr/node/27513
+18:42:45 | INFO    | [141/380] bilgi_sayfa   ok  103.7 KB  https://fbe.yildiz.edu.tr/node/27519
+18:42:46 | INFO    | [142/380] bilgi_sayfa   ok  102.4 KB  https://fbe.yildiz.edu.tr/node/27531
+18:42:48 | INFO    | [143/380] bilgi_sayfa   ok  102.9 KB  https://fbe.yildiz.edu.tr/node/27555
+18:42:49 | INFO    | [144/380] bilgi_sayfa   ok  104.2 KB  https://fbe.yildiz.edu.tr/node/27549
+18:42:51 | INFO    | [145/380] bilgi_sayfa   ok  104.1 KB  https://fbe.yildiz.edu.tr/node/27546
+18:42:52 | INFO    | [146/380] bilgi_sayfa   ok  104.2 KB  https://fbe.yildiz.edu.tr/node/27552
+18:42:54 | INFO    | [147/380] bilgi_sayfa   ok  101.4 KB  https://fbe.yildiz.edu.tr/node/27543
+18:42:55 | INFO    | [148/380] bilgi_sayfa   ok  100.4 KB  https://fbe.yildiz.edu.tr/node/27594
+18:42:57 | INFO    | [149/380] bilgi_sayfa   ok  103.6 KB  https://fbe.yildiz.edu.tr/node/27156
+18:42:58 | INFO    | [150/380] bilgi_sayfa   ok  104.6 KB  https://fbe.yildiz.edu.tr/node/27240
+18:43:00 | INFO    | [151/380] bilgi_sayfa   ok  104.9 KB  https://fbe.yildiz.edu.tr/node/27162
+18:43:01 | INFO    | [152/380] bilgi_sayfa   ok  103.2 KB  https://fbe.yildiz.edu.tr/node/27183
+18:43:03 | INFO    | [153/380] bilgi_sayfa   ok  103.6 KB  https://fbe.yildiz.edu.tr/node/27195
+18:43:04 | INFO    | [154/380] bilgi_sayfa   ok  103.8 KB  https://fbe.yildiz.edu.tr/node/27207
+18:43:06 | INFO    | [155/380] bilgi_sayfa   ok  104.0 KB  https://fbe.yildiz.edu.tr/node/27204
+18:43:07 | INFO    | [156/380] bilgi_sayfa   ok  102.8 KB  https://fbe.yildiz.edu.tr/node/27141
+18:43:09 | INFO    | [157/380] bilgi_sayfa   ok  107.3 KB  https://fbe.yildiz.edu.tr/node/27144
+18:43:10 | INFO    | [158/380] bilgi_sayfa   ok  103.3 KB  https://fbe.yildiz.edu.tr/node/27213
+18:43:12 | INFO    | [159/380] bilgi_sayfa   ok  101.1 KB  https://fbe.yildiz.edu.tr/node/27225
+18:43:13 | INFO    | [160/380] bilgi_sayfa   ok  103.0 KB  https://fbe.yildiz.edu.tr/node/27246
+18:43:15 | INFO    | [161/380] bilgi_sayfa   ok  103.2 KB  https://fbe.yildiz.edu.tr/node/27252
+18:43:16 | INFO    | [162/380] bilgi_sayfa   ok  103.7 KB  https://fbe.yildiz.edu.tr/node/27261
+18:43:18 | INFO    | [163/380] bilgi_sayfa   ok  103.8 KB  https://fbe.yildiz.edu.tr/node/27696
+18:43:19 | INFO    | [164/380] bilgi_sayfa   ok  105.6 KB  https://fbe.yildiz.edu.tr/node/27267
+18:43:21 | INFO    | [165/380] bilgi_sayfa   ok  103.1 KB  https://fbe.yildiz.edu.tr/node/27273
+18:43:22 | INFO    | [166/380] bilgi_sayfa   ok  102.0 KB  https://fbe.yildiz.edu.tr/node/27447
+18:43:24 | INFO    | [167/380] bilgi_sayfa   ok  100.2 KB  https://fbe.yildiz.edu.tr/node/27279
+18:43:25 | INFO    | [168/380] bilgi_sayfa   ok   99.7 KB  https://fbe.yildiz.edu.tr/node/27285
+18:43:27 | INFO    | [169/380] bilgi_sayfa   ok  111.1 KB  https://fbe.yildiz.edu.tr/node/27294
+18:43:28 | INFO    | [170/380] bilgi_sayfa   ok  101.2 KB  https://fbe.yildiz.edu.tr/node/27300
+18:43:30 | INFO    | [171/380] bilgi_sayfa   ok   99.5 KB  https://fbe.yildiz.edu.tr/node/27306
+18:43:32 | INFO    | [172/380] bilgi_sayfa   ok  100.5 KB  https://fbe.yildiz.edu.tr/node/27312
+18:43:33 | INFO    | [173/380] bilgi_sayfa   ok  101.7 KB  https://fbe.yildiz.edu.tr/node/27318
+18:43:35 | INFO    | [174/380] bilgi_sayfa   ok   99.9 KB  https://fbe.yildiz.edu.tr/node/27636
+18:43:36 | INFO    | [175/380] bilgi_sayfa   ok  103.8 KB  https://fbe.yildiz.edu.tr/node/27333
+18:43:38 | INFO    | [176/380] bilgi_sayfa   ok  100.6 KB  https://fbe.yildiz.edu.tr/node/27339
+18:43:39 | INFO    | [177/380] bilgi_sayfa   ok  101.2 KB  https://fbe.yildiz.edu.tr/node/27345
+18:43:41 | INFO    | [178/380] bilgi_sayfa   ok   99.9 KB  https://fbe.yildiz.edu.tr/node/27351
+18:43:42 | INFO    | [179/380] bilgi_sayfa   ok  101.5 KB  https://fbe.yildiz.edu.tr/node/27357
+18:43:44 | INFO    | [180/380] bilgi_sayfa   ok  101.2 KB  https://fbe.yildiz.edu.tr/node/27372
+18:43:45 | INFO    | [181/380] bilgi_sayfa   ok  101.2 KB  https://fbe.yildiz.edu.tr/node/27363
+18:43:47 | INFO    | [182/380] bilgi_sayfa   ok  103.8 KB  https://fbe.yildiz.edu.tr/node/27378
+18:43:48 | INFO    | [183/380] bilgi_sayfa   ok  103.2 KB  https://fbe.yildiz.edu.tr/node/27384
+18:43:50 | INFO    | [184/380] bilgi_sayfa   ok  100.7 KB  https://fbe.yildiz.edu.tr/node/27390
+18:43:51 | INFO    | [185/380] bilgi_sayfa   ok  101.2 KB  https://fbe.yildiz.edu.tr/node/27396
+18:43:53 | INFO    | [186/380] bilgi_sayfa   ok  101.3 KB  https://fbe.yildiz.edu.tr/node/27402
+18:43:54 | INFO    | [187/380] bilgi_sayfa   ok  102.4 KB  https://fbe.yildiz.edu.tr/node/27408
+18:43:56 | INFO    | [188/380] bilgi_sayfa   ok  102.2 KB  https://fbe.yildiz.edu.tr/node/27414
+18:43:57 | INFO    | [189/380] bilgi_sayfa   ok  101.4 KB  https://fbe.yildiz.edu.tr/node/27420
+18:43:59 | INFO    | [190/380] bilgi_sayfa   ok  113.0 KB  https://fbe.yildiz.edu.tr/node/27429
+18:44:00 | INFO    | [191/380] bilgi_sayfa   ok  113.1 KB  https://fbe.yildiz.edu.tr/node/27435
+18:44:02 | INFO    | [192/380] bilgi_sayfa   ok  102.3 KB  https://fbe.yildiz.edu.tr/node/27441
+18:44:03 | INFO    | [193/380] bilgi_sayfa   ok  102.3 KB  https://fbe.yildiz.edu.tr/node/27698
+18:44:05 | INFO    | [194/380] bilgi_sayfa   ok  107.2 KB  https://fbe.yildiz.edu.tr/node/27462
+18:44:06 | INFO    | [195/380] bilgi_sayfa   ok  104.2 KB  https://fbe.yildiz.edu.tr/node/27468
+18:44:08 | INFO    | [196/380] bilgi_sayfa   ok   99.5 KB  https://fbe.yildiz.edu.tr/node/27498
+18:44:09 | INFO    | [197/380] bilgi_sayfa   ok  101.2 KB  https://fbe.yildiz.edu.tr/node/27489
+18:44:11 | INFO    | [198/380] bilgi_sayfa   ok  101.0 KB  https://fbe.yildiz.edu.tr/node/27504
+18:44:12 | INFO    | [199/380] bilgi_sayfa   ok  101.2 KB  https://fbe.yildiz.edu.tr/node/27483
+18:44:14 | INFO    | [200/380] bilgi_sayfa   ok  100.8 KB  https://fbe.yildiz.edu.tr/node/27510
+18:44:15 | INFO    | [201/380] bilgi_sayfa   ok  100.7 KB  https://fbe.yildiz.edu.tr/node/27516
+18:44:17 | INFO    | [202/380] bilgi_sayfa   ok  103.7 KB  https://fbe.yildiz.edu.tr/node/27522
+18:44:18 | INFO    | [203/380] bilgi_sayfa   ok  102.3 KB  https://fbe.yildiz.edu.tr/node/27534
+18:44:20 | INFO    | [204/380] bilgi_sayfa   ok  105.0 KB  https://fbe.yildiz.edu.tr/node/27540
+18:44:21 | INFO    | [205/380] bilgi_sayfa   ok  104.5 KB  https://fbe.yildiz.edu.tr/node/27474
+18:44:23 | INFO    | [206/380] bilgi_belge   ok  214.5 KB  https://sks.yildiz.edu.tr/sites/sks.yildiz.edu.tr/files/2026-12/tezli-yl-programlarina-kayit-yaptiracak-ogrencilerimiz-.pdf
+18:44:24 | INFO    | [207/380] bilgi_belge   ok  292.2 KB  https://sks.yildiz.edu.tr/sites/sks.yildiz.edu.tr/files/2026-12/tezli-2.ogretim-programlarina-kayit-yaptiracak-ogrencilerimiz-.pdf
+18:44:26 | INFO    | [208/380] bilgi_belge   ok  226.7 KB  https://sks.yildiz.edu.tr/sites/sks.yildiz.edu.tr/files/2026-12/tezsiz-yl-programlarina-kayit-yaptiracak-ogrencilerimiz-.pdf
+18:44:27 | INFO    | [209/380] bilgi_belge   ok  216.0 KB  https://sks.yildiz.edu.tr/sites/sks.yildiz.edu.tr/files/2026-12/doktora-programlarina-kayit-yaptiracak-ogrencilerimiz-1.pdf
+18:44:29 | INFO    | [210/380] bilgi_belge   ok  211.0 KB  https://sks.yildiz.edu.tr/sites/sks.yildiz.edu.tr/files/2026-12/yabanci-uyruklu-ogrenciler-1.pdf
+18:44:31 | INFO    | [211/380] bilgi_belge   ok  202.7 KB  https://dokuman.osym.gov.tr/pdfdokuman/2025/GENEL/esdegerlikdokuman_14032025.pdf
+18:44:32 | INFO    | [212/380] bilgi_belge   ok    4.0 MB  https://proje.yok.gov.tr/documentFiles/17539645334.Y%C3%BCksek%C3%B6%C4%9Fretimde%20%C3%BCretken%20yapay%20zeka%20kullan%C4%B1m%C4%B1-tr.pdf
+18:44:33 | INFO    | [213/380] bilgi_belge   ok    3.0 MB  https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/tum-anabilim-dallari-egitim-mufredati-2_0_0.xlsx
+18:44:35 | WARNING | [328/388] bilgi_belge   http_404: https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/lisansustu-basvuru-kilavuzu__8.pdf
+18:44:35 | INFO    | Bitti: {'atlandi_zaten_var': 239, 'ok': 148, 'http_404': 1} — 3.7 dk. Rapor: veri/ham/tarama_raporu.md

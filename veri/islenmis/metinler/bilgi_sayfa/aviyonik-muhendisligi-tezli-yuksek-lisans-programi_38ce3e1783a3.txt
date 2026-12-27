@@ -1,0 +1,175 @@
+BAŞLIK : Aviyonik Mühendisliği Tezli Yüksek Lisans Programı
+URL    : https://fbe.yildiz.edu.tr/node/27153
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Bilgisayar Mühendisliği
+
+Elektrik Mühendisliği
+
+Elektrik-Elektronik Mühendisliği
+
+Elektronik Mühendisliği
+
+Elektronik ve Haberleşme Mühendisliği
+
+Havacılık Elektrik ve Elektroniği
+
+Havacılık Elektroniği
+
+Havacılık ve Uzay Mühendisliği
+
+Kontrol ve Otomasyon Mühendisliği
+
+Makine Mühendisliği
+
+Matematik Mühendisliği
+
+Mekatronik Mühendisliği
+
+Uçak Elektrik Elektronik
+
+Uçak/Havacılık Mühendisliği
+
+Uzay Mühendisliği
+
+Alan Dışı Sayılacak Programlar
+
+Diğer Tüm Programlar
+
+Minimum ALES (Sayısal) Puanı
+
+70
+
+Minimum Yabancı Dil Puanı
+
+50
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+AVI5000 | Yüksek Lisans Tezi
+
+AVI5001 | Seminer
+
+AVI5003 | Uzmanlık Alan Dersi (Yüksek Lisans)
+
+AVI5004 | Araştırma Yöntemleri ve Bilimsel Etik
+
+AVI5101 | Aviyonik Mühendisliğinde Matematiksel Yöntemler
+
+AVI5102 | Havacılık Standartları, Yazılım Tasarımı ve Sertifikasyon
+
+AVI5103 | Aviyoniğin Temelleri
+
+AVI5104 | Aviyonik Veri İletişimi, Donanım Entegrasyonu ve Test
+
+AVI5105 | Aviyonik Sistem Programlama
+
+AVI5107 | Aviyonikte Sistem Mühendisliği
+
+AVI5108 | Hata Giderici Aviyonik Tasarım
+
+AVI5109 | Elektro-Optik Sistemler
+
+AVI5110 | Simülatör Sistemleri
+
+AVI5111 | Seyrüsefer Sistemleri
+
+AVI5112 | Uçak Dinamikleri ve Kontrolü
+
+AVI5113 | Aviyonik Mühendisliğinde Özel Konular
+
+AVI5114 | Uçak Sistem Tanıma
+
+AVI5115 | Gömülü Sistem Geliştirme ve Entegrasyonu
+
+BLM5107 | İleri İşaret İşleme
+
+EHM5212 | İleri Anten Teorisi
+
+EHM5213 | İleri Elektromagnetik Dalga Teorisi 1
+
+EHM5222 | Mikrodalga Mühendisliği (Lineer Mikrodalga Devreleri I)
+
+EHM5225 | Mikrodalga Radar Sistemleri
+
+EHM5235 | Telsiz İletişim Ağları
+
+EHM5306 | Hesaplamalı Elektromagnetik
+
+EHM6104 | Uygulamalı Mikrodalga Pasif Devreler (Lineer Mikrodalga Devreleri II)
+
+EHM6209 | İleri Elektromagnetik Dalga Teorisi 2
+
+KOM5102 | Dijital Kontrol Sistemleri
+
+KOM5104 | Lineer Kontrol Sistemleri
+
+KOM5105 | Sayısal İşaret İşleyiciler ve Uygulamaları
+
+KOM5106 | Sistem Analiz Teknikleri
+
+KOM5107 | Sistem Dinamiği Modellenmesi ve Simülasyonu
+
+KOM5115 | Fonksiyonel Emniyet
+
+KOM6101 | Adaptif Kontrol Sistemleri
+
+KOM6102 | Çoklu Algılayıcılı Sistemlerde Örüntü Tanıma
+
+KOM6109 | Lineer Olmayan Kontrol Sistemleri
+
+KOM6111 | Model Öngörülü Kontrol
+
+KOM6112 | Optimal Kontrol
+
+MAK5515 | Mühendislik Matematiği
+
+MAT5120 | İleri Cebir
+
+MAT5121 | İleri Lineer Cebir
+
+MAT6116 | Kısmi Diferansiyel Denklemlerde (KTD) Nümerik Metodlar
+
+MKT5105 | Dijital Kontrol Sistemleri
+
+MKT5106 | Geri Beslemeli Kontrol Sistemlerinin Tasarımı
+
+MKT5107 | Gömülü Kontrol Sistemleri Tasarımı
+
+MKT5112 | Lineer Sistem Teorisi
+
+MKT5121 | Sensörler, Eyleyiciler ve Arabirim Prensipleri
+
+MKT5122 | Sonlu Elemanlar Yöntemi
+
+MKT5126 | Uzay Sistemlerinin Mekatronik Analiz ve Tasarımı
+
+MKT5129 | Lineer Olmayan Sistemlerin Uygulamalı Kontrolü
+
+MKT5134 | Mekatronik Mühendisliğinde İstatistik, Olasılık ve Deneysel Yöntemler
+
+MKT6105 | Filtre Tasarımı Teorisi
+
+MKT6112 | Uygulamalı Optimal Kontrol
+
+MKT6113 | Yörünge ve Yönelim Belirleme ve Kontrol
+
+MKT6114 | Akıllı Kontrol Sistemleri
+
+MKT6115 | Görüntü Tanıma
+
+MKT6116 | Mühendislik Matematiği 2
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri

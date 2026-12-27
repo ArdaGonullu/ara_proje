@@ -2,7 +2,7 @@ BAŞLIK : Mezuniyet Akış Şeması
 URL    : https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/media/files/Mezuniyet%20Ak%C4%B1%C5%9F%20%C5%9Eemas%C4%B1(8).pdf
 TÜR    : bilgi_belge   YAYIN: 2025-02-24
 RAG    : UYGUN DEĞİL — elle_cikarildi
-UYARI  : elle_cikarildi: 2024 tarihli; savunma ve şablon kontrolü süreleri 2026 Usul ve Esaslar ile 2026-2027 mezuniyet takvimiyle çelişiyor
+UYARI  : elle_cikarildi: eski bir duyurunun eki; aynı şemanın güncel sayfalardan bağlantı verilen (12) ve (16) sürümleri zaten havuzda (kopya)
 ================================================================================
 M E Z U N İ Y E T A K I Ş Ş E M A S I
 1 2 3

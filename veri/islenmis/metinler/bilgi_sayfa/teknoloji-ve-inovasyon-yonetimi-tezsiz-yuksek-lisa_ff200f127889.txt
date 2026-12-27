@@ -1,0 +1,91 @@
+BAŞLIK : Teknoloji ve İnovasyon Yönetimi Tezsiz Yüksek Lisans Programı (II. Öğretim)
+URL    : https://fbe.yildiz.edu.tr/node/27234
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Bilgisayar Mühendisliği
+
+Endüstri Mühendisliği
+
+Endüstri ve Sistem Mühendisliği
+
+İşletme Mühendisliği
+
+Matematik Mühendisliği
+
+Sistem Mühendisliği
+
+Alan Dışı Sayılacak Programlar
+
+Diğer Tüm Programlar
+
+Minimum ALES (Sayısal) Puanı
+
+Tezsiz Yüksek Lisans Programlarımıza başvuru ve kayıtlarda ALES şartı aranmamaktadır. Başarı sıralaması Lisans AGNO'suna göre yapılacaktır.
+
+Minimum Yabancı Dil Puanı
+
+Türkçe tezsiz yüksek lisans programlarına başvuracak adaylarda yabancı dil şartı aranmaz.
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+END5002 | Dönem Projesi
+
+END5004 | Araştırma Yöntemleri ve Bilimsel Etik
+
+END5190 | Üretim Sistemleri Yönetimi
+
+END5200 | Müşteri Odaklı Ürün Geliştirme
+
+END5720 | Toplam Kalite Yönetimi
+
+END5820 | İmalat Sistemleri Yönetimi
+
+END5840 | Çok Amaçlı Karar Verme
+
+END5850 | Proje Yönetim Sistemleri
+
+END5926 | Veri Analizi ve Makine Öğrenmesi
+
+END5927 | İnovasyon Yönetimi
+
+END5928 | Tedarik Zinciri Yönetimi
+
+END5931 | Uygulamalı İstatistik
+
+END5932 | Yönetim Bilişim Sistemleri
+
+END5933 | Teknoloji Yönetimi Araçları
+
+END5936 | Yönetim Ekonomisi
+
+END5937 | Hizmetlerin Pazarlanması; İnsan-Teknoloji-Strateji
+
+END5938 | Mühendislikte Ar-Ge ve İnovasyon
+
+END5939 | Liderlik ve Yaratıcılık
+
+END5940 | Yaratıcı Düşünme
+
+END5941 | İleri Mühendislik Ekonomisi
+
+END5943 | Veri Madenciliği
+
+END5944 | Sistem Analizi
+
+END5945 | Teknoloji Tahmini Teknikleri
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

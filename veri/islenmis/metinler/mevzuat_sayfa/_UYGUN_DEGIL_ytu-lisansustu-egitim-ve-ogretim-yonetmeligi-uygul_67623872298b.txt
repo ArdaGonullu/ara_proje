@@ -4,6 +4,10 @@ TÜR    : mevzuat_sayfa
 RAG    : UYGUN DEĞİL — mevzuat_kilif_sayfasi
 UYARI  : -
 ================================================================================
-04 Mayıs 2026 tarihli Yıldız Teknik Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliği Uygulama Usul ve Esaslarına erişmek için aşağıdaki bağlantıya tıklayınız.
+19 Kasım 2026
 
-📄 Yönetmeliği Görüntüle
+## Yıldız Teknik Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliği Uygulama Usul ve Esasları
+
+İlgili mevzuat metnine aşağıdaki bağlantı üzerinden erişebilirsiniz.
+
+📄 Uygulama Usul ve Esaslarını Görüntüle ↗

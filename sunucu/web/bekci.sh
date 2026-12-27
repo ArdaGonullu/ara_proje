@@ -36,6 +36,10 @@ saglikli() { [ "$(curl -s -m 3 -o /dev/null -w '%{http_code}' "http://127.0.0.1:
 if ! calisiyor loglar/web_kapi.pid; then
   yaz "kapı kapalıydı → başlatılıyor"; bash sunucu/web/kapi_baslat.sh 9>&- >> "$LOG" 2>&1
 fi
+# Günde bir: kayıtların yedeği + 30 günden eski erişim kayıtlarının (IP satırları) temizliği. Soru/cevap/değerlendirme SİLİNMEZ.
+if [ ! -f "$VERI/yedek/kayitlar-$(date +%Y%m%d).sqlite3" ]; then
+  timeout 300 python3 web/gunluk_bakim.py 9>&- >> "$LOG" 2>&1 || yaz "KAYIT UYARISI: günlük bakım başarısız"
+fi
 [ -f "$VERI/BAKIM" ] && exit 0
 
 # 2) Model sunucuları (8080 sohbet, 8081 embedding, 8082 reranker)

@@ -1,0 +1,77 @@
+BAŞLIK : Matematik Eğitimi Tezli Yüksek Lisans Programı
+URL    : https://fbe.yildiz.edu.tr/node/27456
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+İlköğretim Matematik Öğretmenliği
+
+Ortaöğretim Matematik Öğretmenliği
+
+Alan Dışı Sayılacak Programlar
+
+Diğer Tüm Programlar
+
+Minimum ALES (Sayısal) Puanı
+
+55
+
+Minimum Yabancı Dil Puanı
+
+50
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+IMO5000 | Yüksek Lisans Tezi
+
+IMO5001 | Seminer
+
+IMO5003 | Uzmanlık Alan Dersi (Yüksek Lisans)
+
+IMO5004 | Araştırma Yöntemleri ve Bilimsel Etik
+
+IMO5005 | Matematik Eğitimi Nitel Araştırma Veri Toplama ve Çözümleme Teknikleri
+
+IMO5006 | Eğitim İstatistiği I
+
+IMO5007 | İlköğretimde Program Geliştirme
+
+IMO5008 | Eğitim İstatistiği II
+
+IMO5009 | Matematik Eğitiminde Araştırma ve Alan Uygulamaları
+
+IMO5010 | Matematiği Öğrenme, Öğretme ve Değerlendirme
+
+IMO5011 | Matematik Eğitiminde Görselleştirme
+
+IMO5012 | Matematik Eğitiminde Motivasyon Araştırmaları
+
+IMO5013 | Matematik Eğitimi Metinlerinin Analizi
+
+IMO5014 | Matematik Eğitiminde Ölçme ve Değerlendirme
+
+IMO5015 | Matematik Eğitiminde Proje Geliştirme
+
+IMO5016 | Matematik Eğitiminde Problem Kurmaya Yönelik Araştırmalar
+
+IMO5017 | Matematik Eğitiminde Matematiksel Modelleme
+
+IMO5018 | Matematik Eğitiminde Problem Çözme
+
+IMO5019 | Karma Yöntem Araştırmalarına Giriş
+
+IMO5020 | Ölçek Geliştirme
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

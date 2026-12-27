@@ -5,7 +5,7 @@ RAG    : uygun
 UYARI  : -
 ================================================================================
 Tez İzleme Jüri Önerisi
-Adım 1: Danışman, sol menüde yer alan «Tez İzleme İşlemleri» sekmesi altındaki «Jüri Öneri leri» seçeneğine tıklar.
+Adım 1: Danışman, sol menüde yer alan «Tez İzleme İşlemleri» sekmesi altındaki «Jüri Önerileri» seçeneğine tıklar.
 Adım 2: «Yeni Jüri Önerisi Oluştur» butonuna tıklayarak süreci başlatır.
 
 Adım 3: Danışman “Öğrenci Seçiniz” kısmından aşağıda yer alan uyarıları dikkate alarak öğrencisini seçer.
@@ -15,16 +15,20 @@ Adım 3: Danışman “Öğrenci Seçiniz” kısmından aşağıda yer alan uya
 * Öğrencinizi seçtikten sonra Yeni Jüri Önerisi Yap butonuna tıklayarak jüri önerinizi yapabilirsiniz.
 
 Adım 4: Danışman açılan Tez İzleme Jüri Öneri Formunda yer alan jüri üye bilgilerini sırayla girer.
-- Kurum içi jüri üyeleri için üye isminin ilk harfleri yazıldıktan sonra çıkan listeden seçilir.
+-
+Kurum içi jüri üyeleri için üye isminin ilk harfleri yazıldıktan sonra çıkan listeden seçilir.
 Böylece bilgiler otomatik olarak doldurulmuş olur.
-- Kurum dışı üyelerin tüm bilgileri danışman tarafından doldurulur. Bu sebeple kurum dışı jüri üye bilgilerinin doğru girilmesi önem arz etmektedir.
+Kurum dışı üyelerin tüm bilgileri danışman tarafından doldurulur. Bu sebeple kurum dışı jüri üye bilgilerinin doğru girilmesi önem arz etmektedir.
 Adım 5: En az zorunlu olan jüri üyeleri girildikten sonra «Kaydet» butonuna basılarak öneri kaydedilir.
 
-Adım 6: Danışman; danışman onayı sonrasında sistem üzerinde oluşan kare kodlu formu «Doktora Tez İzleme Komitesi Öneri Formu İndir » butonuna tıklayarak indirir ve Anabilim Dalı aracılığıyla EBYS üzerinden ilgili Enstitüye gönderilmesini sağlar.
-- Jüri öneri formunda Enstitü Yönetim Kuruluna (EYK) alınmadan önce danışman tarafından “öneriyi düzelt” kısmında değişiklik yapılabilir ya da öneri sil inebilir. Değişiklik yapılması durumunda yeni oluşan formun Enstitüye gönderilmek üzere Anabilim Dalına iletilmesi gerekir.
-- İlgili Enstitü tarafından önerin iz kontrol edilerek EYK toplantısına gönderilmesinin uygun olup olmadığı sisteme işlenecektir. EYK’ya gönderilen form üzerinde değişiklik yapılamaz.
+Adım 6: Danışman; danışman onayı sonrasında sistem üzerinde oluşan kare kodlu formu «Doktora Tez İzleme Komitesi Öneri Formu İndir» butonuna tıklayarak indirir ve Anabilim Dalı aracılığıyla EBYS üzerinden ilgili Enstitüye gönderilmesini sağlar.
+-
+-
+-
+Jüri öneri formunda Enstitü Yönetim Kuruluna (EYK) alınmadan önce danışman tarafından “öneriyi düzelt” kısmında değişiklik yapılabilir ya da öneri silinebilir. Değişiklik yapılması durumunda yeni oluşan formun Enstitüye gönderilmek üzere Anabilim Dalına iletilmesi gerekir.
+İlgili Enstitü tarafından öneriniz kontrol edilerek EYK toplantısına gönderilmesinin uygun olup olmadığı sisteme işlenecektir. EYK’ya gönderilen form üzerinde değişiklik yapılamaz.
 Bu aşamada düzeltme yapma mecburiyeti doğduğunda Enstitü ile iletişime geçmek gerekmektedir.
-- Enstitü Yönet im Kurulu ilgili öneriyi görüşür ve jüri seçimini sistem üzerinden yapar.
+Enstitü Yönetim Kurulu ilgili öneriyi görüşür ve jüri seçimini sistem üzerinden yapar.
 Belirlenen jüri üye bilgileri danışmana ve öğrenciye sistem üzerinden otomatik olarak e-posta ile iletilir.
 
 Tez İzleme Jüri Değişikliği

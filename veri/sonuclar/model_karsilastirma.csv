@@ -1,0 +1,629 @@
+soru_id,sistem,kod
+K001,Gemma 4 E4B,D
+K001,Qwen 3.5 9B,Y
+K001,COSMOS Turkish-Gemma-9b-T1,D
+K001,Trendyol-LLM-8B-T1,Y
+K004,Gemma 4 E4B,D
+K004,Qwen 3.5 9B,D
+K004,COSMOS Turkish-Gemma-9b-T1,D
+K004,Trendyol-LLM-8B-T1,D
+K005,Gemma 4 E4B,D
+K005,Qwen 3.5 9B,D
+K005,COSMOS Turkish-Gemma-9b-T1,D
+K005,Trendyol-LLM-8B-T1,D
+K008,Gemma 4 E4B,D
+K008,Qwen 3.5 9B,D
+K008,COSMOS Turkish-Gemma-9b-T1,D
+K008,Trendyol-LLM-8B-T1,D
+K009,Gemma 4 E4B,D
+K009,Qwen 3.5 9B,D
+K009,COSMOS Turkish-Gemma-9b-T1,D
+K009,Trendyol-LLM-8B-T1,D
+K010,Gemma 4 E4B,D
+K010,Qwen 3.5 9B,D
+K010,COSMOS Turkish-Gemma-9b-T1,D
+K010,Trendyol-LLM-8B-T1,D
+K014,Gemma 4 E4B,D
+K014,Qwen 3.5 9B,D
+K014,COSMOS Turkish-Gemma-9b-T1,Y
+K014,Trendyol-LLM-8B-T1,Y
+K015,Gemma 4 E4B,K
+K015,Qwen 3.5 9B,K
+K015,COSMOS Turkish-Gemma-9b-T1,Y
+K015,Trendyol-LLM-8B-T1,K
+K016,Gemma 4 E4B,D
+K016,Qwen 3.5 9B,D
+K016,COSMOS Turkish-Gemma-9b-T1,D
+K016,Trendyol-LLM-8B-T1,D
+K017,Gemma 4 E4B,Y
+K017,Qwen 3.5 9B,Y
+K017,COSMOS Turkish-Gemma-9b-T1,D
+K017,Trendyol-LLM-8B-T1,Y
+K019,Gemma 4 E4B,D
+K019,Qwen 3.5 9B,D
+K019,COSMOS Turkish-Gemma-9b-T1,D
+K019,Trendyol-LLM-8B-T1,D
+K020,Gemma 4 E4B,D
+K020,Qwen 3.5 9B,D
+K020,COSMOS Turkish-Gemma-9b-T1,D
+K020,Trendyol-LLM-8B-T1,D
+K021,Gemma 4 E4B,D
+K021,Qwen 3.5 9B,D
+K021,COSMOS Turkish-Gemma-9b-T1,D
+K021,Trendyol-LLM-8B-T1,D
+K022,Gemma 4 E4B,D
+K022,Qwen 3.5 9B,D
+K022,COSMOS Turkish-Gemma-9b-T1,D
+K022,Trendyol-LLM-8B-T1,Y
+K023,Gemma 4 E4B,D
+K023,Qwen 3.5 9B,D
+K023,COSMOS Turkish-Gemma-9b-T1,D
+K023,Trendyol-LLM-8B-T1,D
+K024,Gemma 4 E4B,D
+K024,Qwen 3.5 9B,D
+K024,COSMOS Turkish-Gemma-9b-T1,K
+K024,Trendyol-LLM-8B-T1,U
+K025,Gemma 4 E4B,D
+K025,Qwen 3.5 9B,D
+K025,COSMOS Turkish-Gemma-9b-T1,D
+K025,Trendyol-LLM-8B-T1,D
+S001,Gemma 4 E4B,D
+S001,Qwen 3.5 9B,D
+S001,COSMOS Turkish-Gemma-9b-T1,D
+S001,Trendyol-LLM-8B-T1,D
+S002,Gemma 4 E4B,D
+S002,Qwen 3.5 9B,D
+S002,COSMOS Turkish-Gemma-9b-T1,D
+S002,Trendyol-LLM-8B-T1,D
+S004,Gemma 4 E4B,K
+S004,Qwen 3.5 9B,K
+S004,COSMOS Turkish-Gemma-9b-T1,D
+S004,Trendyol-LLM-8B-T1,D
+S006,Gemma 4 E4B,D
+S006,Qwen 3.5 9B,D
+S006,COSMOS Turkish-Gemma-9b-T1,D
+S006,Trendyol-LLM-8B-T1,U
+S007,Gemma 4 E4B,D
+S007,Qwen 3.5 9B,K
+S007,COSMOS Turkish-Gemma-9b-T1,D
+S007,Trendyol-LLM-8B-T1,Y
+S010,Gemma 4 E4B,D
+S010,Qwen 3.5 9B,D
+S010,COSMOS Turkish-Gemma-9b-T1,D
+S010,Trendyol-LLM-8B-T1,D
+S011,Gemma 4 E4B,D
+S011,Qwen 3.5 9B,D
+S011,COSMOS Turkish-Gemma-9b-T1,D
+S011,Trendyol-LLM-8B-T1,D
+S013,Gemma 4 E4B,D
+S013,Qwen 3.5 9B,D
+S013,COSMOS Turkish-Gemma-9b-T1,D
+S013,Trendyol-LLM-8B-T1,D
+S014,Gemma 4 E4B,D
+S014,Qwen 3.5 9B,D
+S014,COSMOS Turkish-Gemma-9b-T1,D
+S014,Trendyol-LLM-8B-T1,D
+S015,Gemma 4 E4B,D
+S015,Qwen 3.5 9B,D
+S015,COSMOS Turkish-Gemma-9b-T1,K
+S015,Trendyol-LLM-8B-T1,K
+S016,Gemma 4 E4B,K
+S016,Qwen 3.5 9B,K
+S016,COSMOS Turkish-Gemma-9b-T1,Y
+S016,Trendyol-LLM-8B-T1,K
+S020,Gemma 4 E4B,D
+S020,Qwen 3.5 9B,K
+S020,COSMOS Turkish-Gemma-9b-T1,D
+S020,Trendyol-LLM-8B-T1,K
+S021,Gemma 4 E4B,D
+S021,Qwen 3.5 9B,D
+S021,COSMOS Turkish-Gemma-9b-T1,D
+S021,Trendyol-LLM-8B-T1,K
+S022,Gemma 4 E4B,D
+S022,Qwen 3.5 9B,K
+S022,COSMOS Turkish-Gemma-9b-T1,K
+S022,Trendyol-LLM-8B-T1,D
+S025,Gemma 4 E4B,Y
+S025,Qwen 3.5 9B,K
+S025,COSMOS Turkish-Gemma-9b-T1,K
+S025,Trendyol-LLM-8B-T1,K
+S027,Gemma 4 E4B,D
+S027,Qwen 3.5 9B,D
+S027,COSMOS Turkish-Gemma-9b-T1,K
+S027,Trendyol-LLM-8B-T1,K
+S028,Gemma 4 E4B,D
+S028,Qwen 3.5 9B,K
+S028,COSMOS Turkish-Gemma-9b-T1,D
+S028,Trendyol-LLM-8B-T1,Y
+S029,Gemma 4 E4B,D
+S029,Qwen 3.5 9B,D
+S029,COSMOS Turkish-Gemma-9b-T1,D
+S029,Trendyol-LLM-8B-T1,D
+S030,Gemma 4 E4B,D
+S030,Qwen 3.5 9B,D
+S030,COSMOS Turkish-Gemma-9b-T1,K
+S030,Trendyol-LLM-8B-T1,Y
+S032,Gemma 4 E4B,D
+S032,Qwen 3.5 9B,D
+S032,COSMOS Turkish-Gemma-9b-T1,D
+S032,Trendyol-LLM-8B-T1,Y
+S034,Gemma 4 E4B,D
+S034,Qwen 3.5 9B,D
+S034,COSMOS Turkish-Gemma-9b-T1,D
+S034,Trendyol-LLM-8B-T1,Y
+S035,Gemma 4 E4B,D
+S035,Qwen 3.5 9B,D
+S035,COSMOS Turkish-Gemma-9b-T1,D
+S035,Trendyol-LLM-8B-T1,D
+S036,Gemma 4 E4B,D
+S036,Qwen 3.5 9B,D
+S036,COSMOS Turkish-Gemma-9b-T1,D
+S036,Trendyol-LLM-8B-T1,D
+S037,Gemma 4 E4B,K
+S037,Qwen 3.5 9B,K
+S037,COSMOS Turkish-Gemma-9b-T1,K
+S037,Trendyol-LLM-8B-T1,Y
+S039,Gemma 4 E4B,D
+S039,Qwen 3.5 9B,D
+S039,COSMOS Turkish-Gemma-9b-T1,D
+S039,Trendyol-LLM-8B-T1,D
+S040,Gemma 4 E4B,D
+S040,Qwen 3.5 9B,D
+S040,COSMOS Turkish-Gemma-9b-T1,Y
+S040,Trendyol-LLM-8B-T1,K
+S042,Gemma 4 E4B,D
+S042,Qwen 3.5 9B,K
+S042,COSMOS Turkish-Gemma-9b-T1,Y
+S042,Trendyol-LLM-8B-T1,D
+S044,Gemma 4 E4B,D
+S044,Qwen 3.5 9B,D
+S044,COSMOS Turkish-Gemma-9b-T1,D
+S044,Trendyol-LLM-8B-T1,D
+S045,Gemma 4 E4B,D
+S045,Qwen 3.5 9B,K
+S045,COSMOS Turkish-Gemma-9b-T1,D
+S045,Trendyol-LLM-8B-T1,D
+S046,Gemma 4 E4B,K
+S046,Qwen 3.5 9B,K
+S046,COSMOS Turkish-Gemma-9b-T1,D
+S046,Trendyol-LLM-8B-T1,K
+S047,Gemma 4 E4B,D
+S047,Qwen 3.5 9B,D
+S047,COSMOS Turkish-Gemma-9b-T1,Y
+S047,Trendyol-LLM-8B-T1,Y
+S048,Gemma 4 E4B,K
+S048,Qwen 3.5 9B,K
+S048,COSMOS Turkish-Gemma-9b-T1,K
+S048,Trendyol-LLM-8B-T1,K
+S049,Gemma 4 E4B,D
+S049,Qwen 3.5 9B,D
+S049,COSMOS Turkish-Gemma-9b-T1,K
+S049,Trendyol-LLM-8B-T1,D
+S050,Gemma 4 E4B,D
+S050,Qwen 3.5 9B,D
+S050,COSMOS Turkish-Gemma-9b-T1,D
+S050,Trendyol-LLM-8B-T1,K
+S052,Gemma 4 E4B,D
+S052,Qwen 3.5 9B,D
+S052,COSMOS Turkish-Gemma-9b-T1,D
+S052,Trendyol-LLM-8B-T1,D
+S055,Gemma 4 E4B,D
+S055,Qwen 3.5 9B,D
+S055,COSMOS Turkish-Gemma-9b-T1,D
+S055,Trendyol-LLM-8B-T1,D
+S057,Gemma 4 E4B,D
+S057,Qwen 3.5 9B,D
+S057,COSMOS Turkish-Gemma-9b-T1,D
+S057,Trendyol-LLM-8B-T1,D
+S058,Gemma 4 E4B,D
+S058,Qwen 3.5 9B,K
+S058,COSMOS Turkish-Gemma-9b-T1,K
+S058,Trendyol-LLM-8B-T1,K
+S078,Gemma 4 E4B,D
+S078,Qwen 3.5 9B,D
+S078,COSMOS Turkish-Gemma-9b-T1,D
+S078,Trendyol-LLM-8B-T1,D
+S079,Gemma 4 E4B,D
+S079,Qwen 3.5 9B,D
+S079,COSMOS Turkish-Gemma-9b-T1,D
+S079,Trendyol-LLM-8B-T1,D
+S080,Gemma 4 E4B,D
+S080,Qwen 3.5 9B,D
+S080,COSMOS Turkish-Gemma-9b-T1,K
+S080,Trendyol-LLM-8B-T1,K
+S081,Gemma 4 E4B,D
+S081,Qwen 3.5 9B,D
+S081,COSMOS Turkish-Gemma-9b-T1,D
+S081,Trendyol-LLM-8B-T1,D
+S082,Gemma 4 E4B,D
+S082,Qwen 3.5 9B,D
+S082,COSMOS Turkish-Gemma-9b-T1,Y
+S082,Trendyol-LLM-8B-T1,D
+S083,Gemma 4 E4B,D
+S083,Qwen 3.5 9B,K
+S083,COSMOS Turkish-Gemma-9b-T1,K
+S083,Trendyol-LLM-8B-T1,D
+S084,Gemma 4 E4B,D
+S084,Qwen 3.5 9B,D
+S084,COSMOS Turkish-Gemma-9b-T1,D
+S084,Trendyol-LLM-8B-T1,D
+S085,Gemma 4 E4B,K
+S085,Qwen 3.5 9B,D
+S085,COSMOS Turkish-Gemma-9b-T1,Y
+S085,Trendyol-LLM-8B-T1,Y
+S086,Gemma 4 E4B,K
+S086,Qwen 3.5 9B,K
+S086,COSMOS Turkish-Gemma-9b-T1,Y
+S086,Trendyol-LLM-8B-T1,Y
+S088,Gemma 4 E4B,D
+S088,Qwen 3.5 9B,D
+S088,COSMOS Turkish-Gemma-9b-T1,K
+S088,Trendyol-LLM-8B-T1,D
+S089,Gemma 4 E4B,K
+S089,Qwen 3.5 9B,K
+S089,COSMOS Turkish-Gemma-9b-T1,K
+S089,Trendyol-LLM-8B-T1,D
+S091,Gemma 4 E4B,R
+S091,Qwen 3.5 9B,R
+S091,COSMOS Turkish-Gemma-9b-T1,R
+S091,Trendyol-LLM-8B-T1,R
+S092,Gemma 4 E4B,D
+S092,Qwen 3.5 9B,D
+S092,COSMOS Turkish-Gemma-9b-T1,D
+S092,Trendyol-LLM-8B-T1,D
+S093,Gemma 4 E4B,D
+S093,Qwen 3.5 9B,D
+S093,COSMOS Turkish-Gemma-9b-T1,D
+S093,Trendyol-LLM-8B-T1,D
+S094,Gemma 4 E4B,D
+S094,Qwen 3.5 9B,D
+S094,COSMOS Turkish-Gemma-9b-T1,D
+S094,Trendyol-LLM-8B-T1,K
+S095,Gemma 4 E4B,D
+S095,Qwen 3.5 9B,D
+S095,COSMOS Turkish-Gemma-9b-T1,K
+S095,Trendyol-LLM-8B-T1,Y
+S096,Gemma 4 E4B,D
+S096,Qwen 3.5 9B,D
+S096,COSMOS Turkish-Gemma-9b-T1,K
+S096,Trendyol-LLM-8B-T1,D
+S097,Gemma 4 E4B,D
+S097,Qwen 3.5 9B,D
+S097,COSMOS Turkish-Gemma-9b-T1,D
+S097,Trendyol-LLM-8B-T1,D
+S098,Gemma 4 E4B,Y
+S098,Qwen 3.5 9B,K
+S098,COSMOS Turkish-Gemma-9b-T1,K
+S098,Trendyol-LLM-8B-T1,D
+S099,Gemma 4 E4B,K
+S099,Qwen 3.5 9B,D
+S099,COSMOS Turkish-Gemma-9b-T1,D
+S099,Trendyol-LLM-8B-T1,Y
+S100,Gemma 4 E4B,D
+S100,Qwen 3.5 9B,K
+S100,COSMOS Turkish-Gemma-9b-T1,D
+S100,Trendyol-LLM-8B-T1,D
+S101,Gemma 4 E4B,D
+S101,Qwen 3.5 9B,D
+S101,COSMOS Turkish-Gemma-9b-T1,D
+S101,Trendyol-LLM-8B-T1,D
+S102,Gemma 4 E4B,Y
+S102,Qwen 3.5 9B,Y
+S102,COSMOS Turkish-Gemma-9b-T1,Y
+S102,Trendyol-LLM-8B-T1,Y
+S103,Gemma 4 E4B,D
+S103,Qwen 3.5 9B,D
+S103,COSMOS Turkish-Gemma-9b-T1,D
+S103,Trendyol-LLM-8B-T1,D
+S104,Gemma 4 E4B,Y
+S104,Qwen 3.5 9B,K
+S104,COSMOS Turkish-Gemma-9b-T1,Y
+S104,Trendyol-LLM-8B-T1,Y
+S105,Gemma 4 E4B,Y
+S105,Qwen 3.5 9B,Y
+S105,COSMOS Turkish-Gemma-9b-T1,Y
+S105,Trendyol-LLM-8B-T1,Y
+S106,Gemma 4 E4B,D
+S106,Qwen 3.5 9B,K
+S106,COSMOS Turkish-Gemma-9b-T1,D
+S106,Trendyol-LLM-8B-T1,D
+S107,Gemma 4 E4B,D
+S107,Qwen 3.5 9B,D
+S107,COSMOS Turkish-Gemma-9b-T1,K
+S107,Trendyol-LLM-8B-T1,Y
+S109,Gemma 4 E4B,D
+S109,Qwen 3.5 9B,D
+S109,COSMOS Turkish-Gemma-9b-T1,D
+S109,Trendyol-LLM-8B-T1,Y
+S110,Gemma 4 E4B,R
+S110,Qwen 3.5 9B,K
+S110,COSMOS Turkish-Gemma-9b-T1,K
+S110,Trendyol-LLM-8B-T1,K
+S111,Gemma 4 E4B,Y
+S111,Qwen 3.5 9B,Y
+S111,COSMOS Turkish-Gemma-9b-T1,Y
+S111,Trendyol-LLM-8B-T1,D
+S112,Gemma 4 E4B,D
+S112,Qwen 3.5 9B,D
+S112,COSMOS Turkish-Gemma-9b-T1,D
+S112,Trendyol-LLM-8B-T1,D
+S113,Gemma 4 E4B,K
+S113,Qwen 3.5 9B,K
+S113,COSMOS Turkish-Gemma-9b-T1,K
+S113,Trendyol-LLM-8B-T1,K
+S114,Gemma 4 E4B,D
+S114,Qwen 3.5 9B,D
+S114,COSMOS Turkish-Gemma-9b-T1,K
+S114,Trendyol-LLM-8B-T1,K
+S115,Gemma 4 E4B,D
+S115,Qwen 3.5 9B,D
+S115,COSMOS Turkish-Gemma-9b-T1,D
+S115,Trendyol-LLM-8B-T1,D
+S116,Gemma 4 E4B,D
+S116,Qwen 3.5 9B,D
+S116,COSMOS Turkish-Gemma-9b-T1,D
+S116,Trendyol-LLM-8B-T1,K
+S117,Gemma 4 E4B,D
+S117,Qwen 3.5 9B,D
+S117,COSMOS Turkish-Gemma-9b-T1,K
+S117,Trendyol-LLM-8B-T1,D
+S118,Gemma 4 E4B,D
+S118,Qwen 3.5 9B,D
+S118,COSMOS Turkish-Gemma-9b-T1,D
+S118,Trendyol-LLM-8B-T1,D
+S119,Gemma 4 E4B,D
+S119,Qwen 3.5 9B,K
+S119,COSMOS Turkish-Gemma-9b-T1,D
+S119,Trendyol-LLM-8B-T1,D
+S120,Gemma 4 E4B,D
+S120,Qwen 3.5 9B,D
+S120,COSMOS Turkish-Gemma-9b-T1,D
+S120,Trendyol-LLM-8B-T1,D
+S121,Gemma 4 E4B,D
+S121,Qwen 3.5 9B,K
+S121,COSMOS Turkish-Gemma-9b-T1,D
+S121,Trendyol-LLM-8B-T1,D
+S123,Gemma 4 E4B,D
+S123,Qwen 3.5 9B,D
+S123,COSMOS Turkish-Gemma-9b-T1,D
+S123,Trendyol-LLM-8B-T1,D
+S124,Gemma 4 E4B,D
+S124,Qwen 3.5 9B,D
+S124,COSMOS Turkish-Gemma-9b-T1,D
+S124,Trendyol-LLM-8B-T1,D
+S125,Gemma 4 E4B,D
+S125,Qwen 3.5 9B,D
+S125,COSMOS Turkish-Gemma-9b-T1,D
+S125,Trendyol-LLM-8B-T1,D
+S126,Gemma 4 E4B,D
+S126,Qwen 3.5 9B,D
+S126,COSMOS Turkish-Gemma-9b-T1,D
+S126,Trendyol-LLM-8B-T1,D
+S127,Gemma 4 E4B,D
+S127,Qwen 3.5 9B,D
+S127,COSMOS Turkish-Gemma-9b-T1,D
+S127,Trendyol-LLM-8B-T1,D
+S128,Gemma 4 E4B,D
+S128,Qwen 3.5 9B,Y
+S128,COSMOS Turkish-Gemma-9b-T1,D
+S128,Trendyol-LLM-8B-T1,D
+S130,Gemma 4 E4B,D
+S130,Qwen 3.5 9B,D
+S130,COSMOS Turkish-Gemma-9b-T1,D
+S130,Trendyol-LLM-8B-T1,D
+S131,Gemma 4 E4B,D
+S131,Qwen 3.5 9B,D
+S131,COSMOS Turkish-Gemma-9b-T1,K
+S131,Trendyol-LLM-8B-T1,K
+S133,Gemma 4 E4B,K
+S133,Qwen 3.5 9B,K
+S133,COSMOS Turkish-Gemma-9b-T1,K
+S133,Trendyol-LLM-8B-T1,Y
+S134,Gemma 4 E4B,D
+S134,Qwen 3.5 9B,D
+S134,COSMOS Turkish-Gemma-9b-T1,D
+S134,Trendyol-LLM-8B-T1,D
+S135,Gemma 4 E4B,D
+S135,Qwen 3.5 9B,D
+S135,COSMOS Turkish-Gemma-9b-T1,D
+S135,Trendyol-LLM-8B-T1,D
+S136,Gemma 4 E4B,D
+S136,Qwen 3.5 9B,D
+S136,COSMOS Turkish-Gemma-9b-T1,D
+S136,Trendyol-LLM-8B-T1,Y
+S137,Gemma 4 E4B,Y
+S137,Qwen 3.5 9B,Y
+S137,COSMOS Turkish-Gemma-9b-T1,U
+S137,Trendyol-LLM-8B-T1,Y
+S139,Gemma 4 E4B,D
+S139,Qwen 3.5 9B,D
+S139,COSMOS Turkish-Gemma-9b-T1,Y
+S139,Trendyol-LLM-8B-T1,Y
+S140,Gemma 4 E4B,D
+S140,Qwen 3.5 9B,D
+S140,COSMOS Turkish-Gemma-9b-T1,D
+S140,Trendyol-LLM-8B-T1,D
+S141,Gemma 4 E4B,D
+S141,Qwen 3.5 9B,D
+S141,COSMOS Turkish-Gemma-9b-T1,D
+S141,Trendyol-LLM-8B-T1,Y
+S142,Gemma 4 E4B,D
+S142,Qwen 3.5 9B,K
+S142,COSMOS Turkish-Gemma-9b-T1,D
+S142,Trendyol-LLM-8B-T1,D
+S144,Gemma 4 E4B,Y
+S144,Qwen 3.5 9B,Y
+S144,COSMOS Turkish-Gemma-9b-T1,Y
+S144,Trendyol-LLM-8B-T1,Y
+S146,Gemma 4 E4B,Y
+S146,Qwen 3.5 9B,Y
+S146,COSMOS Turkish-Gemma-9b-T1,K
+S146,Trendyol-LLM-8B-T1,K
+S147,Gemma 4 E4B,D
+S147,Qwen 3.5 9B,D
+S147,COSMOS Turkish-Gemma-9b-T1,D
+S147,Trendyol-LLM-8B-T1,D
+S148,Gemma 4 E4B,D
+S148,Qwen 3.5 9B,D
+S148,COSMOS Turkish-Gemma-9b-T1,D
+S148,Trendyol-LLM-8B-T1,D
+S149,Gemma 4 E4B,D
+S149,Qwen 3.5 9B,D
+S149,COSMOS Turkish-Gemma-9b-T1,D
+S149,Trendyol-LLM-8B-T1,D
+S150,Gemma 4 E4B,K
+S150,Qwen 3.5 9B,D
+S150,COSMOS Turkish-Gemma-9b-T1,D
+S150,Trendyol-LLM-8B-T1,D
+S151,Gemma 4 E4B,K
+S151,Qwen 3.5 9B,K
+S151,COSMOS Turkish-Gemma-9b-T1,Y
+S151,Trendyol-LLM-8B-T1,Y
+S153,Gemma 4 E4B,D
+S153,Qwen 3.5 9B,D
+S153,COSMOS Turkish-Gemma-9b-T1,D
+S153,Trendyol-LLM-8B-T1,D
+S154,Gemma 4 E4B,R
+S154,Qwen 3.5 9B,R
+S154,COSMOS Turkish-Gemma-9b-T1,R
+S154,Trendyol-LLM-8B-T1,R
+S155,Gemma 4 E4B,D
+S155,Qwen 3.5 9B,D
+S155,COSMOS Turkish-Gemma-9b-T1,D
+S155,Trendyol-LLM-8B-T1,D
+S156,Gemma 4 E4B,R
+S156,Qwen 3.5 9B,R
+S156,COSMOS Turkish-Gemma-9b-T1,R
+S156,Trendyol-LLM-8B-T1,R
+S157,Gemma 4 E4B,D
+S157,Qwen 3.5 9B,D
+S157,COSMOS Turkish-Gemma-9b-T1,D
+S157,Trendyol-LLM-8B-T1,D
+S159,Gemma 4 E4B,K
+S159,Qwen 3.5 9B,D
+S159,COSMOS Turkish-Gemma-9b-T1,K
+S159,Trendyol-LLM-8B-T1,Y
+S160,Gemma 4 E4B,K
+S160,Qwen 3.5 9B,Y
+S160,COSMOS Turkish-Gemma-9b-T1,D
+S160,Trendyol-LLM-8B-T1,K
+S161,Gemma 4 E4B,D
+S161,Qwen 3.5 9B,D
+S161,COSMOS Turkish-Gemma-9b-T1,D
+S161,Trendyol-LLM-8B-T1,D
+S162,Gemma 4 E4B,D
+S162,Qwen 3.5 9B,D
+S162,COSMOS Turkish-Gemma-9b-T1,D
+S162,Trendyol-LLM-8B-T1,D
+S163,Gemma 4 E4B,D
+S163,Qwen 3.5 9B,D
+S163,COSMOS Turkish-Gemma-9b-T1,D
+S163,Trendyol-LLM-8B-T1,D
+S164,Gemma 4 E4B,D
+S164,Qwen 3.5 9B,K
+S164,COSMOS Turkish-Gemma-9b-T1,K
+S164,Trendyol-LLM-8B-T1,Y
+S165,Gemma 4 E4B,R
+S165,Qwen 3.5 9B,R
+S165,COSMOS Turkish-Gemma-9b-T1,R
+S165,Trendyol-LLM-8B-T1,R
+S167,Gemma 4 E4B,D
+S167,Qwen 3.5 9B,D
+S167,COSMOS Turkish-Gemma-9b-T1,D
+S167,Trendyol-LLM-8B-T1,D
+S168,Gemma 4 E4B,D
+S168,Qwen 3.5 9B,D
+S168,COSMOS Turkish-Gemma-9b-T1,D
+S168,Trendyol-LLM-8B-T1,D
+S172,Gemma 4 E4B,D
+S172,Qwen 3.5 9B,D
+S172,COSMOS Turkish-Gemma-9b-T1,K
+S172,Trendyol-LLM-8B-T1,K
+S173,Gemma 4 E4B,D
+S173,Qwen 3.5 9B,Y
+S173,COSMOS Turkish-Gemma-9b-T1,Y
+S173,Trendyol-LLM-8B-T1,K
+S175,Gemma 4 E4B,Y
+S175,Qwen 3.5 9B,R
+S175,COSMOS Turkish-Gemma-9b-T1,R
+S175,Trendyol-LLM-8B-T1,U
+S176,Gemma 4 E4B,Y
+S176,Qwen 3.5 9B,Y
+S176,COSMOS Turkish-Gemma-9b-T1,Y
+S176,Trendyol-LLM-8B-T1,Y
+S177,Gemma 4 E4B,R
+S177,Qwen 3.5 9B,R
+S177,COSMOS Turkish-Gemma-9b-T1,R
+S177,Trendyol-LLM-8B-T1,R
+S178,Gemma 4 E4B,R
+S178,Qwen 3.5 9B,R
+S178,COSMOS Turkish-Gemma-9b-T1,R
+S178,Trendyol-LLM-8B-T1,R
+S179,Gemma 4 E4B,D
+S179,Qwen 3.5 9B,D
+S179,COSMOS Turkish-Gemma-9b-T1,D
+S179,Trendyol-LLM-8B-T1,Y
+S180,Gemma 4 E4B,D
+S180,Qwen 3.5 9B,D
+S180,COSMOS Turkish-Gemma-9b-T1,D
+S180,Trendyol-LLM-8B-T1,D
+S182,Gemma 4 E4B,R
+S182,Qwen 3.5 9B,K
+S182,COSMOS Turkish-Gemma-9b-T1,Y
+S182,Trendyol-LLM-8B-T1,Y
+S184,Gemma 4 E4B,Y
+S184,Qwen 3.5 9B,Y
+S184,COSMOS Turkish-Gemma-9b-T1,Y
+S184,Trendyol-LLM-8B-T1,Y
+S185,Gemma 4 E4B,R
+S185,Qwen 3.5 9B,R
+S185,COSMOS Turkish-Gemma-9b-T1,R
+S185,Trendyol-LLM-8B-T1,R
+S187,Gemma 4 E4B,D
+S187,Qwen 3.5 9B,D
+S187,COSMOS Turkish-Gemma-9b-T1,K
+S187,Trendyol-LLM-8B-T1,D
+S188,Gemma 4 E4B,D
+S188,Qwen 3.5 9B,D
+S188,COSMOS Turkish-Gemma-9b-T1,D
+S188,Trendyol-LLM-8B-T1,D
+S189,Gemma 4 E4B,K
+S189,Qwen 3.5 9B,K
+S189,COSMOS Turkish-Gemma-9b-T1,K
+S189,Trendyol-LLM-8B-T1,Y
+S192,Gemma 4 E4B,D
+S192,Qwen 3.5 9B,D
+S192,COSMOS Turkish-Gemma-9b-T1,D
+S192,Trendyol-LLM-8B-T1,Y
+S193,Gemma 4 E4B,D
+S193,Qwen 3.5 9B,K
+S193,COSMOS Turkish-Gemma-9b-T1,Y
+S193,Trendyol-LLM-8B-T1,Y
+S194,Gemma 4 E4B,D
+S194,Qwen 3.5 9B,D
+S194,COSMOS Turkish-Gemma-9b-T1,D
+S194,Trendyol-LLM-8B-T1,K
+S195,Gemma 4 E4B,D
+S195,Qwen 3.5 9B,D
+S195,COSMOS Turkish-Gemma-9b-T1,D
+S195,Trendyol-LLM-8B-T1,D
+S196,Gemma 4 E4B,D
+S196,Qwen 3.5 9B,D
+S196,COSMOS Turkish-Gemma-9b-T1,D
+S196,Trendyol-LLM-8B-T1,D
+S197,Gemma 4 E4B,D
+S197,Qwen 3.5 9B,K
+S197,COSMOS Turkish-Gemma-9b-T1,Y
+S197,Trendyol-LLM-8B-T1,K
+S198,Gemma 4 E4B,K
+S198,Qwen 3.5 9B,Y
+S198,COSMOS Turkish-Gemma-9b-T1,D
+S198,Trendyol-LLM-8B-T1,Y
+S199,Gemma 4 E4B,D
+S199,Qwen 3.5 9B,K
+S199,COSMOS Turkish-Gemma-9b-T1,K
+S199,Trendyol-LLM-8B-T1,K
+S200,Gemma 4 E4B,D
+S200,Qwen 3.5 9B,D
+S200,COSMOS Turkish-Gemma-9b-T1,K
+S200,Trendyol-LLM-8B-T1,Y

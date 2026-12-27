@@ -1,0 +1,205 @@
+BAŞLIK : Biyoteknoloji Tezli Yüksek Lisans Programı
+URL    : https://fbe.yildiz.edu.tr/node/27189
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Bilgisayar Mühendisliği
+
+Biyokimya
+
+Biyoloji
+
+Biyoloji Öğretmenliği
+
+Biyomedikal Mühendisliği
+
+Biyomühendislik
+
+Biyoteknoloji
+
+Çevre Mühendisliği
+
+Diş Hekimliği
+
+Eczacılık
+
+Genetik ve Biyomühendislik
+
+Gıda Mühendisliği
+
+Kimya
+
+Kimya Mühendisliği
+
+Moleküler Biyoloji ve Genetik
+
+Tıp
+
+Alan Dışı Sayılacak Programlar
+
+Diğer Tüm Programlar
+
+Minimum ALES (Sayısal) Puanı
+
+55
+
+Minimum Yabancı Dil Puanı
+
+50
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+BYT5000 | Yüksek Lisans Tezi
+
+BYT5001 | Seminer
+
+BYT5003 | Uzmanlık Alan Dersi
+
+BYT5004 | Araştırma Yöntemleri ve Bilimsel Etik
+
+BYM5104 | Biyoekonomi
+
+BYM5105 | Biyoinformatik ve Bilgisayar Biyolojisinin Esasları
+
+BYM5110 | Biyopolimerler
+
+BYM5111 | Biyoyakıtlar
+
+BYM5113 | Hücresel Biyomühendislik
+
+BYM5121 | Modern Aşı Teknikleri
+
+BYM5219 | Biyomalzemelerin Karakterizasyonu
+
+BYM6112 | Biyoteknoloji Mühendisliği
+
+BYT5100 | Biyoteknolojinin Temelleri
+
+BYT5110 | Biyomimetik ve Nanobiyoteknoloji
+
+BYT5120 | Metagenomik
+
+BYT5130 | Endüstriyel Biyoteknoloji
+
+BYT5140 | Biyoteknolojik Uygulamalarda In vitro Deneysel Araştırma Teknikleri
+
+BYT5150 | Biyoteknolojide Deney Hayvanlarının Kullanımı
+
+BYT5160 | Rejeneretif Tıp Uygulamaları İçin Doku İskelesi Üretim Teknikleri
+
+BYT5170 | Doku Mühendisliği Ve Teknolojisi
+
+BYT5180 | İleri Moleküler Biyoteknoloji
+
+BYT5190 | Biyotransformasyon
+
+CEV5104 | Atıksu Biyolojisi
+
+CEV5115 | Kimyasal Mikrobiyoloji
+
+CEV5116 | Kirlenmiş Ortamların Biyoremediasyonu
+
+CEV5121 | Biyoyakıt Üretim Teknolojileri
+
+CEV6104 | Çevre Biyoteknolojisi
+
+GDM5104 | Biosensörler ve Gıda Uygulamaları
+
+GDM5106 | Fermente Süt Ürünleri ve Probiyotikler
+
+GDM5108 | Gıda Analizinde Moleküler Teknikler
+
+KIM5103 | Çevre Kimyası
+
+KIM5109 | Modern Analiz Teknikleri
+
+KIM5301 | Aminoasit Metabolizması ve Genetik Bozukluklar
+
+KIM5302 | Biyoenerjetiks ve Hesapları
+
+KIM5304 | DNA Klonlama Teknikleri
+
+KIM5305 | Enzim Stabilizasyonu
+
+KIM5307 | Kanser Biyokimyası
+
+KIM5310 | Protein Saflaştırma Yöntemleri
+
+KIM5311 | Protein Enzim Kimyası
+
+KIM5312 | Serbest Radikal Biyokimyası
+
+KIM5405 | Fonksiyonel Polimerler
+
+KIM5780 | İlaç Tasarımı ve Biyolojik Aktif Bileşikler
+
+KIM6407 | Biyokimyasal Analiz Yöntemleri
+
+KIM6408 | Biyokimyasal Kantitatif Hesaplamalar
+
+KMM5104 | Biyoreaktörler
+
+MBG5103 | Bitkilerde Genom ve Proteom Analizi
+
+MBG5104 | DNA Protein Etkileşimleri
+
+MBG5107 | İleri Bitki Moleküler Biyolojisi
+
+MBG5109 | İleri Moleküler Hücre Biyolojisi
+
+MBG5110 | İşlevsel Genomik
+
+MBG5111 | Moleküler Biyolojide Kullanılan Metodlar
+
+MBG5112 | Preparatif Ayırma ve Saflaştırma Teknikleri
+
+MBG5113 | Rekombinant DNA Teknolojisi ve Genetik Mühendisliği
+
+MBG5114 | Bitki Gen Kaynaklarının Korunmasında Biyoteknolojik Yaklaşımlar
+
+MBG6103 | Bitki Biyoteknolojisi
+
+MBG6105 | Biyoinformatik Analizler
+
+MBG6106 | Biyoteknolojide Son Gelişmeler
+
+MBG6107 | Doğal Ürünler ve Steriyokimya
+
+MBG6108 | Enzim Kimyasında İleri Konular
+
+MBG6109 | Genom ve Epigenetik
+
+MBG6110 | Hücre Kültürleri
+
+MBG6112 | İleri Nükleik Asit ve Protein Biyokimyası
+
+MBG6113 | Kanser Genetiği ve Hücre İçi İleti Sistemi
+
+MBG6115 | Organik Kimyada Biyotransformasyon
+
+MBG6116 | Polimeraz Zincir Reaksiyonu Uygulamaları
+
+MBG6117 | Protein Yapısı ve Mühendisliği
+
+MBG6118 | Protein-Biyomolekül Etkileşimleri
+
+MBG6119 | Proteomik
+
+MEM5121 | Nano Yapılar ve Biyomedikal Uygulamaları
+
+MEM5127 | Tarama Elektron Mikroskobisi
+
+MEM5933 | Mühendislikte Proje Yönetimi
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri

@@ -1,0 +1,279 @@
+BAŞLIK : İnşaat Mühendisliği (İngilizce) Doktora Programı
+URL    : https://fbe.yildiz.edu.tr/node/27294
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+İnşaat Mühendisliği
+
+Alan Dışı Sayılacak Programlar
+
+Diğer Tüm Programlar
+
+Minimum ALES (Sayısal) Puanı
+
+55
+
+Minimum Yabancı Dil Puanı
+
+60
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+INS6000 | Doktora Tezi
+
+INS6001 | Seminer
+
+INS6003 | Uzmanlık Alan Dersi (Doktora)
+
+INS5004 | Araştırma Yöntemleri ve Bilimsel Etik
+
+INS5103 | Geoteknik Mühendisliğinde Uygulamalar
+
+INS5104 | Kaya Mekaniği
+
+INS5105 | Mühendisler için Jeoloji
+
+INS5106 | Mühendislik Sismolojisi ve Depremler
+
+INS5107 | Yüzeysel ve Derin Temeller
+
+INS5108 | Zemin Özellikleri ve Deneysel Zemin Mekaniği
+
+INS5109 | Zemin Yapıları
+
+INS5110 | Zeminlerin İyileştirilmesi
+
+INS5111 | Geoteknik Uygulamalarda Geosentetiklerin Kullanımı
+
+INS5201 | Akarsu Hidroliği 1
+
+INS5202 | Akarsu Hidroliği 2
+
+INS5203 | Baraj Planlama 1
+
+INS5208 | İleri Akışkanlar Mekaniği
+
+INS5209 | İleri Hidroloji
+
+INS5210 | Su Kaynakları Yönetimi
+
+INS5211 | Taşkın Kontrolü
+
+INS5212 | Yeraltı Suları Hidrolojisi
+
+INS5301 | Dalgakıranlar
+
+INS5304 | Kıyı Mühendisliğinde Doğaya Dayalı Çözümler
+
+INS5305 | Kıyı Alanları Jeolojisi
+
+INS5306 | Kıyı Alanlarının Planlaması ve Yönetimi
+
+INS5309 | Kıyı Mühendisliğinde İstatistiksel Yöntemler
+
+INS5310 | Liman Planlaması ve Tasarımı
+
+INS5314 | Kıyı Alanlarında Uzaktan Algılama ve Coğrafi Bilgi Sistemlerinin Kullanımı
+
+INS5315 | Deniz Tabanı Hidrodinamiği ve Kıyı Morfolojisi
+
+INS5316 | Kıyı Mühendisliği
+
+INS5401 | Elastik Stabilite 1
+
+INS5402 | Elastik Stabilite 2
+
+INS5403 | Elastisite
+
+INS5404 | Elastisite Teorisinde Özel Konular
+
+INS5405 | Sürekli Ortam Mekaniği
+
+INS5406 | Uygulamalı Mühendislik Matematiği
+
+INS5407 | Yapı Mekaniğinde Özel Problemler
+
+INS5501 | Akıllı Ulaştırma Sistemleri Planlaması
+
+INS5502 | İzli Sistemler
+
+INS5504 | Otopark Planlaması ve Yönetimi
+
+INS5505 | Raylı Sistemlerin Planlama ve İşletim Teknikleri
+
+INS5507 | Tünel Yapım Yöntemleri
+
+INS5508 | Ulaştırma Ekonomisi
+
+INS5510 | Ulaştırma Mühendisliğinde Olasılık Teorisi ve İstatistik
+
+INS5511 | Ulaştırma Planlaması-I
+
+INS5514 | Akıllı Ulaştırma Sistemleri Uygulaması
+
+INS5515 | Toplu Taşımada Hizmet Kalitesi
+
+INS5602 | Betonarme Yapıların Tasarımında Yeni Yaklaşımlar
+
+INS5603 | Deprem Mühendisliği
+
+INS5604 | Depreme Dayanıklı Çelik Yapılar
+
+INS5605 | Depreme Dayanıklı Yapı Tasarımı
+
+INS5611 | Kırılma Çizgileri Teorisi
+
+INS5612 | Öngerilmeli Çelik Yapılar
+
+INS5613 | Performansa Dayalı Tasarım
+
+INS5618 | Yapı Malzemelerinin Şekil Değiştirme Özellikleri
+
+INS5619 | Yapı Mühendisliğinde Nümerik Analiz
+
+INS5620 | Yapı Sistemlerinin Hesabında Matris Yöntemler
+
+INS5621 | Yapı ve Deprem Mühendisliği için İleri Bilgisayar Programlama
+
+INS5622 | Yapısal Güvenilirlik
+
+INS5623 | Zararlı Ortamın Betona ve Metallere Etkisi
+
+INS5810 | İnşaat Projelerinde Planlama
+
+INS5818 | İnşaat Sektöründe Stratejik Planlama
+
+INS5819 | İnşaat Sektöründe Veri Değerlendirme Yöntemleri
+
+INS5833 | Yapılarda Sürdürülebilirlik
+
+INS5837 | Yapım Yönetiminde Seçme Konular
+
+INS5903 | Çimento ve Beton Teknolojisi
+
+INS5904 | Beton Katkı Malzemeleri
+
+INS6101 | Geoteknik Mühendisliğinde Nümerik Yöntemler
+
+INS6102 | İleri Zemin Mekaniği
+
+INS6103 | Zemin Dinamiği (ing)
+
+INS6104 | Zeminlerin Yapısı ve Davranışı
+
+INS6105 | Dayanma Yapıları ve Derin Kazılar
+
+INS6106 | Çevre Geotekniği Uygulamaları
+
+INS6107 | Geoteknik Mühendisliğinde Aletsel Gözlem ve Arazi Ölçümleri
+
+INS6201 | Hesaplamalı Akışkanlar Dinamiği 2
+
+INS6202 | Türbülans
+
+INS6203 | Baraj Planlama 2
+
+INS6204 | Hesaplamalı Akışkanlar Dinamiği 1
+
+INS6205 | Hidrolik Modeller
+
+INS6206 | Hidrolojide Stokastik Süreçler
+
+INS6301 | Dalga mekaniği
+
+INS6302 | Deniz Yapılarının Hidrodinamiği
+
+INS6303 | İç Su Yolları
+
+INS6304 | Kıyı Mühendisliğinde Modelleme
+
+INS6305 | Liman İşletmeciliği
+
+INS6306 | İnşaat Mühendisliğinde Veri Analizi
+
+INS6307 | Deniz Yapıları
+
+INS6308 | Deniz Deşarj Tasarımı
+
+INS6401 | Doğrusal Olmayan Titreşimler
+
+INS6402 | Elastik Ortamlarda Dalga Yayılımı
+
+INS6403 | Gelişmiş Plak Teorileri
+
+INS6404 | İnşaat Mühendisliğinde Kompozit Malzemeler Mekaniği
+
+INS6405 | Kırılma Mekaniği
+
+INS6406 | Hesaplamalı Plastisite
+
+INS6501 | İstasyonlar-Garlar-Terminaller
+
+INS6502 | Sezgisel Karar Verme Teknikleri
+
+INS6503 | Ulaştırma Planlaması II
+
+INS6504 | Ulaştırmada Yöneylem Araştırması II
+
+INS6505 | Akıllı Ulaştırma Sistemi Mimarisi
+
+INS6506 | Karayolu Üstyapısı ve Yeni Kaplama Teknolojileri
+
+INS6507 | Trafik Akım Kuramı
+
+INS6508 | Ulaştırma İşletmesi
+
+INS6509 | Ulaştırmada Simülasyon Uygulamaları
+
+INS6510 | Ulaştırmada Yöneylem Araştırması
+
+INS6601 | Asma Köprüler
+
+INS6602 | İleri Yapı Dinamiği
+
+INS6603 | İnce Cidarlı Taşıyıcılar
+
+INS6604 | Kabuklar
+
+INS6605 | Malzemelerde Deney ve Ölçüm Teknikleri
+
+INS6606 | Öngerilmeli Yüzeysel Taşıyıcılar
+
+INS6607 | Yapı Sistemlerinin Doğrusal Olmayan Analizi
+
+INS6608 | Yapı Tasarımında Optimizasyon Yöntemleri
+
+INS6609 | Beton Elemanların Davranışı ve Limit Tasarım 1
+
+INS6610 | Endüstriyel Çelik Yapılar
+
+INS6611 | İleri Yapı Statiği
+
+INS6612 | İnşaatta Kompozit Malzemeler
+
+INS6613 | Plak Teorisi
+
+INS6614 | Sonlu Elemanlar Metodu
+
+INS6615 | Sonlu Elemanlar Yöntemi İle Bilgisayar Uygulamaları
+
+INS6616 | Sürdürülebilir Yapı Teknolojileri
+
+INS6801 | Yapım Yönetiminde Çoklu Karar Verme Yöntemleri
+
+INS6802 | İnşaat Projelerinde Gecikme ve Verimlilik Kaybı Yönetimi
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

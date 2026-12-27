@@ -1,0 +1,145 @@
+BAŞLIK : Veri Bilimi ve Büyük Veri Tezli Yüksek Lisans Programı
+URL    : https://fbe.yildiz.edu.tr/node/27561
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Tüm Mühendislik Programları
+Aktüerya Bilimleri
+Bankacılık
+
+Bankacılık ve Finans
+
+Bankacılık ve Sigortacılık
+
+Bilgi Güvenliği ve Teknolojisi
+
+Bilgisayar Bilimleri
+
+Bilgisayar Teknolojisi ve Bilişim Sistemleri
+
+Bilişim Sistemleri ve Teknolojileri
+
+Ekonometri
+
+Ekonomi
+
+Finans ve Bankacılık
+
+İktisat
+
+İstatistik
+
+İstatistik ve Bilgisayar Bilimleri
+
+İşletme
+
+Matematik
+
+Matematik ve Bilgisayar Bilimleri
+
+Pazarlama
+
+Veri Bilimi ve Analitiği
+
+Yapay Zeka ve Makine Öğrenmesi
+
+Yazılım Geliştirme
+
+Yönetim Bilişim Sistemleri
+
+Alan Dışı Sayılacak Programlar
+
+Diğer Tüm Programlar
+
+Minimum ALES (Sayısal) Puanı
+
+70
+
+Minimum Yabancı Dil Puanı
+
+50
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+VBL5000 | Yüksek Lisans Tezi
+
+VBL5001 | Seminer
+
+VBL5003 | Uzmanlık Alan Dersi
+
+VBL5004 | Araştırma Yöntemleri ve Bilimsel Etik
+
+VBL5100 | Veri Bilimi için Algoritma Tasarımı ve Analizi
+
+VBL5110 | Veri Madenciliği
+
+VBL5120 | Veri Bilimi İçin Olasılık ve İstatistik
+
+VBL5130 | Veri Bilimi için Çıkarsamalı İstatistik
+
+VBL5140 | Veri Biliminin Matematiksel Temelleri
+
+VBL5150 | Hesaplamalı Sürü Zekası
+
+VBL5160 | Büyük Veriye Giriş
+
+VBL5170 | Yapay Zekaya Giriş
+
+VBL5180 | Makine Öğrenmesine Giriş
+
+VBL5190 | Denetimli İstatistiksel Öğrenme
+
+VBL5200 | Denetimsiz İstatistiksel Öğrenme
+
+VBL5210 | Veri Tabanı Yönetimi ve Veri Ambarı Kavramları
+
+BLM5110 | Makine Öğrenmesi
+
+BLM5116 | Veri Madenciliği ve Bilgi Keşfi
+
+BLM5117 | Veri Tabanı Sistemlerinin Gerçeklenmesi
+
+BLM5121 | Web Madenciliği
+
+BLM5132 | Zeki Optimizasyon Yöntemleri
+
+BLM5133 | Verilerin Görselleştirilmesi
+
+BLM5152 | Veri Yoğun Bilimler için Bulut Programlama
+
+IST5101 | Bayesçi Veri Analizi
+
+IST5103 | Biyoistatistik Uygulamaları
+
+IST5106 | Çok Değişkenli İstatistik Yöntemler
+
+IST5118 | Uygulamalı Zaman Serileri
+
+IST5119 | Veri Zarflama Analizi ve Uygulamaları
+
+IST5123 | Uygulamalı Regresyon Yöntemleri
+
+IST5124 | Parametrik Olmayan İstatistik Yöntemler
+
+IST5125 | Sosyal Ağ Analizi
+
+MTM5131 | Yapay Zekanın Matematiksel Temelleri
+
+MTM5133 | Yöneylem Araştırmasında Özel Konular
+
+MTM5204 | Uygulamalı Fonksiyonel Analiz
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

@@ -1,0 +1,11 @@
+12:50:08 | INFO    | 50 mesaj gömüldü (0 sn)
+12:50:08 | INFO    | gruplama 50/50 | lider 10
+12:50:08 | INFO    | lider 10 | sızıntı >=0,85: 5 | >=0,80: 5
+12:50:17 | INFO    | 41 mesaj gömüldü (0 sn)
+12:50:17 | INFO    | gruplama 7/41 | lider 5
+12:50:17 | INFO    | gruplama 14/41 | lider 8
+12:50:17 | INFO    | gruplama 21/41 | lider 10
+12:50:17 | INFO    | gruplama 28/41 | lider 12
+12:50:17 | INFO    | gruplama 35/41 | lider 13
+12:50:17 | INFO    | gruplama 41/41 | lider 13
+12:50:17 | INFO    | lider 13 | sızıntı >=0,85: 0 | >=0,80: 0

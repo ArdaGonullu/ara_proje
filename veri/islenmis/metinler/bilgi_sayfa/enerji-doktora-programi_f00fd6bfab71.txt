@@ -1,0 +1,107 @@
+BAŞLIK : Enerji Doktora Programı
+URL    : https://fbe.yildiz.edu.tr/node/27390
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Enerji Sistemleri Mühendisliği
+
+Havacılık ve Uzay Mühendisliği
+
+Makine Mühendisliği
+
+Alan Dışı Sayılacak Programlar
+
+Çevre Mühendisliği
+
+Elektrik Mühendisliği
+
+Endüstri Mühendisliği
+
+Gemi İnşaatı ve Gemi Makineleri Mühendisliği
+
+Gemi Makineleri İşletme Mühendisliği
+
+Kimya Mühendisliği
+
+Kontrol ve Otomasyon Mühendisliği
+
+Mekatronik Mühendisliği
+
+Uçak Mühendisliği
+
+Minimum ALES (Sayısal) Puanı
+
+55
+
+Minimum Yabancı Dil Puanı
+
+55
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+MAK6000 | Doktora Tezi
+
+MAK6001 | Seminer
+
+MAK6003 | Uzmanlık Alan Dersi (Doktora)
+
+MAK5004 | Araştırma Yöntemleri Ve Bilimsel Etik
+
+MAK5100 | Endüstri Tesislerinde Enerji Ekonomisi
+
+MAK5101 | Enerji Maliyeti
+
+MAK5102 | Enerji Tesislerinde Otomatik Kontrol Ve Reglaj
+
+MAK5103 | Enerji Üretim Santralları Ve Üretim Gruplarının Yüklenmesi
+
+MAK5104 | Gaz Dinamiği
+
+MAK5105 | Hidrolik Makinelerde Özel Konular
+
+MAK5108 | Jeotermal Enerji Sistemleri
+
+MAK5114 | Nükleer Reaktörler
+
+MAK5115 | Nükleer Reaktörlerde Isı Transferi
+
+MAK5118 | Tepkili Tahrik Sistemleri
+
+MAK5123 | Termik Turbo Makinelerinde Özel Konular
+
+MAK5126 | Benzerlik Ve Boyut Analizi
+
+MAK5127 | Bioenerji Üretim Sistemleri
+
+MAK5128 | Enerji Sistemlerde Hesaplamalı Yöntemler
+
+MAK5134 | Yakıt Pili Ve Hidrojen Teknolojileri
+
+MAK5515 | Mühendislik Matematiği
+
+MAK5526 | Enerji Verimliliği
+
+MAK5527 | Enerji Ve Çevre
+
+MAK5528 | Yenilenebilir Enerji Sistemleri
+
+MAK5529 | Enerji Depolama Sistemleri
+
+MAK6101 | İleri Enerji Depolama Sistemleri
+
+MAK6102 | Hidrojen Depolama Teknolojileri
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

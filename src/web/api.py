@@ -7,7 +7,8 @@ motor her şeyi tam verir (parça metinleri, ham reranker puanları, token sayı
 
 Uç noktalar
   GET  /api/saglik   -> {"hazir", "sunucular", "model", "talimat_surumu", "ayar_parmak_izi", "kuyruk"}
-  POST /api/sor      gövde: {"soru": "..."}  ->  text/event-stream
+  POST /api/sor      gövde: {"soru": "...", "model": null | "<ad>"}  ->  text/event-stream
+       (model yoksa bizim model; ikinci model adları dis_model.py'de. Kimin seçebileceğine kapı karar verir.)
        olaylar: sira → durum → kaynaklar → sahne(arama) → metin … → sahne(tamam) → bitti   (ya da hata)
                 (sahne = sahne arkası; ayrıntı garson.py başında)
          sira      {"onunde": 2, "tahmini_sn": 16}   — sıra gelene kadar saniyede bir
@@ -15,7 +16,7 @@ Uç noktalar
          kaynaklar [...]  (kapsam dışı sorularda gelmez)
          metin     "…"
          bitti     {...}  (garson._ozet)
-         hata      {"tur": "yogun" | "gecersiz_soru" | "zaman_asimi" | "baglanti" | "ic_hata", "mesaj"}
+         hata      {"tur": "yogun" | "gecersiz_soru" | "zaman_asimi" | "baglanti" | "ic_hata" | "dis_*", "mesaj"}
 
 Aynı anda yalnızca BİR soru işlenir (tek yuvalı sohbet sunucusu); diğerleri sırada bekler.
 uvicorn TEK işçiyle çalışmalıdır (kuyruk bu sürecin belleğinde): bkz. sunucu/web/baslat.sh
@@ -39,7 +40,7 @@ from fastapi.responses import JSONResponse, StreamingResponse   # noqa: E402
 
 import garson                                              # noqa: E402
 
-SURUM = "motor-0.1"
+SURUM = "motor-0.2"
 EN_FAZLA_BEKLEYEN = 8          # sırada bekleyebilecek en fazla soru (işlenen hariç)
 OLAY_ZAMAN_ASIMI = 120         # iki olay arasında en fazla bekleme (sn); aşılırsa 'zaman_asimi'
 SORU_EN_AZ, SORU_EN_FAZLA = 3, 500
@@ -121,12 +122,13 @@ def sse(tur, veri):
 @app.get("/api/saglik")
 async def saglik():
     durum = await asyncio.to_thread(mutfak.saglik)
-    durum.update({"surum": SURUM, "kuyruk": {"isleniyor_veya_bekleyen": len(sira.biletler),
+    durum.update({"surum": SURUM, "dis_modeller": list(garson.dis_model.MODELLER) if garson.dis_model.anahtar_var() else [],
+                  "kuyruk": {"isleniyor_veya_bekleyen": len(sira.biletler),
                                              "ortalama_sure": round(sira.ortalama_sure(), 1)}})
     return JSONResponse(durum, status_code=200 if durum["hazir"] else 503)
 
 
-async def olay_akisi(request: Request, soru: str):
+async def olay_akisi(request: Request, soru: str, model=None):
     bilet = sira.al()
     if bilet is None:
         yield sse("hata", {"tur": "yogun", "mesaj": "Şu an çok yoğun; birkaç dakika sonra tekrar deneyin."})
@@ -145,7 +147,7 @@ async def olay_akisi(request: Request, soru: str):
 
         # 2) Garson: olayları birer birer al (her biri ayrı bir iş parçacığında beklenir)
         sira.isleme_basi = time.time()
-        olaylar = mutfak.servis(soru)
+        olaylar = mutfak.servis(soru, model=model)
         while True:
             try:
                 olay = await asyncio.wait_for(asyncio.to_thread(next, olaylar, None), OLAY_ZAMAN_ASIMI)
@@ -157,7 +159,8 @@ async def olay_akisi(request: Request, soru: str):
             yield sse(olay["tur"], olay["veri"])
             if olay["tur"] == "bitti":
                 ozet = olay["veri"]
-                sira.sureler.append(ozet["sure"])
+                if not ozet.get("dis_model"):            # bekleme tahmini bizim modelin sürelerinden
+                    sira.sureler.append(ozet["sure"])
                 return
             if olay["tur"] == "hata":
                 ozet = {"hata": olay["veri"].get("tur")}
@@ -180,12 +183,15 @@ async def sor(request: Request):
     try:
         govde = await request.json()
         soru = " ".join(str(govde.get("soru", "")).split())
+        model = govde.get("model") or None
     except Exception:                                   # noqa: BLE001
-        soru = ""
+        soru, model = "", None
+    if model is not None and model not in garson.dis_model.MODELLER:
+        return JSONResponse({"hata": "bilinmeyen_model"}, status_code=400)
     basliklar = {"Cache-Control": "no-cache", "X-Accel-Buffering": "no"}
     if not (SORU_EN_AZ <= len(soru) <= SORU_EN_FAZLA):
         async def gecersiz():
             yield sse("hata", {"tur": "gecersiz_soru",
                                "mesaj": f"Soru {SORU_EN_AZ}–{SORU_EN_FAZLA} karakter olmalı."})
         return StreamingResponse(gecersiz(), media_type="text/event-stream", headers=basliklar)
-    return StreamingResponse(olay_akisi(request, soru), media_type="text/event-stream", headers=basliklar)
+    return StreamingResponse(olay_akisi(request, soru, model), media_type="text/event-stream", headers=basliklar)

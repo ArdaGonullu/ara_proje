@@ -1,0 +1,171 @@
+BAŞLIK : Şehir Planlama Doktora Programı
+URL    : https://fbe.yildiz.edu.tr/node/27540
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Şehir ve Bölge Planlama
+
+Alan Dışı Sayılacak Programlar
+
+Acil Yardım ve Afet Yönetimi
+
+Antropoloji
+
+Arkeoloji
+
+Bilim Tarihi
+
+Coğrafya
+
+Çalışma Ekonomisi ve Endüstri İlişkileri
+
+Çevre Mühendisliği
+
+Ekonomi
+
+Ekonomi ve Finans
+
+Endüstri Mühendisliği
+
+Gayrimenkul Geliştirme ve Yönetimi
+
+Geomatik Mühendisliği
+
+Harita Mühendisliği
+
+Hukuk
+
+İç Mimarlık
+
+İç Mimarlık ve Çevre Tasarımı
+
+İnşaat Mühendisliği
+
+İstatistik
+
+İşletme
+
+İşletme Mühendisliği
+
+İktisat
+
+Jeodezi ve Fotogrametri Mühendisliği
+
+Kentsel Tasarım
+
+Kentsel Tasarım ve Peyzaj Mimarlığı
+
+Kültür ve İletişim Bilimleri
+
+Kültür Varlıklarını Koruma ve Onarım
+
+Mimarlık
+
+Peyzaj Mimarlığı
+
+Sanat Tarihi
+
+Sanat ve Kültür Yönetimi
+
+Siyaset Bilimi ve Kamu Yönetimi
+
+Sosyal Hizmet
+
+Sosyoloji
+
+Tarım Ekonomisi
+
+Minimum ALES (Sayısal) Puanı
+
+55
+
+Minimum Yabancı Dil Puanı
+
+55
+
+Adaylardan Giriş Sınavında İstenenler
+
+- Özgeçmiş
+
+- Portfolyo
+
+- Niyet Mektubu (Aşağıdaki sorular bağlamında bir sayfayı geçmeyecek şekilde):
+
+- Doktora eğitimine devam etme gerekçesi,
+
+- Doktora eğitimi almak için Şehir ve Bölge Planlama Anabilim dalını neden seçtiği,
+
+- Yıldız Teknik Üniversitesini neden seçtiği.
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+SBP6000 | Doktora Tezi
+
+SBP6001 | Seminer
+
+SBP6003 | Uzmanlık Alan Dersi (Doktora)
+
+SBP5004 | Araştırma Yöntemleri ve Bilimsel Etik
+
+SBP5110 | Türkiye'de Ekonomik Coğrafya Politika ve Planlama
+
+SBP6101 | Anadolu Türk Şehri
+
+SBP6102 | Ekolojik Planlama
+
+SBP6104 | Eşik Analizi Yöntemleri
+
+SBP6105 | İstanbul'un Mekansal Dinamikleri Planlama ve Kentsel Tasarım Konuları
+
+SBP6106 | Kentsel Yoksulluk, Toplumsal ve Siyasal Katılım
+
+SBP6107 | Küreselleşme ve Küresel Kentler
+
+SBP6109 | Planlama Tarihi ve Planlamada Yeni Kuramsal Tartışmalar
+
+SBP6110 | Sosyo-Ekonomik Değişim ve Kentleşme
+
+SBP6111 | Soylulaşma ve Kent
+
+SBP6112 | Şehirsel Merkezlerde Desantralizasyon
+
+SBP6113 | Toplumsal Hareketler
+
+SBP6114 | Yaratıcı Kentler
+
+SBP6115 | Yöntembilim
+
+SBP6116 | Sanayi Coğrafyası ve Planlaması
+
+SBP6117 | Sosyal Sermaye ve Planlama
+
+SBP6118 | Bilgi Çağında Planlama
+
+SBP6119 | Metropoliten Yönetim ve Mekansal Planlama
+
+SBP6120 | Kültürel Miras Etki Değerlendirmesi
+
+SBP6121 | İleri İstatistik Veri Analizi
+
+SBP6182 | Kentsel Mekan ve İnsan Faktörü
+
+SBP6601 | Bütüncül Planlamada Alternatif Bakışlar
+
+SBP6602 | İlişkisel Ekonomi Perspektifinden Sektörel Yığılmalar
+
+SBP6603 | Kentleşme, Kentsel Bütünleşme Ve Göç Olgusu
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

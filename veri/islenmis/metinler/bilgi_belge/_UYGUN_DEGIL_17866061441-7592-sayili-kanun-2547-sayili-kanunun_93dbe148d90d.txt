@@ -1,6 +1,6 @@
 BAŞLIK : 17866061441.7592-sayili kanun-2547-sayili-kanunun-madde-85-usul-ve-esaslari
 URL    : https://fbe.yildiz.edu.tr/sites/fbe.yildiz.edu.tr/files/17866061441.7592-sayili_kanun-2547-sayili-kanunun-madde-85-usul-ve-esaslari_0.pdf
-TÜR    : bilgi_belge   YAYIN: 2026-08-10
+TÜR    : bilgi_belge   YAYIN: 2026-09-22
 RAG    : UYGUN DEĞİL — elle_cikarildi
 UYARI  : elle_cikarildi: YÖK geneli af uygulama ilkeleri; alakasız aramalarda gürültü (ayrıntı yukarıda)
 ================================================================================

@@ -1,0 +1,91 @@
+BAŞLIK : Mühendislik Yönetimi Tezli Yüksek Lisans Programı (II. Öğretim)
+URL    : https://fbe.yildiz.edu.tr/node/27219
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Tüm Mühendislik Programları
+
+Alan Dışı Sayılacak Programlar
+
+İstatistik
+
+İşletme
+
+Matematik
+
+Minimum ALES (Sayısal) Puanı
+
+75
+
+Minimum Yabancı Dil Puanı
+
+50
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+END5000 | Yüksek Lisans Tezi
+
+END5001 | Seminer
+
+END5003 | Uzmanlık Alan Dersi (Yüksek Lisans)
+
+END5004 | Araştırma Yöntemleri Ve Bilimsel Etik
+
+END5020 | Matematik Programlama
+
+END5030 | Bulanık Modelleme
+
+END5133 | Yönetim Bilgi Sistemleri
+
+END5620 | Matematiksel Modelleme Ve Analiz
+
+END5640 | Mühendisler İçin İstatistiksel Analiz
+
+END5720 | Toplam Kalite Yönetimi
+
+END5730 | İstatistiksel Süreç Kontrol
+
+END5740 | Finansal Yönetim
+
+END5750 | Sistem Tasarımı Ve Analizi
+
+END5760 | İnovasyon Ve Ar-Ge Yönetimi
+
+END5770 | Envanter Kontrolü Ve Planlaması
+
+END5780 | Malzeme İhtiyaç Ve Üretim Kaynakları Planlaması
+
+END5790 | Yalın Üretim Sistemlerinin Tasarlanması Ve Modellenmesi
+
+END5800 | İnsan Faktörleri Mühendisliği
+
+END5810 | Tedarik Zinciri Ve Lojistik Yönetiminde Sayısal Teknikler
+
+END5820 | İmalat Sistemleri Yönetimi
+
+END5830 | Belirsizlik Ve Risk Altında Karar Verme
+
+END5840 | Çok Amaçlı Karar Verme
+
+END5850 | Proje Yönetim Sistemleri
+
+END5860 | Üretim Ve İşlem Yönetimi
+
+END5890 | Stratejik Planlama Ve Yönetim
+
+END5901 | Mühendislikte Tahmin Teknikleri
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

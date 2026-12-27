@@ -1,0 +1,77 @@
+BAŞLIK : Bina Araştırma ve Planlama Tezli Yüksek Lisans Programı
+URL    : https://fbe.yildiz.edu.tr/node/27492
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Mimarlık
+
+Alan Dışı Sayılacak Programlar
+
+Diğer Tüm Programlar
+
+Minimum ALES (Sayısal) Puanı
+
+65
+
+Minimum Yabancı Dil Puanı
+
+50
+
+Adaylardan Giriş Sınavında İstenenler
+
+Sözlü; Özgeçmiş, Portfolyo
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+MIM5000 | Yüksek Lisans Tezi
+
+MIM5001 | Seminer
+
+MIM5003 | Uzmanlık Alan Dersi (Yüksek Lisans)
+
+MIM5004 | Araştırma Yöntemleri ve Bilimsel Etik
+
+MIM5201 | Bina Araştırma Projesi 1
+
+MIM5204 | Binalarda Kullanım Dönüşümü
+
+MIM5206 | İşlev ve İlişki Çözümlemesi
+
+MIM5207 | Mimari Tasarım Söylem İlişkisi
+
+MIM5208 | Sürdürebilir Mimari 1
+
+MIM5209 | Sürdürebilir Mimari, Eleştirel Yaklaşım
+
+MIM5211 | Turizm Binaları 1
+
+MIM6201 | Bina Araştırma Projesi 2
+
+MIM6202 | Bina Çözümleme
+
+MIM6204 | Esneklik ve Gelişme-Ek Binalar
+
+MIM6205 | Kıyı Turizmi ve Mimarlığı
+
+MIM6207 | Mimarlık Okumaları
+
+MIM6208 | Sürdürebilir Mimari 2
+
+MIM6210 | Turizm Binaları 2
+
+MIM6212 | Mimarlık Düşüncesinde Eleştirel Kuramlar
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

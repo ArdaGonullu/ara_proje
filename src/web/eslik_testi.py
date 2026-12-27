@@ -221,9 +221,16 @@ def main():
         c = sor.cevapla(soru, cihaz, duz_indeks, ay, "eslik-testi", yazdir=False)
         return c, list(cihaz.cagrilar)
 
-    sorunlu, kararsiz, t_bas = [], [], time.time()
+    sorunlu, kararsiz, suzulen, t_bas = [], [], [], time.time()
     for no, (sid, soru) in enumerate(gorevler, 1):
         cihaz.senaryo = SIRA[(no - 1) % len(SIRA)]
+        if garson.suzgec.soru_engelli(soru):          # talimatı isteyen soru: web'de bilerek farklı (sabit mesaj, model çağrılmaz)
+            cihaz.cagrilar = []
+            o = list(mutfak.servis(soru))
+            iyi = [x["tur"] for x in o] == ["bitti"] and o[0]["veri"]["cevap"] == garson.suzgec.SABIT_MESAJ and not cihaz.cagrilar
+            (suzulen if iyi else sorunlu).append(sid)
+            print(f"[{no:>3}/{len(gorevler)}] {sid:<8} {'süzgeç':<10} {'DURDU' if iyi else 'FARK':<8} (talimatı istiyor; sabit mesaj)")
+            continue
         a, a_cagri = ciplak(soru)
 
         cihaz.cagrilar = []
@@ -306,7 +313,10 @@ def main():
     if sorunlu:
         print(f"SONUÇ: FARK VAR — {len(sorunlu)}/{len(gorevler)} soru ({', '.join(sorunlu)}); ayrıntılar yukarıda.")
         sys.exit(1)
-    print(f"SONUÇ: {len(gorevler) - len(kararsiz)}/{len(gorevler)} soru birebir aynı — "
+    if suzulen:
+        print(f"Not: {len(suzulen)} soru talimat süzgecinde durdu, beklenen davranış ({', '.join(suzulen)})")
+    esas = len(gorevler) - len(suzulen)
+    print(f"SONUÇ: {esas - len(kararsiz)}/{esas} soru birebir aynı — "
           f"garson cevapla()'yı değiştirmiyor.")
 
 

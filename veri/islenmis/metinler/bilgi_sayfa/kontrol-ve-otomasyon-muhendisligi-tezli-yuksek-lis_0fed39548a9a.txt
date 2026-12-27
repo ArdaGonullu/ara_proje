@@ -1,0 +1,147 @@
+BAŞLIK : Kontrol ve Otomasyon Mühendisliği Tezli Yüksek Lisans Programı
+URL    : https://fbe.yildiz.edu.tr/node/27381
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Bilgisayar Mühendisliği
+
+Biyomedikal Mühendisliği
+
+Elektrik Mühendisliği
+
+Elektrik-Elektronik Mühendisliği
+
+Elektronik Mühendisliği
+
+Elektronik ve Haberleşme Mühendisliği
+
+Gemi İnşaatı ve Gemi Makineleri Mühendisliği
+
+Havacılık ve Uzay Mühendisliği
+
+Kontrol ve Otomasyon Mühendisliği
+
+Makine Mühendisliği
+
+Matematik Mühendisliği
+
+Mekatronik Mühendisliği
+
+Otomotiv Mühendisliği
+
+Robotik ve Otonom Sistemler Mühendisliği
+
+Uçak Mühendisliği
+
+Uzay Mühendisliği
+
+Alan Dışı Sayılacak Programlar
+
+Diğer Tüm Programlar
+
+Minimum ALES (Sayısal) Puanı
+
+70
+
+Minimum Yabancı Dil Puanı
+
+50
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+KOM5000 | Yüksek Lisans Tezi
+
+KOM5001 | Seminer
+
+KOM5003 | Uzmanlık Alan Dersi (Yüksek Lisans)
+
+KOM5004 | Araştırma Yöntemleri ve Bilimsel Etik
+
+KOM5101 | Akıllı Kontrol Sistemleri
+
+KOM5102 | Dijital Kontrol Sistem Tasarımı
+
+KOM5103 | Kontrol Mühendisliğinde Matematiksel Yöntemler
+
+KOM5104 | Lineer Kontrol Sistemleri
+
+KOM5105 | Sayısal İşaret İşleyiciler ve Uygulamaları
+
+KOM5106 | Sistem Analiz Teknikleri
+
+KOM5107 | Sistem Dinamiği Modellenmesi ve Simülasyonu
+
+KOM5108 | Dinamik Sistemler için İleri Kontrol Yöntemleri
+
+KOM5108 | Dinamik Sistemler için İleri Kontrol Yöntemleri
+
+KOM5109 | Sensör Veri Tümleşimi
+
+KOM5110 | Frekans Tabanlı Sistem Tanıma
+
+KOM5111 | Otomasyon Sistemlerinde Veri Haberleşmesi
+
+KOM5112 | Parametrik Belirsiz Sistemlerin Analizi
+
+KOM5113 | Ayrık Olay Sistemlerinin Kontrolu ve Otomasyonu
+
+KOM5114 | Bulanık Mantık Kontrol
+
+KOM5115 | Hatada Güvenli Sistemler ve Endüstriyel Uygulamaları
+
+KOM5116 | Kontrol Sistemlerinde Veri Haberleşmesi
+
+KOM5117 | Lineer Olmayan Kontrol Sistemleri
+
+KOM5118 | Optimal Kontrol
+
+KOM5119 | Termik Enerji Santrallerinde Kazan Kontrolü
+
+KOM5120 | Termik Elektrik Santralleri ile Güç Şebekesinin Modellenmesi ve Kontrolü
+
+KOM5121 | Sürü Sistemler
+
+KOM5122 | Elektrikli ve Hibrit Araçlarda Kontrol Uygulamaları ile Enerji Optimizasyonu
+
+KOM6101 | Adaptif Kontrol Sistemleri
+
+KOM6102 | Çoklu Algılayıcılı Sistemlerde Örüntü Tanıma
+
+KOM6103 | Otomatik Sürüş Kontrol Sistemleri
+
+KOM6104 | Dayanıklı Kontrol Sistemleri
+
+KOM6105 | Doğrusal Olmayan Kontrol Sistem Tasarımı
+
+KOM6107 | Kontrol Mühendisliğinde Aktif Filtre Analiz Tasarım ve Uygulamaları
+
+KOM6110 | Makine Öğrenmesi ve Yapay Sinir Ağları
+
+KOM6111 | Model Öngörülü Kontrol
+
+KOM6113 | Lineer Sistem Teorisine Geometrik Yaklaşım
+
+KOM6115 | Pekiştirmeli Öğrenme Tabanlı Optimal Kontrol
+
+KOM6201 | Anahtarlamalı Lineer Sistemler
+
+KOM6202 | Kontrol ve Otomasyon Sistemlerinde Bilgisayar Görmesi
+
+KOM6203 | Sistem Teorisi
+
+MKT5121 | Sensörler, Eyleyiciler ve Arabirim Prensipleri
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

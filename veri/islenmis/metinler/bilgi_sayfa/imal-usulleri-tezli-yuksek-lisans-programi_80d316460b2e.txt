@@ -1,0 +1,107 @@
+BAŞLIK : İmal Usulleri Tezli Yüksek Lisans Programı
+URL    : https://fbe.yildiz.edu.tr/node/27399
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Makine Mühendisliği
+
+Alan Dışı Sayılacak Programlar
+
+Endüstri Mühendisliği
+
+Gemi İnşaatı ve Gemi Makineleri Mühendisliği
+
+İmalat Mühendisliği
+
+Mekatronik Mühendisliği
+
+Metalurji ve Malzeme Mühendisliği
+
+Minimum ALES (Sayısal) Puanı
+
+70
+
+Minimum Yabancı Dil Puanı
+
+50
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+MAK5000 | Yüksek Lisans Tezi
+
+MAK5001 | Seminer
+
+MAK5003 | Uzmanlık Alan Dersi (Yüksek Lisans)
+
+MAK5004 | Araştırma Yöntemleri Ve Bilimsel Etik
+
+MAK5301 | Kaynak Metalurjisi Ve Problemleri
+
+MAK5302 | Döküm Tekniğinde Gelişmeler
+
+MAK5303 | Endüstride Kaynak Uygulamaları
+
+MAK5305 | Makine Malzemelerinde Korozyon Ve Yüzeysel Korunma Yöntemleri
+
+MAK5306 | Metallerde Talaş Kaldırma Mekaniği
+
+MAK5307 | Ölçme Tekniği Ve Kalite Yönetimi
+
+MAK5308 | Sürekli Döküm Teknolojisi
+
+MAK5309 | Talaşsız Şekillendirmede Analiz Ve Gelişmeler I
+
+MAK5310 | Talaşsız Şekillendirmede Analiz Ve Gelişmeler II
+
+MAK5311 | Plastiklerde İleri İmalat Yöntemleri
+
+MAK5312 | Talaşlı İmalatta İleri Teknolojiler
+
+MAK5313 | Geleneksel Olmayan İmalat Yöntemleri
+
+MAK5314 | Kesici Takımlarda Yeni Teknolojiler
+
+MAK5315 | Mikro Ve Nano İmalatta Metroloji
+
+MAK5317 | Makine Mühendisliğinde Deneysel Tasarım Ve Optimizasyon
+
+MAK5318 | Sürdürülebilir Talaşlı İmalat
+
+MAK5319 | Metal Şekillendirmede Sonlu Elemanlar Metodu Ve Uygulamaları
+
+MAK5515 | Mühendislik Matematiği
+
+MAK5530 | Eklemeli İmalat Teknolojileri
+
+MAK5531 | Hibrid İmalat Yöntemleri
+
+MAK5532 | İmalatta Kalite Ve Süreç İyileştirme
+
+MAK5533 | İmalatta Gelişmiş Takım Ve Parça Bağlama Sistemleri
+
+MAK5534 | Makine Mühendisliğinde Nanomalzemeler
+
+MAK5535 | Malzemelerin Mekanik Davranışı
+
+MAK5536 | Yüzey Mühendisliği Ve Metrolojisi
+
+MAK5560 | Yüksek Performanslı Malzemelerde Korozyon ve Sürdürülebilirlik
+
+MAK5561 | Mühendislik Malzemelerinin Karakterizasyonu
+
+MAK6301 | İleri Teknoloji Malzemeleri
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

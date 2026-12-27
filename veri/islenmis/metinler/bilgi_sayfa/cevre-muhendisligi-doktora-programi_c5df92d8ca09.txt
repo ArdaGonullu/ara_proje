@@ -1,0 +1,149 @@
+BAŞLIK : Çevre Mühendisliği Doktora Programı
+URL    : https://fbe.yildiz.edu.tr/node/27195
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Çevre Mühendisliği
+
+Harita Mühendisliği
+
+İnşaat Mühendisliği
+
+Kimya Mühendisliği
+
+Alan Dışı Sayılacak Programlar
+
+Diğer Tüm Programlar
+
+Minimum ALES (Sayısal) Puanı
+
+55
+
+Minimum Yabancı Dil Puanı
+
+55
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+CEV6000 | Doktora Tezi
+
+CEV6001 | Seminer
+
+CEV6003 | Uzmanlık Alan Dersi (Doktora)
+
+CEV5004 | Araştırma Yöntemleri ve Bilimsel Etik
+
+CEV5101 | Anaerobik Arıtma Prosesleri
+
+CEV5102 | Atık Yönetim Teknolojileri
+
+CEV5103 | Atıkgaz Kontrolü
+
+CEV5104 | Atıksu Biyolojisi
+
+CEV5106 | Çevre Mühendisliğinde Optimizasyon Uygulamaları
+
+CEV5107 | Çevre Mühendisliğinde Tahmin Modelleri Uygulamaları
+
+CEV5108 | Çöktürme Havuzlarında İleri Teknikler
+
+CEV5109 | Ekosistem Modellemesi
+
+CEV5110 | Hava Kirliliğinde Dispersiyon Modelleri
+
+CEV5111 | Hava Kirliliğinde Partikül Kontrolü
+
+CEV5112 | Hava Kirliliğinin Bitkiler Üzerindeki Etkileri
+
+CEV5113 | Katı Atık Depolama Teknikleri
+
+CEV5114 | Katı Atıklardan Enerji ve Madde Kazanımı
+
+CEV5115 | Kimyasal Mikrobiyoloji
+
+CEV5116 | Kirlenmiş Ortamların Biyoremediasyonu
+
+CEV5117 | Özel ve Tehlikeli Atıklar
+
+CEV5118 | Su Kimyası
+
+CEV5119 | Çevresel Risk Yönetimi
+
+CEV5120 | Filtrasyon
+
+CEV5122 | Küresel İklim Değişikliği
+
+CEV5123 | Sürdürülebilir Enerji ve Çevre
+
+CEV5124 | Mikroplastik Kirliliği ve Kontrolü
+
+CEV5125 | Atıksuların Yeniden Kullanımı
+
+CEV5126 | Çevresel Sürdürülebilirlik ve Döngüsel Ekonomi
+
+CEV5127 | Aktif Çamur Modellemesi
+
+CEV5128 | Katı Atık Depo Sahalarında Oluşan Sızıntı Suyu Yönetimi
+
+CEV5129 | Su ve Atıksularda Dirençli Kirleticilerin Kontrolü
+
+CEV5130 | Çevre Mühendisliğinde Genotoksisite Uygulamaları
+
+CEV5131 | Mikrokirleticilerin Çevresel Etkileri ve Yönetimi
+
+CEV5132 | Endüstriyel Atıksu Arıtma Teknolojileri
+
+CEV5133 | Endüstriyel Simbiyoz Uygulamaları
+
+CEV5134 | Sıfır Atık Yaklaşımı ile Kaynak Yönetimi
+
+CEV5135 | Karbon Mühendisliği
+
+CEV5136 | Sürdürülebilir Çevre Politikaları
+
+CEV5137 | Çevre Mühendisliğinde Yapay Zeka Uygulamaları
+
+CEV5138 | Yeşil ve Sürdürülebilir Ayırma Prosesleri
+
+CEV6101 | Gaz Transferi ve Havalandırma Sistemleri
+
+CEV6102 | Atıksu Arıtımında Biyofiltreler
+
+CEV6103 | Atıksu Arıtımında İleri Kimyasal Yöntemler
+
+CEV6104 | Çevre Biyoteknolojisi
+
+CEV6105 | Çevre Mühendisliğinde Membran Uygulamaları
+
+CEV6106 | Çevre Nanoteknolojisi
+
+CEV6107 | Gözenekli Ortamda Kirlenme
+
+CEV6108 | Hava Kirliliğinde Reseptör Modelleri
+
+CEV6109 | Kirlilik Taşınım Süreçleri
+
+CEV6110 | Kompost Üretim Teknolojileri
+
+CEV6195 | Atmosferik Kirlilik Modellemesi
+
+CEV6196 | Biyolojik Su Arıtma Sistemleri
+
+CEV6199 | İleri Su Arıtma Metodları
+
+CEV6200 | Membran Biyoreaktörlerin Tasarımı ve İşletilmesi
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

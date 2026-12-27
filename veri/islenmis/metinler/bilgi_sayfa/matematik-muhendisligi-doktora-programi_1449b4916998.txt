@@ -1,0 +1,123 @@
+BAŞLIK : Matematik Mühendisliği Doktora Programı
+URL    : https://fbe.yildiz.edu.tr/node/27441
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Bilgisayar Mühendisliği
+
+Endüstri Mühendisliği
+
+Matematik Mühendisliği
+
+Alan Dışı Sayılacak Programlar
+
+Diğer Tüm Programlar
+
+Minimum ALES (Sayısal) Puanı
+
+55
+
+Minimum Yabancı Dil Puanı
+
+55
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+MTM6000 | Doktora Tezi
+
+MTM6001 | Seminer
+
+MTM6003 | Uzmanlık Alan Dersi (Doktora)
+
+MTM5004 | Araştırma Yöntemleri ve Bilimsel Etik
+
+MTM5101 | Dinamik Sistemler ve Kaos
+
+MTM5105 | İleri Veritabanı Sistemlerinde Kullanılan Matematiksel Modeller
+
+MTM5107 | İntegral Denklemlerin Sayısal Çözümü
+
+MTM5109 | İntegral Dönüşümler ve Uygulamaları
+
+MTM5111 | Lojik ve Veritabanları
+
+MTM5113 | Matematik İstatistik
+
+MTM5115 | Matematik Mantık ve Problem Çözümü
+
+MTM5117 | Mikrodalga Tomografisinde Simülasyon Teknikleri
+
+MTM5118 | Matematiksel Yöntemler ve Klasik Mekanik Çözümleri
+
+MTM5120 | Reel ve Dual Kuaterniyonlar
+
+MTM5121 | Mühendislikte Varyasyonlar Teorisi
+
+MTM5122 | Proje Yönetimi Stratejileri
+
+MTM5123 | Sınırdeğer Problemlerinin Çözümünde Pertürbasyon Yöntemi
+
+MTM5125 | Sonlu Elemanlar Yöntemi
+
+MTM5129 | Veri Madenciliği
+
+MTM5131 | Yapay Zekanın Matematiksel Temelleri
+
+MTM5133 | Yöneylem Araştırmasında Özel Konular
+
+MTM5134 | Derin Öğrenmenin Matematiksel Temelleri
+
+MTM5135 | Nonlineer Dinamik Sistemler
+
+MTM5136 | Zaman Gecikmeli Sistemler
+
+MTM5137 | Derin Pekiştirmeli Öğrenme
+
+MTM5140 | Korunum Yasaları İçin Sonlu Hacimler Metodu
+
+MTM5141 | İnterpolasyon ve Yaklaşım Teorisi
+
+MTM5200 | İleri Bilimsel Programlama
+
+MTM5202 | İleri Nümerik Analiz
+
+MTM5204 | Uygulamalı Fonksiyonel Analiz
+
+MTM6101 | Sınır Elemanlar Metodu
+
+MTM6102 | Algoritma Analizleri ve Veri Yapılarının Matematiksel Temelleri
+
+MTM6105 | Diferansiyel Operatörler için Ters Saçılma Problemleri
+
+MTM6106 | Fizikte Matematiksel Metodlar
+
+MTM6107 | Görüntü Sıkıştırma Teknikleri ve Standartları
+
+MTM6109 | Gruplarla İlgili Cebirsel Yapılar ve Temsilleri
+
+MTM6110 | Hilbert Uzayında Lineer Operatörler Teorisi ve Uygulamaları
+
+MTM6112 | Sürekli Ortamlar Mekaniği
+
+MTM6200 | İleri Programlama Dilleri
+
+MTM6201 | Lineer Sınır Değer Problemleri
+
+MTM6202 | Çok Değişkenli İstatistik
+
+MTM6203 | Uygulamalı Diferansiyel Denklemler
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

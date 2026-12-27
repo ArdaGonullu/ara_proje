@@ -1,0 +1,151 @@
+BAŞLIK : Kimya Mühendisliği Doktora Programı
+URL    : https://fbe.yildiz.edu.tr/node/27378
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Biyomühendislik
+
+Çevre Mühendisliği
+
+Gıda Mühendisliği
+
+Kimya Mühendisliği
+
+Metalurji ve Malzeme Mühendisliği
+
+Alan Dışı Sayılacak Programlar
+
+Diğer Tüm Programlar
+
+Minimum ALES (Sayısal) Puanı
+
+55
+
+Minimum Yabancı Dil Puanı
+
+55
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+KMM6000 | Doktora Tezi
+
+KMM6001 | Seminer
+
+KMM6003 | Uzmanlık Alan Dersi (Doktora)
+
+KMM5004 | Araştırma Yöntemleri ve Bilimsel Etik
+
+KMM5101 | Adsorpsiyon
+
+KMM5102 | Akıllı Jeller ve Polimerlerde Biyomekanik Uygulamalar
+
+KMM5103 | Akışkan Yatak Teknolojisi
+
+KMM5104 | Biyoreaktörler
+
+KMM5105 | Biyoteknoloji
+
+KMM5106 | Endüstriyel Atıkların Karakterizasyonu ve Değerlendirilmesi-I
+
+KMM5107 | Endüstriyel Atıkların Karakterizasyonu ve Değerlendirilmesi-II
+
+KMM5108 | Endüstriyel Kolloid Sistemler
+
+KMM5109 | Endüstriyel Kristalizasyon
+
+KMM5110 | Endüstriyel ve İçme Sularının Hazırlanması
+
+KMM5111 | Enerji Sistemlerinin Modellenmesi ve Tasarımı
+
+KMM5112 | Gıda Sanayiinde Özel Uygulama Alanları
+
+KMM5113 | İleri Heterojen Reaksiyon Mühendisliği
+
+KMM5114 | İleri Isı Aktarımı Uygulamaları
+
+KMM5115 | İleri Kimya Mühendisliği Termodinamiği
+
+KMM5116 | İleri Kimyasal Reaksiyon Kinetiği
+
+KMM5117 | İleri Kütle Aktarımı
+
+KMM5118 | İstatistiksel Yöntemlerle Modelleme
+
+KMM5119 | İyon Değiştiriciler ve Uygulamaları
+
+KMM5120 | Kemometri- Kimya Müh. ve Kimyada Matematik ve İstatistik Yöntemler
+
+KMM5121 | Kimyasal Proses Tasarımında Bilgisayar Uygulamaları
+
+KMM5122 | Kimyasal Proseslerin Optimizasyonu
+
+KMM5123 | Kurutma Teknolojisi Uygulamaları
+
+KMM5124 | Membran Teknolojileri
+
+KMM5125 | Polimer İşleme Teknikleri ve Modellemesi
+
+KMM5126 | Polimer Nanokompozitler ve Uygulamaları
+
+KMM5127 | Süperkritik Akışkan Teknolojisi
+
+KMM5128 | Taşınım Olayları-I
+
+KMM5129 | Termal Analizin Endüstriyel Uygulamaları
+
+KMM5130 | Yakıt Teknolojisi
+
+KMM5131 | Yarı İletken Polimer Teknolojisi
+
+KMM5132 | Yeşil Kimya Mühendisliği
+
+KMM5133 | Kimya Mühendisliğinde Uygulamalı İleri Matematik-I
+
+KMM5134 | Sürdürülebilir ve Temiz Enerji Sistemleri
+
+KMM5135 | İleri Fonksiyonel Malzemeler
+
+KMM5136 | Kimya Mühendisliğinde Yapay Zeka Uygulamaları
+
+KMM6101 | Ayırma Prosesleri
+
+KMM6102 | Bor Teknolojileri
+
+KMM6103 | Çok Fazlı Reaktörler
+
+KMM6104 | Gıda Teknolojisinde Kimya Mühendisliği Uygulamaları
+
+KMM6105 | İleri İnorganik Teknolojiler
+
+KMM6106 | İleri Kimyasal Proses Dinamiği ve Kontrolü
+
+KMM6107 | İleri Organik Teknolojiler
+
+KMM6108 | İleri Reaktör Tasarımı
+
+KMM6109 | Kimya Mühendisliğinde Hesaplamalı Akışkanlar Mekaniği
+
+KMM6110 | Kimya Mühendisliğinde İleri Akışkanlar Mekaniği
+
+KMM6111 | Polimer Yapı ve Özellikleri
+
+KMM6112 | Taşınım Olayları-II
+
+KMM6113 | Soğutma Teknolojisi ve Uygulamaları
+
+KMM6201 | Kimya Mühendisliğinde Uygulamalı İleri Matematik-II
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

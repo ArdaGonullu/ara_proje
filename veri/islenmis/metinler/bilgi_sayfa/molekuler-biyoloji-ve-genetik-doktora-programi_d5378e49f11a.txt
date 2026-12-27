@@ -1,0 +1,135 @@
+BAŞLIK : Moleküler Biyoloji ve Genetik Doktora Programı
+URL    : https://fbe.yildiz.edu.tr/node/27534
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Biyokimya
+
+Biyoloji
+
+Biyoteknoloji
+
+Biyoteknoloji ve Moleküler Biyoloji
+
+Genetik Mühendisliği
+
+Genetik ve Biyomühendislik
+
+Kimya-Biyoloji Mühendisliği
+
+Moleküler Biyoloji ve Genetik
+
+Tarımsal Biyoteknoloji
+
+Tarımsal Genetik Mühendisliği
+
+Alan Dışı Sayılacak Programlar
+
+Diğer Tüm Programlar
+
+Minimum ALES (Sayısal) Puanı
+
+55
+
+Minimum Yabancı Dil Puanı
+
+55
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+MBG6000 | Doktora Tezi
+
+MBG6001 | Seminer
+
+MBG6003 | Uzmanlık Alan Dersi (Doktora)
+
+MBG5004 | Araştırma Yöntemleri ve Bilimsel Etik
+
+MBG5101 | Allelopati
+
+MBG5103 | Bitkilerde Genom ve Proteom Analizi
+
+MBG5104 | DNA Protein Etkileşimleri
+
+MBG5105 | Gen Anlatımının Kontrolü
+
+MBG5106 | Genom Bilgisi
+
+MBG5107 | İleri Bitki Moleküler Biyolojisi
+
+MBG5109 | İleri Moleküler Hücre Biyolojisi
+
+MBG5110 | İşlevsel Genomik
+
+MBG5112 | Preparatif Ayırma ve Saflaştırma Teknikleri
+
+MBG5113 | Rekombinant DNA Teknolojisi ve Genetik Mühendisliği
+
+MBG5114 | Bitki Gen Kaynaklarının Korunmasında Biyoteknolojik Yaklaşımlar
+
+MBG5115 | İleri Adli Genetik Analiz Yöntemleri
+
+MBG5117 | İleri Çevre Biyolojisi
+
+MBG5118 | Fiztoekoloji
+
+MBG5119 | Protein Yapısı ve Mühendisliği (Eski Kod: MBG6117)
+
+MBG5120 | DNA Parmak İzi
+
+MBG5121 | Medikal Polimerler
+
+MBG5122 | Sentetik Biyoloji
+
+MBG6103 | Bitki Biyoteknolojisi
+
+MBG6105 | Biyoinformatik Analizler
+
+MBG6106 | Biyoteknolojide Son Gelişmeler
+
+MBG6107 | Doğal Ürünler ve Steriyokimya
+
+MBG6108 | Enzim Kimyasında İleri Konular
+
+MBG6109 | Genom ve Epigenetik
+
+MBG6110 | Hücre Kültürleri
+
+MBG6111 | İleri Biyoorganik Kimya
+
+MBG6112 | İleri Nükleik Asit ve Protein Biyokimyası
+
+MBG6113 | Kanser Genetiği ve Hücre içi ileti Sistemi
+
+MBG6114 | Moleküler Mikrobiyoloji
+
+MBG6115 | Organik Kimyada Biyotransformasyon
+
+MBG6116 | Polimeraz Zincir Reaksiyonu Uygulamaları
+
+MBG6118 | Protein-Biyomolekül Etkileşimleri
+
+MBG6119 | Proteomik
+
+MBG6120 | Sinyal İleti Yolakları
+
+MBG6121 | Moleküler Biyoloji ve Genetikte Son Gelişmeler
+
+MBG6124 | İleri Moleküler Biyoloji (Önceki Kod: MBG5108)
+
+MBG6125 | RNA Dünyası
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

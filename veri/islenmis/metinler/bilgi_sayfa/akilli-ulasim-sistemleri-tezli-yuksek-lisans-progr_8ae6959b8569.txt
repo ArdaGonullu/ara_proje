@@ -1,0 +1,209 @@
+BAŞLIK : Akıllı Ulaşım Sistemleri Tezli Yüksek Lisans Programı
+URL    : https://fbe.yildiz.edu.tr/node/27150
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Tüm Mühendislik Programları
+
+İstatistik
+
+Alan Dışı Sayılacak Programlar
+
+Diğer Tüm Programlar
+
+Minimum ALES (Sayısal) Puanı
+
+55
+
+Minimum Yabancı Dil Puanı
+
+50
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız .
+
+Ders Kodu | Ders Adı
+
+AUS5000 | Yüksek Lisans Tezi
+
+AUS5001 | Seminer
+
+AUS5003 | Uzmanlık Alan Dersi
+
+AUS5004 | Araştırma Yöntemleri ve Bilimsel Etik
+
+AUS5100 | Raylı Sistem Araçlarında Yapısal Tasarım ve Analiz
+
+AUS5110 | Raylı Taşıtlarda Ömür Hesapları
+
+AUS5115 | Akıllı Ulaşım Sistemlerinde Modelleme
+
+AUS5120 | Akıllı Ulaşım Sitemlerinde Haberleşme Teknolojileri
+
+AUS5130 | Raylı Sistemlerin Temelleri
+
+AUS5140 | Raylı Sistemlerde Test ve Sertifikasyon Yönetimi
+
+AUS5150 | Raylı Sistemlerde ve Elektrik Tesislerinde Koruma
+
+AUS5160 | Raylı Sistemlerde Fonksiyonel Emniyet
+
+AUS5170 | Demiryolu Sinyalizasyon Sistemleri
+
+AUS5180 | Raylı Sistemlerde Titreşim ve Gürültü Analizi
+
+AUS5190 | Akıllı Ulaşım Sistemlerinde Sinyalizasyon
+
+AUS5200 | Bilgisayar Destekli Haberleşme Sistemlerinin Tasarımı
+
+AUS5210 | İletişim Teknolojileri
+
+AUS5220 | Araçlar Arası Haberleşme
+
+AUS5230 | Makineler Arası İletişim
+
+AUS5240 | Mobil Teknolojiler İçin Veri İşleme Teknikleri
+
+AUS5250 | Verilerin Görselleştirilmesi
+
+AUS5260 | Zeki Optimizasyon Yöntemleri
+
+BLM5102 | Bilgisayar Sistemleri ve Ağ Güvenliği
+
+BLM5107 | İleri İşaret İşleme
+
+BLM5110 | Makine Öğrenmesi
+
+BLM5116 | Veri Madenciliği ve Bilgi Keşfi
+
+BLM5118 | Yazılım Kalitesi ve Test Teknikleri
+
+EHM5103 | Bulanık Kümeler ve Bulanık Mantık
+
+EHM5104 | Endüstriyel Otomatik Kontrol Sistemleri
+
+EHM5105 | Görüntü İşleme ve Yapay Sinir Ağları Uygulamaları
+
+EHM5109 | Programlanabilir Denetleyiciler
+
+EHM5111 | Uygulamalı İşaret İşleme
+
+EHM5112 | Yapay Sinir Sistemlerinin Tasarımı
+
+EHM5210 | Hücresel Sinir Ağları ve Görüntü İşleme Uygulamaları
+
+EHM5211 | İki Boyutlu İşaret ve Görüntü İşleme
+
+EHM5218 | İletişim Teknolojileri
+
+EHM5230 | Sayısal Haberleşme Sistemleri
+
+EHM5232 | Sayısal İşaret İşleme ve Uygulamaları
+
+EHM5238 | Veri İletişim Sistemleri
+
+EHM5303 | Elektrik Sistemlerinde Ölçme ve Enstrümantasyon
+
+EHM5313 | Optimizasyon Algoritmaları
+
+EHM5401 | Bilgisayar Destekli Devre Tasarımı
+
+EHM5413 | Yapay Zeka Tabanlı Sistemler
+
+EHM5424 | Gömülü Sistem Tasarımı
+
+EHM5425 | Gömülü Sistem Yazılımı
+
+ELM5205 | Elektrik Tesislerinde Koruma Sistemleri
+
+ELM5208 | Enerji Sistemlerinin Planlanmasında ve İşletilmesinde Ekonomik Kriterler
+
+ELM5210 | Güvenilirlik Analizi ve Elektrik Enerji Sistemlerine Uygulanması
+
+ELM5224 | Güç Sistemlerinde Arıza Analizi ve Arıza Analizinde Kullanılan Matematiksel Yöntemler
+
+END5040 | Matematik İstatistik ve Güvenilirlik
+
+END5110 | İleri Karar Teorisi ve Oyunlar
+
+END5350 | Yapay Sinir Ağları ve Uygulamaları
+
+END6030 | Çok Boyutlu İstatistiksel Analiz
+
+HRT5217 | Lazer Tarama Teknolojisi
+
+INS5406 | Uygulamalı Mühendislik Matematiği
+
+INS5501 | Akıllı Ulaştırma Sistemleri Planlaması
+
+INS5504 | Otopark Planlaması ve Yönetimi
+
+INS5505 | Raylı Sistemlerin Planlama ve İşletim Teknikleri
+
+INS5508 | Ulaştırma Ekonomisi
+
+INS5511 | Ulaştırma Planlaması 1
+
+INS5514 | Akıllı Ulaştırma Sistemleri Uygulaması
+
+INS5515 | Toplu Taşımada Hizmet Kalitesi
+
+INS6103 | Zemin Dinamiği
+
+INS6401 | Doğrusal Olmayan Titreşimler
+
+INS6503 | Ulaştırma Planlaması II
+
+INS6505 | Akıllı Ulaştırma Sistemi Mimarisi
+
+INS6508 | Ulaştırma İşletmesi
+
+INS6607 | Yapı Sistemlerinin Doğrusal Olmayan Çözümlemesi
+
+KOM5103 | Kontrol Mühendisliğinde Matematiksel Yöntemler
+
+KOM5104 | Lineer Kontrol Sistemleri
+
+KOM5107 | Sistem Dinamiği Modellenmesi ve Simülasyonu
+
+MAK5514 | Modern Kontrol Yöntemleri
+
+MAK5519 | Titreşim İzolasyonu
+
+MAK5520 | Taşıt Titreşimlerinin Aktif Kontrolü
+
+MAK5525 | Raylı Sistemlerin Dinamiği
+
+MAK5710 | Taşıtlarda Frenleme, Aktif ve Pasif Güvenlik
+
+MAK6503 | Sistem Dinamiği ve Kontrol
+
+MKT5106 | Geri Beslemeli Kontrol Sistemlerinin Tasarımı
+
+MKT5107 | Gömülü Kontrol Sistemleri Tasarımı
+
+MKT5121 | Sensörler, Eyleyiciler ve Arabirim Prensipleri
+
+MKT5125 | Taşıt Kontrol Sistemleri
+
+MKT6107 | Mekatronik Mühendisliği Uygulamalarında Yapay Zeka
+
+MKT6110 | Otonom Robotlar
+
+MKT6113 | Yörünge ve Yönelim Belirleme ve Kontrol
+
+SBP5403 | Kentsel Ulaşım Alanları Planlaması ve Tasarımı
+
+SBP5519 | Bölgesel Ulaşım Politikaları
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

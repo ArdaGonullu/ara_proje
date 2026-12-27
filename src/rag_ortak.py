@@ -50,7 +50,7 @@ class ModelIstemcisi:
         # (ör. Qwen3 tabanlı Trendyol-LLM-8B-T1: "/no_think")
         self.mesaj_sonu_ekleri = {k.lower(): v for k, v in (r.get("mesaj_sonu_ekleri") or {}).items()}
         # Cevap için en fazla üretilecek token (düşünme dahil); 07_cevap --en-fazla-token ile değiştirilebilir
-        self.varsayilan_token = 600
+        self.varsayilan_token = int(r.get("en_fazla_cevap_token") or 600)
         rr = r.get("reranker") or {}
         self.reranker_adresi = (rr.get("api_adresi") or "http://127.0.0.1:8082/v1").rstrip("/")
         self.reranker_modeli = rr.get("model") or "bge-reranker-v2-m3"
@@ -265,6 +265,9 @@ def dosya_ozeti(yol):
     return hashlib.sha256(yol.read_bytes()).hexdigest()[:16]
 
 
+PROGRAM_SAYFASI = re.compile(r"(Tezli Yüksek Lisans|Tezsiz Yüksek Lisans|Doktora) Programı|Tezsiz Yüksek Lisans \(II\. Öğretim\)$")
+
+
 class Indeks:
     def __init__(self, vektorler, parcalar, bilgi):
         self.vektorler, self.parcalar, self.bilgi = vektorler, parcalar, bilgi
@@ -282,6 +285,12 @@ class Indeks:
         # D34-C: reranker eski dönem duyurularını yeniden öne çıkarabiliyor (güncellik cezası yalnızca ilk aramada);
         # > 0 ise eski parçaların reranker puanından bu kadar düşülür. config: rag.reranker.eski_ceza
         self.rr_eski_ceza = 0.0
+        # 24.12: 140 program sayfası birbirine çok benzer; ilk adaylar arasında en fazla bu kadarı yer alır (0 = sınırsız).
+        # config: rag.en_fazla_program_parcasi
+        self.program_siniri = 0
+        self.ucret_siniri = 0           # aynı sınır SKS ücret duyuruları için (5 benzer belge). config: rag.en_fazla_ucret_parcasi
+        self._ucret = ["//sks.yildiz.edu.tr" in p["url"] for p in parcalar]
+        self._program = [bool(PROGRAM_SAYFASI.search(p["baslik"])) and "/node/" in p["url"] for p in parcalar]
         self._yas = np.array([g.get(p["doc_id"], {}).get("yas_yil", 0.0) for p in parcalar], dtype=np.float32)
 
     @classmethod
@@ -414,7 +423,23 @@ class Indeks:
                 sirala = (1 - a) * d + a * b
             else:
                 raise ValueError(f"Bilinmeyen arama yöntemi: {arama or self.arama}")
-        sira = np.argsort(-sirala)[:k]
+        sira = np.argsort(-sirala)
+        if self.program_siniri or self.ucret_siniri:
+            secilen, n, m = [], 0, 0
+            for i in sira[:k + int(sum(self._program)) + int(sum(self._ucret))]:
+                if self._program[i] and self.program_siniri:
+                    if n >= self.program_siniri:
+                        continue
+                    n += 1
+                if self._ucret[i] and self.ucret_siniri:
+                    if m >= self.ucret_siniri:
+                        continue
+                    m += 1
+                secilen.append(i)
+                if len(secilen) == k:
+                    break
+            sira = secilen
+        sira = sira[:k]
         return [(float(cos[i]), self.parcalar[i]) for i in sira]
 
 
@@ -460,6 +485,8 @@ def indeks_ayarla(indeks, ayarlar, istemci=None, reranker_zorunlu=False):
     rr = r.get("reranker") or {}
     indeks.reranker_aday = int(rr.get("aday_sayisi") or 0) if rr.get("kullan") else 0
     indeks.rr_eski_ceza = float(rr.get("eski_ceza") or 0)
+    indeks.program_siniri = int(r.get("en_fazla_program_parcasi") or 0)
+    indeks.ucret_siniri = int(r.get("en_fazla_ucret_parcasi") or 0)
     if istemci is not None:
         indeks.reranker = istemci.yeniden_sirala
     return indeks

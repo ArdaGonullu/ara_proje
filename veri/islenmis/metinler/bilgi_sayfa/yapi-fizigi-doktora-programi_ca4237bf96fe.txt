@@ -1,0 +1,123 @@
+BAŞLIK : Yapı Fiziği Doktora Programı
+URL    : https://fbe.yildiz.edu.tr/node/27522
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Mimarlık
+
+Alan Dışı Sayılacak Programlar
+
+Diğer Tüm Programlar
+
+Minimum ALES (Sayısal) Puanı
+
+55
+
+Minimum Yabancı Dil Puanı
+
+55
+
+Adaylardan Giriş Sınavında İstenenler
+
+Sözlü; Özgeçmiş, Niyet Mektubu
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+MIM6000 | Doktora Tezi
+
+MIM6001 | Seminer
+
+MIM6003 | Uzmanlık Alan Dersi (Doktora)
+
+MIM5004 | Araştırma Yöntemleri ve Bilimsel Etik
+
+MIM5104 | Aydınlık Düzenleme 2
+
+MIM5105 | Aydınlık Düzenleme 1
+
+MIM5110 | Güneş Denetim Yöntemleri
+
+MIM5111 | Günışığı ile Aydınlatma
+
+MIM5112 | Gürültü Denetimi 1
+
+MIM5113 | Gürültü Denetimi 2
+
+MIM5114 | Hacim Akustiği Kuramı
+
+MIM5117 | Isısal Konfor
+
+MIM5118 | İklim ve Tasarım Etkenleri
+
+MIM5119 | Kent ve Yapı Akustiğinde Gürültü Modellemeleri
+
+MIM5120 | Mimari Akustik
+
+MIM5121 | Mimari Aydınlatma
+
+MIM5122 | Mimaride Güneş Enerjisi
+
+MIM5123 | Mimaride Renk
+
+MIM5124 | Oditoryum Akustiği
+
+MIM5127 | Renk Kuramları
+
+MIM5129 | Yapı Fiziği Uygulama Eleştirileri
+
+MIM5131 | Yerleşim Tasarımında Fizik Etkenler
+
+MIM5803 | Yapılarda Edilgen Soğutma İlkeleri
+
+MIM6801 | Aydınlatmada Enerji Korunumu
+
+MIM6802 | Aydınlatmada Temel Kavramlar Tarihi
+
+MIM6803 | Enerji Etkin Tasarım
+
+MIM6804 | Etken Isıtma Sistemleri
+
+MIM6805 | Etken ve Edilgen Isıtma İlkeleri
+
+MIM6806 | Güneş Işınımları Tasarım İlişkisi
+
+MIM6807 | Günışığı Hesabı
+
+MIM6808 | Hacimlerde Anlaşılabilirlik Kuramı
+
+MIM6809 | Işıklık Tasarımı
+
+MIM6810 | İleri Akustik Kuramı
+
+MIM6811 | İleri Renk Kuramı
+
+MIM6812 | Kent Akustiği
+
+MIM6813 | Kent Aydınlatma
+
+MIM6814 | Müze ve Eski Yapı Aydınlatması
+
+MIM6815 | Sanayide Gürültü Denetimi
+
+MIM6816 | Stüdyolarda Akustik Tasarım
+
+MIM6817 | Uygulamalı Ses Ölçme Teknikleri
+
+MIM6818 | Yapı Kabuğu Tasarımı
+
+MIM6819 | Yapı Fiziği Ölçme Teknikleri
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

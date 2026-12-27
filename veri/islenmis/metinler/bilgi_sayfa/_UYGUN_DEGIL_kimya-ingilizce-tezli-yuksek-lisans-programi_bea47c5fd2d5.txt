@@ -1,0 +1,109 @@
+BAŞLIK : Kimya (İngilizce) Tezli Yüksek Lisans Programı
+URL    : https://fbe.yildiz.edu.tr/node/27366
+TÜR    : bilgi_sayfa
+RAG    : UYGUN DEĞİL — ingilizce_icerik
+UYARI  : ingilizce_icerik
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Kimya
+
+Kimya Mühendisliği
+
+Kimya Öğretmenliği
+
+Alan Dışı Sayılacak Programlar
+
+Diğer Tüm Programlar
+
+Minimum ALES (Sayısal) Puanı
+
+55
+
+Minimum Yabancı Dil Puanı
+
+55
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+KIM5000 | M.Sc. Thesis
+
+KIM5001 | Seminar
+
+KIM5003 | Specialization Field Course (M.Sc.)
+
+KIM5004 | Research Methods and Scientific Ethics
+
+KIM5004 | Research Methods and Scientific Ethics
+
+KIM5101 | Kromatografi
+
+KIM5107 | Electroanalytical Chemistry
+
+KIM5209 | Coordination Chemistry
+
+KIM5216 | Modern Laboratory Technics
+
+KIM5301 | Amino Acid Metabolism and Genetic Disorders
+
+KIM5302 | Bioenergetics
+
+KIM5304 | DNA Cloning Techniques
+
+KIM5306 | Hormones
+
+KIM5307 | Biochemistry Of Cancer
+
+KIM5308 | Carbohydrate Metabolism
+
+KIM5405 | Functional Polymers
+
+KIM5406 | Photopolymerization
+
+KIM5407 | Advanced Electrochemistry
+
+KIM5408 | Advanced Physical Chemistry 1
+
+KIM5413 | Physical Chemistry of Macromolecules
+
+KIM5417 | Characterization of Polymers
+
+KIM5418 | Water Souble Natural and Synthetic Polymers
+
+KIM5504 | Synthetic Organic Chemistry and its Applications
+
+KIM5505 | Chemistry of Free Radicals and Carbanions
+
+KIM5510 | Green Chemistry and Applications
+
+KIM5690 | Molecular Recognition
+
+KIM5691 | Supramolecular Chemistry
+
+KIM5730 | Self-Healing Polymers and Composite Materials
+
+KIM5760 | Organic Electronic Materials
+
+KIM5770 | Fluorocarbon Chemistry
+
+KIM6301 | Protein-Nucleic Acid Interaction
+
+KIM6401 | Antimicrobial Polymers
+
+KIM6406 | Polymer of Renewable Sources
+
+KIM6501 | Advanced Spectroscopy Techniques and Applications
+
+KIM6504 | Reagents Used in Organic Synthesis and Their Activity
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

@@ -7,6 +7,7 @@ giydirir ve cevapla()'nın kendi adımlarını (arama → model → temizlik) s�
 
 Bir sorunun olayları (sırayla):
   durum      "araniyor"                         — soru işlenmeye başladı (kuyruktan çıktı)
+             {tekrar, toplam}                   — yalnızca ikinci model tanımlıysa: aynı model yeniden deneniyor
   kaynaklar  [{n, baslik, url, ..., rerank_puani, uygunluk}, ...]
              — arama bitti, model çağrılmak üzere (cevaptaki [n] bu listedeki n'yi gösterir).
                Kapsam dışı sorularda model çağrılmadığı için bu olay GELMEZ.
@@ -18,7 +19,10 @@ Bir sorunun olayları (sırayla):
                Yalnızca İZLENİR: cevapla()'nın çağırdığı fonksiyonlar aynı argümanlarla çağrılır, sonuçları
                değiştirilmeden geri verilir (eslik_testi.py bunu da doğrular).
   bitti      {cevap, kapsam_disi, bilgi_yok, kisaltildi, sure, ...}  — son, temizlenmiş hâl
-  hata       {tur: "baglanti" | "ic_hata", mesaj}
+  hata       {tur: "baglanti" | "ic_hata" | "dis_*", mesaj}
+
+Model seçimi (yalnızca uzman/yönetici; kapı denetler): servis(soru, model="<ad>") verilirse arama, kaynaklar ve
+talimat AYNEN kalır, yalnızca cevap çağrısı ikinci modele gider (src/web/dis_model.py). model=None → bizim model, yol değişmez.
 
 Ret cümlesi: model bazen doğru cevabın sonuna "Bu konuda Enstitü kaynaklarında bilgi bulunamadı…" ekliyor;
 cevapla() bunu sonda siliyor. Garson, bu cümlenin başlangıcına benzeyen kuyruğu akışta bir an geride tutar,
@@ -39,11 +43,14 @@ from importlib import import_module
 from pathlib import Path
 
 SRC = Path(__file__).resolve().parent.parent          # .../proje/src
-if str(SRC) not in sys.path:
-    sys.path.insert(0, str(SRC))
+for _yol in (str(SRC), str(Path(__file__).resolve().parent)):
+    if _yol not in sys.path:
+        sys.path.insert(0, _yol)
 
 import requests                                        # noqa: E402
 
+import dis_model                                       # noqa: E402  (src/web/dis_model.py)
+import suzgec                                          # noqa: E402  (src/web/suzgec.py)
 from ortak import ayarlari_yukle                       # noqa: E402
 from rag_ortak import BaglantiHatasi, Indeks, ModelIstemcisi, indeks_ayarla, sorgu_genislet   # noqa: E402
 
@@ -81,6 +88,9 @@ class _Siparis:
         self.ilk_metin = None          # kullanıcının ilk kelimeyi gördüğü an (sn)
         self.kaynaklar = None
         self.model = None
+        self.dis = None                # ikinci model seçildiyse adı; None → bizim model
+        self.bitis = None              # dış modelin bitiş nedeni (STOP, MAX_TOKENS ...)
+        self.suzgec = None             # talimat süzgeci: "soru" | "cikti" (src/web/suzgec.py)
         self.soru = None
         self.aramalar = []             # sahne arkası: her indeks.ara() çağrısı için bir kayıt
         self.zaman = {}                # sahne arkası: aşama süreleri (sn)
@@ -91,6 +101,9 @@ class _Siparis:
 
     def olay(self, tur, veri):
         self.kuyruk.put((tur, veri))
+
+    def tekrar(self, deneme, toplam):    # Google yoğun: ekranda "yeniden deneniyor (2/4)" görünsün
+        self.olay("durum", {"tekrar": deneme, "toplam": toplam})
 
     def _gonder(self, metin):
         if metin:
@@ -142,10 +155,20 @@ class _GarsonIstemci:
         cevap_cagrisi = any(m.get("role") == "user" and str(m.get("content", "")).startswith("KAYNAKLAR:")
                             for m in mesajlar)
         t_bas, t_ilk = time.time(), None
-        for parca in self._gercek.sohbet(model, mesajlar, *a, **k):
+        dis = self._siparis.dis if cevap_cagrisi else None
+        akis = dis_model.sohbet(dis, mesajlar, self._siparis.tekrar) if dis else self._gercek.sohbet(model, mesajlar, *a, **k)
+        denetim = suzgec.Cikti(mesajlar) if cevap_cagrisi else None
+        for parca in akis:
+            if dis and isinstance(parca, dict):
+                self._siparis.bitis = parca.get("bitis")
             if isinstance(parca, str) and t_ilk is None:
                 t_ilk = time.time()
             if cevap_cagrisi and isinstance(parca, str):
+                if denetim.sizdi(parca):             # model talimatı yazmaya başladı: cevabı durdur
+                    self._siparis.ham.append(parca)
+                    self._siparis.suzgec, self._siparis.tampon = "cikti", ""
+                    akis.close()
+                    break
                 self._siparis.kelime(parca)
             yield parca
         if cevap_cagrisi:
@@ -420,12 +443,19 @@ class Mutfak:
             print(f"  sunucular yükleniyor ({', '.join(eksik)})… {time.time() - t0:.0f} sn", flush=True)
             time.sleep(aralik)
 
-    def servis(self, soru):
-        """Bir soruyu cevaplar; olayları (tur, veri) sözlükleri olarak sırayla üretir (generator).
+    def servis(self, soru, model=None):
+        """Bir soruyu cevaplar (model: None → bizim model; dis_model.MODELLER'den biri → ikinci model); olayları (tur, veri) sözlükleri olarak sırayla üretir (generator).
         Tüketici yarıda bıraksa bile cevap arka planda tamamlanır ve kilit bırakılır."""
         kuyruk = queue.Queue()
         sip = _Siparis(kuyruk)
         sip.soru = soru
+        if model is not None and model not in dis_model.MODELLER:
+            raise ValueError(f"bilinmeyen model: {model}")
+        sip.dis = model
+        if suzgec.soru_engelli(soru):                    # talimatı isteyen soru: model hiç çağrılmaz
+            sip.suzgec, sip.model = "soru", model
+            yield {"tur": "bitti", "veri": self._ozet({"cevap": suzgec.SABIT_MESAJ, "kapsam_disi": False}, sip)}
+            return
 
         def is_():
             with self._kilit:
@@ -434,7 +464,7 @@ class Mutfak:
                 _SIRADAKI[0] = self
                 sip.olay("durum", "araniyor")
                 try:
-                    sip.model = self.sohbet_modeli()
+                    sip.model = sip.dis or self.sohbet_modeli()
                     sonuc = sor.cevapla(soru, _GarsonIstemci(self.istemci, sip), self.indeks, self.ayarlar,
                                         sip.model, yazdir=False)
                     ozet = self._ozet(sonuc, sip)
@@ -443,6 +473,8 @@ class Mutfak:
                     except Exception as e:                # noqa: BLE001
                         sip.olay("sahne", {"asama": "tamam", "hata": f"{type(e).__name__}: {e}"})
                     sip.olay("bitti", ozet)
+                except dis_model.DisModelHatasi as e:
+                    sip.olay("hata", {"tur": e.tur, "mesaj": e.mesaj})
                 except BaglantiHatasi as e:
                     sip.olay("hata", {"tur": "baglanti", "mesaj": str(e)})
                 except Exception as e:                    # noqa: BLE001
@@ -460,19 +492,20 @@ class Mutfak:
 
     def _ozet(self, sonuc, sip):
         r = self.ayarlar["rag"]
-        cevap = sonuc["cevap"]
+        cevap = suzgec.SABIT_MESAJ if sip.suzgec else sonuc["cevap"]
         kullanim = sonuc.get("kullanim") or {}
         cikti = kullanim.get("completion_tokens")
         en_iyi_rr = sonuc.get("en_iyi_rr")
         return {
-            "cevap": cevap,
+            "cevap": cevap, "suzgec": sip.suzgec,
             "ham_cevap": "".join(sip.ham) if sip.ham else None,
             "kapsam_disi": bool(sonuc.get("kapsam_disi")),
             # Modelin kendi reddi: cevabın tamamı ret cümlesinden ibaret
             "bilgi_yok": not sonuc.get("kapsam_disi") and sor.RET_KALIBI.sub("", cevap).strip() == "",
             "ret_kalibi_temizlendi": bool(sonuc.get("ret_kalibi_temizlendi")),
             # finish_reason henüz okunmuyor: çıktı üst sınıra ulaştıysa cevap kısaltılmış demektir
-            "kisaltildi": cikti is not None and cikti >= self.en_fazla_token,
+            "kisaltildi": (sip.bitis == "MAX_TOKENS") if sip.dis
+                          else cikti is not None and cikti >= self.en_fazla_token,
             "atiflar": sorted({int(n) for grup in ATIF.findall(cevap) for n in re.split(r"\s*,\s*", grup)}),
             "kaynak_sayisi": len(sip.kaynaklar or []),
             "sure": round(sonuc.get("sure") or 0.0, 3),
@@ -483,7 +516,9 @@ class Mutfak:
             "en_iyi_uygunluk": uygunluk(en_iyi_rr), "esik": self.esik,
             "yeniden_yazma": sonuc.get("yeniden_yazma"), "cekince": sonuc.get("cekince"),
             "komsu_eklenen": sonuc.get("komsu_eklenen"),
-            "model": sip.model, "talimat_surumu": r.get("talimat_surumu", "v1"),
+            "model": sip.model, "dis_model": bool(sip.dis), "dusunme_token": kullanim.get("dusunme_token"),
+            "en_fazla_token": dis_model.EN_FAZLA_TOKEN if sip.dis else self.en_fazla_token,
+            "talimat_surumu": r.get("talimat_surumu", "v1"),
             "ayar_parmak_izi": self.parmak_izi,
             "ayarlar": {"getirilecek_parca": r.get("getirilecek_parca"),
                         "reranker_aday": self.indeks.reranker_aday, "dinamik_k": r.get("dinamik_k"),

@@ -1,0 +1,87 @@
+BAŞLIK : Yapı Malzemeleri Doktora Programı
+URL    : https://fbe.yildiz.edu.tr/node/27636
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+İnşaat Mühendisliği
+
+Alan Dışı Sayılacak Programlar
+
+Çevre Mühendisliği
+
+Jeoloji
+
+Kimya Mühendisliği
+
+Kültür Varlıklarını Koruma
+
+Kültür Varlıklarını Koruma ve Onarım
+
+Metalurji ve Malzeme Mühendisliği
+
+Mimarlık
+
+Minimum ALES (Sayısal) Puanı
+
+55
+
+Minimum Yabancı Dil Puanı
+
+55
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+INS6000 | Doktora Tezi
+
+INS5001 | Seminer
+
+INS6003 | Uzmanlık Alan Dersi (Doktora)
+
+INS5004 | Araştırma Yöntemleri ve Bilimsel Etik
+
+INS5406 | Uygulamalı Mühendislik Matematiği
+
+INS5610 | İnşaatta Kompozit Malzemeler
+
+INS5618 | Yapı Malzemelerinin Şekil Değiştirme Özellikleri
+
+INS5623 | Zararlı Ortamın Betona ve Metallere Etkisi
+
+INS5624 | Özel Betonlar
+
+INS5903 | Çimento ve Beton Teknolojisi
+
+INS5904 | Beton Katkı Malzemeleri
+
+INS5905 | İnşaat Mühendisliğinde Agregalar
+
+INS5906 | Yapı Malzemelerinde Tahribatsız Deney Yöntemleri
+
+INS5907 | Yapı Malzemelerinin İçyapısı ve Özellikleri
+
+INS6306 | İnşaat Mühendisliğinde Veri Analizi
+
+INS6605 | Malzemelerde Deney ve Ölçüm Teknikleri
+
+INS6616 | Sürdürülebilir Yapı Teknolojileri
+
+INS6617 | Geopolimer Beton
+
+INS6618 | Çimento Esaslı Malzemelerin Reolojisi
+
+MIM5708 | Tarihi Yapılarda Malzeme Özellikleri
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

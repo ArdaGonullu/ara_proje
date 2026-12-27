@@ -231,6 +231,9 @@ def main():
     for dok in uygun:
         parcalar = mevzuat_parcala(dok) if dok["kaynak_turu"] == "mevzuat_belge" else None
         yontem = "madde"
+        if dok.get("hazir_parcalar"):   # 03b_tablo_duzelt.py tabloyu zaten parçalara ayırdı
+            parcalar = [{"madde_no": None, "madde_basligi": None, "bolum": None, **p} for p in dok["hazir_parcalar"]]
+            yontem = "tablo"
         if parcalar is None and dok["kaynak_turu"] == "bilgi_belge":
             parcalar, yontem = donem_parcala(dok), "donem"
         if parcalar is None:

@@ -1,0 +1,111 @@
+BAŞLIK : Organik Kimya Tezli Yüksek Lisans Programı
+URL    : https://fbe.yildiz.edu.tr/node/27360
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Biyomühendislik
+
+Genetik ve Biyomühendislik
+
+Kimya
+
+Kimya Mühendisliği
+
+Kimya Öğretmenliği
+
+Moleküler Biyoloji ve Genetik
+
+Alan Dışı Sayılacak Programlar
+
+Diğer Tüm Programlar
+
+Minimum ALES (Sayısal) Puanı
+
+55
+
+Minimum Yabancı Dil Puanı
+
+50
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+KIM5000 | Yüksek Lisans Tezi
+
+KIM5001 | Seminer
+
+KIM5003 | Uzmanlık Alan Dersi (Yüksek Lisans)
+
+KIM5004 | Araştırma Yöntemleri ve Bilimsel Etik
+
+KIM5004 | Araştırma Yöntemleri ve Bilimsel Etik
+
+KIM5214 | Özel Laboratuar Teknikleri
+
+KIM5420 | Ozon ve Kimyası
+
+KIM5501 | Heterohalkalı Organik Bileşikler Kimyası
+
+KIM5502 | Karbohidratlar
+
+KIM5503 | Organik Reaksiyon Mekanizması
+
+KIM5504 | Sentetik Organik Kimya ve Uygulamalari
+
+KIM5505 | Serbest Radikaller ve Karbanyonların Kimyası
+
+KIM5506 | Sıvı Kristaller
+
+KIM5507 | Spektroskopik Yöntemler
+
+KIM5508 | Spektroskopik Yöntemlerle Yapı Tayini
+
+KIM5509 | Stereokimya
+
+KIM5510 | Yeşil Kimya Ve Uygulamaları
+
+KIM5511 | Moleküler Makineler
+
+KIM5512 | İleri Organik Reaksiyon Dizaynı ve Retrosentetik Stratejiler
+
+KIM5690 | Moleküler Tanıma
+
+KIM5691 | Supramoleküler Kimya
+
+KIM5720 | İleri Organik Kimya
+
+KIM5760 | Organik Elektronik Malzemeler
+
+KIM5770 | Florokarbon Kimyası
+
+KIM5780 | İlaç Tasarımı ve Biyolojik Aktif Bileşikler
+
+KIM5830 | İleri Organik Kimya II
+
+KIM6103 | Sıvı kromotografisi
+
+KIM6406 | Yenilenebilir Kaynaklardan Polimerler
+
+KIM6501 | İleri Spektroskopi Teknikleri ve Uygulamaları
+
+KIM6502 | Organik Kimyada Özel İsimli Reaksiyonlar
+
+KIM6503 | Organik Sentezlerde Kullanılan Organometalik Reaktifler
+
+KIM6504 | Organik Sentezlerde Kullanılan Yardımcı Maddeler ve Aktiviteleri
+
+KIM6505 | Özel Organik Sentezler
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

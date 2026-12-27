@@ -1,16 +1,16 @@
 # Parçalama Raporu
 
-- Toplam parça: **565**
-- Parça uzunluğu (kelime): en az 8, ortanca 179, ortalama 164, en çok 392
+- Toplam parça: **951**
+- Parça uzunluğu (kelime): en az 8, ortanca 152, ortalama 148, en çok 457
 
 ## Türe göre
 
 | tür | parça | ortanca kelime |
 |---|---|---|
-| bilgi_belge | 195 | 232 |
-| duyuru | 153 | 206 |
-| mevzuat_belge | 114 | 121 |
-| bilgi_sayfa | 103 | 109 |
+| bilgi_sayfa | 415 | 116 |
+| bilgi_belge | 253 | 201 |
+| duyuru | 165 | 206 |
+| mevzuat_belge | 118 | 118 |
 
 ## Mevzuat belgelerinde bulunan maddeler (kontrol için)
 
@@ -43,8 +43,8 @@ NOTLAR:
 
 ## En uzun 5 parça
 
+- 457 kelime — Belge: 2026-2027 Bahar Doktora Kontenjan Listesi | Tür: Kılavuz/Belge | Bölüm: İnşaat Mühendisliği Anabilim Dalı
+- 398 kelime — Belge: 2026-2027 Bahar Doktora Kontenjan Listesi | Tür: Kılavuz/Belge | Bölüm: Kimya Anabilim Dalı
 - 392 kelime — Belge: Fen Bilimleri Enstitüsü Lisansüstü Programlar İletişim Bilgileri | Tür: Kılavuz/Belge
-- 368 kelime — Belge: 2026 2027 ek yerlestirme guz aday degerlendirme jurisi | Tür: Kılavuz/Belge
-- 349 kelime — Belge: Doktora kontenjan listesi | Tür: Kılavuz/Belge
+- 375 kelime — Belge: GRE – ALES Puan Dönüşüm Tablosu | Tür: Kılavuz/Belge | Bölüm: GRE eski sistem (610–800 puan)
 - 349 kelime — Belge: Fen Bilimleri Enstitüsü Lisansüstü Programlar İletişim Bilgileri | Tür: Kılavuz/Belge
-- 348 kelime — Belge: Tezli yuksek lisans kontenjan listesi | Tür: Kılavuz/Belge

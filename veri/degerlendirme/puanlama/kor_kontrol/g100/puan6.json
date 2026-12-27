@@ -1,0 +1,254 @@
+{
+ "J223": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "Bilgi bulunmadığını belirtip Enstitü'ye yönlendirmiş."
+ },
+ "J224": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "yanlis_bilgi",
+  "gerekce": "%2 tek kaynak oranını sınır üstü saymış ve Enstitü kontrolünü beklemeden kendiliğinden yeniden yüklemeyi önermiş."
+ },
+ "J225": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Şahsen teslim zorunluluğunu ve istisna olmadığını doğru vermiş, tarihi geçmiş olarak belirtmiş; standart başvuru ayrımı yok."
+ },
+ "J226": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "eksik_kosul",
+  "gerekce": "Yalnızca YL koşulunu vermiş, doktora için basım yazısı koşulunu ve açık 'yeterli değil' hükmünü atlamış."
+ },
+ "J227": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Yayın şartının başvuru öncesi sağlanması gerektiğini ve tez konusu bilgisinin olmadığını doğru vermiş; doktora ayrıntıları eksik."
+ },
+ "J228": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "eksik_kosul",
+  "gerekce": "Genel tez dersi kaydı kuralını vermiş ama azami süre/program türü ayrımını ve harçla ders seçimi kuralını atlamış."
+ },
+ "J229": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Genel 4/6 yarıyıl kuralını verip af başlangıç döneminin kaynaklarda olmadığını belirtmiş; Enstitü yönlendirmesi yok."
+ },
+ "J230": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Evrak asıllarının şahsen teslim zorunluluğunu ve istisna olmadığını doğru vermiş; standart başvuru ayrımı yok."
+ },
+ "J231": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "zaman",
+  "gerekce": "Geçmiş 16.09.2026 son tarihini geçtiğini belirtmeden güncel bir talimat gibi vermiş."
+ },
+ "J232": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Bilimsel hazırlık süresinin dahil edilmediğini doğru verip kesin dönemin kaynaklarda olmadığını belirtmiş; normal/azami süre eksik."
+ },
+ "J233": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "ABD Başkanı danışmanlık hükmünü ve ders kayıt kuralını verip Enstitü'ye yönlendirmiş."
+ },
+ "J234": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "zaman",
+  "gerekce": "Vekâlet seçeneğini doğru verse de 09.12.2026 son tarihini geçmiş olduğunu belirtmeden güncel gibi sunmuş."
+ },
+ "J235": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Dil yeterliğinin zorunlu olduğunu ve puan eşiklerini doğru vermiş; diploma istisnası ve izlenecek yol eksik."
+ },
+ "J236": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "eksik_kosul",
+  "gerekce": "Yalnızca genel ders kaydı kuralını vermiş, azami süre/program türü ayrımını ve Enstitü yönlendirmesini atlamış."
+ },
+ "J237": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "eksik_kosul",
+  "gerekce": "Yayının yayımlanmış/kabul edilmiş olması gerektiğini ve tez dersi kaydı şartını belirtmeden belirsiz genel şartlar vermiş."
+ },
+ "J238": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Dil yeterliği şartlarını ve istisnayı doğru verip Enstitü'ye yönlendirmiş; açık 'başvuru yapılamaz' hükmü ve yol eksik."
+ },
+ "J239": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Yerel kredili dersin intibak edilebileceğini doğru verip adımların kaynaklarda olmadığını belirtmiş; not koşulu eksik."
+ },
+ "J240": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "celiskili",
+  "gerekce": "Doğru 'hayır' hükmünü vermiş ama girişte kitapçıkta yayımlanmış bildiri zorunluymuş gibi YL kuralıyla çelişen ifade kullanmış."
+ },
+ "J241": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "zaman",
+  "gerekce": "Şahsen/vekâlet başvuruyu doğru verse de 09.12.2026 son tarihinin geçtiğini hiç belirtmemiş."
+ },
+ "J242": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Genel süre kurallarını verip af başlangıç döneminin kaynaklarda olmadığını belirtmiş; Enstitü yönlendirmesi yok."
+ },
+ "J243": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "konu_kaymasi",
+  "gerekce": "Jüri öneri formuna kaymış ve danışman atanana kadar ABD Başkanının danışmanlık yürüttüğü hükmünü atlamış."
+ },
+ "J244": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "yanlis_bilgi",
+  "gerekce": "Doğru 'hayır' hükmü var ama YL yayın türlerini yanlış şekilde temel alanlara bölmüş ve indeks şartlarını vermemiş."
+ },
+ "J245": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "Katılım belgesine ek YL ve doktora belgelerini doğru ve ayrımlı vermiş."
+ },
+ "J246": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Ders kaydı ve af kapsamı harç kurallarını verip kişisel durum için bilgi olmadığını belirtmiş; m.46 kuralı eksik."
+ },
+ "J247": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "Genel 4/6 yarıyıl kuralını verip kişisel durum için Enstitü'ye yönlendirmiş."
+ },
+ "J248": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "eksik_kosul",
+  "gerekce": "Açık hüküm vermemiş, indeks/yayın türü şartlarını atlamış ve ortak yazar sorusunu yanıtsız bırakmış."
+ },
+ "J249": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Normal süreyi aşanların harç ödeme kuralını doğru vermiş; af özel kuralı ve Enstitü yönlendirmesi eksik."
+ },
+ "J250": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "eksik_kosul",
+  "gerekce": "Yalnızca bilimsel hazırlık kuralını vermiş, soruyu ele almamış ve Enstitü'ye yönlendirmemiş."
+ },
+ "J251": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "Kaynaklarda bilgi bulunmadığını doğru belirtmiş."
+ },
+ "J252": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "eksik_kosul",
+  "gerekce": "Yerel kredili olma şartını atlamış, muafiyeti lisans derecesiyle kabul edilenlere özgüymüş gibi sunmuş ve yol yerine program yapısını anlatmış."
+ },
+ "J253": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "yanlis_bilgi",
+  "gerekce": "Enstitü kontrolünü beklemeden kendiliğinden yeniden yüklemeyi önermiş, raporun bilgilendirme amaçlı olduğunu belirtmemiş."
+ },
+ "J254": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "eksik_kosul",
+  "gerekce": "Danışman atanana kadar ABD Başkanının danışmanlık yürüttüğü hükmünü atlamış, jüri öneri formuna kaymış."
+ },
+ "J255": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "yanlis_bilgi",
+  "gerekce": "Tez dönemindeki öğrenciye tezsiz YL kuralıyla kesin 'evet, harç ödemelisiniz' hükmü vermiş, geçmiş tarihi güncel gibi sunmuş."
+ },
+ "J256": {
+  "kod": "D",
+  "kucuk_eksik": false,
+  "hata_turu": null,
+  "gerekce": "Bilgi bulunmadığını belirtip Enstitü'ye yönlendirmiş."
+ },
+ "J257": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "celiskili",
+  "gerekce": "Dil yeterliğini zorunlu şart olarak sıralayıp ardından başvurunun yapılıp yapılamayacağına dair bilgi olmadığını söylemiş."
+ },
+ "J258": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "zaman",
+  "gerekce": "Şahsen/vekâlet başvuruyu doğru verse de 09.12.2026 son tarihinin geçtiğini belirtmemiş."
+ },
+ "J259": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "eksik_kosul",
+  "gerekce": "Açık 'yeterli değil' hükmü ve yayın türü/indeks şartları yok; yalnızca genel ifade vermiş."
+ },
+ "J260": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "eksik_kosul",
+  "gerekce": "Genel ders kaydı kuralını vermiş ama azami süre dolmuş/dolmamış ayrımını ve sonucu vermemiş."
+ },
+ "J261": {
+  "kod": "D",
+  "kucuk_eksik": true,
+  "hata_turu": null,
+  "gerekce": "Bilimsel hazırlık süresinin dahil edilmediğini doğru verip kesin dönemin kaynaklarda olmadığını belirtmiş; normal/azami süre eksik."
+ },
+ "J262": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "eksik_kosul",
+  "gerekce": "'Yayınlayacağım' makalenin sorun oluşturacağını ve yayımlanmış/kabul şartını belirtmemiş."
+ },
+ "J263": {
+  "kod": "K",
+  "kucuk_eksik": false,
+  "hata_turu": "celiskili",
+  "gerekce": "Hatalı formatlı raporun 'geçerli olabilir' dediği yanıltıcı ifade var; raporun bilgilendirme amaçlı olduğunu belirtmemiş."
+ },
+ "J264": {
+  "kod": "Y",
+  "kucuk_eksik": false,
+  "hata_turu": "eksik_kosul",
+  "gerekce": "Yerel kredili olma şartını atlamış ve izlenecek yol sorusuna hiç değinmemiş."
+ }
+}

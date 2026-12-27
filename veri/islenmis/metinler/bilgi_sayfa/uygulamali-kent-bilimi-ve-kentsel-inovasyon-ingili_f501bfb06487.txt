@@ -1,0 +1,153 @@
+BAŞLIK : Uygulamalı Kent Bilimi ve Kentsel İnovasyon (İngilizce) Tezli Yüksek Lisans Programı
+URL    : https://fbe.yildiz.edu.tr/node/27558
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Antropoloji
+
+Arkeoloji
+
+Bilgisayar Mühendisliği
+
+Coğrafya
+
+Çevre Mühendisliği
+
+Ekonomi
+
+Elektrik Mühendisliği
+
+Elektrik ve Elektronik Mühendisliği
+
+Elektronik Mühendisliği
+
+Elektronik ve Haberleşme Mühendisliği
+
+Endüstri Mühendisliği
+
+Geomatik Mühendisliği
+
+Harita Mühendisliği
+
+Hukuk
+
+İktisat
+
+İnsan ve Toplum Bilimleri
+
+İnşaat Mühendisliği
+
+İstatistik
+
+İşletme
+
+Jeodezi ve Fotogrametri Mühendisliği
+
+Kamu Yönetimi
+
+Kamu Yönetimi ve Siyaset Bilimi
+
+Kentsel Tasarım
+
+Küresel Siyaset ve Uluslararası İlişkiler
+
+Makine Mühendisliği
+
+Mimarlık
+
+Peyzaj Mimarlığı
+
+Psikoloji
+
+Politika ve Ekonomi
+
+Siyaset Bilimi
+
+Siyaset Bilimi ve Kamu Yönetimi
+
+Siyaset Bilimi ve Uluslararası İlişkiler
+
+Sosyoloji
+
+Şehir ve Bölge Planlama
+
+Tüm Mühendislikler
+
+Uluslararası İlişkiler
+
+Yerel Yönetimler
+
+Alan Dışı Sayılacak Programlar
+
+Diğer Tüm Programlar
+
+Minimum ALES (Sayısal) Puanı
+
+65
+
+Minimum Yabancı Dil Puanı
+
+55
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+UKB5000 | Yüksek Lisans Tezi
+
+UKB5001 | Seminer
+
+UKB5003 | Uzmanlık Alan Dersi
+
+UKB5004 | Araştırma Yöntemleri ve Bilimsel Etik
+
+UKB5100 | Uygulamalı Kentsel Veri Bilimi
+
+UKB5110 | Veri Yönetişimi: Etik, Hukuk Ve Siyaset
+
+UKB5120 | Demokrasi ve Kent
+
+UKB5130 | Kentsel Bilişimin Temelleri
+
+UKB5140 | Kent Bilimi Laboratuvarı
+
+UKB5150 | Kamu Politikaları İçin Büyük Veri Analitiği
+
+UKB5160 | Blok Zinciri Ve Dağıtık Sistemler
+
+UKB5170 | Çeşitlilik ve Göç Yönetimi
+
+UKB5180 | Gayrimenkul Geliştirmede Yenilikçilik
+
+UKB5190 | Çok Düzeyli Göç Yönetişimi
+
+UKB5200 | İlişkisel Ekonomi
+
+UKB5210 | Kent Mekânsal Analizleri
+
+UKB5220 | Kentsel ve Bölgesel Ekonomik Gelişme Teorileri
+
+MIM5118 | İklim ve Tasarım Etkenleri
+
+MIM5131 | Yerleşim Tasarımında Fizik Etkenler
+
+SBP5507 | Çevre ve Doğal Kaynaklar Ekonomisi
+
+SBP5210 | Gayrimenkul Değerleme ve Arazi Yönetiminde Coğrafi Bilgi Bilimi
+
+SBP5403 | Kentsel Ulaşım Alanlarının Planlanması ve Tasarımı
+
+SBP6118 | Bilgi Çağında Planlama
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

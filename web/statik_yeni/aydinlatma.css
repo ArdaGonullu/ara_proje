@@ -1,0 +1,11 @@
+:root { color-scheme: light; }
+body { margin: 0; background: #F5F7F9; color: #1F2A33; font: 400 1rem/1.7 Inter, system-ui, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 40px 20px 64px; }
+h1 { font: 700 1.75rem/1.25 Poppins, Inter, sans-serif; color: #0B6B75; margin: 0 0 20px; }
+h2 { font-size: 1.0625rem; margin: 28px 0 6px; }
+p { margin: 0 0 10px; }
+ul { margin: 0 0 10px; padding-left: 22px; }
+li { margin: 4px 0; }
+.kutu { background: #fff; border: 1px solid #DCE3E8; border-radius: 12px; padding: 16px 20px; }
+.kutu p:last-child { margin: 0; }
+a { color: #0B6B75; }

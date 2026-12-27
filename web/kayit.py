@@ -3,11 +3,19 @@ web/kayit.py — soru, geri bildirim ve uzman değerlendirmesi kayıtları (SQLi
 
 Dosya: <KAPI_VERI_DIZINI>/kayitlar.sqlite3 (varsayılan ~/.fbe_kapi; proje klasörünün DIŞINDA, yalnızca sahibi okur).
 
-Kayıt kuralı (aydınlatma metni onaylanana kadar):
-  • ogrenci       → METİN YAZILMAZ (soru, cevap, yorum boş); yalnızca sayısal alanlar ve kaynak kimlikleri.
-  • uzman/yonetici → her şey yazılır, serbest metinler önce maskelenir (maskele()).
+Kayıt kuralı:
+  • uzman/yonetici → her şey yazılır (soru, cevap, değerlendirme, yorum).
+  • ogrenci        → sayısal alanlar her zaman; soru, cevap ve yorum METNİ yalnızca öğrenci kaydı açıksa. Açmak/kapatmak:
+                     bash web/ogrenci_kaydi.sh ac|kapat (🖥️ MAC) → <veri dizini>/OGRENCI_KAYDI_ACIK dosyası; kapıyı yeniden
+                     başlatmak gerekmez. Demo adresinde KAPI_OGRENCI_METNI=1 ile açıktır.
+  • Bütün metinler önce maskelenir (maskele()): e-posta, telefon, T.C. kimlik no, uzun sayı.
+
+Kayıtlar hiçbir yerde kendiliğinden SİLİNMEZ. Veritabanına yazılamayan kayıt yazilamayan_kayitlar.jsonl dosyasına düşer ve
+sonraki yazmada ya da kapı açılışında veritabanına alınır. Günlük yedek: web/gunluk_bakim.py (bekçi çalıştırır).
 """
 import json
+import logging
+import os
 import re
 import sqlite3
 import threading
@@ -17,7 +25,15 @@ from datetime import datetime
 import erisim
 
 DOSYA = erisim.VERI / "kayitlar.sqlite3"
-METIN_YAZILAN_ROLLER = {"uzman", "yonetici"}
+YEDEK_DOSYA = erisim.VERI / "yazilamayan_kayitlar.jsonl"
+OGRENCI_ANAHTARI = erisim.VERI / "OGRENCI_KAYDI_ACIK"
+LOG = logging.getLogger("kapi")
+
+
+def metin_yazilir(rol):
+    """Bu rolün soru/cevap/yorum metinleri kaydediliyor mu? (her kayıtta bakılır; yeniden başlatma gerekmez)"""
+    return rol in ("uzman", "yonetici") or os.environ.get("KAPI_OGRENCI_METNI") == "1" or OGRENCI_ANAHTARI.exists()
+
 
 SEMA = """
 CREATE TABLE IF NOT EXISTS sorular (
@@ -27,7 +43,9 @@ CREATE TABLE IF NOT EXISTS sorular (
   hata TEXT, kuyruk_bekleme REAL, toplam_sure REAL, sure REAL, ilk_token REAL, ilk_metin REAL,
   girdi_token INTEGER, cikti_token INTEGER, en_iyi_rr REAL, esik REAL,
   model TEXT, talimat_surumu TEXT, ayar_parmak_izi TEXT, ayarlar TEXT, kaynaklar TEXT, atiflar TEXT,
-  sahne TEXT   -- sahne arkası özeti (adaylar, puanlar, kararlar, süreler); METİN İÇERMEZ (sahne_ozeti())
+  sahne TEXT,  -- sahne arkası özeti (adaylar, puanlar, kararlar, süreler); METİN İÇERMEZ (sahne_ozeti())
+  suzgec TEXT,     -- talimat süzgeci devreye girdiyse: soru | cikti
+  ayrildi INTEGER  -- kullanıcı cevap bitmeden sayfadan ayrıldı (cevap yine de tamamlanıp kaydedilir)
 );
 CREATE TABLE IF NOT EXISTS geri_bildirim (
   id INTEGER PRIMARY KEY AUTOINCREMENT, soru_id TEXT NOT NULL REFERENCES sorular(id), zaman TEXT NOT NULL,
@@ -88,13 +106,61 @@ class Kayitci:
             b.executescript(SEMA)
             # Eski veritabanına sonradan eklenen sütunlar (veri kaybı olmadan)
             var = {r[1] for r in b.execute("PRAGMA table_info(sorular)")}
-            if "sahne" not in var:
-                b.execute("ALTER TABLE sorular ADD COLUMN sahne TEXT")
+            for ad, tur in (("sahne", "TEXT"), ("suzgec", "TEXT"), ("ayrildi", "INTEGER")):
+                if ad not in var:
+                    b.execute(f"ALTER TABLE sorular ADD COLUMN {ad} {tur}")
         if yeni:
             dosya.chmod(0o600)
+        self.yedekten_al()
+
+    # -- yazma güvencesi --
+    def _yaz(self, sql, veri):
+        """Yazar; olmazsa bir kez daha dener, yine olmazsa kaydı yedek dosyaya ekler. Döndürür: "tamam" | "yedek"."""
+        hata = None
+        for _ in range(2):
+            try:
+                with self._kilit, self._baglan() as b:
+                    b.execute(sql, veri)
+                self.yedekten_al()
+                return "tamam"
+            except sqlite3.IntegrityError:
+                raise                                   # veri hatası: yeniden denemek işe yaramaz
+            except sqlite3.Error as e:
+                hata = e
+        with self._kilit:
+            fd = os.open(YEDEK_DOSYA, os.O_WRONLY | os.O_CREAT | os.O_APPEND, 0o600)
+            with os.fdopen(fd, "a", encoding="utf-8") as f:
+                f.write(json.dumps({"sql": sql, "veri": veri}, ensure_ascii=False) + "\n")
+                f.flush()
+                os.fsync(f.fileno())
+        LOG.error(f"KAYIT UYARISI: veritabanına yazılamadı ({type(hata).__name__}: {hata}); kayıt {YEDEK_DOSYA.name} dosyasına alındı")
+        return "yedek"
+
+    def yedekten_al(self):
+        """Yedek dosyada bekleyen kayıt varsa veritabanına alır (tekrar alınırsa çift kayıt oluşmaz)."""
+        if not YEDEK_DOSYA.exists():
+            return 0
+        try:
+            with self._kilit:
+                satirlar = [json.loads(x) for x in YEDEK_DOSYA.read_text(encoding="utf-8").splitlines() if x.strip()]
+                sorunlu = []
+                with self._baglan() as b:
+                    for s in satirlar:
+                        try:
+                            b.execute(s["sql"].replace("INSERT INTO sorular", "INSERT OR IGNORE INTO sorular", 1), s["veri"])
+                        except sqlite3.IntegrityError:      # tek bozuk satır ötekileri engellemesin
+                            sorunlu.append(s)
+                if sorunlu:
+                    LOG.error(f"KAYIT UYARISI: {len(sorunlu)} kayıt veritabanına alınamadı; alinan_kayitlar-*.jsonl içinde duruyor")
+                YEDEK_DOSYA.rename(YEDEK_DOSYA.with_name(f"alinan_kayitlar-{datetime.now():%Y%m%d-%H%M%S}.jsonl"))
+            LOG.info(f"yedek dosyadaki {len(satirlar)} kayıt veritabanına alındı")
+            return len(satirlar)
+        except (sqlite3.Error, OSError, ValueError) as e:
+            LOG.error(f"KAYIT UYARISI: yedek dosya veritabanına alınamadı ({type(e).__name__}: {e})")
+            return 0
 
     def _baglan(self):
-        b = sqlite3.connect(self.dosya, timeout=10)
+        b = sqlite3.connect(self.dosya, timeout=4)
         b.execute("PRAGMA journal_mode=WAL")
         b.execute("PRAGMA foreign_keys=ON")
         return b
@@ -104,9 +170,9 @@ class Kayitci:
         return uuid.uuid4().hex[:16]
 
     def soru_yaz(self, kid, oturum, soru, kaynaklar, bitti, hata=None, kuyruk_bekleme=None, toplam_sure=None,
-                 kaynak_turu="serbest", test_id=None, sahne=None):
+                 kaynak_turu="serbest", test_id=None, sahne=None, ayrildi=False):
         """Motorun HAM olaylarından bir soru kaydı yazar. kaynaklar/bitti motordan geldiği gibi (süzülmemiş)."""
-        metin_yaz = oturum["rol"] in METIN_YAZILAN_ROLLER
+        metin_yaz = metin_yazilir(oturum["rol"])
         b = bitti or {}
         atiflar = set(b.get("atiflar") or [])
         kaynak_ozet = [{"n": k.get("n"), "chunk_id": k.get("chunk_id"), "doc_id": k.get("doc_id"),
@@ -130,11 +196,11 @@ class Kayitci:
             "kaynaklar": json.dumps(kaynak_ozet, ensure_ascii=False),
             "atiflar": json.dumps(sorted(atiflar)),
             "sahne": json.dumps(sahne_ozeti(sahne, metin_yaz), ensure_ascii=False) if sahne else None,
+            "suzgec": b.get("suzgec"), "ayrildi": _int(ayrildi),
         }
         alanlar = ", ".join(satir)
         yerler = ", ".join(":" + a for a in satir)
-        with self._kilit, self._baglan() as bag:
-            bag.execute(f"INSERT INTO sorular ({alanlar}) VALUES ({yerler})", satir)
+        return self._yaz(f"INSERT INTO sorular ({alanlar}) VALUES ({yerler})", satir)
 
     def soru_sahibi_mi(self, soru_id, kod_id):
         with self._baglan() as b:
@@ -143,12 +209,11 @@ class Kayitci:
 
     def geri_bildirim_yaz(self, soru_id, oturum, puan, yorum=None):
         """Aynı kişi aynı cevaba tekrar oy verirse son oyu geçerli olur."""
-        yorum = maskele(yorum.strip())[:1000] if (yorum and oturum["rol"] in METIN_YAZILAN_ROLLER) else None
-        with self._kilit, self._baglan() as b:
-            b.execute("""INSERT INTO geri_bildirim (soru_id, zaman, kod_id, puan, yorum) VALUES (?,?,?,?,?)
-                         ON CONFLICT(soru_id, kod_id) DO UPDATE SET zaman=excluded.zaman, puan=excluded.puan,
-                         yorum=COALESCE(excluded.yorum, geri_bildirim.yorum)""",
-                      (soru_id, datetime.now().isoformat(timespec="seconds"), oturum["kid"], int(puan), yorum))
+        yorum = maskele(yorum.strip())[:1000] if (yorum and metin_yazilir(oturum["rol"])) else None
+        return self._yaz("""INSERT INTO geri_bildirim (soru_id, zaman, kod_id, puan, yorum) VALUES (?,?,?,?,?)
+                            ON CONFLICT(soru_id, kod_id) DO UPDATE SET zaman=excluded.zaman, puan=excluded.puan,
+                            yorum=COALESCE(excluded.yorum, geri_bildirim.yorum)""",
+                         (soru_id, datetime.now().isoformat(timespec="seconds"), oturum["kid"], int(puan), yorum))
 
 
 def _int(x):
@@ -179,7 +244,8 @@ def _degerlendirme_kaydet(self, soru_id, oturum, v):
     if kod not in KODLAR:
         raise DegerlendirmeHatasi("Cevap kodu seçilmedi.")
     kucuk = bool(v.get("kucuk_eksik")) if kod == "D" else False
-    with self._kilit, self._baglan() as bag:
+    self.yedekten_al()                                  # sorunun kaydı yedek dosyada bekliyor olabilir
+    with self._baglan() as bag:
         s = _soru_kaydi(bag, soru_id)
         if not s or s["kod_id"] != oturum["kid"]:
             raise DegerlendirmeHatasi("Bu cevap bulunamadı.")
@@ -199,7 +265,7 @@ def _degerlendirme_kaydet(self, soru_id, oturum, v):
             dogru_parca_id = n_parca[int(dp)]
         dogrusu = maskele(str(v.get("dogrusu") or "").strip()[:3000]) or None
         notlar = maskele(str(v.get("notlar") or "").strip()[:2000]) or None
-        bag.execute("""INSERT INTO degerlendirme (soru_id, zaman, kod_id, kod, kucuk_eksik, kaynak_dogru,
+    self._yaz("""INSERT INTO degerlendirme (soru_id, zaman, kod_id, kod, kucuk_eksik, kaynak_dogru,
                          dogru_parca_id, dogru_kaynak_yok, dogrusu, notlar) VALUES (?,?,?,?,?,?,?,?,?,?)
                        ON CONFLICT(soru_id, kod_id) DO UPDATE SET zaman=excluded.zaman, kod=excluded.kod,
                          kucuk_eksik=excluded.kucuk_eksik, kaynak_dogru=excluded.kaynak_dogru,
@@ -207,7 +273,7 @@ def _degerlendirme_kaydet(self, soru_id, oturum, v):
                          dogrusu=excluded.dogrusu, notlar=excluded.notlar""",
                     (soru_id, datetime.now().isoformat(timespec="seconds"), oturum["kid"], kod, int(kucuk),
                      json.dumps(kaynak_dogru, ensure_ascii=False), dogru_parca_id, dogru_yok, dogrusu, notlar))
-        return bag.execute("SELECT COUNT(*) FROM degerlendirme WHERE kod_id=?", (oturum["kid"],)).fetchone()[0]
+    return self.ilerleme(oturum["kid"])[0]
 
 
 def _ilerleme(self, kod_id):

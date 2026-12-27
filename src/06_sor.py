@@ -16,8 +16,9 @@ import random
 import re
 import sys
 import time
-from datetime import datetime
+from datetime import date, datetime
 
+from alan_notu import alan_notlari
 from ortak import VERI, ayarlari_yukle, log_kur
 from rag_ortak import BaglantiHatasi, Indeks, ModelIstemcisi, indeks_ayarla
 
@@ -85,6 +86,11 @@ SISTEM_TALIMATI_V1KT = SISTEM_TALIMATI_V1K.replace(
     """11. Duyurudan bilgi verirken duyurunun tarihini yaz (ör. "26.09.2026 tarihli duyuruya göre"); bu bilgiler o döneme aittir. Bugünün tarihinden önceki bir tarihi geçmiş olarak an ("... tarihinde yapıldı", "son başvuru ... idi"); geçmiş bir tarihi gelecek ya da güncel bir tarihmiş gibi verme. Aynı konuda farklı dönemlere ait bilgiler varsa en güncelini ver.""")
 assert SISTEM_TALIMATI_V1K != SISTEM_TALIMATI and "{bugun}" in SISTEM_TALIMATI_V1KT and "geçmiş olarak an" in SISTEM_TALIMATI_V1KT
 
+# 22.12: v1ktg = v1kt + gelecek tarih kuralı. v1kt yalnızca GEÇMİŞ tarih için örnek veriyordu; ince ayarlı model (k25)
+# henüz gelmemiş tarihleri de "başlamıştır" diye anlatıyordu.
+_GECMIS = "geçmiş bir tarihi gelecek ya da güncel bir tarihmiş gibi verme."
+assert SISTEM_TALIMATI_V1KT.count(_GECMIS) == 1
+SISTEM_TALIMATI_V1KTG = SISTEM_TALIMATI_V1KT.replace(_GECMIS, _GECMIS + """ Bugünün tarihinden sonraki bir tarihi gelecek olarak an ("... tarihinde başlayacak", "... tarihine kadar yapılabilir"); henüz gelmemiş bir tarihi olmuş gibi verme.""")
 # D34-I: v1kt ile aynı, yalnızca kelime sınırı 170 → 110 (hız: cevap yazma süresi çıktı uzunluğuyla orantılı)
 SISTEM_TALIMATI_V1KT_KISA = SISTEM_TALIMATI_V1KT.replace("en fazla 6 madde ya da 170 kelime", "en fazla 5 madde ya da 110 kelime")
 assert SISTEM_TALIMATI_V1KT_KISA != SISTEM_TALIMATI_V1KT
@@ -113,7 +119,7 @@ def sistem_talimati(surum="v1", tarih=None):
     if surum == "v1":
         return SISTEM_TALIMATI
     sablon = {"v2": SISTEM_TALIMATI_V2, "v3": SISTEM_TALIMATI_V3, "v1k": SISTEM_TALIMATI_V1K,
-              "v1kt": SISTEM_TALIMATI_V1KT, "v1kt_kisa": SISTEM_TALIMATI_V1KT_KISA,
+              "v1kt": SISTEM_TALIMATI_V1KT, "v1ktg": SISTEM_TALIMATI_V1KTG, "v1kt_kisa": SISTEM_TALIMATI_V1KT_KISA,
               "v1kt_sade": SISTEM_TALIMATI_V1KT_SADE}.get(surum)
     if sablon is None:
         raise ValueError(f"Bilinmeyen talimat sürümü: {surum} (v1 | v1k | v1kt | v1kt_kisa | v1kt_sade | v2 | v3)")
@@ -134,6 +140,18 @@ def ret_kalibini_temizle(cevap):
     if temiz != cevap.strip() and len(temiz) >= 15:
         return temiz, True
     return cevap, False
+
+
+def tekrari_temizle(cevap):
+    """Aynı satırı yineleyen cevaplarda (modelin takılması) yalnızca ilk geçeni bırakır; [n] atıfları karşılaştırmaya girmez.
+    Kısa satırlara ve boş satırlara dokunmaz. Döndürür: (metin, silinen_satır)."""
+    gorulen, S, silinen = set(), [], 0
+    for satir in cevap.split("\n"):
+        k = re.sub(r"\s*\[[\d,\s]+\]", "", satir).strip(" *-•.").lower()
+        if len(k) > 25 and k in gorulen:
+            silinen += 1; continue
+        gorulen.add(k); S.append(satir)
+    return ("\n".join(S).strip(), silinen) if silinen else (cevap, 0)
 
 
 # D33: örnekli talimat (few-shot). Örnekler bilerek Enstitü dışı, uydurma bir kurumdan seçildi: model cevap
@@ -215,6 +233,74 @@ def tarihleri_bul(metin):
     return sorted(bul)
 
 
+# 22.12: ince ayarlı model (k25) henüz gelmemiş tarihleri de "başlamıştır" diye anlatıyordu; tarih etiketi ve talimat kuralı
+# (v1ktg) çözmedi → cevabın sonunda kuralla düzeltilir. 2.923 eski cevapta 23 cevabı değiştirdi.
+# Geçmiş zaman → gelecek zaman. Yalnızca takvim fiilleri; "yayımlandı", "kabul edildi" gibi fiillere bilerek dokunulmaz.
+_FIIL = {"başla": "başlayacak", "bit": "bitecek", "sona er": "sona erecek", "yapıl": "yapılacak", "tamamlan": "tamamlanacak",
+         "alın": "alınacak", "ilan edil": "ilan edilecek", "gerçekleştiril": "gerçekleştirilecek", "gerçekleş": "gerçekleşecek", "devam et": "devam edecek"}
+_GECMIS_FIIL = re.compile(r"\b(sona er|devam et|ilan edil|gerçekleştiril|gerçekleş|tamamlan|başla|yapıl|alın|bit)(m[ıiuü]ş(?P<tir>t[ıiuü]r)?|[dt][ıiuü])\b")
+_IDI = re.compile(r"\b(arasında|günü|tarihi|tarihinde)(ydı|ydi|ydü)\b")
+_YALNIZ_IDI = re.compile(r"(?<=[\d)]) idi\b")
+_IDI_YENI = {"arasında": "arasındadır", "günü": "günüdür", "tarihi": "tarihidir", "tarihinde": "tarihindedir"}
+_TARIH = re.compile(rf"\b(\d{{1,2}})[./](\d{{1,2}})[./](20\d\d)\b|\b(\d{{1,2}})\s+({_AY})\s+(20\d\d)\b", re.I)
+
+
+def _tarih(m):
+    try:
+        if m.group(1): return date(int(m.group(3)), int(m.group(2)), int(m.group(1)))
+        return date(int(m.group(6)), TR_AYLAR[m.group(5).replace("İ", "i").replace("I", "ı").lower()], int(m.group(4)))
+    except (ValueError, KeyError): return None
+
+
+_BASLANGIC = re.compile(rf"(?:(\d{{1,2}})[./](\d{{1,2}})[./](20\d\d)|(\d{{1,2}})(?:\s+({_AY}))?(?:\s+(20\d\d))?(?:\s+[A-ZÇŞ][a-zçşıöüğ]+)?)\s*[-–]\s*$", re.I)
+
+
+def _aralik_basi(metin, son):
+    """'14 Aralık–10 Ocak 2027' gibi bir aralığın başlangıcı (son = bitiş tarihi); aralık değilse None."""
+    m = _BASLANGIC.search(metin)
+    if not m: return None
+    try:
+        if m.group(1): return date(int(m.group(3)), int(m.group(2)), int(m.group(1)))
+        ay = TR_AYLAR[m.group(5).replace("İ", "i").replace("I", "ı").lower()] if m.group(5) else son.month
+        return date(int(m.group(6)) if m.group(6) else son.year - (1 if ay > son.month else 0), ay, int(m.group(4)))
+    except (ValueError, KeyError): return None
+
+
+def gelecek_zamani_duzelt(cevap, bugun):
+    """Henüz gelmemiş bir tarihi geçmiş zamanla anlatan fiilleri düzeltir: '1 Şubat 2027 günü başlamıştır' →
+    '... başlayacaktır'. Fiilin, AYNI cümlede kendinden önce gelen en yakın tarihi bugünden sonraysa uygulanır; cümlede
+    önce tarih yoksa ve cümle ':' ile bitiyorsa, altındaki bütün tarihler gelecekteyse uygulanır. Bugün bir aralığın içindeyse
+    ('28 Eylül – 26 Aralık') "başladı" doğrudur ve kalır, "yapıldı" → "yapılıyor" olur. Döndürür: (metin, kaç)."""
+    say = 0
+    parcalar = re.split(r"(?<=[.!?;:])(?=\s)|(?=\n)", cevap)            # cümle/satır; ayraçlar metinde kalır
+    for i, p in enumerate(parcalar):
+        T = [(m.end(), t, _aralik_basi(p[:m.start()], t)) for m in _TARIH.finditer(p) if (t := _tarih(m))]
+        sonra = [t for m in _TARIH.finditer("".join(parcalar[i + 1:])) if (t := _tarih(m))] if not T and p.rstrip().endswith(":") else []
+        baslik = bool(sonra) and min(sonra) > bugun
+        def gelecekte(yer):
+            once = [(t, b) for e, t, b in T if e <= yer]
+            if not once: return "gelecek" if baslik else ""
+            t, b = once[-1]
+            return "" if t < bugun else "suruyor" if b and b <= bugun else "gelecek" if t > bugun else ""
+        def fiil(m):
+            nonlocal say
+            k, f = gelecekte(m.start()), m.group(1)
+            if not k or (k == "suruyor" and f == "başla"): return m.group(0)
+            say += 1
+            if k == "suruyor" and f in ("yapıl", "alın"): return f + ("maktadır" if m.group("tir") else "ıyor")
+            return _FIIL[f] + ("tır" if m.group("tir") and _FIIL[m.group(1)].endswith("cak") else "tir" if m.group("tir") else "")
+        def idi(m):
+            nonlocal say
+            if not gelecekte(m.start()): return m.group(0)
+            say += 1; return _IDI_YENI[m.group(1)]
+        def yalniz_idi(m):                                                # "son başvuru 20 Ocak 2027 idi"
+            nonlocal say
+            if not gelecekte(m.start()): return m.group(0)
+            say += 1; return " olarak belirlenmiştir"
+        parcalar[i] = _YALNIZ_IDI.sub(yalniz_idi, _IDI.sub(idi, _GECMIS_FIIL.sub(fiil, p)))
+    return "".join(parcalar), say
+
+
 def tarih_etiketi(metin, bugun=None):
     b = (bugun or datetime.now()).date()
     ts = tarihleri_bul(metin)
@@ -226,12 +312,13 @@ def tarih_etiketi(metin, bugun=None):
     return f"\n(Tarih kontrolü, bugün {b.strftime('%d.%m.%Y')} — " + "; ".join(parca) + ")"
 
 
-def baglam_olustur(sonuclar, tarih_notlu=False, tarih_etiketli=False):
+def baglam_olustur(sonuclar, tarih_notlu=False, tarih_etiketli=False, notlar=None):
     bloklar = []
     for i, (_, p) in enumerate(sonuclar, 1):
         not_ = tarih_notu(p["yayin_tarihi"]) if tarih_notlu and p.get("yayin_tarihi") else ""
         etiket = tarih_etiketi(p["metin"]) if tarih_etiketli and p.get("kaynak_turu") != "mevzuat_belge" else ""
-        bloklar.append(f"[{i}] {p['baglam_basligi']}{not_}{etiket}\n{p['metin']}")
+        alan = (notlar or {}).get(p["chunk_id"], "")          # alan_notu.py: sorudaki bölüm alan içi mi dışı mı (24.12)
+        bloklar.append(f"[{i}] {p['baglam_basligi']}{not_}{etiket}\n" + (alan + "\n" if alan else "") + p["metin"])
     return "\n\n".join(bloklar)
 
 
@@ -318,7 +405,8 @@ def cevapla(soru, istemci, indeks, ayarlar, model, yazdir=True, parca_sayisi=Non
     cekince = ce is not None and en_iyi_rr is not None and en_iyi_rr < float(ce)
     uyari = ("\n\nDİKKAT: Bulunan kaynaklar bu soruyla yalnızca kısmen ilgili olabilir. Yalnızca kaynakta açıkça "
              "yazanı söyle; sorunun cevabı kaynakta yoksa bunu kısaca belirt.") if cekince else ""
-    baglam = baglam_olustur(sonuclar, bool(r.get("tarih_notu")), bool(r.get("tarih_etiketi")))
+    ek = {"notlar": alan_notlari(soru, sonuclar, indeks)} if r.get("alan_notu") else {}
+    baglam = baglam_olustur(sonuclar, bool(r.get("tarih_notu")), bool(r.get("tarih_etiketi")), **ek)
     mesajlar = [{"role": "system", "content": talimat},
                 {"role": "user", "content": f"KAYNAKLAR:\n\n{baglam}{uyari}\n\nSORU: {soru}"}]
     if yazdir:
@@ -354,6 +442,10 @@ def cevapla(soru, istemci, indeks, ayarlar, model, yazdir=True, parca_sayisi=Non
     cevap, temizlendi = "".join(parcalar).strip(), False
     if r.get("ret_kalibi_temizle", True):
         cevap, temizlendi = ret_kalibini_temizle(cevap)
+    if r.get("tekrar_temizle"):
+        cevap, _ = tekrari_temizle(cevap)
+    if r.get("gelecek_zaman_duzelt"):
+        cevap, _ = gelecek_zamani_duzelt(cevap, datetime.now().date())
     return {"cevap": cevap, "ret_kalibi_temizlendi": temizlendi, "kaynaklar": kaynaklar, "sure": sure,
             "ilk_token": ilk_token, "kapsam_disi": False, "yeniden_yazma": yeniden, "cekince": cekince,
             "komsu_eklenen": komsu, "en_iyi_skor": en_iyi, "en_iyi_rr": en_iyi_rr, "kullanim": kullanim}

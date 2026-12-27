@@ -1,0 +1,155 @@
+BAŞLIK : İstatistik Tezli Yüksek Lisans Programı
+URL    : https://fbe.yildiz.edu.tr/node/27330
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Bilgisayar Mühendisliği
+
+Endüstri Mühendisliği
+
+İstatistik
+
+Matematik Mühendisliği
+
+Alan Dışı Sayılacak Programlar
+
+Diğer Tüm Programlar
+
+Minimum ALES (Sayısal) Puanı
+
+55
+
+Minimum Yabancı Dil Puanı
+
+50
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+IST5000 | Yüksek Lisans Tezi
+
+IST5001 | Seminer
+
+IST5003 | Uzmanlık Alan Dersi (Yüksek Lisans)
+
+IST5004 | Araştırma Yöntemleri ve Bilimsel Etik
+
+IST5101 | Bayesçi Veri Analizi
+
+IST5102 | Bekleme Hattı Problemleri
+
+IST5103 | Biyoistatistik Uygulamaları
+
+IST5104 | Çok Aşamalı İstatistiksel Modeller
+
+IST5105 | Çok Değişkenli İstatistik Analiz
+
+IST5106 | Çok Değişkenli İstatistik Yöntemler
+
+IST5107 | Ekonometrik Modeller ve İstatistik Aletler
+
+IST5108 | Hayatta Kalım ve Olaylar Tarihçesi Analizi
+
+IST5109 | İleri Aktüerya Teknikleri
+
+IST5110 | İleri Regresyon Analizi
+
+IST5111 | İstatistiksel Geçerlilik ve Güvenirlik
+
+IST5112 | İstatistiksel Programlama
+
+IST5113 | İstatistikte Bilgisayar Uygulamaları
+
+IST5114 | İstatistikte Matematiksel Yöntemler
+
+IST5115 | Lineer Olmayan Programlama
+
+IST5116 | Oyunlar ve Karar Verme
+
+IST5117 | Pazarlama Araştırmalarında İleri Teknikler
+
+IST5118 | Uygulamalı Zaman Serileri
+
+IST5119 | Veri Zarflama Analizi ve Uygulamaları
+
+IST5120 | Yapay Zeka
+
+IST5121 | Panel Veri Modelleri
+
+IST5122 | Portföy Optimizasyonu
+
+IST5123 | Uygulamalı Regresyon Yöntemleri
+
+IST5124 | Parametrik Olmayan İstatistik Yöntemler
+
+IST5125 | Sosyal Ağ Analizi
+
+IST5126 | Log-Doğrusal Modeller
+
+IST5127 | Çoklu Sensor Veri Füzyon Analizi
+
+IST5128 | Veri Düzenleme ve Görselleştirme
+
+IST5129 | Dayanıklı İstatistik
+
+IST6101 | Bulanık Olasılık
+
+IST6102 | Cevap Yüzeyi Metodolojisi
+
+IST6103 | Dinamik istatistik
+
+IST6104 | Finansta İstatistik Yöntemler
+
+IST6105 | İleri Aktüerya Matematiği
+
+IST6106 | İleri Çok Değişkenli İstatistik Yöntemler
+
+IST6107 | İstatistik Teorisine Giriş
+
+IST6108 | İstatistiksel Modelleme için Simulasyon
+
+IST6109 | İstatistiksel Veri Madenciliği
+
+IST6110 | İstatistikte İleri Matematiksel Yöntemler
+
+IST6111 | İstatistikte Monte Carlo Uygulamaları
+
+IST6112 | İstatistikte Yapısal Eşitlik Modelleri
+
+IST6113 | Kategorik Veri Analizi
+
+IST6114 | Risk Analizi
+
+IST6115 | Uygulamalı Genelleştirilmiş Doğrusal Modeller I
+
+IST6116 | Uygulamalı Genelleştirilmiş Doğrusal Modeller II
+
+IST6117 | Yapay Zeka Uygulamaları
+
+IST6118 | Kapula Teorisi ve Finansal Uygulamaları
+
+IST6119 | Boylamsal Veri Analizi
+
+IST6120 | Alternatif Regresyon Yöntemleri
+
+IST6121 | Bilgisayar Destekli Çıkarsama Yöntemleri
+
+IST6122 | Bayesçi Ağlara Giriş
+
+IST6123 | Seyrek İstatistiksel Modelleme
+
+IST6124 | Web Tabanlı İstatistik Uygulamaları Geliştirme
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları

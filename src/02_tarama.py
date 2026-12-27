@@ -19,7 +19,8 @@
 
 Kayıt türleri:
   mevzuat_sayfa, mevzuat_belge, bilgi_sayfa, bilgi_belge, duyuru
-Kişisel veri koruması: .xlsx/.xls/.csv uzantılı dosyalar hiçbir koşulda indirilmez.
+Kişisel veri koruması: .xlsx/.xls/.csv uzantılı dosyalar indirilmez (tek istisna: config.yaml'daki
+secili_belgeler listesine elle yazılan ders müfredatı).
 """
 import argparse
 import csv
@@ -212,6 +213,27 @@ def plan_olustur(ayarlar, logger):
                     ekle(u, "bilgi_sayfa", "site_haritasi")
         else:
             logger.warning("Site haritası okunamadı; yalnızca menü kullanılacak.")
+        # Program sayfaları: menüde ve site haritasında yok, yalnızca liste sayfalarının içinden bağlantılı
+        for yol in kap.k["bilgi_sayfalari"].get("program_listeleri") or []:
+            liste = url_normallestir(yol, kap.taban)
+            y = oturum.get(liste)
+            if y is None or y.status_code != 200:
+                logger.error(f"Program listesi okunamadı: {liste}")
+                continue
+            bulunan = {}
+            for metin, u in blok_linkleri(y.text, y.url):
+                if site_ici_mi(u, ayarlar) and NODE_YOLU.match(urlparse(u).path):
+                    bulunan.setdefault(u, metin)
+            for u, metin in bulunan.items():
+                ekle(u, "bilgi_sayfa", "program_listesi", liste_sayfasi=liste, liste_metni=metin)
+            logger.info(f"   {urlparse(liste).path}: {len(bulunan)} program sayfası")
+        for yol in kap.k["bilgi_sayfalari"].get("ek_sayfalar") or []:
+            ekle(url_normallestir(yol, kap.taban), "bilgi_sayfa", "program_listesi", liste_metni="(elle eklendi)")
+
+    # ---------- Elle seçilen belgeler (SKS ücretleri, ÖSYM / YÖK belgeleri, müfredat) ----------
+    for b in kap.k.get("secili_belgeler") or []:
+        ekle(url_normallestir(b["url"]), "bilgi_belge", "secili_belge", kaynak_sayfa=b.get("kaynak_sayfa"),
+             baglanti_metni=b["baslik"])
 
     # ---------- Duyurular ----------
     if kap.k["duyurular"]["aktif"]:

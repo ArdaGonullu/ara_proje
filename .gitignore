@@ -10,8 +10,6 @@ __pycache__/
 
 # --- Yedekler ve geçici çıktılar ---
 yedek/
-loglar/
-ilk.txt
 
 # --- Ham indirilen belgeler (tarama betiğiyle yeniden iner; telif Enstitü'nün) ---
 veri/ham/belgeler/
@@ -31,13 +29,8 @@ config.yerel.yaml
 
 # --- Web demo dışa aktarımları (maskelenmiş memur metinleri; asla repoya girmez) ---
 veri/web_disa_aktarim/
+veri/web_kayitlari/
 
 # --- Enstitü yazışma verisi (öğrenci mesajları; repoya asla girmez) ---
 veri/gercek/
 *GelenMesajListesi*
-veri/ft/f2/*.jsonl
-
-veri/ft/f2/*.xlsx
-veri/degerlendirme/cevaplar/*g100*
-veri/degerlendirme/puanlama/kor_kontrol/g100/
-veri/degerlendirme/puanlama/kor_kontrol/final_g100/

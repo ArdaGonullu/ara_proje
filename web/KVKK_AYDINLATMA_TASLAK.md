@@ -1,5 +1,8 @@
 # KVKK aydınlatma metni — TASLAK
 
+> **23.12.2026:** Bu eski taslaktır (öğrenci metni kaydedilmiyordu). Güncel metin: `web/statik_yeni/aydinlatma.html`; boş bilgiler
+> `web/aydinlatma_bilgi.json` dosyasına yazılınca sayfa kendiliğinden yayına girer.
+
 > **Durum:** Taslak, onaylanmadı. Metin sitenin **bugün gerçekte** neyi kaydettiğine göre yazıldı (10.12.2026,
 > `web/kayit.py`, `web/kapi.py`). `[köşeli parantez]` içindeki yerler danışman / Enstitü / YTÜ KVKK birimi
 > tarafından karar verilecek. Hazırlayan hukukçu değildir; yayımlamadan önce YTÜ'nün KVKK birimine

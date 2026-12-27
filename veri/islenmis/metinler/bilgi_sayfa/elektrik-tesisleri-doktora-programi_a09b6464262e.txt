@@ -1,0 +1,153 @@
+BAŞLIK : Elektrik Tesisleri Doktora Programı
+URL    : https://fbe.yildiz.edu.tr/node/27204
+TÜR    : bilgi_sayfa
+RAG    : uygun
+UYARI  : -
+================================================================================
+## 1. Başvuru Koşulları
+
+Alan İçi Sayılacak Programlar
+
+Aviyonik Mühendisliği
+
+Bilgisayar Mühendisliği
+
+Biyomedikal Mühendisliği
+
+Elektrik Mühendisliği
+
+Elektrik-Elektronik Mühendisliği
+
+Elektronik Mühendisliği
+
+Elektronik ve Haberleşme Mühendisliği
+
+Enerji Sistemleri Mühendisliği
+
+Kontrol Mühendisliği
+
+Kontrol ve Otomasyon Mühendisliği
+
+Mekatronik Mühendisliği
+
+Uçak Mühendisliği
+
+Alan Dışı Sayılacak Programlar
+
+Diğer Tüm Programlar
+
+Minimum ALES (Sayısal) Puanı
+
+55
+
+Minimum Yabancı Dil Puanı
+
+55
+
+## 2. Eğitim Müfredatı
+
+Ders içerikleri için tıklayınız.
+
+Ders Kodu | Ders Adı
+
+ELM6000 | Doktora Tezi
+
+ELM6001 | Seminer
+
+ELM6003 | Uzmanlık Alan Dersi (Doktora)
+
+ELM5004 | Araştırma Yöntemleri ve Bilimsel Etik
+
+ELM5201 | Akıllı Şebekeler
+
+ELM5202 | Elektrik Güç Sistemlerinde Bilgisayar Destekli Koruma
+
+ELM5203 | Elektrik Güç Sistemlerinin Analizinde Kullanılan Matematiksel Yöntemler
+
+ELM5204 | Elektrik Şebeke Kayıpları
+
+ELM5205 | Elektrik Tesislerinde Koruma Sistemleri
+
+ELM5206 | Elektriksel Donanımların Deneysel Modellenmesi
+
+ELM5207 | Enerji Dağıtım Şebekelerinin Optimum Dizayn Kriterleri
+
+ELM5208 | Enerji Sistemlerinin Planlanmasında ve İşletilmesinde Ekonomik Kriterler
+
+ELM5209 | Güç Sistemlerindeki Geçici Olaylar
+
+ELM5210 | Güvenilirlik Analizi ve Elektrik Enerji Sistemlerine Uygulanması
+
+ELM5211 | Hibrid Elektrik Enerji Sistemleri
+
+ELM5212 | Hidroelektrik Mühendisliği
+
+ELM5213 | İleri Aydınlatma Teknolojileri
+
+ELM5214 | Kablolu Dağıtım Hatları
+
+ELM5215 | Kesicilerin Elektrik Tesisleri Üzerindeki Etkileri
+
+ELM5216 | Özel Karakteristikli Yükleri İçeren Enerji Sistemlerinin Analizi
+
+ELM5217 | Yüksek Gerilim Hatları ve Ekranlama Teorisi
+
+ELM5218 | Yüksek Gerilimde Kullanılan Yalıtkan Malzemeler
+
+ELM5219 | Termik Santrallerde Elektrik Enerjisi Üretimi
+
+ELM5220 | Akıllı Şebeke Uygulamaları
+
+ELM5221 | LED Aydınlatma Teknolojileri ve Uygulamaları
+
+ELM5222 | Yüksek Gerilim İletim Hatları Tasarımı ve Uygulamaları
+
+ELM5223 | Güç Sistemlerinde Kalite Problemleri
+
+ELM5224 | Güç Sistemlerinde Arıza Analizi ve Arıza Analizinde Kullanılan Matematiksel Yöntemler
+
+ELM5225 | Enerji İletim Sistemlerinin Tasarımı
+
+ELM5226 | Enerji Sistemlerinde Çok Kriterli Karar Verme
+
+ELM5227 | Elektrikli Raylı Ulaşım Sistemlerinin Ekonomik Analizi
+
+ELM5228 | Meteorolojik Parametrelerin Elektrik Enerji Sistemlerine Etkileri
+
+ELM5230 | Enerji Depolama Sistemleri ve Uygulamaları
+
+ELM5302 | Esnek AC İletim Sistemleri
+
+ELM5303 | Mikroşebekeler ve Uygulamaları
+
+ELM6201 | Dağıtık Üretim Sistemleri ve Şebeke Entegrasyonu
+
+ELM6202 | Elektrik Enerji Sistemleri Optimizasyonu
+
+ELM6203 | Elektrik Enerji Sistemlerinde Bilgisayar Destekli Hesaplama Yöntemleri
+
+ELM6204 | Elektrik Güç Sistemlerinde Kontrol Teknikleri
+
+ELM6205 | Güç Sistemlerinde Harmonikler
+
+ELM6206 | Güç Sistemlerinin Dinamik Simülasyonu
+
+ELM6207 | Modern Şalt Tesis Tekniği
+
+ELM6208 | Nonlineer Yüklü Güç Sistemlerinin Analizi
+
+ELM6209 | Yüksek Gerilim Tekniği için Sayısal Hesaplama Yöntemleri
+
+ELM6210 | Yüksek Gerilim Tekniğinde Endüstriyel Uygulamalar ve Ölçme
+
+ELM6211 | Elektrikli Taşıtlardaki Sistemler ve Elektrikli Taşıt Uygulamaları
+
+ELM6212 | Özel Aydınlatma Uygulamaları
+
+ELM6213 | Solar Sistemler ve Endüstriyel Uygulamaları
+
+3. Program İletişim Bilgileri
+
+4. Fen Bilimleri Enstitüsü İletişim Bilgileri
+
+5. Diğer Bilgiler ve Anabilim Dalı Duyuruları
